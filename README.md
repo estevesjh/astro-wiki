@@ -1,5 +1,8 @@
 # Astro-Wiki — Astrophysics LLM Wiki (OKF v0.2)
 
+![Astro-Wiki Obsidian demo](demos/demo.gif)
+_Live Obsidian vault compiled from 200 astrophysics papers — 5-group Graph View, Master Table of Notations (KaTeX), source paper equations, and concept synthesis._
+
 An **Open Knowledge Format (OKF v0.2)** astrophysics knowledge base, Master Table of Notations, structured parameter database (`paper_tables.csv`), and Obsidian vault compiled from original LaTeX sources (`raw/`) using [`mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) and parallel Antigravity CLI (`agy`) workers.
 
 ```
