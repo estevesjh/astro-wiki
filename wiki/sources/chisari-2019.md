@@ -2,7 +2,8 @@
 type: Source
 title: "Core Cosmology Library: Precision Cosmological Predictions for LSST"
 description: "Introduces and validates version 1.0.0 of the LSST DESC Core Cosmology Library (CCL), a C/Python software package for precision cosmological predictions."
-tags: ["cosmology", "software", "weak-lensing", "galaxy-clustering"]
+tags: ["cosmology", "software", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2019ApJS..242....2C", "1812.05995"]
 bibcode: "2019ApJS..242....2C"
 arxiv: "1812.05995"

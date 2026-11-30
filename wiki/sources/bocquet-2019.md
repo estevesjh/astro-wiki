@@ -2,7 +2,8 @@
 type: Source
 title: "Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope"
 description: "First direct weak-lensing mass calibration of the 2500 deg<SUP>2</SUP> SPT-SZ galaxy cluster sample using Magellan/Megacam and HST data, yielding joint constraints on cosmology, neutrino mass, dark energy, and SZ/X-ray scaling relations."
-tags: ["cluster-cosmology", "sz-survey", "weak-lensing"]
+tags: ["cluster-cosmology", "sz-survey", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["Bocquet2019", "2019ApJ...878...55B", "1812.01679"]
 bibcode: "2019ApJ...878...55B"
 arxiv: "1812.01679"

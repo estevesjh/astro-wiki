@@ -2,7 +2,8 @@
 type: Source
 title: "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing"
 description: "Joint cosmological analysis combining 1,005 SZ-selected SPT galaxy clusters (with DES Y3 and HST weak-lensing mass calibration) and DES Y3 3x2pt galaxy clustering and weak lensing, accounting for shared lensing systematics via normalizing-flow importance sampling."
-tags: ["cluster-cosmology", "3x2pt", "multi-probe"]
+tags: ["cluster-cosmology", "3x2pt", "multi-probe", "author-selection"]
+author_selection: true
 aliases: ["Bocquet2025", "2025PhRvD.111f3533B", "2412.07765"]
 bibcode: "2025PhRvD.111f3533B"
 arxiv: "2412.07765"

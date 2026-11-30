@@ -2,7 +2,8 @@
 type: Source
 title: "Orientation bias of optically selected galaxy clusters and its impact on stacked weak-lensing analyses"
 description: "Quantifies how optical cluster selection and richness estimation preferentially select prolate haloes aligned along the line of sight, biasing stacked weak-lensing mass estimates high by 3-6 per cent."
-tags: ["cluster-cosmology", "optical-selection-bias", "weak-lensing"]
+tags: ["cluster-cosmology", "optical-selection-bias", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["Dietrich2014", "2014MNRAS.443.1713D", "1405.2923"]
 bibcode: "2014MNRAS.443.1713D"
 arxiv: "1405.2923"

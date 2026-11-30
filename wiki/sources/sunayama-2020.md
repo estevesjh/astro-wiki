@@ -2,7 +2,8 @@
 type: Source
 title: "The impact of projection effects on cluster observables: stacked lensing and projected clustering"
 description: "Quantifies optical projection effects in mock cluster catalogs, discovering an anisotropic 2-halo boost in stacked weak lensing (up to 1.2x) and projected clustering (up to 1.4x) driven by a ~30% subsample of clusters aligned with line-of-sight filaments."
-tags: ["cluster-cosmology", "projection-effects", "weak-lensing"]
+tags: ["cluster-cosmology", "projection-effects", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["Sunayama2020", "2020MNRAS.496.4468S", "2002.03867"]
 bibcode: "2020MNRAS.496.4468S"
 arxiv: "2002.03867"

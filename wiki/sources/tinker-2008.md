@@ -2,7 +2,8 @@
 type: Source
 title: "Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality"
 description: "Calibrates the spherical overdensity halo mass function to <=5% precision across z <= 2.5 in LCDM simulations and demonstrates that it is non-universal with redshift."
-tags: ["cluster-cosmology", "halo-mass-function", "n-body-simulations"]
+tags: ["cluster-cosmology", "halo-mass-function", "n-body-simulations", "author-selection"]
+author_selection: true
 aliases: ["2008ApJ...688..709T", "0803.2706"]
 bibcode: "2008ApJ...688..709T"
 arxiv: "0803.2706"

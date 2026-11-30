@@ -2,7 +2,8 @@
 type: Source
 title: "The Aemulus Project. II. Emulating the Halo Mass Function"
 description: "Constructs and validates a Gaussian Process emulator for the spherical-overdensity halo mass function across flat wCDM cosmologies using the Aemulus N-body simulation suite."
-tags: ["cluster-cosmology", "halo-mass-function", "emulator"]
+tags: ["cluster-cosmology", "halo-mass-function", "emulator", "author-selection"]
+author_selection: true
 aliases: ["McClintock2019", "2019ApJ...872...53M", "1804.05866"]
 bibcode: "2019ApJ...872...53M"
 arxiv: "1804.05866"

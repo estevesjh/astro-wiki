@@ -2,7 +2,8 @@
 type: Source
 title: "Observational constraints of an anisotropic boost due to the projection effects using redMaPPer clusters"
 description: "First direct observational constraint of the projection-induced anisotropic 2-halo clustering boost ($\alpha \approx 20\%$) in SDSS redMaPPer clusters using the line-of-sight integration depth dependence of cluster-galaxy cross-correlations."
-tags: ["cluster-cosmology", "projection-effects", "optical-selection-bias"]
+tags: ["cluster-cosmology", "projection-effects", "optical-selection-bias", "author-selection"]
+author_selection: true
 aliases: ["Sunayama2022", "2023MNRAS.521.5064S", "2205.03233"]
 bibcode: "2023MNRAS.521.5064S"
 arxiv: "2205.03233"

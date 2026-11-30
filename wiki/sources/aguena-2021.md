@@ -2,7 +2,8 @@
 type: Source
 title: "The WaZP galaxy cluster sample of the dark energy survey year 1"
 description: "Presents the full (2+1)D Wavelet Z-Photometric (WaZP) galaxy cluster finder and its application to 1,511.13 deg^2 of DES Y1A1 data, detecting 60,547 clusters and cross-checking against SPT-SZ and redMaPPer."
-tags: ["cluster-finding", "optical-clusters", "photometric-redshifts"]
+tags: ["cluster-finding", "optical-clusters", "photometric-redshifts", "author-selection"]
+author_selection: true
 aliases: ["Aguena2021", "2021MNRAS.502.4435A", "2008.08711"]
 bibcode: "2021MNRAS.502.4435A"
 arxiv: "2008.08711"

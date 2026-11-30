@@ -2,7 +2,8 @@
 type: Source
 title: "Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections"
 description: "Empirical Bayesian calibration of the DES Year 3 redMaPPer cluster selection function, projection effects, and unvirialized contamination by cross-matching with SPT-SZ, SPTpol-ECS, and SPTpol-500d detections."
-tags: ["cluster-cosmology", "selection-function", "projection-effects"]
+tags: ["cluster-cosmology", "selection-function", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["Grandis2025", "2025A&A...700A..15G", "2502.12914"]
 bibcode: "2025A&A...700A..15G"
 arxiv: "2502.12914"

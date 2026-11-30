@@ -2,7 +2,8 @@
 type: Source
 title: "The DECADE cosmic shear project IV: cosmological constraints from 107 million galaxies across 5,400 deg 2 of the sky"
 description: "Presents fiducial LCDM and wCDM cosmological constraints from 107 million galaxies across 5,412 deg^2 of inhomogeneous DECam imaging in DECADE and its joint likelihood combination with DES Y3."
-tags: ["weak-lensing", "cosmic-shear", "cosmological-parameters"]
+tags: ["weak-lensing", "cosmic-shear", "cosmological-parameters", "author-selection"]
+author_selection: true
 aliases: ["2025OJAp....846161A", "2502.17677"]
 bibcode: "2025OJAp....846161A"
 arxiv: "2502.17677"

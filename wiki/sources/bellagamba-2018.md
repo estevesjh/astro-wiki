@@ -2,7 +2,8 @@
 type: Source
 title: "AMICO: optimized detection of galaxy clusters in photometric surveys"
 description: "Presents AMICO, an Optimal Filtering galaxy cluster finder for photometric surveys featuring iterative probabilistic membership cleaning to deblend overlapping structures and recover an unbiased mass-amplitude relation."
-tags: ["cluster-cosmology", "cluster-detection", "matched-filter"]
+tags: ["cluster-cosmology", "cluster-detection", "matched-filter", "author-selection"]
+author_selection: true
 aliases: ["Bellagamba2018", "2018MNRAS.473.5221B", "1705.03029"]
 bibcode: "2018MNRAS.473.5221B"
 arxiv: "1705.03029"

@@ -2,7 +2,8 @@
 type: Source
 title: "X-Ray Morphological Analysis of the Planck ESZ Clusters"
 description: "Determines eight X-ray morphological parameters for 150 Planck ESZ galaxy clusters observed with XMM-Newton, finding that concentration and centroid shift best separate relaxed and disturbed systems with no mass dependence."
-tags: ["galaxy-clusters", "xray-morphology", "sz-selection"]
+tags: ["galaxy-clusters", "xray-morphology", "sz-selection", "author-selection"]
+author_selection: true
 aliases: ["Lovisari2017", "2017ApJ...846...51L", "1708.02590"]
 bibcode: "2017ApJ...846...51L"
 arxiv: "1708.02590"

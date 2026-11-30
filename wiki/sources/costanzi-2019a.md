@@ -2,7 +2,8 @@
 type: Source
 title: "Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release"
 description: "First blind cluster cosmology analysis combining SDSS DR8 redMaPPer cluster abundances and stacked weak-lensing masses to constrain S_8 and the richness-mass relation in preparation for DES Year 1."
-tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation", "author-selection"]
+author_selection: true
 aliases: ["Costanzi2019b", "2019MNRAS.488.4779C", "1810.09456"]
 bibcode: "2019MNRAS.488.4779C"
 arxiv: "1810.09456"

@@ -2,7 +2,8 @@
 type: Source
 title: "SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos"
 description: "Cosmological constraints from 1005 SPT-selected galaxy clusters across ~5200 deg^2 calibrated with DES Year 3 and HST weak-lensing mass measurements."
-tags: ["cluster-cosmology", "weak-lensing", "sz-clusters"]
+tags: ["cluster-cosmology", "weak-lensing", "sz-clusters", "author-selection"]
+author_selection: true
 aliases: ["Bocquet2024", "2024PhRvD.110h3510B", "2401.02075"]
 bibcode: "2024PhRvD.110h3510B"
 arxiv: "2401.02075"

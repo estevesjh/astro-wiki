@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
 description: "Joint cosmological analysis of DES Y1 redMaPPer cluster counts and SPT-SZ multiwavelength follow-up data, resolving the DES Y1 optical cluster S8 tension and validating projection-effect modeling."
-tags: ["cluster-cosmology", "multiwavelength-calibration", "projection-effects"]
+tags: ["cluster-cosmology", "multiwavelength-calibration", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["Costanzi2021", "2021PhRvD.103d3522C", "2010.13800"]
 bibcode: "2021PhRvD.103d3522C"
 arxiv: "2010.13800"

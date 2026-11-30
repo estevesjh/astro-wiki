@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing"
 description: "Flagship DES Y1 cluster cosmology analysis combining 6,464 redMaPPer cluster counts and stacked weak-lensing mass calibration over 1,451 deg^2, finding S_8 = 0.650 +/- 0.037 and exposing optical cluster selection bias."
-tags: ["cluster-cosmology", "des-y1", "weak-lensing", "s8-tension", "selection-bias"]
+tags: ["cluster-cosmology", "des-y1", "weak-lensing", "s8-tension", "selection-bias", "author-selection"]
+author_selection: true
 aliases: ["DESCollab2020", "2020PhRvD.102b3509A", "2002.11124"]
 bibcode: "2020PhRvD.102b3509A"
 arxiv: "2002.11124"

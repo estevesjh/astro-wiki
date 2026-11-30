@@ -2,7 +2,8 @@
 type: Source
 title: "Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters"
 description: "Uses BCG ellipticity in SZ-selected SPT and ACT clusters matched to DES Y3 to empirically detect a ~10% orientation-driven richness boost while revealing halo assembly bias in the 2-halo regime."
-tags: ["cluster-cosmology", "orientation-bias", "assembly-bias"]
+tags: ["cluster-cosmology", "orientation-bias", "assembly-bias", "author-selection"]
+author_selection: true
 aliases: ["Srinivasan2026", "2026arXiv260323689S", "2603.23689"]
 bibcode: "2026arXiv260323689S"
 arxiv: "2603.23689"

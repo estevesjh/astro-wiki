@@ -1206,6 +1206,94 @@ def write_paper_tables_csv(root: str, rows: list[dict]) -> str:
     return csv_path
 
 
+def load_author_selection_config(path: str) -> dict:
+    """Parse author_selection.yaml (authors, include_dev_notes, include_pilot, papers, exclude) without PyYAML."""
+    cfg: dict = {
+        "authors": [],
+        "include_dev_notes": False,
+        "include_pilot": False,
+        "papers": [],
+        "exclude": [],
+    }
+    if not os.path.exists(path):
+        return cfg
+
+    current_list: str | None = None
+    for raw in read_text(path).splitlines():
+        line = raw.split("#", 1)[0].rstrip()
+        if not line.strip():
+            continue
+        stripped = line.strip()
+        if stripped.startswith("- ") and current_list is not None:
+            val = stripped[2:].strip().strip('"').strip("'")
+            if val:
+                cfg[current_list].append(val)
+            continue
+        if ":" in stripped and not line.startswith((" ", "\t")):
+            key, val = stripped.split(":", 1)
+            key = key.strip()
+            val = val.strip()
+            current_list = None
+            if key in ("authors", "papers", "exclude"):
+                if val.startswith("[") and val.endswith("]"):
+                    items = [x.strip().strip('"').strip("'") for x in val[1:-1].split(",")]
+                    cfg[key] = [x for x in items if x]
+                elif val == "":
+                    current_list = key
+                else:
+                    cfg[key] = [val.strip('"').strip("'")]
+            elif key in ("include_dev_notes", "include_pilot"):
+                cfg[key] = val.lower() in ("true", "yes", "1")
+    return cfg
+
+
+def set_author_selection_flag(md_path: str, enabled: bool) -> bool:
+    """Idempotently set or clear `author_selection: true` and `author-selection` tag in a Source page."""
+    text = read_text(md_path)
+    fm, body = frontmatter_and_body(text)
+    if not fm:
+        return False
+
+    fm_lines = fm.splitlines()
+    new_lines: list[str] = []
+    tags_done = False
+
+    for line in fm_lines:
+        if line.startswith("author_selection:"):
+            continue
+        if line.startswith("tags:"):
+            raw_val = line.split(":", 1)[1].strip()
+            tags_list: list[str] = []
+            try:
+                parsed = json.loads(raw_val)
+                if isinstance(parsed, list):
+                    tags_list = [str(x) for x in parsed]
+            except Exception:
+                if raw_val.startswith("[") and raw_val.endswith("]"):
+                    tags_list = [x.strip().strip('"').strip("'") for x in raw_val[1:-1].split(",") if x.strip()]
+            if enabled:
+                if "author-selection" not in tags_list:
+                    tags_list.append("author-selection")
+            else:
+                tags_list = [t for t in tags_list if t != "author-selection"]
+            new_lines.append(f"tags: {json.dumps(tags_list)}")
+            if enabled:
+                new_lines.append("author_selection: true")
+            tags_done = True
+        else:
+            new_lines.append(line)
+
+    if enabled and not tags_done:
+        new_lines.append('tags: ["author-selection"]')
+        new_lines.append("author_selection: true")
+
+    updated = "---\n" + "\n".join(new_lines) + "\n---\n\n" + body.lstrip() + "\n"
+    if updated == text:
+        return False
+    write_text(md_path, updated)
+    return True
+
+
 def build_index(wiki: str, min_entity: int = 5, min_concept: int = 8) -> str:
     counts = scan_mentions(wiki)
     lines = [
@@ -1218,6 +1306,21 @@ def build_index(wiki: str, min_entity: int = 5, min_concept: int = 8) -> str:
     ovs = list_pages(wiki, "overviews")
     lines += [f"- [`{cid}`]({cid}.md) — {frontmatter_field(read_text(os.path.join(wiki, f'{cid}.md')), 'description')}" for cid in ovs] or ["_None yet._"]
     lines.append("")
+
+    srcs = list_pages(wiki, "sources")
+    preferred: list[str] = []
+    for cid in srcs:
+        p = os.path.join(wiki, f"{cid}.md")
+        txt = read_text(p)
+        if frontmatter_field(txt, "author_selection").lower() == "true":
+            title = frontmatter_field(txt, "title")
+            yr = frontmatter_field(txt, "year")
+            bib = frontmatter_field(txt, "bibcode")
+            preferred.append(f"- [`{cid}`]({cid}.md) ({yr}, `{bib}`) — {title}")
+    if preferred:
+        lines.append(f"## Author Selection ({len(preferred)} papers)")
+        lines.extend(preferred)
+        lines.append("")
 
     lines.append("## Tables")
     lines.append("- [`tables/paper_tables.csv`](tables/paper_tables.csv) — Unified tidy CSV of extracted paper tables ([schema](tables/SCHEMA.md))")

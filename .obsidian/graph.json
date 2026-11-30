@@ -18,28 +18,35 @@
       "query": "path:wiki/concepts/",
       "color": {
         "a": 1,
-        "rgb": 15158332
+        "rgb": 16390400
       }
     },
     {
       "query": "path:wiki/entities/",
       "color": {
         "a": 1,
-        "rgb": 1752220
+        "rgb": 16746496
       }
     },
     {
       "query": "path:wiki/relationships/",
       "color": {
         "a": 1,
-        "rgb": 10181046
+        "rgb": 4607
+      }
+    },
+    {
+      "query": "tag:#author-selection",
+      "color": {
+        "a": 1,
+        "rgb": 51283
       }
     },
     {
       "query": "path:wiki/sources/",
       "color": {
         "a": 1,
-        "rgb": 6139362
+        "rgb": 10117091
       }
     }
   ],
@@ -53,6 +60,6 @@
   "repelStrength": 13.4151547491996,
   "linkStrength": 1,
   "linkDistance": 220,
-  "scale": 0.4968697739394429,
-  "close": false
+  "scale": 0.18934928415128585,
+  "close": true
 }

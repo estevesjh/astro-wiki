@@ -2,7 +2,8 @@
 type: Source
 title: "The SRG/eROSITA All-Sky Survey. Optical identification and properties of galaxy clusters and groups in the western galactic hemisphere"
 description: "Optical and near-infrared identification, photometric and spectroscopic redshift characterization, richness measurements, and purity/completeness assessment of 12,247 eRASS1 galaxy clusters and groups over 13,116 deg^2 using eROMaPPer and DESI Legacy Imaging Surveys."
-tags: ["cluster-cosmology", "x-ray-clusters", "optical-identification"]
+tags: ["cluster-cosmology", "x-ray-clusters", "optical-identification", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...688A.210K", "2402.08453"]
 bibcode: "2024A&A...688A.210K"
 arxiv: "2402.08453"

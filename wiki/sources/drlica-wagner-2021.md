@@ -2,7 +2,8 @@
 type: Source
 title: "The DECam Local Volume Exploration Survey: Overview and First Data Release"
 description: "Overview of the 126-night DECam Local Volume Exploration (DELVE) survey and its first public data release (DELVE DR1) covering ~5000 deg^2 and ~520 million sources."
-tags: ["survey", "local-volume", "dwarf-galaxies"]
+tags: ["survey", "local-volume", "dwarf-galaxies", "author-selection"]
+author_selection: true
 aliases: ["2021ApJS..256....2D", "2103.07476"]
 bibcode: "2021ApJS..256....2D"
 arxiv: "2103.07476"

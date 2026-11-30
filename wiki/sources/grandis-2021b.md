@@ -2,7 +2,8 @@
 type: Source
 title: "Calibration of bias and scatter involved in cluster mass measurements using optical weak gravitational lensing"
 description: "Presents a simulation-based framework using paired hydrodynamical and gravity-only simulations to calibrate the bias, scatter, and systematic uncertainty posterior of weak-lensing cluster mass measurements for cosmological number counts."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["Grandis2021", "2021MNRAS.507.5671G", "2103.16212"]
 bibcode: "2021MNRAS.507.5671G"
 arxiv: "2103.16212"

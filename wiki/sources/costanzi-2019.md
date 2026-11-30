@@ -2,7 +2,8 @@
 type: Source
 title: "Modelling projection effects in optically selected cluster catalogues"
 description: "Empirical and N-body-calibrated probabilistic framework for modelling line-of-sight projection effects and background noise in redMaPPer cluster richness estimates."
-tags: ["cluster-cosmology", "projection-effects", "optical-selection-bias"]
+tags: ["cluster-cosmology", "projection-effects", "optical-selection-bias", "author-selection"]
+author_selection: true
 aliases: ["Costanzi2019a", "2019MNRAS.482..490C", "1807.07072"]
 bibcode: "2019MNRAS.482..490C"
 arxiv: "1807.07072"

@@ -2,7 +2,8 @@
 type: Source
 title: "Galaxies in X-ray Groups. II. A Weak Lensing Study of Halo Centering"
 description: "Stacked weak-lensing test of eight halo-centering proxies across 129 COSMOS X-ray galaxy groups, showing that massive galaxies near X-ray centroids trace halo centers within ~75 kpc while inaccurate centers bias weak-lensing masses low by 5-30%."
-tags: ["weak-lensing", "miscentering", "galaxy-groups"]
+tags: ["weak-lensing", "miscentering", "galaxy-groups", "author-selection"]
+author_selection: true
 aliases: ["George2012", "2012ApJ...757....2G", "1205.4262"]
 bibcode: "2012ApJ...757....2G"
 arxiv: "1205.4262"

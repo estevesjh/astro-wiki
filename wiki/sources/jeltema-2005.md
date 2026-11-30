@@ -2,7 +2,8 @@
 type: Source
 title: "The Evolution of Structure in X-Ray Clusters of Galaxies"
 description: "Quantifies the redshift evolution of X-ray cluster substructure out to z = 0.89 using multipole power ratios on 40 archival Chandra clusters, finding significantly higher P_3/P_0 and P_4/P_0 at z > 0.5."
-tags: ["cluster-morphology", "x-ray-clusters", "substructure"]
+tags: ["cluster-morphology", "x-ray-clusters", "substructure", "author-selection"]
+author_selection: true
 aliases: ["Jeltema2005", "2005ApJ...624..606J", "astro-ph/0501360"]
 bibcode: "2005ApJ...624..606J"
 arxiv: "astro-ph/0501360"

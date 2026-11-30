@@ -2,7 +2,8 @@
 type: Source
 title: "Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters"
 description: "Cross-validation of the DES-Y1 redMaPPer cluster catalog against SPT-SZ clusters reveals a richness-dependent deficit of SZ confirmations, indicating >12% (>22%) low-mass group contamination at richness 40 (20)."
-tags: ["cluster-cosmology", "optical-selection-bias", "multiwavelength-calibration"]
+tags: ["cluster-cosmology", "optical-selection-bias", "multiwavelength-calibration", "author-selection"]
+author_selection: true
 aliases: ["Grandis2021", "2021MNRAS.504.1253G", "2101.04984"]
 bibcode: "2021MNRAS.504.1253G"
 arxiv: "2101.04984"

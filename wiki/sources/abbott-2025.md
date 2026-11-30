@@ -2,7 +2,8 @@
 type: Source
 title: "Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering"
 description: "Flagship DES Year 3 cluster cosmology analysis combining 16,491 redMaPPer cluster abundances, large-scale weak lensing, and galaxy clustering across 4,143 deg^2 to resolve the DES Y1 cluster tension and constrain S_8 = 0.811^{+0.022}_{-0.020} jointly with DES 3x2pt."
-tags: ["cluster-cosmology", "des-y3", "weak-lensing"]
+tags: ["cluster-cosmology", "des-y3", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["DESCollab2025", "2025PhRvD.112h3535A", "2503.13632"]
 bibcode: "2025PhRvD.112h3535A"
 arxiv: "2503.13632"

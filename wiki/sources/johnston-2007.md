@@ -2,7 +2,8 @@
 type: Source
 title: "Cross-correlation Weak Lensing of SDSS galaxy Clusters II: Cluster Density Profiles and the Mass--Richness Relation"
 description: "Models stacked SDSS maxBCG weak-lensing shear profiles across 130,000 clusters—accounting for BCG miscentering, non-linear shear, central galaxy, and 2-halo terms—to calibrate the cluster mass–richness and mass–luminosity relations to ~13% precision."
-tags: ["weak-lensing", "mass-richness-relation", "miscentering"]
+tags: ["weak-lensing", "mass-richness-relation", "miscentering", "author-selection"]
+author_selection: true
 aliases: ["Johnston2007", "2007arXiv0709.1159J", "0709.1159"]
 bibcode: "2007arXiv0709.1159J"
 arxiv: "0709.1159"

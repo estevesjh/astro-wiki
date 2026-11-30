@@ -2,7 +2,8 @@
 type: Source
 title: "LSST: From Science Drivers to Reference Design and Anticipated Data Products"
 description: "Overview of the Large Synoptic Survey Telescope (LSST) project, summarizing its educational and societal outreach plans, construction milestones, survey scale, and anticipated data products."
-tags: ["survey-design", "time-domain", "education-outreach"]
+tags: ["survey-design", "time-domain", "education-outreach", "author-selection"]
+author_selection: true
 aliases: ["2019ApJ...873..111I", "0805.2366"]
 bibcode: "2019ApJ...873..111I"
 arxiv: "0805.2366"

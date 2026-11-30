@@ -2,7 +2,8 @@
 type: Source
 title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
 description: "Blind joint cosmological analysis of SDSS redMaPPer cluster abundance, projected clustering, and HSC-Y3 weak lensing that resolves the optical cluster S_8 tension via forward modeling of the anisotropic boost."
-tags: ["cluster-cosmology", "weak-lensing", "projection-effects"]
+tags: ["cluster-cosmology", "weak-lensing", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["Sunayama2023", "2024PhRvD.110h3511S", "2309.13025"]
 bibcode: "2024PhRvD.110h3511S"
 arxiv: "2309.13025"

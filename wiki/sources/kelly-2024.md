@@ -2,7 +2,8 @@
 type: Source
 title: "Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters"
 description: "Calibrates redMaPPer cluster miscentering and X-ray temperature-richness and luminosity-richness scaling relations for Dark Energy Survey Year 3 using archival Chandra and XMM-Newton observations."
-tags: ["cluster-cosmology", "miscentering", "xray-scaling-relations"]
+tags: ["cluster-cosmology", "miscentering", "xray-scaling-relations", "author-selection"]
+author_selection: true
 aliases: ["Kelly2024", "2024MNRAS.533..572K", "2310.13207"]
 bibcode: "2024MNRAS.533..572K"
 arxiv: "2310.13207"

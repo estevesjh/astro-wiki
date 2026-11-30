@@ -2,7 +2,8 @@
 type: Source
 title: "Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing"
 description: "Introduces a modular C++ CosmoSIS software package using CUBA multidimensional integration to forward-model galaxy cluster counts, average masses, and weak-lensing profiles, validated on DES Year 1 data."
-tags: ["cluster-cosmology", "software", "weak-lensing"]
+tags: ["cluster-cosmology", "software", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2023arXiv230906593A", "2309.06593"]
 bibcode: "2023arXiv230906593A"
 arxiv: "2309.06593"

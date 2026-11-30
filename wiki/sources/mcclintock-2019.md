@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 results: weak lensing mass calibration of redMaPPer galaxy clusters"
 description: "Stacked weak gravitational lensing mass calibration of DES Year 1 redMaPPer galaxy clusters across richness and redshift, constraining the mass-richness normalization to 5.0 per cent total precision."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["McClintock2019", "2019MNRAS.482.1352M", "1805.00039"]
 bibcode: "2019MNRAS.482.1352M"
 arxiv: "1805.00039"

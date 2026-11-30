@@ -2,7 +2,8 @@
 type: Source
 title: "Observational probes of cosmic acceleration"
 description: "Comprehensive review of Type Ia supernovae, BAO, weak lensing, galaxy cluster abundances, and secondary probes of cosmic acceleration, with Stage III and Stage IV Fisher forecasts."
-tags: ["cosmology", "dark-energy", "cluster-cosmology", "weak-lensing", "bao", "supernovae"]
+tags: ["cosmology", "dark-energy", "cluster-cosmology", "weak-lensing", "bao", "supernovae", "author-selection"]
+author_selection: true
 aliases: ["Weinberg2013", "2013PhR...530...87W", "1201.2434"]
 bibcode: "2013PhR...530...87W"
 arxiv: "1201.2434"

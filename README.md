@@ -63,6 +63,7 @@ This repository builds upon and connects two core projects:
 ├── .env.example               # Local DB/library/notes path configuration
 ├── start-agy.sh               # Launch Antigravity CLI (agy) inside this wiki
 ├── check-filenames.sh         # Windows/git-safe filename validator
+├── author_selection.yaml      # Rules for flagging preferred papers in Graph View
 ├── selection_875.md           # Full 875-paper, 10-topic corpus breakdown
 ├── .obsidian/                 # Obsidian Graph View & Markdown link settings
 ├── .agents/skills/llm-wiki/   # Skill definition, templates, and wiki.py CLI
@@ -114,3 +115,21 @@ python3 .agents/skills/llm-wiki/scripts/wiki.py lint
 # Ask the wiki a cited question
 python3 .agents/skills/llm-wiki/scripts/wiki.py query "How do projection effects bias cluster weak lensing?"
 ```
+
+### Highlighting Preferred Papers (`author-selection`)
+
+With 875+ papers, your core papers stay visible in Emerald Green (`author_selection: true` + `#author-selection` tag, indexed under `## Author Selection` in `wiki/index.md`):
+
+```bash
+# Edit author_selection.yaml (authors, include_dev_notes, include_pilot, papers, exclude) and sync:
+python3 .agents/skills/llm-wiki/scripts/wiki.py flag --sync
+
+# Quick CLI flagging & listing:
+python3 .agents/skills/llm-wiki/scripts/wiki.py flag --list
+python3 .agents/skills/llm-wiki/scripts/wiki.py flag --add costanzi-2026 wu-2022
+python3 .agents/skills/llm-wiki/scripts/wiki.py flag --authors Esteves Rozo
+```
+
+Useful **Obsidian Graph View** Search filter queries:
+- Preferred papers only: `tag:#author-selection`
+- Preferred papers + concepts, entities, and overviews: `tag:#author-selection OR path:wiki/concepts/ OR path:wiki/entities/ OR path:wiki/overviews/`

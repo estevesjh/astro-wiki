@@ -1,0 +1,11 @@
+# Author-selected / preferred papers highlighted in Emerald Green in Obsidian Graph View.
+# Edit this file and run:
+#   python3 .agents/skills/llm-wiki/scripts/wiki.py flag --sync
+# You can also toggle `author_selection: true` / `#author-selection` directly in Obsidian.
+
+authors:
+  - Esteves
+include_dev_notes: true
+include_pilot: true
+papers: []
+exclude: []

@@ -2,7 +2,8 @@
 type: Source
 title: "Forward analytical model for the optical selection bias on galaxy cluster lensing profiles"
 description: "Introduces a parameter-free forward analytical model linking line-of-sight richness projection boosts to scale-dependent optical cluster bias and two-halo weak-lensing density profile distortions."
-tags: ["cluster-cosmology", "optical-selection-bias", "weak-lensing"]
+tags: ["cluster-cosmology", "optical-selection-bias", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["Costanzi2026", "2026PhRvD.113j3508C", "2604.05833"]
 bibcode: "2026PhRvD.113j3508C"
 arxiv: "2604.05833"

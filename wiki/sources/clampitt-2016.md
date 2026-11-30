@@ -2,7 +2,8 @@
 type: Source
 title: "Lensing measurements of the ellipticity of luminous red galaxies dark matter haloes"
 description: "Quadrupole weak-lensing measurement of SDSS LRG and redMaPPer cluster dark matter halo ellipticity using a monopole-nulling Cartesian shear estimator."
-tags: ["weak-lensing", "halo-ellipticity", "quadrupole"]
+tags: ["weak-lensing", "halo-ellipticity", "quadrupole", "author-selection"]
+author_selection: true
 aliases: ["Clampitt2016", "2016MNRAS.457.4135C", "1506.03536"]
 bibcode: "2016MNRAS.457.4135C"
 arxiv: "1506.03536"

@@ -2,7 +2,8 @@
 type: Source
 title: "A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region"
 description: "Applies the Multi-Component Matched Filter (MCMF) optical confirmation algorithm to ~20,000 2RXS X-ray sources across 5,000 deg² of DES Y3 imaging, producing the MARD-Y3 catalog of 1,086–2,171 galaxy clusters out to z ~ 1 with controlled contamination."
-tags: ["cluster-cosmology", "x-ray-surveys", "optical-followup"]
+tags: ["cluster-cosmology", "x-ray-surveys", "optical-followup", "author-selection"]
+author_selection: true
 aliases: ["Klein2019", "2019MNRAS.488..739K", "1812.09956"]
 bibcode: "2019MNRAS.488..739K"
 arxiv: "1812.09956"

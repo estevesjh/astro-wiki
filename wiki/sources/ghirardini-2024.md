@@ -2,7 +2,8 @@
 type: Source
 title: "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere"
 description: "Presents cosmological constraints on LambdaCDM, neutrino masses, and dark energy from 5,259 X-ray-selected galaxy clusters in eRASS1 calibrated with DES, KiDS, and HSC weak lensing."
-tags: ["cluster-cosmology", "x-ray-clusters", "weak-lensing"]
+tags: ["cluster-cosmology", "x-ray-clusters", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...689A.298G", "2402.08458"]
 bibcode: "2024A&A...689A.298G"
 arxiv: "2402.08458"

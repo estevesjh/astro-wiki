@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across <inline-formula><mml:math><mml:mn>13,000</mml:mn><mml:mtext> </mml:mtext><mml:mrow><mml:msup><mml:mrow><mml:mi>deg</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> of the sky"
 description: "Joint cosmic shear analysis of 270 million galaxies across 13,000 deg^2 from DECADE (NGC + SGC) and DES Y3, constraining LCDM, dynamical dark energy, and six baryonic-suppression models."
-tags: ["cosmology", "weak-lensing", "cosmic-shear"]
+tags: ["cosmology", "weak-lensing", "cosmic-shear", "author-selection"]
+author_selection: true
 aliases: ["2026PhRvD.114d3527A", "2509.03582"]
 bibcode: "2026PhRvD.114d3527A"
 arxiv: "2509.03582"

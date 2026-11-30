@@ -2,7 +2,8 @@
 type: Source
 title: "Photometry, Centroid and Point-spread Function Measurements in the LSST Camera Focal Plane Using Artificial Stars"
 description: "Laboratory characterization of photometry, centroid, and PSF size and shape distortions across six LSST Camera CCDs using projected artificial star grids."
-tags: ["instrumentation", "ccd-systematics", "lsstcam"]
+tags: ["instrumentation", "ccd-systematics", "lsstcam", "author-selection"]
+author_selection: true
 aliases: ["2023PASP..135k5003E", "2308.00919"]
 bibcode: "2023PASP..135k5003E"
 arxiv: "2308.00919"

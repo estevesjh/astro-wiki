@@ -2,7 +2,8 @@
 type: Source
 title: "redMaPPer. I. Algorithm and SDSS DR8 Catalog"
 description: "Introduces the red-sequence Matched-filter Probabilistic Percolation (redMaPPer) optical cluster finder and applies it to 10,400 deg^2 of SDSS DR8 imaging to produce a catalog of 25,325 clusters over 0.08 <= z <= 0.55."
-tags: ["cluster-cosmology", "cluster-finding", "redmapper", "sdss"]
+tags: ["cluster-cosmology", "cluster-finding", "redmapper", "sdss", "author-selection"]
+author_selection: true
 aliases: ["Rykoff2014", "2014ApJ...785..104R", "1303.3562"]
 bibcode: "2014ApJ...785..104R"
 arxiv: "1303.3562"

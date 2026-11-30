@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues"
 description: "Empirical calibration of redMaPPer cluster centering performance in DES Y1 and SDSS using archival Chandra and XMM-Newton X-ray observations, quantifying the well-centered fraction, Gamma-distributed miscentering offsets, and richness underestimation."
-tags: ["cluster-cosmology", "miscentering", "xray-calibration"]
+tags: ["cluster-cosmology", "miscentering", "xray-calibration", "author-selection"]
+author_selection: true
 aliases: ["Zhang2019", "2019MNRAS.487.2578Z", "1901.07119"]
 bibcode: "2019MNRAS.487.2578Z"
 arxiv: "1901.07119"

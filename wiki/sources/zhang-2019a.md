@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 Results: Detection of Intracluster Light at Redshift ∼ 0.25"
 description: "Detection and characterization of diffuse intracluster light (ICL) out to 1 Mpc at ~30 mag arcsec^-2 by stacking light profiles of ~280 DES Year 1 redMaPPer clusters at 0.2 < z < 0.3."
-tags: ["cluster-astrophysics", "intracluster-light", "des-y1"]
+tags: ["cluster-astrophysics", "intracluster-light", "des-y1", "author-selection"]
+author_selection: true
 aliases: ["Zhang2019", "2019ApJ...874..165Z", "1812.04004"]
 bibcode: "2019ApJ...874..165Z"
 arxiv: "1812.04004"

@@ -2,7 +2,8 @@
 type: Source
 title: "Copacabana: a probabilistic membership assignment method for galaxy clusters"
 description: "Introduces the Copacabana Bayesian algorithm for photometric cluster membership assignment using radial, photo-z, and colour PDFs, and validates the stellar-mass proxy mu_star on Buzzard DES Y3 simulations."
-tags: ["cluster-cosmology", "membership-assignment", "stellar-mass"]
+tags: ["cluster-cosmology", "membership-assignment", "stellar-mass", "author-selection"]
+author_selection: true
 aliases: ["2025MNRAS.536..931E", "2401.12049"]
 bibcode: "2025MNRAS.536..931E"
 arxiv: "2401.12049"

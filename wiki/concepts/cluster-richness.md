@@ -331,3 +331,13 @@ To mitigate red-sequence formation, evolution, and projection systematics, sever
 [^zhang-2023]: Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses. human:zhang-zhuowen. 2023.
 [^zhou-2023b]: The intrinsic alignment of red galaxies in DES Y1 redMaPPer galaxy clusters. human:zhou-c. 2023.
 [^zhou-2024]: Forecasting the constraints on optical selection bias and projection effects of galaxy cluster lensing with multiwavelength data. human:zhou-conghao. 2024.
+
+
+
+
+Atmospheric turbulence displaces the apparent positions of sources in a single image by a spatially correlated, curl-free field whose variance grows as exposure time shortens.
+Atmospheric turbulence thus becomes the dominant source of astrometric error for short exposures in wide-field surveys. In 28\,518 Rubin Data Preview 2 (DP2) 30\,s visits, LSSTCam shows $340\,\mathrm{mas}^2$ of $E$-mode variance, ten times HSC and three times DES.
+DP2 removed 90\% of this variance with a slow, memory-hungry sheared von K\'arm\'an Gaussian process that fails occasionally, motivating TURBO-GP (TUrbulence Removal By fourier-Optimized Gaussian Process).
+Our algorithm uses the measured two-point correlation function directly as the kernel with nothing to fit, leaving less residual correlation.
+It solves the Gaussian process on a regular grid of the focal plane by fast Fourier transform and conjugate gradient, with positive semi-definiteness imposed once in Fourier space.
+On DP2, TURBO-GP reduces failures from 5\% to 1\%, wall time from 2.7 years to 2 weeks, and memory from 7\,GB to 1--2\,GB, while growing training from 10\,000 to 50\,000 sources to halve validation $E$-mode variance. Moreover, the astrometric residuals provide a clean probe of the atmosphere and reveal static distortions in the sensors. Specifically, the $E$-mode correlates with the PSF FWHM, while sensor-averaged residuals reveal distortions of 4\,mas on ITL and 1--2\,mas on E2V sensors.

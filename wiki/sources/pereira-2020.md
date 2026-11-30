@@ -2,7 +2,8 @@
 type: Source
 title: "μ<SUB>⋆</SUB> masses: weak-lensing calibration of the Dark Energy Survey Year 1 redMaPPer clusters using stellar masses"
 description: "Blinded stacked weak-lensing mass calibration of the stellar-mass-based proxy μ_⋆ for 6,124 DES Y1 redMaPPer clusters over 0.1 ≤ z < 0.65."
-tags: ["cluster-cosmology", "weak-lensing", "stellar-mass"]
+tags: ["cluster-cosmology", "weak-lensing", "stellar-mass", "author-selection"]
+author_selection: true
 aliases: ["2020MNRAS.498.5450P", "2006.10162"]
 bibcode: "2020MNRAS.498.5450P"
 arxiv: "2006.10162"

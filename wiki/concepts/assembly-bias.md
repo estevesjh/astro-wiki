@@ -76,7 +76,6 @@ sources:
     author: "human:zu-ying"
     last_modified: 2017-01-01T00:00:00Z
 ---
-
 # Halo Assembly Bias
 
 ## Definition

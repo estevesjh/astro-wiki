@@ -2,7 +2,8 @@
 type: Source
 title: "The DECam Local Volume Exploration Survey Data Release 2"
 description: "Presents the DECam Local Volume Exploration Survey Data Release 2 (DELVE DR2) four-band ($g, r, i, z$) catalog-level co-add, external cross-match tables on Astro Data Lab, and S/N=5 depth maps."
-tags: ["optical-surveys", "data-release", "photometric-catalogs"]
+tags: ["optical-surveys", "data-release", "photometric-catalogs", "author-selection"]
+author_selection: true
 aliases: ["2022ApJS..261...38D", "2203.16565"]
 bibcode: "2022ApJS..261...38D"
 arxiv: "2203.16565"

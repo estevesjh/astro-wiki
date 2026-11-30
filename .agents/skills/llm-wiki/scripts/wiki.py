@@ -1280,6 +1280,125 @@ def cmd_lint(args: argparse.Namespace) -> None:
         sys.exit(1)
 
 
+def _index_thresholds(wiki: str) -> tuple[int, int]:
+    idx_path = os.path.join(wiki, "index.md")
+    if os.path.exists(idx_path):
+        head = util.read_text(idx_path)[:500]
+        m = re.search(r"entities\s*>=\s*(\d+),\s*concepts\s*>=\s*(\d+)", head)
+        if m:
+            return (int(m.group(1)), int(m.group(2)))
+    return (7, 8)
+
+
+def _load_source_meta_map(root: str, wiki: str) -> dict[str, dict]:
+    """Load author/note/bibcode metadata from cached manifests (and DB fallback if present)."""
+    meta: dict[str, dict] = {}
+    for mrel in (
+        ".build_cache/manifest_875.json",
+        ".build_cache/manifest_600.json",
+        ".build_cache/manifest_200.json",
+        ".build_cache/manifest.json",
+    ):
+        mp = os.path.join(root, mrel)
+        if os.path.exists(mp):
+            with open(mp, encoding="utf-8") as fh:
+                for p in json.load(fh):
+                    sid = p.get("source_id")
+                    if sid and sid not in meta:
+                        meta[sid] = p
+            break
+    if not meta and os.path.exists(util.NAKEDSUN_DB):
+        for p in util.build_manifest(pilot=False, existing_wiki_dir=wiki):
+            meta[p["source_id"]] = p
+    return meta
+
+
+def cmd_flag(args: argparse.Namespace) -> None:
+    root = os.path.abspath(args.root)
+    wiki = os.path.join(root, util.WIKI_DIR)
+    all_sids = [c.split("/", 1)[1] for c in util.list_pages(wiki, "sources")]
+    all_sid_set = set(all_sids)
+
+    if args.list:
+        flagged = []
+        for sid in all_sids:
+            txt = util.read_text(os.path.join(wiki, f"sources/{sid}.md"))
+            if util.frontmatter_field(txt, "author_selection").lower() == "true":
+                yr = util.frontmatter_field(txt, "year")
+                fa = util.frontmatter_field(txt, "first_author")
+                ttl = util.frontmatter_field(txt, "title")
+                flagged.append((sid, yr, fa, ttl))
+        print(f"Author-selected papers ({len(flagged)}/{len(all_sids)}):")
+        for sid, yr, fa, ttl in flagged:
+            print(f"  - {sid} ({yr}, {fa}): {ttl}")
+        return
+
+    cfg_path = args.config if os.path.isabs(args.config) else os.path.join(root, args.config)
+    cfg = util.load_author_selection_config(cfg_path) if args.sync else {
+        "authors": [],
+        "include_dev_notes": False,
+        "include_pilot": False,
+        "papers": [],
+        "exclude": [],
+    }
+
+    authors = [a.lower() for a in (list(cfg["authors"]) + list(args.authors or [])) if a.strip()]
+    use_dev_notes = bool(cfg["include_dev_notes"] or args.dev_notes)
+    use_pilot = bool(cfg["include_pilot"] or args.pilot)
+    explicit_add = {x.split("/", 1)[-1].removesuffix(".md") for x in (list(cfg["papers"]) + list(args.add or [])) if x.strip()}
+    explicit_remove = {x.split("/", 1)[-1].removesuffix(".md") for x in (list(cfg["exclude"]) + list(args.remove or [])) if x.strip()}
+
+    meta_map = _load_source_meta_map(root, wiki)
+    pilot_bibs = set(util.PILOT_BIBCODES)
+
+    def _matches_criteria(sid: str) -> bool:
+        if sid in explicit_add:
+            return True
+        txt = util.read_text(os.path.join(wiki, f"sources/{sid}.md"))
+        bib = util.frontmatter_field(txt, "bibcode")
+        fa = util.frontmatter_field(txt, "first_author")
+        m = meta_map.get(sid, {})
+        if use_pilot and bib in pilot_bibs:
+            return True
+        if use_dev_notes and m.get("note_path"):
+            return True
+        if authors:
+            cand_authors = [fa] + [str(a) for a in (m.get("authors_list") or [])]
+            if any(term in a.lower() for term in authors for a in cand_authors if a):
+                return True
+        return False
+
+    reset_existing = bool(args.sync or args.reset)
+    target_set: set[str] = set()
+    for sid in all_sids:
+        p = os.path.join(wiki, f"sources/{sid}.md")
+        currently = util.frontmatter_field(util.read_text(p), "author_selection").lower() == "true"
+        if sid in explicit_remove:
+            continue
+        if _matches_criteria(sid) or (currently and not reset_existing):
+            target_set.add(sid)
+
+    changed = 0
+    for sid in all_sids:
+        p = os.path.join(wiki, f"sources/{sid}.md")
+        if util.set_author_selection_flag(p, sid in target_set):
+            changed += 1
+
+    if changed > 0:
+        min_e, min_c = _index_thresholds(wiki)
+        util.write_index(root, min_e, min_c)
+        if args.sync:
+            util.append_log(
+                root,
+                [f"**Flag**: synced `author-selection` onto {len(target_set)}/{len(all_sids)} papers ({changed} updated)."],
+            )
+
+    missing_explicit = sorted((explicit_add | explicit_remove) - all_sid_set)
+    print(f"Flagged {len(target_set)}/{len(all_sids)} papers as author-selection ({changed} source file(s) updated).")
+    if missing_explicit:
+        print(f"  [WARN] Unmatched source slugs ignored: {missing_explicit}")
+
+
 def cmd_query(args: argparse.Namespace) -> None:
     root = os.path.abspath(args.root)
     wiki = os.path.join(root, util.WIKI_DIR)
@@ -1359,6 +1478,18 @@ def main() -> None:
     p_lnt = sub.add_parser("lint")
     p_lnt.add_argument("--root", default=_default_root())
 
+    p_flg = sub.add_parser("flag", help="Mark/unmark preferred author-selection papers for Obsidian Graph View")
+    p_flg.add_argument("--config", default="author_selection.yaml")
+    p_flg.add_argument("--sync", action="store_true", help="Sync flags from author_selection.yaml")
+    p_flg.add_argument("--authors", nargs="*", default=[], help="Match author substrings across first + co-authors")
+    p_flg.add_argument("--dev-notes", action="store_true", help="Include papers matched in Dev/Notes/papers")
+    p_flg.add_argument("--pilot", action="store_true", help="Include pilot showcase papers")
+    p_flg.add_argument("--add", nargs="*", default=[], help="Add specific source slugs")
+    p_flg.add_argument("--remove", nargs="*", default=[], help="Remove specific source slugs")
+    p_flg.add_argument("--reset", action="store_true", help="Clear existing flags before applying")
+    p_flg.add_argument("--list", action="store_true", help="List currently flagged papers")
+    p_flg.add_argument("--root", default=_default_root())
+
     p_qry = sub.add_parser("query")
     p_qry.add_argument("question")
     p_qry.add_argument("--k", type=int, default=6)
@@ -1376,6 +1507,7 @@ def main() -> None:
         "relink": cmd_relink,
         "index": cmd_index,
         "lint": cmd_lint,
+        "flag": cmd_flag,
         "query": cmd_query,
     }[args.cmd](args)
 

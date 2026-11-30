@@ -2,7 +2,8 @@
 type: Source
 title: "A model for multiproperty galaxy cluster statistics"
 description: "Derives closed-form analytic expressions for multi-property galaxy cluster space densities and conditional observable moments by convolving multivariate log-normal scaling relations with first-, second-, and third-order log-polynomial approximations to the halo mass function."
-tags: ["cluster-cosmology", "scaling-relations", "selection-bias"]
+tags: ["cluster-cosmology", "scaling-relations", "selection-bias", "author-selection"]
+author_selection: true
 aliases: ["Evrard2014", "2014MNRAS.441.3562E", "1403.1456"]
 bibcode: "2014MNRAS.441.3562E"
 arxiv: "1403.1456"

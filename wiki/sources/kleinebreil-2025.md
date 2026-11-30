@@ -2,7 +2,8 @@
 type: Source
 title: "The SRG/eROSITA All-Sky Survey: Weak lensing of eRASS1 galaxy clusters in KiDS-1000 and consistency checks with DES Y3 and HSC-Y3"
 description: "Weak-lensing mass calibration of eRASS1 galaxy clusters using KiDS-1000 shear and obscuration-corrected contamination profiles, with cross-survey consistency checks against DES Y3 and HSC-Y3."
-tags: ["cluster-cosmology", "weak-lensing", "x-ray-clusters"]
+tags: ["cluster-cosmology", "weak-lensing", "x-ray-clusters", "author-selection"]
+author_selection: true
 aliases: ["2025A&A...695A.216K", "2402.08456"]
 bibcode: "2025A&A...695A.216K"
 arxiv: "2402.08456"

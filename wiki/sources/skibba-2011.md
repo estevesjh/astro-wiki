@@ -2,7 +2,8 @@
 type: Source
 title: "Are Brightest Halo Galaxies Central Galaxies?"
 description: "Tests the central galaxy paradigm in SDSS DR4 galaxy groups using velocity and spatial offset statistics, finding that 25–40% of brightest halo galaxies are non-central satellites."
-tags: ["galaxy-clusters", "miscentering", "central-galaxy-paradigm"]
+tags: ["galaxy-clusters", "miscentering", "central-galaxy-paradigm", "author-selection"]
+author_selection: true
 aliases: ["Skibba2011", "2011MNRAS.410..417S", "1001.4533"]
 bibcode: "2011MNRAS.410..417S"
 arxiv: "1001.4533"

@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling"
 description: "Simulation-based forward-modeling analysis of DES-Y1 redMaPPer cluster abundances and weak lensing down to richness lambda >= 10 using AbacusSummit mocks and counts-in-cylinders selection."
-tags: ["cluster-cosmology", "simulation-based-inference", "des-y1", "optical-selection-bias", "weak-lensing"]
+tags: ["cluster-cosmology", "simulation-based-inference", "des-y1", "optical-selection-bias", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["Salcedo2025", "2025arXiv251025706S", "2510.25706"]
 bibcode: "2025arXiv251025706S"
 arxiv: "2510.25706"

@@ -2,7 +2,8 @@
 type: Source
 title: "SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets"
 description: "Foundational Bayesian hierarchical population modeling framework and empirical weak-lensing mass calibration of SPT galaxy clusters using DES Year 3 and HST data."
-tags: ["cluster-cosmology", "weak-lensing", "multiwavelength-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "multiwavelength-calibration", "author-selection"]
+author_selection: true
 aliases: ["Bocquet2024", "2024PhRvD.110h3509B", "2310.12213"]
 bibcode: "2024PhRvD.110h3509B"
 arxiv: "2310.12213"

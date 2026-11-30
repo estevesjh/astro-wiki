@@ -2,7 +2,8 @@
 type: Source
 title: "Effective halo model: Creating a physical and accurate model of the matter power spectrum and cluster counts"
 description: "Formulates the Effective Halo Model combining smoothed non-linear density fields, one-loop Effective Field Theory, and halo exclusion to achieve percent-level matter power spectra and accurate joint cluster count covariances."
-tags: ["cosmology", "halo-model", "perturbation-theory"]
+tags: ["cosmology", "halo-model", "perturbation-theory", "author-selection"]
+author_selection: true
 aliases: ["Philcox2020", "2020PhRvD.101l3520P", "2004.09515"]
 bibcode: "2020PhRvD.101l3520P"
 arxiv: "2004.09515"

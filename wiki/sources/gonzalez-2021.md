@@ -2,7 +2,8 @@
 type: Source
 title: "Measuring the surface mass density ellipticity of redMaPPer galaxy clusters using weak lensing"
 description: "Weak-lensing stacking measurement of the projected surface mass density ellipticity and quadrupole shear of 2,275 SDSS redMaPPer galaxy clusters across richness, redshift, and radial scale."
-tags: ["weak-lensing", "halo-ellipticity", "redmapper"]
+tags: ["weak-lensing", "halo-ellipticity", "redmapper", "author-selection"]
+author_selection: true
 aliases: ["Gonzalez2021", "2021MNRAS.501.5239G", "2006.08651"]
 bibcode: "2021MNRAS.501.5239G"
 arxiv: "2006.08651"

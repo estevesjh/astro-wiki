@@ -2,7 +2,8 @@
 type: Source
 title: "Report of the Dark Energy Task Force"
 description: "Defines the DETF figure of merit and Stage I-IV dark-energy program framework, forecasting BAO, galaxy clusters, supernovae, and weak lensing with Fisher matrices under optimistic and pessimistic systematics."
-tags: ["dark-energy", "cluster-cosmology", "weak-lensing"]
+tags: ["dark-energy", "cluster-cosmology", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["DETF2006", "2006astro.ph..9591A", "astro-ph/0609591"]
 bibcode: "2006astro.ph..9591A"
 arxiv: "astro-ph/0609591"

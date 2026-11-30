@@ -2,7 +2,8 @@
 type: Source
 title: "The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters"
 description: "Weak gravitational lensing mass calibration of 2,201 eRASS1-selected galaxy clusters and groups over $0.1 < z < 0.8$ using DES Year 3 shear and photo-z data, establishing the X-ray count rate–halo mass relation for eRASS1 cosmology."
-tags: ["cluster-cosmology", "weak-lensing", "xray-selection"]
+tags: ["cluster-cosmology", "weak-lensing", "xray-selection", "author-selection"]
+author_selection: true
 aliases: ["Grandis2024", "2024A&A...687A.178G", "2402.08455"]
 bibcode: "2024A&A...687A.178G"
 arxiv: "2402.08455"

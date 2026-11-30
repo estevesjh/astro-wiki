@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters"
 description: "Presents CosmoPostProcess, a simulation-based forward-modelling framework calibrated on Flagship2 and Magneticum to quantify and correct weak lensing selection, projection, miscentring, and baryonic biases for Euclid richness-selected galaxy clusters."
-tags: ["cluster-cosmology", "selection-bias", "weak-lensing", "euclid"]
+tags: ["cluster-cosmology", "selection-bias", "weak-lensing", "euclid", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...713A.256E", "2605.02723"]
 bibcode: "2026A&A...713A.256E"
 arxiv: "2605.02723"
