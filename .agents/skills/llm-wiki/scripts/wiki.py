@@ -141,6 +141,21 @@ def _ensure_frontmatter_type_first(md: str) -> str:
 # ----------------------------------------------------------------------------- manifest
 
 
+def cmd_fetch(args: argparse.Namespace) -> None:
+    root = os.path.abspath(args.root)
+    db_path, lib_dir = util.resolve_storage_paths(root)
+    results = util.fetch_arxiv_papers(
+        args.arxiv_ids or None,
+        query=args.query,
+        max_results=args.max,
+        db_path=db_path,
+        lib_dir=lib_dir,
+    )
+    for r in results:
+        print(f"Fetched {r['arxiv_id']} ({r['year']}, state={r['state']}) — {r['title']}")
+    print(f"Total fetched: {len(results)} into {lib_dir} (DB: {db_path})")
+
+
 def cmd_manifest(args: argparse.Namespace) -> None:
     root = os.path.abspath(args.root)
     wiki = os.path.join(root, util.WIKI_DIR)
@@ -1009,6 +1024,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Astro LLM Wiki CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
+    p_fet = sub.add_parser("fetch", help="Fetch arXiv LaTeX sources with zero API keys")
+    p_fet.add_argument("arxiv_ids", nargs="*", help="arXiv IDs (e.g. 1807.07072 2605.02723)")
+    p_fet.add_argument("--query", default=None, help="arXiv search query")
+    p_fet.add_argument("--max", type=int, default=10, help="Max results for --query")
+    p_fet.add_argument("--root", default=_default_root())
+
     p_man = sub.add_parser("manifest")
     p_man.add_argument("--pilot", action="store_true")
     p_man.add_argument("--all", action="store_true")
@@ -1059,6 +1080,7 @@ def main() -> None:
 
     args = parser.parse_args()
     {
+        "fetch": cmd_fetch,
         "manifest": cmd_manifest,
         "select": cmd_select,
         "ingest": cmd_ingest,

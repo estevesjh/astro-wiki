@@ -4,20 +4,29 @@ from __future__ import annotations
 
 import csv
 import datetime as _dt
+import gzip
+import io
 import json
 import os
 import re
+import shutil
 import sqlite3
+import tarfile
 import unicodedata
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
 
 WIKI_DIR = "wiki"
 SCHEMA_REL = "wiki/SCHEMA.md"
 TABLES_CSV_REL = "wiki/tables/paper_tables.csv"
 TABLES_SCHEMA_REL = "wiki/tables/paper_tables.schema.json"
 
+_REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
+
+
 def _load_dotenv() -> None:
-    repo_root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
-    env_path = os.path.join(repo_root, ".env")
+    env_path = os.path.join(_REPO_ROOT, ".env")
     if not os.path.exists(env_path):
         return
     with open(env_path, encoding="utf-8") as fh:
@@ -31,10 +40,24 @@ def _load_dotenv() -> None:
 
 _load_dotenv()
 
-NAKEDSUN_DB = os.path.expanduser(os.environ.get("NAKEDSUN_DB", "~/Documents/Dev/github/NakedSun/mcp-ads-arxiv/.lit_cache.db"))
-NAKEDSUN_LIB = os.path.expanduser(os.environ.get("NAKEDSUN_LIB", "~/Documents/Dev/github/NakedSun/mcp-ads-arxiv/library"))
+
+def resolve_storage_paths(root: str | None = None) -> tuple[str, str]:
+    """Return (db_path, lib_dir) honoring explicit --root, LIT_CACHE_DIR, NAKEDSUN_DB/LIB, or repo root."""
+    if root and os.path.abspath(root) != _REPO_ROOT:
+        abs_root = os.path.abspath(root)
+        return (os.path.join(abs_root, ".lit_cache.db"), os.path.join(abs_root, "library"))
+    lit_env = os.environ.get("LIT_CACHE_DIR", "").strip()
+    base = os.path.expanduser(lit_env) if lit_env else (os.path.abspath(root) if root else _REPO_ROOT)
+    db_env = os.environ.get("NAKEDSUN_DB", "").strip()
+    lib_env = os.environ.get("NAKEDSUN_LIB", "").strip()
+    db_path = os.path.expanduser(db_env) if db_env else os.path.join(base, ".lit_cache.db")
+    lib_dir = os.path.expanduser(lib_env) if lib_env else os.path.join(base, "library")
+    return (db_path, lib_dir)
+
+
+NAKEDSUN_DB, NAKEDSUN_LIB = resolve_storage_paths(_REPO_ROOT)
 ARXIV_CACHE_DIR = os.path.expanduser(os.environ.get("ARXIV_CACHE_DIR", "~/.cache/arxiv-to-prompt"))
-DEV_NOTES_PAPERS = os.path.expanduser(os.environ.get("DEV_NOTES_PAPERS", "~/Documents/Dev/Notes/papers"))
+DEV_NOTES_PAPERS = os.path.expanduser(os.environ.get("DEV_NOTES_PAPERS", ""))
 
 RESERVED = {"index.md", "log.md", "SCHEMA.md"}
 PAGE_DIRS = ("sources", "entities", "concepts", "relationships", "overviews")
@@ -354,6 +377,8 @@ def _deduplicate_papers(papers: list[dict], locked_by_bib: dict[str, str]) -> li
 
 def build_manifest(pilot: bool = False, existing_wiki_dir: str | None = None) -> list[dict]:
     """Build deterministic ordered list of papers with unique citation-key slugs."""
+    if not os.path.exists(NAKEDSUN_DB):
+        return []
     conn = sqlite3.connect(NAKEDSUN_DB)
     rows = conn.execute(
         "SELECT key, bibcode, arxiv_id, doi, title, abstract, keywords, authors, year, state "
@@ -1364,3 +1389,196 @@ def lint_wiki(root: str) -> tuple[list[str], list[str]]:
                             errors.append(f"{TABLES_CSV_REL} line {idx}: empty required field '{req_col}'")
 
     return (errors, warnings)
+
+
+# ----------------------------------------------------------------------------- zero-key arXiv fetcher
+
+
+_ARXIV_NS = {
+    "atom": "http://www.w3.org/2005/Atom",
+    "arxiv": "http://arxiv.org/schemas/atom",
+}
+
+
+def _init_lit_cache_db(db_path: str) -> sqlite3.Connection:
+    os.makedirs(os.path.dirname(db_path), exist_ok=True)
+    conn = sqlite3.connect(db_path)
+    conn.execute(
+        """
+        CREATE TABLE IF NOT EXISTS papers (
+            key       TEXT PRIMARY KEY,
+            bibcode   TEXT,
+            arxiv_id  TEXT,
+            doi       TEXT,
+            title     TEXT,
+            abstract  TEXT,
+            keywords  TEXT,
+            authors   TEXT,
+            year      INTEGER,
+            state     TEXT NOT NULL DEFAULT 'metadata',
+            tex_path  TEXT,
+            md_path   TEXT,
+            pdf_path  TEXT,
+            ara_path  TEXT
+        )
+        """
+    )
+    conn.commit()
+    return conn
+
+
+def _clean_arxiv_id(raw_id: str) -> str:
+    s = raw_id.strip()
+    if "/abs/" in s:
+        s = s.split("/abs/", 1)[1]
+    if s.lower().startswith("arxiv:"):
+        s = s.split(":", 1)[1]
+    return re.sub(r"v\d+$", "", s)
+
+
+def fetch_arxiv_papers(
+    arxiv_ids: list[str] | None = None,
+    *,
+    query: str | None = None,
+    max_results: int = 10,
+    db_path: str | None = None,
+    lib_dir: str | None = None,
+) -> list[dict]:
+    """Fetch arXiv metadata + LaTeX source into mcp-ads-arxiv layout with zero API keys."""
+    db_file = db_path or NAKEDSUN_DB
+    lib_root = lib_dir or NAKEDSUN_LIB
+    os.makedirs(lib_root, exist_ok=True)
+
+    params: dict[str, str] = {"max_results": str(max_results)}
+    if arxiv_ids:
+        cleaned = [_clean_arxiv_id(i) for i in arxiv_ids if i.strip()]
+        params["id_list"] = ",".join(cleaned)
+        params["max_results"] = str(len(cleaned))
+    elif query:
+        params["search_query"] = f"all:{query}"
+        params["sortBy"] = "relevance"
+    else:
+        raise ValueError("Provide either arxiv_ids or query")
+
+    url = "https://export.arxiv.org/api/query?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": "astro-wiki/1.0 (mailto:astro-wiki@localhost)"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        xml_bytes = resp.read()
+
+    root_el = ET.fromstring(xml_bytes)
+    conn = _init_lit_cache_db(db_file)
+    fetched: list[dict] = []
+
+    for entry in root_el.findall("atom:entry", _ARXIV_NS):
+        id_url = entry.findtext("atom:id", default="", namespaces=_ARXIV_NS)
+        arx_id = _clean_arxiv_id(id_url)
+        if not arx_id:
+            continue
+        title = " ".join((entry.findtext("atom:title", default="", namespaces=_ARXIV_NS) or "").split())
+        abstract = " ".join((entry.findtext("atom:summary", default="", namespaces=_ARXIV_NS) or "").split())
+        published = entry.findtext("atom:published", default="", namespaces=_ARXIV_NS)
+        year = int(published[:4]) if len(published) >= 4 and published[:4].isdigit() else 2026
+        authors = [
+            " ".join((a.findtext("atom:name", default="", namespaces=_ARXIV_NS) or "").split())
+            for a in entry.findall("atom:author", _ARXIV_NS)
+        ]
+        cats = [c.attrib.get("term", "") for c in entry.findall("atom:category", _ARXIV_NS) if c.attrib.get("term")]
+        doi = entry.findtext("arxiv:doi", default="", namespaces=_ARXIV_NS) or ""
+
+        paper_dir = os.path.join(lib_root, arx_id)
+        fig_dir = os.path.join(paper_dir, "figures")
+        os.makedirs(fig_dir, exist_ok=True)
+        tex_dest = os.path.join(paper_dir, "source.tex")
+        pdf_dest = os.path.join(paper_dir, "original.pdf")
+
+        # Download e-print source tarball or single gzipped .tex
+        eprint_url = f"https://arxiv.org/e-print/{arx_id}"
+        e_req = urllib.request.Request(eprint_url, headers={"User-Agent": "astro-wiki/1.0"})
+        state = "metadata"
+        saved_tex = None
+        saved_pdf = None
+        try:
+            with urllib.request.urlopen(e_req, timeout=60) as eresp:
+                payload = eresp.read()
+            if payload.startswith(b"%PDF"):
+                with open(pdf_dest, "wb") as pf:
+                    pf.write(payload)
+                saved_pdf = pdf_dest
+                state = "pdf"
+            else:
+                try:
+                    with tarfile.open(fileobj=io.BytesIO(payload), mode="r:*") as tf:
+                        tex_candidates = []
+                        for member in tf.getmembers():
+                            if not member.isfile():
+                                continue
+                            base = os.path.basename(member.name)
+                            if not base or base.startswith("."):
+                                continue
+                            raw_f = tf.extractfile(member)
+                            if raw_f is None:
+                                continue
+                            data = raw_f.read()
+                            low = base.lower()
+                            if low.endswith(".tex"):
+                                tex_candidates.append((base, data))
+                            elif low.endswith((".png", ".jpg", ".jpeg", ".pdf", ".eps")):
+                                with open(os.path.join(fig_dir, base), "wb") as ff:
+                                    ff.write(data)
+                        if tex_candidates:
+                            # Pick main .tex containing \begin{document}, else largest non-author .tex
+                            doc_cands = [t for t in tex_candidates if b"\\begin{document}" in t[1]]
+                            pool = doc_cands or [t for t in tex_candidates if "author" not in t[0].lower()] or tex_candidates
+                            main_name, main_bytes = max(pool, key=lambda t: len(t[1]))
+                            with open(tex_dest, "wb") as tf_out:
+                                tf_out.write(main_bytes)
+                            saved_tex = tex_dest
+                            state = "tex"
+                except tarfile.TarError:
+                    # Single gzipped .tex file
+                    try:
+                        decompressed = gzip.decompress(payload)
+                    except Exception:
+                        decompressed = payload
+                    with open(tex_dest, "wb") as tf_out:
+                        tf_out.write(decompressed)
+                    saved_tex = tex_dest
+                    state = "tex"
+        except Exception as exc:
+            print(f"[WARN] e-print fetch failed for {arx_id}: {exc}")
+
+        conn.execute(
+            """
+            INSERT INTO papers (key, bibcode, arxiv_id, doi, title, abstract, keywords, authors, year, state, tex_path, md_path, pdf_path, ara_path)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(key) DO UPDATE SET
+                title=excluded.title,
+                abstract=excluded.abstract,
+                authors=excluded.authors,
+                year=excluded.year,
+                state=excluded.state,
+                tex_path=COALESCE(excluded.tex_path, papers.tex_path),
+                pdf_path=COALESCE(excluded.pdf_path, papers.pdf_path)
+            """,
+            (
+                arx_id,
+                arx_id,
+                arx_id,
+                doi,
+                title,
+                abstract,
+                json.dumps(cats),
+                json.dumps(authors),
+                year,
+                state,
+                saved_tex,
+                None,
+                saved_pdf,
+                None,
+            ),
+        )
+        conn.commit()
+        fetched.append({"arxiv_id": arx_id, "year": year, "state": state, "title": title})
+
+    conn.close()
+    return fetched
