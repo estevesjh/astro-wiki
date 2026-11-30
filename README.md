@@ -1,14 +1,20 @@
 # Astro-Wiki — Astrophysics LLM Wiki (OKF v0.2)
 
-An **Open Knowledge Format (OKF v0.2)** astrophysics knowledge base, Master Table of Notations, structured parameter database (`paper_tables.csv`), and Obsidian vault compiled from a local LaTeX/PDF/figure astrophysics paper library (`raw/`) using parallel Antigravity CLI (`agy`) workers.
+An **Open Knowledge Format (OKF v0.2)** astrophysics knowledge base, Master Table of Notations, structured parameter database (`paper_tables.csv`), and Obsidian vault compiled from original LaTeX sources (`raw/`) using [`mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) and parallel Antigravity CLI (`agy`) workers.
+
+```
+NASA ADS / arXiv ──(mcp-ads-arxiv)──▶ raw/ + .lit_cache.db ──(astro-wiki + agy)──▶ wiki/
+                     [Stage 1: fetch .tex, figures, metadata]    [Stage 2: OKF v0.2 + Obsidian Graph + paper_tables.csv]
+```
 
 ---
 
 ## Credits & Upstream Reference
 
-This repository builds directly upon and adapts:
+This repository builds upon and connects two core projects:
 
 - **[AI-Maker-Space/LLM_Wiki_Lightning_Lesson](https://github.com/AI-Maker-Space/LLM_Wiki_Lightning_Lesson)** — The foundational LLM Wiki methodology, OKF v0.2 bundle architecture (`wiki/SCHEMA.md`, `index.md`, `log.md`, `sources/`, `entities/`, `concepts/`, `relationships/`, `overviews/`), page templates, `check-filenames.sh`, and stateless Markdown-as-source-of-truth pipeline that this project adapts and extends for astrophysics.
+- **[estevesjh/mcp-ads-arxiv](https://github.com/estevesjh/mcp-ads-arxiv)** — **Stage 1 raw-source builder & fetcher.** Searches NASA ADS and downloads original arXiv LaTeX (`source.tex`), figures, and docling `paper.md` fallbacks into `library/<bibcode>/` + `.lit_cache.db`, preserving exact equations (`$w_0$`, `$\Delta\Sigma$`) and LaTeX tables without PDF OCR garbling.
 - **[Andrej Karpathy's LLM Wiki note](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** — The core separation between immutable `raw/` sources and LLM-compiled `wiki/` knowledge.
 - **[Open Knowledge Format (OKF v0.2)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md)** — Portable YAML frontmatter, actor provenance, and citation conventions.
 
@@ -41,7 +47,7 @@ This repository builds directly upon and adapts:
 ├── selection_200.md           # Stratified 200-paper corpus breakdown
 ├── .obsidian/                 # Obsidian Graph View & Markdown link settings
 ├── .agents/skills/llm-wiki/   # Skill definition, templates, and wiki.py CLI
-├── raw -> ...                 # (gitignored) Read-only symlink to local paper library
+├── raw -> ...                 # (gitignored) Read-only symlink to mcp-ads-arxiv/library
 └── wiki/                      # Compiled OKF v0.2 knowledge base
     ├── SCHEMA.md
     ├── index.md
@@ -58,15 +64,35 @@ This repository builds directly upon and adapts:
 
 ## Setup & Usage
 
-```bash
-# 1. Configure local paths (optional if using defaults)
-cp .env.example .env
-ln -s /path/to/mcp-ads-arxiv/library raw
+### Stage 1: Build the Raw Library with `mcp-ads-arxiv`
 
-# 2. Interactive Antigravity session
+`astro-wiki` expects a local paper library populated by **[`estevesjh/mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv)** (which creates `library/<bibcode>/source.tex`, `figures/`, `paper.md`, and `.lit_cache.db`):
+
+```bash
+# Option A: Homebrew (macOS)
+brew tap estevesjh/mcp
+brew install mcp-ads-arxiv
+
+# Option B: From source
+git clone https://github.com/estevesjh/mcp-ads-arxiv.git
+cd mcp-ads-arxiv && pip install -e .
+```
+
+Use `mcp-ads-arxiv` (with your NASA ADS token) to search and fetch papers into `library/`, then point `astro-wiki` at it:
+
+```bash
+cp .env.example .env
+# Set NAKEDSUN_DB=/path/to/mcp-ads-arxiv/.lit_cache.db and NAKEDSUN_LIB=/path/to/mcp-ads-arxiv/library
+ln -s /path/to/mcp-ads-arxiv/library raw
+```
+
+### Stage 2: Build & Query the Wiki with `agy`
+
+```bash
+# Interactive Antigravity session
 ./start-agy.sh
 
-# 3. Select a stratified 200-paper subset, ingest & synthesize with 10 Hydrogen workers
+# Select a stratified 200-paper subset, ingest & synthesize with 10 Hydrogen workers
 python3 .agents/skills/llm-wiki/scripts/wiki.py select --n 200 --out .build_cache/manifest_200.json --report selection_200.md
 python3 .agents/skills/llm-wiki/scripts/wiki.py ingest --manifest .build_cache/manifest_200.json --workers 10 --model gemini-4-hydrogen-medium
 python3 .agents/skills/llm-wiki/scripts/wiki.py synthesize --workers 10 --model gemini-4-hydrogen-high --min-entity-mentions 4 --min-concept-mentions 5
@@ -74,6 +100,6 @@ python3 .agents/skills/llm-wiki/scripts/wiki.py relink
 python3 .agents/skills/llm-wiki/scripts/wiki.py index --min-entity-mentions 4 --min-concept-mentions 5
 python3 .agents/skills/llm-wiki/scripts/wiki.py lint
 
-# 4. Ask the wiki a cited question
+# Ask the wiki a cited question
 python3 .agents/skills/llm-wiki/scripts/wiki.py query "How do projection effects bias cluster weak lensing?"
 ```

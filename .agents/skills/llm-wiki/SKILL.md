@@ -1,6 +1,6 @@
 ---
 name: llm-wiki
-description: Build and maintain the Astro LLM Wiki — a Karpathy-style Open Knowledge Format (OKF v0.2) astrophysics knowledge base and Obsidian vault compiled from NakedSun's mcp-ads-arxiv library (`raw/`) and `Dev/Notes/papers/`, powered by `agy` (Gemini 4 Hydrogen). Includes a Master Table of Notations and schema-validated `wiki/tables/paper_tables.csv`.
+description: Build and maintain the Astro LLM Wiki — a Karpathy-style Open Knowledge Format (OKF v0.2) astrophysics knowledge base and Obsidian vault compiled from a raw library built with estevesjh/mcp-ads-arxiv (`https://github.com/estevesjh/mcp-ads-arxiv`) and optional `$DEV_NOTES_PAPERS`, powered by `agy` (Gemini 4 Hydrogen). Includes a Master Table of Notations and schema-validated `wiki/tables/paper_tables.csv`.
 compatibility: Python 3.10+, Antigravity CLI (`agy`) on PATH.
 ---
 

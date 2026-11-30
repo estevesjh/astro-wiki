@@ -4,13 +4,13 @@ _Conventions governing this Astrophysics LLM Wiki. The pipeline injects this fil
 
 ## Purpose and Scope
 
-This wiki compiles **external astrophysics and cosmology literature** from the immutable NakedSun `mcp-ads-arxiv` library (`raw/`)—enriched where available with existing curated summaries in `Dev/Notes/papers/`—into a browsable, citation-grounded Open Knowledge Format (**OKF v0.2**) Markdown bundle and Obsidian vault.
+This wiki compiles **external astrophysics and cosmology literature** from an immutable [`mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) library (`raw/`)—enriched where available with existing curated summaries in `$DEV_NOTES_PAPERS`—into a browsable, citation-grounded Open Knowledge Format (**OKF v0.2**) Markdown bundle and Obsidian vault.
 
 ## Architecture
 
-Karpathy's split between untouched sources and compiled knowledge:
+Karpathy's split between untouched sources and compiled knowledge, paired with `mcp-ads-arxiv` for Stage-1 LaTeX extraction:
 
-1. **Raw sources (`raw/`)**: Symlinked to the local `mcp-ads-arxiv/library/` corpus (`$NAKEDSUN_LIB`). Immutable. Agents read from `raw/` (and `$NAKEDSUN_DB` / `$DEV_NOTES_PAPERS`) and **never** edit, rename, or delete anything inside them.
+1. **Raw sources (`raw/`)**: Populated by [`estevesjh/mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) (`$NAKEDSUN_LIB` + `$NAKEDSUN_DB`, preserving original arXiv `source.tex`, figures, and docling `paper.md`). Immutable. Agents read from `raw/` (and `$NAKEDSUN_DB` / `$DEV_NOTES_PAPERS`) and **never** edit, rename, or delete anything inside them.
 2. **Compiled wiki (`wiki/`)**: LLM-compiled Markdown organized by OKF type, plus schema-validated structured table exports in `wiki/tables/`.
 3. **This schema**: Governs structure, naming, promotion thresholds, notations, and workflows.
 
