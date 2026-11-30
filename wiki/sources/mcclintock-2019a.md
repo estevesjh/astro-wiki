@@ -73,7 +73,7 @@ To enable rigorous cosmological inference, the authors also calibrate an empiric
 - **Aemulus Simulation Suite** (`entities/aemulus`, candidate) — 40 training + 35 test $N$-body boxes ($1050\,h^{-1}\mathrm{Mpc}$), plus $400\,h^{-1}\mathrm{Mpc}$ high-resolution and $3\,h^{-1}\mathrm{Gpc}$ large-volume check boxes.[^raw]
 - [Rockstar](../entities/rockstar.md) — spherical overdensity ($M_{\rm 200b}$) halo finder applied across snapshots (retaining halos with $\ge 200$ particles).[^raw]
 - [CAMB](../entities/camb.md) — used to specify initial conditions for the simulations.[^raw]
-- **CLASS** (`entities/class`, candidate) — used to compute linear matter power spectra $P(k, z)$ for $\sigma(M, z)$ evaluation.[^raw]
+- [CLASS](../entities/class.md) — used to compute linear matter power spectra $P(k, z)$ for $\sigma(M, z)$ evaluation.[^raw]
 - **GADGET** (`entities/gadget`, candidate) & **2LPT** (`entities/2lpt`, candidate) — $N$-body and initial-condition codes listed in software acknowledgments.[^raw]
 - **george** (`entities/george`, candidate) & [emcee](../entities/emcee.md) — Gaussian Process and MCMC software packages used in the analysis.[^raw]
 
@@ -86,7 +86,7 @@ To enable rigorous cosmological inference, the authors also calibrate an empiric
 - [Dark Energy Task Force (DETF)](../entities/detf.md) — referenced for cluster abundance as a dark energy probe.
 - [CAMB](../entities/camb.md) — Boltzmann solver used for simulation initial conditions.
 - [Rockstar](../entities/rockstar.md) — halo finder used to construct $M_{\rm 200b}$ catalogs.
-- **CLASS** (`entities/class`, candidate) — Boltzmann solver used for linear $P(k, z)$ in the mass function fit.
+- [CLASS](../entities/class.md) — Boltzmann solver used for linear $P(k, z)$ in the mass function fit.
 
 ## Concepts Covered
 - [Halo Mass Function](../concepts/halo-mass-function.md) — core target quantity emulated across $w$CDM cosmologies and redshifts.

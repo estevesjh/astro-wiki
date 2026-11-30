@@ -79,7 +79,7 @@ The resulting joint mass–$\mu_\star$–$z$ scaling relation yields $M_0 = (1.1
 - [Buzzard](../entities/buzzard.md) — Mock galaxy catalogues used to test $\lambda > 20$ selection effects on the $\mu_\star$ mass calibration.[^raw]
 - **vt-clustertools** (`entities/vt-clustertools`, candidate) — Modular pipeline used to assign $P_{\mathrm{mem}}$, compute BMA stellar masses, and evaluate $\mu_\star$.[^raw]
 - [METACALIBRATION](../entities/metacalibration.md) — Shear estimation algorithm applied to $riz$ DES Y1 images to construct the lensing source catalogue.[^raw]
-- **ngmix** (`entities/ngmix`, candidate) — Single-Gaussian model-fitting code underlying the DES Y1 METACALIBRATION shear estimates.[^raw]
+- [ngmix](../entities/ngmix.md) — Single-Gaussian model-fitting code underlying the DES Y1 METACALIBRATION shear estimates.[^raw]
 - [BPZ](../entities/bpz.md) — Template-based photometric redshift code used for source selection, weighting, and $P(z)$ distributions.[^raw]
 
 ## Entities Mentioned

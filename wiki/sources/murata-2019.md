@@ -24,7 +24,7 @@ sources:
 # Murata (2019): The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data
 
 ## Summary
-This paper constrains the richness-mass relation $P(\ln N|M, z)$ of optically selected galaxy clusters from the Subaru Hyper Suprime-Cam Subaru Strategic Program (**HSC-SSP** (`entities/hsc-ssp`, candidate)) first-year (S16A) dataset over a wide redshift baseline, $0.1 \leq z_{\rm cl} \leq 1.0$.[^raw] The authors jointly model cluster abundance and stacked weak gravitational lensing profiles ($\Delta\Sigma$) around 1747 clusters with richness $15 \leq N \leq 200$ identified by the **CAMIRA** (`entities/camira`, candidate) cluster finder across $\Omega_{\rm tot} = 232.8~{\rm deg}^2$, using background galaxy shapes from the HSC first-year shear catalog covering $\Omega_{\rm lens} = 136.9~{\rm deg}^2$.[^raw]
+This paper constrains the richness-mass relation $P(\ln N|M, z)$ of optically selected galaxy clusters from the Subaru Hyper Suprime-Cam Subaru Strategic Program (**HSC-SSP** (`entities/hsc-ssp`, candidate)) first-year (S16A) dataset over a wide redshift baseline, $0.1 \leq z_{\rm cl} \leq 1.0$.[^raw] The authors jointly model cluster abundance and stacked weak gravitational lensing profiles ($\Delta\Sigma$) around 1747 clusters with richness $15 \leq N \leq 200$ identified by the [CAMIRA](../entities/camira.md) cluster finder across $\Omega_{\rm tot} = 232.8~{\rm deg}^2$, using background galaxy shapes from the HSC first-year shear catalog covering $\Omega_{\rm lens} = 136.9~{\rm deg}^2$.[^raw]
 
 Adapting the SDSS redMaPPer pipeline of Murata et al. (2018), the analysis models $P(\ln N|M, z)$ as a log-normal distribution without informative priors on the model parameters and uses [Dark Emulator](../entities/dark-emulator.md) for theoretical predictions of the halo mass function and halo-matter correlation, before applying Bayes' theorem to infer $P(\ln M|N)$ in each redshift bin.[^raw] Results are derived under both *Planck15* and *WMAP9* flat $\Lambda$CDM cosmologies, with an analytic covariance matrix (combining 15,000 random-rotation shape-noise realizations and a Gaussian sample-variance model) validated against 2268 realistic mock shear and halo catalogs.[^raw]
 
@@ -68,7 +68,7 @@ Adapting the SDSS redMaPPer pipeline of Murata et al. (2018), the analysis model
 
 ## Data, Mocks & Tools Used
 - **Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP)** (`entities/hsc-ssp`, candidate) — S16A internal release CAMIRA cluster catalog, first-year weak lensing shear catalog, and `MLZ` (plus `Mizuki`, `DEmP`, `NNPZ`, `Ephor AB`, `FRANKEN-Z`) photometric redshift catalogs.[^raw]
-- **CAMIRA** (`entities/camira`, candidate) — Red-sequence cluster-finding algorithm used to construct the 1747-cluster sample and BCG centers.[^raw]
+- [CAMIRA](../entities/camira.md) — Red-sequence cluster-finding algorithm used to construct the 1747-cluster sample and BCG centers.[^raw]
 - [Dark Emulator](../entities/dark-emulator.md) — $N$-body-based emulator used to compute the halo mass function and halo-matter correlation for abundance and lensing modeling.[^raw]
 - [GalSim](../entities/galsim.md) — Image simulation package used with [Hubble Space Telescope (HST)](../entities/hst.md) COSMOS galaxies to calibrate shear biases and uncertainties.[^raw]
 - [Colossus](../entities/colossus.md) — Toolkit used to compute the Tinker et al. (2010) halo bias function.[^raw]
@@ -76,7 +76,7 @@ Adapting the SDSS redMaPPer pipeline of Murata et al. (2018), the analysis model
 
 ## Entities Mentioned
 - **Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP)** (`entities/hsc-ssp`, candidate) — Primary imaging survey providing cluster, shear, and photo-$z$ catalogs.[^raw]
-- **CAMIRA** (`entities/camira`, candidate) — Optical cluster finder defining cluster richness $N$, $z_{\rm cl}$, and BCG centers.[^raw]
+- [CAMIRA](../entities/camira.md) — Optical cluster finder defining cluster richness $N$, $z_{\rm cl}$, and BCG centers.[^raw]
 - [Dark Emulator](../entities/dark-emulator.md) — Theoretical emulator for cluster abundance and lensing predictions.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — *Planck15* cosmological parameter set used as the fiducial cosmology.[^raw]
 - [WMAP](../entities/wmap.md) — *WMAP9* cosmological parameter set used for comparison and mock covariance validation.[^raw]

@@ -1,150 +1,352 @@
 ---
 type: Concept
 title: "Baryonic Feedback"
-description: "Astrophysical redistribution of matter by radiative cooling, star formation, supernova winds, and active galactic nuclei (AGN) that suppresses small-scale matter clustering and modifies galaxy cluster mass profiles and abundances relative to dark-matter-only predictions."
+description: "Non-gravitational energy injection from active galactic nuclei, supernovae, and galactic winds that heats, redistributes, and expels gas from dark matter halos and suppresses small-scale matter clustering."
 tags: ["physical-effect", "cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:36:45Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:25:45Z }
 sources:
-  - id: "adhikari-2025"
-    resource: "../sources/adhikari-2025.md"
-    title: "Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey"
-    author: "human:adhikari-susmita"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "anbajagane-2026"
-    resource: "../sources/anbajagane-2026.md"
-    title: "Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across <inline-formula><mml:math><mml:mn>13,000</mml:mn><mml:mtext> </mml:mtext><mml:mrow><mml:msup><mml:mrow><mml:mi>deg</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> of the sky"
-    author: "human:anbajagane-d"
-    last_modified: 2026-01-01T00:00:00Z
+  - id: "amodeo-2021"
+    resource: "../sources/amodeo-2021.md"
+    title: "Atacama Cosmology Telescope: Modeling the gas thermodynamics in BOSS CMASS galaxies from kinematic and thermal Sunyaev-Zel'dovich measurements"
+    author: "human:amodeo-stefania"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "asgari-2020"
+    resource: "../sources/asgari-2020.md"
+    title: "KiDS+VIKING-450 and DES-Y1 combined: Mitigating baryon feedback uncertainty with COSEBIs"
+    author: "human:asgari-marika"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "bahar-2024"
+    resource: "../sources/bahar-2024.md"
+    title: "The SRG/eROSITA All-Sky Survey: Constraints on AGN feedback in galaxy groups"
+    author: "human:bahar-y-e"
+    last_modified: 2024-01-01T00:00:00Z
   - id: "bigwood-2024"
     resource: "../sources/bigwood-2024.md"
     title: "Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback"
     author: "human:bigwood-l"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "des-2026a"
-    resource: "../sources/des-2026a.md"
-    title: "Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing"
-    author: "human:des-collaboration"
+  - id: "bigwood-2026"
+    resource: "../sources/bigwood-2026.md"
+    title: "The kinetic Sunyaev Zeldovich effect as a benchmark for AGN feedback models in hydrodynamical simulations: insights from DESI + ACT"
+    author: "human:bigwood-leah"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "bolliet-2023"
+    resource: "../sources/bolliet-2023.md"
+    title: "Projected-field kinetic Sunyaev-Zel'dovich Cross-correlations: halo model and forecasts"
+    author: "human:bolliet-boris"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "bucko-2026"
+    resource: "../sources/bucko-2026.md"
+    title: "Baryonification IV: Constraining baryonic feedback with X-ray gas fractions"
+    author: "human:bucko-jozef"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "calzadilla-2022"
+    resource: "../sources/calzadilla-2022.md"
+    title: "Testing the Limits of AGN Feedback and the Onset of Thermal Instability in the Most Rapidly Star-forming Brightest Cluster Galaxies"
+    author: "human:calzadilla-michael-s"
+    last_modified: 2022-01-01T00:00:00Z
+  - id: "calzadilla-2024"
+    resource: "../sources/calzadilla-2024.md"
+    title: "The SPT-Chandra BCG Spectroscopic Survey. I. Evolution of the Entropy Threshold for ICM Cooling and AGN Feedback in Galaxy Clusters over the Last 10 Gyr"
+    author: "human:calzadilla-michael-s"
+    last_modified: 2024-01-01T00:00:00Z
+  - id: "davies-2026"
+    resource: "../sources/davies-2026.md"
+    title: "The influence of feedback on the baryonic content of haloes in the COLIBRE simulations"
+    author: "human:davies-jonathan-j"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "donnari-2021a"
+    resource: "../sources/donnari-2021a.md"
+    title: "Quenched fractions in the IllustrisTNG simulations: the roles of AGN feedback, environment, and pre-processing"
+    author: "human:donnari-martina"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "ebina-2026"
+    resource: "../sources/ebina-2026.md"
+    title: "Probing baryonic feedback using fast radio bursts and galaxy surveys"
+    author: "human:ebina-haruki"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "eckert-2026"
+    resource: "../sources/eckert-2026.md"
+    title: "The impact of strong feedback on galaxy group scaling relations"
+    author: "human:eckert-d"
     last_modified: 2026-01-01T00:00:00Z
   - id: "euclid-2024b"
     resource: "../sources/euclid-2024b.md"
     title: "Euclid preparation. XXXIX. The effect of baryons on the halo mass function"
     author: "human:euclid-collaboration"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "grandis-2024"
-    resource: "../sources/grandis-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters"
-    author: "human:grandis-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "mead-2015"
-    resource: "../sources/mead-2015.md"
-    title: "An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models"
-    author: "human:mead-a-j"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "planck-2016b"
-    resource: "../sources/planck-2016b.md"
-    title: "Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts"
-    author: "human:planck-collaboration"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "salcedo-2025"
-    resource: "../sources/salcedo-2025.md"
-    title: "Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling"
-    author: "human:salcedo-andres-n"
+  - id: "hadzhiyska-2025a"
+    resource: "../sources/hadzhiyska-2025a.md"
+    title: "Evidence for large baryonic feedback at low and intermediate redshifts from kinematic Sunyaev-Zel'dovich observations with ACT and DESI photometric galaxies"
+    author: "human:hadzhiyska-b"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "semboloni-2011"
-    resource: "../sources/semboloni-2011.md"
-    title: "Quantifying the effect of baryon physics on weak lensing tomography"
-    author: "human:semboloni-elisabetta"
-    last_modified: 2011-01-01T00:00:00Z
-  - id: "shin-2026"
-    resource: "../sources/shin-2026.md"
-    title: "Weak Lensing Mass Calibration of the ACT DR5 Galaxy Clusters with the DES Year 3 Weak Lensing Data"
-    author: "human:shin-t"
+  - id: "hadzhiyska-2025b"
+    resource: "../sources/hadzhiyska-2025b.md"
+    title: "Missing baryons recovered: A measurement of the gas fraction in galaxies and groups with the kinematic Sunyaev-Zel'dovich effect and CMB lensing"
+    author: "human:hadzhiyska-boryana"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "hadzhiyska-2026"
+    resource: "../sources/hadzhiyska-2026.md"
+    title: "Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies"
+    author: "human:hadzhiyska-b"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "hernandez-aguayo-2023"
+    resource: "../sources/hernandez-aguayo-2023.md"
+    title: "The MillenniumTNG Project: high-precision predictions for matter clustering and halo statistics"
+    author: "human:hernandez-aguayo-cesar"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "huang-2021"
+    resource: "../sources/huang-2021.md"
+    title: "Dark energy survey year 1 results: Constraining baryonic physics in the Universe"
+    author: "human:huang-hung-jin"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "khalil-2026"
+    resource: "../sources/khalil-2026.md"
+    title: "eROSITA cosmology with galaxy groups: Hot gas budget out to the virial radius"
+    author: "human:khalil-h"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "kovac-2025"
+    resource: "../sources/kovac-2025.md"
+    title: "Baryonification II: constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations"
+    author: "human:kovac-michael"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "kugel-2023"
+    resource: "../sources/kugel-2023.md"
+    title: "FLAMINGO: calibrating large cosmological hydrodynamical simulations with machine learning"
+    author: "human:kugel-roi"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "marini-2024"
+    resource: "../sources/marini-2024.md"
+    title: "Detecting galaxy groups populating the local Universe in the eROSITA era"
+    author: "human:marini-i"
+    last_modified: 2024-01-01T00:00:00Z
+  - id: "mccarthy-2025"
+    resource: "../sources/mccarthy-2025.md"
+    title: "FLAMINGO: combining kinetic SZ effect and galaxy─galaxy lensing measurements to gauge the impact of feedback on large-scale structure"
+    author: "human:mccarthy-ian-g"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "mcdonald-2026"
+    resource: "../sources/mcdonald-2026.md"
+    title: "The FLAMINGO project: exploring the X-ray-cosmic-shear cross-correlation as a probe of large-scale structure"
+    author: "human:mcdonald-william"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "mead-2021"
+    resource: "../sources/mead-2021.md"
+    title: "HMCODE-2020: improved modelling of non-linear cosmological power spectra with baryonic feedback"
+    author: "human:mead-a-j"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "ondaro-mallea-2026b"
+    resource: "../sources/ondaro-mallea-2026b.md"
+    title: "Interpreting the stacked kinetic SZ signal II: the degeneracy between satellite galaxies and baryonic feedback"
+    author: "human:ondaro-mallea-lurdes"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "popesso-2025b"
+    resource: "../sources/popesso-2025b.md"
+    title: "Average X-ray properties of galaxy groups: From Milky Way-like halos to massive clusters"
+    author: "human:popesso-p"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "popesso-2026"
+    resource: "../sources/popesso-2026.md"
+    title: "The hot gas mass fraction in halos: From Milky Way-like groups to massive clusters"
+    author: "human:popesso-p"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "qu-2026a"
+    resource: "../sources/qu-2026a.md"
+    title: "Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. I. Luminous red galaxies"
+    author: "human:qu-f-j"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ried-guachalla-2025"
+    resource: "../sources/ried-guachalla-2025.md"
+    title: "Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data"
+    author: "human:ried-guachalla-bernardita"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "roper-2026"
+    resource: "../sources/roper-2026.md"
+    title: "Mass dependence of halo baryon fractions from the kinetic Sunyaev-Zeldovich effect"
+    author: "human:roper-finn-a"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ruppin-2023"
+    resource: "../sources/ruppin-2023.md"
+    title: "Redshift Evolution of the Feedback-Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra-SPT-ATCA Analysis"
+    author: "human:ruppin-f"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "schaan-2021"
+    resource: "../sources/schaan-2021.md"
+    title: "Atacama Cosmology Telescope: Combined kinematic and thermal Sunyaev-Zel'dovich measurements from BOSS CMASS and LOWZ halos"
+    author: "human:schaan-emmanuel"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "seppi-2026a"
+    resource: "../sources/seppi-2026a.md"
+    title: "Bound or blown: The fate of hot gas in galaxy groups"
+    author: "human:seppi-r"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "shavelle-2026"
+    resource: "../sources/shavelle-2026.md"
+    title: "A two-component profile of baryonic feedback: hydrostatic and diffuse gas"
+    author: "human:shavelle-kaitlyn"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "siegel-2026a"
+    resource: "../sources/siegel-2026a.md"
+    title: "Joint X-Ray, Kinetic Sunyaev─Zeldovich, and Weak Lensing Measurements: Toward a Consensus Picture of Efficient Gas Expulsion from Groups and Clusters"
+    author: "human:siegel-jared-c"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "siegel-2026b"
+    resource: "../sources/siegel-2026b.md"
+    title: "The suppression of the matter power spectrum: strong feedback from X-ray gas mass fractions, kSZ effect profiles, and galaxy─galaxy lensing"
+    author: "human:siegel-jared"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "sunseri-2026"
+    resource: "../sources/sunseri-2026.md"
+    title: "Disentangling the halo: joint model for measurements of the kinetic Sunyaev─Zeldovich effect and galaxy─galaxy lensing"
+    author: "human:sunseri-james"
     last_modified: 2026-01-01T00:00:00Z
   - id: "to-2024b"
     resource: "../sources/to-2024b.md"
     title: "Deciphering baryonic feedback with galaxy clusters"
     author: "human:to-chun-hao"
     last_modified: 2024-01-01T00:00:00Z
+  - id: "villaescusa-navarro-2021"
+    resource: "../sources/villaescusa-navarro-2021.md"
+    title: "The CAMELS Project: Cosmology and Astrophysics with Machine-learning Simulations"
+    author: "human:villaescusa-navarro-francisco"
+    last_modified: 2021-01-01T00:00:00Z
 ---
 
 # Baryonic Feedback
 
 ## Definition
-
-Baryonic feedback encompasses the non-gravitational baryonic processes—radiative cooling, star formation, supernova winds, and energy injection from active galactic nuclei (AGN)—that heat and eject gas from dark matter halos, redistributing total matter relative to dark-matter-only (DMO) gravitational collapse.[^semboloni-2011][^bigwood-2024] On nonlinear cosmological scales ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$), this gas expulsion suppresses the total matter power spectrum by up to $\sim 30\%$ relative to DMO predictions and alters internal halo density profiles and cluster virial masses, making it a primary astrophysical systematic for cosmic shear and **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate).[^bigwood-2024][^euclid-2024b]
+**Baryonic feedback** encompasses the non-gravitational energetic processes—principally heating and gas ejection by active galactic nuclei (AGN) alongside supernovae, radiative cooling, and galactic winds—that alter the thermodynamic state and spatial distribution of baryons within and beyond dark matter halos[^eckert-2026][^marini-2024][^bahar-2024]. By redistributing gas out of gravitational potential wells, baryonic feedback modifies halo gas mass fractions, cluster virial masses, and the non-linear matter power spectrum on small scales ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$), making it one of the leading astrophysical systematics for precision weak-lensing and [Cosmic Shear](../concepts/cosmic-shear.md) cosmology[^bigwood-2024][^euclid-2024b][^shavelle-2026][^siegel-2026b].
 
 ## Mathematical Formulation
+In weak-lensing cosmology, baryonic feedback manifests primarily as a scale-dependent suppression of the non-linear matter power spectrum relative to dark-matter-only predictions at wavenumbers $k > 0.1\,h\,\mathrm{Mpc}^{-1}$, reaching up to $\sim 30\%$ in hydrodynamical predictions[^bigwood-2024]. Theoretical and empirical frameworks parameterize this redistribution across three complementary descriptions:
 
-Baryonic feedback is incorporated into cosmological inference through several complementary parameterizations of halo structure, power-spectrum suppression, and cluster mass shifts:
-
-- **Halo-model internal structure parameters:** In the optimized **Halo Model** (`concepts/halo-model`, candidate) of [mead-2015](../sources/mead-2015.md), baryonic modifications to halo internal structure are captured by two redshift-independent parameters $(A, \eta_0)$ fitted to hydrodynamical matter power spectra for $z \leq 1$ and $k \leq 10\,\mathrm{Mpc}^{-1}$.[^mead-2015] Modern cosmic shear pipelines such as **DES** (`entities/des`, candidate) Year 6 employ `HMCode2020` parameterized by the AGN feedback temperature parameter $\Theta_{\rm AGN}$ (e.g., $\Theta_{\rm AGN} = 7.7$), alongside multi-component dark matter + gas + stars halo models and flexible baryonification (`BCEmu` / `BCEmu7`) or hydrodynamical emulators (`SP(k)`, `Bacco`, `HMx`, `BFG`).[^semboloni-2011][^bigwood-2024][^des-2026a][^anbajagane-2026]
-- **Quasi-adiabatic halo mass correction:** To map baryonic cluster masses onto DMO equivalents in the **Halo Mass Function** (`concepts/halo-mass-function`, candidate), a two-parameter quasi-adiabatic model takes the mean baryon fraction inside the virial radius,
-  $$\langle f_{\rm b, vir}(M, z) \rangle,$$
-  together with one parameter governing minimum baryonic depletion in non-radiative simulations and a second parameter ($\beta$) governing deviations from adiabatic behavior (with calibration parameter $\alpha$ for the baryon fraction relation).[^euclid-2024b]
-- **Cluster density and mean-mass observables:** At the individual-cluster level, weak-lensing forward models incorporate baryonic feedback via a generalized NFW (gNFW) profile prescription alongside hydrostatic mass bias $M_{\rm HSE} = (1 - b) M_{\rm true}$, or via a dark matter + baryon (DMB) halo model calibrated to weak-lensing-measured mean masses binned by thermal Sunyaev-Zel'dovich (tSZ) signal, $\langle M | Y_{500c} \rangle$.[^to-2024b][^shin-2026]
+- **Augmented [Halo Model](../concepts/halo-model.md) (`HMCODE-2020`):** Predicts the non-linear matter–matter power spectrum across cosmologies including dynamical dark energy ($w_0, w_a$) and massive neutrinos ($\omega_\nu$), incorporating baryonic feedback alongside [Baryon Acoustic Oscillations (BAO)](../concepts/baryon-acoustic-oscillations.md) damping[^mead-2021].
+- **Baryonification (BFC):** Displaces dark matter and baryonic particles in gravity-only $N$-body simulations using analytic radial profiles for dark matter, hot gas, cold gas, central galaxies, and satellite galaxies to link multi-wavelength gas observables directly to small-scale matter clustering[^kovac-2025][^bucko-2026]. In the **HyDif** extension, the hot gas density profile is decomposed into two physically distinct components—hydrostatic gas and diffuse gas—to bridge inner and outer halo observables[^shavelle-2026].
+- **Halo Gas Fraction & Mass-Depletion Relations:** Tracks the halo gas mass fraction–halo mass relation ($f_{\mathrm{gas}}$–$M_{\mathrm{halo}}$ or $f_{\rm gas}^{200}$–$M_{200}$) out to $R_{200}$[^davies-2026][^popesso-2026], as well as quasi-adiabatic shifts in cluster virial masses parameterized by two free parameters (minimum non-radiative baryon depletion and deviation from adiabaticity) to quantify feedback effects on the [Halo Mass Function](../concepts/halo-mass-function.md)[^euclid-2024b].
 
 ## How It Works
-
-During structure formation, early AGN gas ejection ($2 \lesssim z \lesssim 4$ in the **OWLS** (`entities/owls`, candidate) `AGN` simulation) heats intracluster and intragroup gas and prevents subsequent radiative cooling, driving a suppression in total matter clustering that grows toward lower redshift ($z \to 0$).[^semboloni-2011] Because massive galaxy groups and clusters ($M_{500c} > 1.13 \times 10^{14}\,M_\odot$) contribute strongly to the matter correlation function on scales $< 1\,h^{-1}\,\mathrm{Mpc}$ despite containing only $7\%$ of the cosmic matter budget, feedback-driven gas depletion in these halos directly modifies small-scale cosmic shear correlation functions $\xi_\pm(\theta)$ and convergence spectra $C(\ell)$.[^mead-2015][^to-2024b]
-
-At the same time, gas expulsion reduces the enclosed total mass inside a given overdensity radius relative to a DMO halo, shifting the **Halo Mass Function** (`concepts/halo-mass-function`, candidate) and introducing a systematic floor in **Stacked Cluster Weak Lensing** (`concepts/weak-lensing-deltasigma`, candidate) mass calibration.[^euclid-2024b][^grandis-2024] Because different hydrodynamical simulations (**OWLS** (`entities/owls`, candidate), **Magneticum** (`entities/magneticum`, candidate), **IllustrisTNG** (`entities/illustristng`, candidate)) predict widely varying suppression amplitudes depending on sub-grid physics, box size, and resolution, uninformative marginalization over flexible baryon models in cosmic shear alone degrades $S_8$ precision by absorbing small-scale signal, motivating joint constraints with kinetic or thermal Sunyaev-Zel'dovich (kSZ/tSZ) observations.[^bigwood-2024][^to-2024b][^anbajagane-2026]
+1. **Energy Injection in Shallow Potentials:** In galaxy groups ($M_{500} \sim 10^{13}\text{--}10^{14}\,M_\odot$, $T \sim 0.1\text{--}2$~keV), AGN energy input rivals or exceeds the gravitational binding energy of the gas, making the intra-group medium (IGrM) far more sensitive to non-gravitational feedback from central AGN and supernovae than massive clusters[^eckert-2026][^bahar-2024][^marini-2024].
+2. **Feedback–Cooling Regulation in Cluster Cores:** In massive clusters, mechanical AGN feedback balances radiative cooling of the intracluster medium (ICM), maintaining a central entropy threshold that regulates multiphase gas condensation and star formation in **Brightest Cluster Galaxies (BCGs)** (`concepts/brightest-cluster-galaxy`, candidate)[^calzadilla-2022][^ruppin-2023][^calzadilla-2024].
+3. **Gas Expulsion & Scale Separation:** Heating and outflows drive gas from inner halo regions ($< R_{500}$, traced by X-ray gas mass fractions) into halo outskirts and beyond $R_{200}$ (traced by the kinetic Sunyaev–Zel'dovich [kSZ] effect and Fast Radio Burst [FRB] dispersion measures)[^siegel-2026b][^ebina-2026][^popesso-2026].
+4. **Cosmological Degeneracy & Calibration:** Because different sub-grid physics implementations, box sizes, and numerical resolutions in hydrodynamical simulations yield widely varying predictions for small-scale power suppression[^bigwood-2024], external gas probes—X-ray $f_{\mathrm{gas}}$, kSZ, thermal SZ (tSZ), and galaxy–galaxy lensing (GGL)—are combined to break feedback–cosmology degeneracies[^bigwood-2024][^to-2024b][^siegel-2026a][^sunseri-2026].
 
 ## Key Points
-
-- **Signal-to-noise vs. bias trade-off in cosmic shear:** Conservatively excising small angular scales affected by baryons discards $\sim 1/3$ of the signal-to-noise in **DES Year 1** (`entities/des-y1`, candidate) and **DES Year 3** (`entities/des-y3`, candidate) (and inflates dark energy errors by a factor of $\sim 3$ for $\lesssim 40\ \mathrm{arcmin}$ cuts in Euclid-like tomography), yet standard scale cuts still leave an $\approx 0.3\sigma$ residual bias in $(S_8, \Omega_{\rm m})$ in $13,000\,\mathrm{deg}^2$ cosmic shear analyses.[^semboloni-2011][^to-2024b][^anbajagane-2026]
-- **Degeneracy with cosmology ($S_8$ and $w_0$):** Unmodeled `AGN` feedback can bias $w_0$ by $\sim 40\%$ in Stage-IV weak-lensing tomography, while restrictive baryon prescriptions can underestimate $S_8$; conversely, across **DES Year 3** (`entities/des-y3`, candidate) weak-lensing-only fits, different baryon models shift $S_8$ by $\sim 0.5\text{--}2\sigma$ and inflate its uncertainty by factors of $\sim 1.5\text{--}2$.[^semboloni-2011][^bigwood-2024]
-- **Self-calibration limits in shear-only analyses:** Using all angular scales with wide astrophysical priors yields consistent suppression and cosmology across six models (`BCemu`, `Bacco`, `HMx`, `BFG` variants), but provides negligible cosmological gain over scale cuts because small-scale information is absorbed into self-calibrating the baryon model.[^anbajagane-2026]
-- **Breaking degeneracies with kSZ and tSZ clusters:** Combining **DES Year 3** (`entities/des-y3`, candidate) cosmic shear with **Atacama Cosmology Telescope (ACT) DR5** (`entities/act-dr5`, candidate) kSZ stacked on **BOSS CMASS** (`entities/boss-cmass`, candidate) galaxies breaks cosmology–feedback degeneracies and shifts $S_8$ upward to $0.823^{+0.019}_{-0.020}$; independently, weak-lensing-calibrated tSZ cluster masses $\langle M | Y_{500c} \rangle$ constrain matter clustering suppression at $1\,h^{-1}\,\mathrm{Mpc}$ to $\simeq 2\%$.[^bigwood-2024][^to-2024b]
-- **Apparent tension with X-ray gas fractions:** Joint weak-lensing + kSZ constraints prefer a stronger mean baryonic feedback scenario than predicted by most hydrodynamical simulations and imply lower halo gas and baryon fractions than X-ray inferences in $M_{500} \approx 10^{13}\,M_\odot$ galaxy groups.[^bigwood-2024]
-- **Impact on cluster mass calibration and counts:** Hydrodynamical modeling uncertainties impose a $\sim 2\%$ systematic floor on **DES Year 3** (`entities/des-y3`, candidate) weak-lensing mass calibration of **SRG/eROSITA (eRASS1)** (`entities/erosita`, candidate) clusters at $z < 0.6$, while ignoring baryonic HMF shifts in Euclid cluster forecasts with a $1\%$ richness–mass prior introduces Index of Inconsistency (IOI) tensions of $1.8 \pm 0.1$ (TNG300) to $4.1 \pm 0.2$ (**Magneticum** (`entities/magneticum`, candidate)).[^euclid-2024b][^grandis-2024]
+- **Galaxy Groups Are the Crucible:** Baryonic physics (radiative cooling, galactic winds, and AGN feedback) dominates over pure gravitational scaling in galaxy groups ($M_{200} \sim 10^{12.5}\text{--}10^{14}\,M_\odot$), where shallow potential wells allow substantial gas expulsion[^marini-2024][^bahar-2024][^eckert-2026].
+- **Impact on Weak Lensing S/N:** Excising small angular scales affected by baryonic feedback in [DES Year 1](../entities/des-y1.md) and [DES Year 3](../entities/des-y3.md) cosmic shear removes roughly one-third of the total signal-to-noise, whereas marginalizing flexible baryonic models over cosmic shear alone absorbs most of the remaining small-scale cosmological information[^to-2024b].
+- **Stage IV Sensitivity:** Stage IV surveys such as [Euclid](../entities/euclid.md), [Rubin Observatory / LSST](../entities/rubin-lsst.md), and the [Nancy Grace Roman Space Telescope](../entities/roman.md) require external ionized-gas constraints on intermediate scales to avoid cosmological parameter bias and inflated uncertainties[^ebina-2026].
+- **Evidence for Strong Feedback:** Recent [eROSITA](../entities/erosita.md) X-ray stacking, [DESI](../entities/desi.md) + [Atacama Cosmology Telescope (ACT)](../entities/act.md) kSZ measurements, and joint X-ray + kSZ + GGL analyses consistently favor lower inner group gas fractions and stronger gas expulsion than fiducial calibrations in several hydrodynamical suites[^eckert-2026][^hadzhiyska-2025a][^siegel-2026a][^siegel-2026b].
+- **Satellite Fraction Degeneracy in kSZ:** Interpreting stacked kSZ measurements as a probe of baryonic feedback depends sensitively on the fraction of satellite galaxies in the stacking sample, which must be calibrated jointly with GGL or realistic mocks[^ondaro-mallea-2026b][^siegel-2026a][^sunseri-2026].
+- **Internal vs. Environmental Quenching:** In hydrodynamical simulations such as [IllustrisTNG](../entities/illustristng.md), internal AGN feedback works alongside environmental processes and pre-processing to drive **Galaxy Quenching** (`concepts/galaxy-quenching`, candidate) across stellar and halo mass scales[^donnari-2021a].
 
 ## Measurement & Model Evolution
-
-- **2026:** **DES** (`entities/des`, candidate) Year 6 $3\times2\mathrm{pt}$ adopts `HMCode2020` ($\Theta_{\rm AGN} = 7.7$), measuring $S_8 = 0.789 \pm 0.012$ (linear bias) and $S_8 = 0.789 \pm 0.011$ (nonlinear bias);[^des-2026a] DECADE + **DES Year 3** (`entities/des-y3`, candidate) cosmic shear ($270$ million galaxies over $13,000\,\mathrm{deg}^2$) tests six baryonic-suppression models, recovering consistent $S_8 = 0.805 \pm 0.019$ under wide priors while exposing $\approx 0.3\sigma$ residual bias from scale cuts;[^anbajagane-2026] and **ACT DR5** (`entities/act-dr5`, candidate) $\times$ **DES Year 3** (`entities/des-y3`, candidate) cluster lensing forward-models a gNFW baryonic feedback prescription in constraining $1 - b = 0.74^{+0.06}_{-0.05}$.[^shin-2026]
-- **2025:** Simulation-based forward modeling of **DES Year 1** (`entities/des-y1`, candidate) **redMaPPer** (`entities/redmapper`, candidate) clusters down to $\lambda \geq 10$ incorporates baryonic feedback and **Miscentering** (`concepts/miscentering`, candidate) down to $0.2\,h^{-1}\,\mathrm{Mpc}$ ($\Omega_m = 0.254^{+0.026}_{-0.020}$, $\sigma_8 = 0.826^{+0.030}_{-0.034}$, $S_8 = 0.758$, reducing **Planck** (`entities/planck`, candidate) tension to $2.58\sigma$);[^salcedo-2025] concurrently, **DES Year 3** (`entities/des-y3`, candidate) $\times$ **ACT DR5** (`entities/act-dr5`, candidate) cluster $\Delta\Sigma(R)$ profiles at $R < 0.4\,h^{-1}\,\mathrm{Mpc}$ are observed to be cuspier than DMO CDM predictions.[^adhikari-2025]
-- **2024:** Multi-probe calibration establishes `BCEmu7` WL + kSZ constraints ($S_8 = 0.823^{+0.019}_{-0.020}$) preferring stronger feedback than hydrodynamical simulations and X-ray group fractions;[^bigwood-2024] a DMB halo model demonstrates $\simeq 2\%$ clustering suppression constraints at $1\,h^{-1}\,\mathrm{Mpc}$ from $\langle M | Y_{500c} \rangle$;[^to-2024b] TNG300-calibrated synthetic shear profiles establish a $\sim 2\%$ baryonic systematic floor in **SRG/eROSITA (eRASS1)** (`entities/erosita`, candidate) $\times$ **DES Year 3** (`entities/des-y3`, candidate) mass calibration at $z < 0.6$;[^grandis-2024] and a two-parameter quasi-adiabatic correction recovers DMO-equivalent cluster virial masses to $1\%$ accuracy across **Magneticum** (`entities/magneticum`, candidate) and TNG300.[^euclid-2024b]
-- **2016:** **Planck** (`entities/planck`, candidate) SZ cluster counts (439 clusters) explore baryonic feedback alongside neutrino mass as extensions to base flat $\Lambda$CDM when evaluating cluster-vs-CMB $(\Omega_{\rm m}, \sigma_8)$ tensions *(superseded by later multi-probe WL+kSZ and simulation-calibrated HMF models in [bigwood-2024](../sources/bigwood-2024.md) and [euclid-2024b](../sources/euclid-2024b.md))*.[^planck-2016b]
-- **2015:** `HMCode` models **OWLS** (`entities/owls`, candidate) feedback power spectra to $5\%$ for $z \leq 1$ and $k \leq 10\,\mathrm{Mpc}^{-1}$ using two halo-structure parameters ($A, \eta_0$), showing CFHTLenS uncertainties exceed feedback differences *(later extended by `HMCode2020`, `BCEmu`, and multi-model suites in [bigwood-2024](../sources/bigwood-2024.md), [des-2026a](../sources/des-2026a.md), and [anbajagane-2026](../sources/anbajagane-2026.md))*.[^mead-2015]
-- **2011:** Early **OWLS** (`entities/owls`, candidate) tomographic analysis quantifies a $\sim 10\%$ `AGN` power suppression on $0.1\text{--}10\,h^{-1}\,\mathrm{Mpc}$ scales at $z = 0$ and a $\sim 40\%$ $w_0$ bias if ignored, proposing a three-component (dark matter, gas, stars) halo model calibrated to group/cluster gas and stellar fractions *(subsequently superseded by calibrated `HMCode`, baryonification, and simulation-based emulators in [mead-2015](../sources/mead-2015.md) and [bigwood-2024](../sources/bigwood-2024.md))*.[^semboloni-2011]
+- **2026 (Joint X-ray + kSZ + GGL Consensus):** Combining X-ray gas mass fractions, kSZ profiles, and GGL from [Dark Energy Survey (DES)](../entities/des.md), [Kilo-Degree Survey (KiDS)](../entities/kids.md), and [Hyper Suprime-Cam (HSC)](../entities/hsc.md) across $M_{500} = 10^{13\text{--}14}\,M_\odot$ and $0 < z < 1$ constrains mean halo masses and satellite fractions simultaneously, yielding evidence for efficient gas expulsion and strong small-scale matter power spectrum suppression[^siegel-2026a][^siegel-2026b].
+- **2026 (DESI DR2 + ACT DR6 kSZ):** Cross-correlating 2.4 million spectroscopic Luminous Red Galaxies (LRGs) from [DESI](../entities/desi.md) DR2 with [ACT](../entities/act.md) DR6 achieves an $18\sigma$ kSZ detection[^qu-2026a] and extends high-significance spectroscopic kSZ measurements to Bright Galaxy Survey (BGS) and Emission-Line Galaxy (ELG) tracers[^hadzhiyska-2026]; stacking ACT DR6 220 GHz maps on DESI-LS DR9 groups further probes the mass dependence of halo baryon fractions[^roper-2026].
+- **2026 (Baryonification IV & HyDif):** Baryonification IV constrains feedback mass dependence from stacked CHEX-MATE (4 bins) and **eFEDS** (`entities/efeds`, candidate) (8 bins) X-ray gas fractions[^bucko-2026], while the two-component **HyDif** profile separates hydrostatic and diffuse gas inside the baryonification framework[^shavelle-2026].
+- **2026 (Hydrodynamical Benchmarks & Local Group X-ray):** [FLAMINGO](../entities/flamingo.md), **ANTILLES** (`entities/antilles`, candidate), [BAHAMAS](../entities/bahamas.md), **SIMBA** (`entities/simba`, candidate), and **FABLE** (`entities/fable`, candidate) are confronted directly with DESI Y1 + ACT kSZ[^bigwood-2026]; [FLAMINGO](../entities/flamingo.md) is tested against the 49-group [XMM-Newton](../entities/xmm-newton.md) **X-GAP** (`entities/x-gap`, candidate) sample ($z < 0.05$)[^seppi-2026a] and the [ROSAT](../entities/rosat.md)/[RASS](../entities/rass.md)–[DES Year 3](../entities/des-y3.md) diffuse soft X-ray–cosmic shear cross-correlation[^mcdonald-2026]; COLIBRE explores $f_{\rm gas}^{200}$–$M_{200}$ with a cold multiphase ISM ($\approx 10\ {\rm K}$)[^davies-2026]; and [eROSITA](../entities/erosita.md) EDR stacking on [GAMA](../entities/gama.md) groups extends $f_{\mathrm{gas}}$–$M_{\mathrm{halo}}$ measurements down to $M_{200} > 3 \times 10^{12}\,M_\odot$ out to $R_{200}$ at $z < 0.2$[^popesso-2026] alongside unstacked **eRASS1** (`entities/erass1`, candidate) + 2MRS groups out to $R_{\mathrm{200c}}$[^khalil-2026].
+- **2026 (Joint kSZ + GGL Halo Model):** Joint analytic halo-model analysis of [ACT](../entities/act.md) DR5 + [Planck](../entities/planck.md) kSZ with [DES Year 3](../entities/des-y3.md) + **KiDS-1000** (`entities/kids-1000`, candidate) $\Delta\Sigma$ around [BOSS](../entities/boss.md) CMASS galaxies breaks gas–halo parameter degeneracies[^sunseri-2026].
+- **2025 (DESI Y1/Photometric + ACT DR6 kSZ & Baryonification II):** [DESI](../entities/desi.md) photometric LRGs + [ACT](../entities/act.md) DR6 yield a $13\sigma$ kSZ detection favoring large baryonic feedback[^hadzhiyska-2025a], complemented by ACT DR6 **CMB Lensing** (`concepts/cmb-lensing`, candidate) mass calibration[^hadzhiyska-2025b] and $>800{,}000$ DESI Y1 spectroscopic LRGs[^ried-guachalla-2025] *(largely superseded by DESI DR2 + ACT DR6 in 2026[^qu-2026a][^hadzhiyska-2026])*. Component-wise Baryonification II constrains feedback directly from X-ray and kSZ data without hydrodynamical calibration[^kovac-2025] *(extended by Baryonification IV and HyDif[^bucko-2026][^shavelle-2026])*, [FLAMINGO](../entities/flamingo.md) tests feedback against [Planck](../entities/planck.md) + ACT CMASS kSZ + GGL[^mccarthy-2025], and [eROSITA](../entities/erosita.md) eFEDS stacking probes down to Milky Way-like halos[^popesso-2025b] *(extended to $R_{200}$ in 2026[^popesso-2026])*.
+- **2024 (Weak Lensing + kSZ, eRASS:4 Groups & Cluster Calibration):** Combining weak lensing with kSZ breaks small-scale feedback degeneracies[^bigwood-2024]; stacked eRASS:4 observations of 1,178 groups ($5 \times 10^{12} < M_{500c} < 10^{14}~M_\odot$) constrain IGrM AGN/supernova feedback[^bahar-2024]; tSZ cluster mass calibration $\langle M | Y_{500c} \rangle$ is proposed to decipher feedback without discarding one-third of cosmic shear S/N[^to-2024b]; [Euclid](../entities/euclid.md) models quasi-adiabatic HMF shifts[^euclid-2024b]; and 95 [SPT-SZ](../entities/spt-sz.md) BCGs + [Chandra X-ray Observatory](../entities/chandra.md) trace ICM cooling/AGN feedback equilibrium over $0.3 < z < 1.7$[^calzadilla-2024].
+- **2023 (Simulation Suites & Core Equilibrium):** Machine-learning calibration via Gaussian process emulators sets the subgrid stellar and AGN feedback parameters of [FLAMINGO](../entities/flamingo.md)[^kugel-2023], **MillenniumTNG** (`MTNG740`) merges [IllustrisTNG](../entities/illustristng.md) feedback physics with **Millennium** (`entities/millennium`, candidate) volumes[^hernandez-aguayo-2023], projected-field kSZ estimators are formulated in `class_sz`[^bolliet-2023], and 48 SPT clusters track AGN mechanical feedback–cooling balance over $0.4 < z < 1.3$[^ruppin-2023].
+- **2021 (HMCODE-2020, CAMELS, DES Y1 & BOSS CMASS/LOWZ):** `HMCODE-2020` updates augmented halo-model feedback predictions[^mead-2021]; **CAMELS** (`entities/camels`, candidate) provides 4,233 simulations across [IllustrisTNG](../entities/illustristng.md) and **SIMBA** (`entities/simba`, candidate) astrophysics[^villaescusa-navarro-2021]; [DES Year 1](../entities/des-y1.md) $3\times2\mathrm{pt}$ + BAO + [Planck](../entities/planck.md) EE jointly constrain cosmology and feedback strength[^huang-2021]; and [ACT](../entities/act.md) DR5 + [Planck](../entities/planck.md) measure stacked kSZ/tSZ profiles around [BOSS](../entities/boss.md) CMASS ($\langle z \rangle = 0.55$) and LOWZ ($\langle z \rangle = 0.31$) halos[^amodeo-2021][^schaan-2021] *(superseded by joint ACT DR5/DR6 + DES/KiDS/HSC and DESI analyses[^sunseri-2026][^siegel-2026a][^qu-2026a])*.
+- **2020 (COSEBIs Scale Mitigation):** Tomographic cosmic shear on KV450 + [DES Year 1](../entities/des-y1.md) uses the first five logarithmic COSEBIs modes ($n = 1\text{--}5$) to mitigate small-scale baryon feedback uncertainty[^asgari-2020].
 
 ## Applications
-
-- **Cosmic shear & $3\times2\mathrm{pt}$ cosmology:** Modeling small-scale nonlinear power suppression (`HMCode2020`, `BCEmu`, `SP(k)`, `Bacco`, `HMx`, `BFG`) to retain angular scales below standard cuts without biasing $S_8$, $\Omega_{\rm m}$, or $w_0$ in **DES** (`entities/des`, candidate), DECADE, and Stage-IV **Vera C. Rubin Observatory / LSST** (`entities/rubin-lsst`, candidate) surveys.[^semboloni-2011][^to-2024b][^des-2026a][^anbajagane-2026]
-- **Joint weak-lensing and SZ feedback constraints:** Combining cosmic shear with kSZ measurements or weak-lensing-calibrated tSZ cluster masses $\langle M | Y_{500c} \rangle$ to break cosmology–feedback degeneracies and test sub-grid AGN feedback against X-ray gas fractions.[^bigwood-2024][^to-2024b]
-- **Cluster weak-lensing mass calibration & cluster counts:** Accounting for baryonic mass depletion and inner profile modifications in **SRG/eROSITA (eRASS1)** (`entities/erosita`, candidate), **ACT DR5** (`entities/act-dr5`, candidate), **DES Year 1** (`entities/des-y1`, candidate), and Euclid cluster abundance and lensing likelihoods down to $0.2\,h^{-1}\,\mathrm{Mpc}$.[^euclid-2024b][^grandis-2024][^salcedo-2025][^shin-2026]
+- **Cosmic Shear & $3\times2\mathrm{pt}$ Cosmology:** Mitigating small-scale matter power suppression biases in Stage III ([Dark Energy Survey (DES)](../entities/des.md), [Kilo-Degree Survey (KiDS)](../entities/kids.md), [Hyper Suprime-Cam (HSC)](../entities/hsc.md)) and Stage IV ([Euclid](../entities/euclid.md), [Rubin Observatory / LSST](../entities/rubin-lsst.md), [Nancy Grace Roman Space Telescope](../entities/roman.md)) surveys[^huang-2021][^asgari-2020][^to-2024b][^ebina-2026].
+- **Multi-Probe Gas & Mass Calibration:** Combining X-ray gas fractions ([eROSITA](../entities/erosita.md), [XMM-Newton](../entities/xmm-newton.md), [ROSAT](../entities/rosat.md)), kSZ and tSZ profiles ([Atacama Cosmology Telescope (ACT)](../entities/act.md), [Planck](../entities/planck.md), [SPT-SZ](../entities/spt-sz.md)), [Weak Lensing ΔΣ](../concepts/weak-lensing-deltasigma.md), and FRB dispersion measures to map baryon fractions from Milky Way-like halos to massive clusters[^siegel-2026a][^sunseri-2026][^popesso-2026][^ebina-2026].
+- **Sub-Grid Hydrodynamical Calibration:** Benchmarking and emulating AGN and stellar feedback prescriptions in [FLAMINGO](../entities/flamingo.md), [BAHAMAS](../entities/bahamas.md), [IllustrisTNG](../entities/illustristng.md), **SIMBA** (`entities/simba`, candidate), **CAMELS** (`entities/camels`, candidate), **FABLE** (`entities/fable`, candidate), and COLIBRE[^kugel-2023][^villaescusa-navarro-2021][^bigwood-2026][^davies-2026].
+- **Cluster Abundance Forecasts:** Quantifying baryonic shifts in cluster virial masses and the [Halo Mass Function](../concepts/halo-mass-function.md) for wide-field photometric cluster cosmology[^euclid-2024b].
 
 ## Related Concepts
-
-- **Halo Model** (`concepts/halo-model`, candidate) — analytical framework extended with modified halo internal structure, separate gas/stellar profiles, or DMB components to parameterize baryonic suppression.
-- **Halo Mass Function** (`concepts/halo-mass-function`, candidate) — shifted by baryonic gas expulsion in cluster virial masses, requiring quasi-adiabatic corrections for precision cluster counts.
-- **S8 Tension** (`concepts/s8-tension`, candidate) — small-scale baryonic modeling choices shift inferred $S_8$ in weak lensing and impact **S8 Tension** evaluations against primary CMB measurements ([DES Y1 Tensions with Planck](../relationships/des-y1-tensions-with-planck.md)).
-- **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate) & **Stacked Cluster Weak Lensing** (`concepts/weak-lensing-deltasigma`, candidate) — cluster lensing profiles and mass calibrations face a $\sim 2\%$ baryonic systematic floor at $z < 0.6$ while offering direct constraints on matter clustering suppression ([Multiwavelength Calibration Calibrates Cluster Cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md)).
-- **Mass-Richness Scaling Relation** (`concepts/mass-richness-relation`, candidate) — tight ($1\%$) priors on richness–mass calibration amplify sensitivity to unmodeled baryonic effects on the halo mass function ([Weak Lensing DeltaSigma Calibrates Mass-Richness Relation](../relationships/weak-lensing-deltasigma-calibrates-mass-richness-relation.md)).
+- [Baryonic Feedback biases Cosmic Shear](../relationships/baryonic-feedback-biases-cosmic-shear.md) — How small-scale matter power suppression biases weak-lensing constraints and motivates joint gas-probe calibration
+- [Cosmic Shear](../concepts/cosmic-shear.md) — Weak-lensing two-point probe most directly sensitive to small-scale baryonic power suppression
+- [Halo Model](../concepts/halo-model.md) — Analytic framework (`HMCODE-2020`, BFC, HyDif) used to model baryonic profiles and non-linear matter clustering
+- [Halo Mass Function](../concepts/halo-mass-function.md) — Cluster abundance distribution perturbed by baryonic mass depletion
+- [Weak Lensing ΔΣ](../concepts/weak-lensing-deltasigma.md) — Galaxy–galaxy lensing mass profile used alongside kSZ and X-ray data to break halo-mass and satellite degeneracies
+- **CMB Lensing** (`concepts/cmb-lensing`, candidate) — Gravitational lensing convergence $\kappa$ providing independent host halo mass calibration for kSZ gas-fraction measurements
+- **Brightest Cluster Galaxies (BCGs)** (`concepts/brightest-cluster-galaxy`, candidate) — Central galaxies hosting the AGN engines that regulate ICM cooling and feedback equilibrium
+- **Galaxy Quenching** (`concepts/galaxy-quenching`, candidate) — Suppression of star formation driven in part by internal AGN feedback
 
 ## Source History
+- [bigwood-2026](../sources/bigwood-2026.md) — Benchmarked kSZ predictions from [FLAMINGO](../entities/flamingo.md), **ANTILLES** (`entities/antilles`, candidate), [BAHAMAS](../entities/bahamas.md), **SIMBA** (`entities/simba`, candidate), and **FABLE** (`entities/fable`, candidate) against [DESI](../entities/desi.md) Y1 + [ACT](../entities/act.md).
+- [bucko-2026](../sources/bucko-2026.md) — Constrained mass-dependent baryonification feedback using stacked CHEX-MATE and **eFEDS** (`entities/efeds`, candidate) X-ray gas fractions.
+- [davies-2026](../sources/davies-2026.md) — Studied $f_{\rm gas}^{200}$–$M_{200}$ in the COLIBRE hydrodynamical simulations.
+- [ebina-2026](../sources/ebina-2026.md) — Assessed Fast Radio Burst dispersion measures as an external ionized-gas probe of baryonic feedback for Stage IV weak lensing.
+- [eckert-2026](../sources/eckert-2026.md) — Investigated strong AGN feedback impacts on galaxy group scaling relations ($M_{500} \sim 10^{13}\text{--}10^{14}\,M_\odot$).
+- [hadzhiyska-2026](../sources/hadzhiyska-2026.md) — Measured spectroscopic stacked kSZ profiles around [DESI](../entities/desi.md) DR2 BGS and ELG galaxies with [ACT](../entities/act.md) DR6.
+- [khalil-2026](../sources/khalil-2026.md) — Measured hot gas budgets out to $R_{\mathrm{200c}}$ in 25 unstacked **eRASS1** (`entities/erass1`, candidate) + 2MRS galaxy groups.
+- [mcdonald-2026](../sources/mcdonald-2026.md) — Tested [FLAMINGO](../entities/flamingo.md) feedback predictions against the [ROSAT](../entities/rosat.md)/[RASS](../entities/rass.md)–[DES Year 3](../entities/des-y3.md) diffuse soft X-ray–cosmic shear cross-correlation.
+- [ondaro-mallea-2026b](../sources/ondaro-mallea-2026b.md) — Quantified the degeneracy between satellite galaxy fractions and baryonic feedback in stacked kSZ measurements using [FLAMINGO](../entities/flamingo.md).
+- [popesso-2026](../sources/popesso-2026.md) — Measured $f_{\mathrm{gas}}$–$M_{\mathrm{halo}}$ out to $R_{200}$ from $M_{200} > 3 \times 10^{12}\,M_\odot$ to massive clusters using [eROSITA](../entities/erosita.md) EDR stacking on [GAMA](../entities/gama.md).
+- [qu-2026a](../sources/qu-2026a.md) — Detected kSZ at $18\sigma$ around 2.4 million [DESI](../entities/desi.md) DR2 LRGs cross-correlated with [ACT](../entities/act.md) DR6.
+- [roper-2026](../sources/roper-2026.md) — Measured halo baryon fraction mass dependence by stacking [ACT](../entities/act.md) DR6 220 GHz maps on DESI-LS DR9 groups.
+- [seppi-2026a](../sources/seppi-2026a.md) — Constrained group AGN feedback by comparing the 49-group [XMM-Newton](../entities/xmm-newton.md) **X-GAP** (`entities/x-gap`, candidate) sample against [FLAMINGO](../entities/flamingo.md).
+- [shavelle-2026](../sources/shavelle-2026.md) — Introduced the two-component (hydrostatic + diffuse) **HyDif** hot-gas density profile in the baryonification framework.
+- [siegel-2026a](../sources/siegel-2026a.md) — Performed the first joint analysis of kSZ, X-ray gas fractions, and GGL across [DES](../entities/des.md), [KiDS](../entities/kids.md), and [HSC](../entities/hsc.md), finding efficient gas expulsion in $M_{500} = 10^{13\text{--}14}\,M_\odot$ halos.
+- [siegel-2026b](../sources/siegel-2026b.md) — Combined X-ray gas fractions, kSZ profiles, and GGL to constrain strong baryonic suppression of the non-linear matter power spectrum.
+- [sunseri-2026](../sources/sunseri-2026.md) — Built a joint analytic halo model for [ACT](../entities/act.md) DR5 + [Planck](../entities/planck.md) kSZ and [DES Year 3](../entities/des-y3.md) + **KiDS-1000** (`entities/kids-1000`, candidate) GGL around [BOSS](../entities/boss.md) CMASS galaxies.
+- [hadzhiyska-2025a](../sources/hadzhiyska-2025a.md) — Detected kSZ at $13\sigma$ with [ACT](../entities/act.md) DR6 and [DESI](../entities/desi.md) photometric LRGs, finding evidence for strong feedback.
+- [hadzhiyska-2025b](../sources/hadzhiyska-2025b.md) — Calibrated host halo masses of [DESI](../entities/desi.md) galaxy samples with [ACT](../entities/act.md) DR6 **CMB Lensing** (`concepts/cmb-lensing`, candidate) for kSZ gas-fraction constraints.
+- [kovac-2025](../sources/kovac-2025.md) — Constrained baryonic feedback from X-ray and kSZ data using component-wise Baryonification II.
+- [mccarthy-2025](../sources/mccarthy-2025.md) — Tested [FLAMINGO](../entities/flamingo.md) feedback models against [Planck](../entities/planck.md) + [ACT](../entities/act.md) CMASS kSZ and GGL measurements.
+- [popesso-2025b](../sources/popesso-2025b.md) — Stacked [eROSITA](../entities/erosita.md) **eFEDS** (`entities/efeds`, candidate) observations around [GAMA](../entities/gama.md) groups down to Milky Way-mass halos.
+- [ried-guachalla-2025](../sources/ried-guachalla-2025.md) — Measured kSZ around $>800{,}000$ [DESI](../entities/desi.md) Y1 spectroscopic LRGs with [ACT](../entities/act.md) DR6.
+- [bahar-2024](../sources/bahar-2024.md) — Constrained AGN and supernova feedback in the IGrM using stacked eRASS:4 X-ray profiles of 1,178 galaxy groups.
+- [bigwood-2024](../sources/bigwood-2024.md) — Combined weak lensing and kSZ to constrain small-scale ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$) baryonic power suppression.
+- [calzadilla-2024](../sources/calzadilla-2024.md) — Studied central ICM entropy thresholds for cooling and AGN feedback in 95 [SPT-SZ](../entities/spt-sz.md) clusters over $0.3 < z < 1.7$.
+- [euclid-2024b](../sources/euclid-2024b.md) — Modeled quasi-adiabatic baryonic shifts in cluster virial masses and the [Halo Mass Function](../concepts/halo-mass-function.md) for [Euclid](../entities/euclid.md).
+- [marini-2024](../sources/marini-2024.md) — Benchmarked group selection functions in the regime ($M_{200} \sim 10^{12.5}\text{--}10^{14}\,M_\odot$) dominated by baryonic physics.
+- [to-2024b](../sources/to-2024b.md) — Quantified DES Y1/Y3 cosmic shear S/N loss from scale cuts and proposed tSZ cluster $\langle M | Y_{500c} \rangle$ calibration to constrain feedback.
+- [bolliet-2023](../sources/bolliet-2023.md) — Formulated the halo-model projected-field kSZ cross-power spectrum in `class_sz`.
+- [hernandez-aguayo-2023](../sources/hernandez-aguayo-2023.md) — Presented **MillenniumTNG** (`MTNG740`) predictions for matter clustering with [IllustrisTNG](../entities/illustristng.md) feedback physics.
+- [kugel-2023](../sources/kugel-2023.md) — Calibrated [FLAMINGO](../entities/flamingo.md) stellar and AGN subgrid feedback using Gaussian process emulators.
+- [ruppin-2023](../sources/ruppin-2023.md) — Traced mechanical AGN feedback–cooling balance in 48 SPT clusters across $0.4 < z < 1.3$.
+- [calzadilla-2022](../sources/calzadilla-2022.md) — Tested limits of AGN feedback and thermal instability in seven rapidly star-forming **BCGs** (`concepts/brightest-cluster-galaxy`, candidate) with [HST](../entities/hst.md).
+- [amodeo-2021](../sources/amodeo-2021.md) — Modeled CGM/ICM gas thermodynamics around [BOSS](../entities/boss.md) CMASS galaxies using [ACT](../entities/act.md) DR5 and [Planck](../entities/planck.md) kSZ/tSZ profiles.
+- [donnari-2021a](../sources/donnari-2021a.md) — Separated internal AGN feedback from environmental **Galaxy Quenching** (`concepts/galaxy-quenching`, candidate) in [IllustrisTNG](../entities/illustristng.md).
+- [huang-2021](../sources/huang-2021.md) — Jointly constrained cosmology and baryonic feedback strength with [DES Year 1](../entities/des-y1.md) $3\times2\mathrm{pt}$, BAO, and [Planck](../entities/planck.md) EE data.
+- [mead-2021](../sources/mead-2021.md) — Introduced `HMCODE-2020` for non-linear matter power spectra with baryonic feedback.
+- [schaan-2021](../sources/schaan-2021.md) — Measured combined kSZ and tSZ profiles around [BOSS](../entities/boss.md) CMASS and LOWZ halos with [ACT](../entities/act.md) DR5 and [Planck](../entities/planck.md).
+- [villaescusa-navarro-2021](../sources/villaescusa-navarro-2021.md) — Released the 4,233-simulation **CAMELS** (`entities/camels`, candidate) suite spanning cosmology and baryonic feedback.
+- [asgari-2020](../sources/asgari-2020.md) — Used COSEBIs ($n = 1\text{--}5$) on KV450 + [DES Year 1](../entities/des-y1.md) cosmic shear to mitigate baryonic feedback uncertainty.
 
-- [semboloni-2011](../sources/semboloni-2011.md) — quantified OWLS `AGN` matter power suppression ($\sim 10\%$ at $0.1\text{--}10\,h^{-1}\,\mathrm{Mpc}$), $\sim 40\%$ $w_0$ bias, scale-cut precision loss, and a dark matter + gas + stars halo-model mitigation.
-- [mead-2015](../sources/mead-2015.md) — developed `HMCode`, fitting OWLS baryonic feedback power spectra to $5\%$ ($z \leq 1$, $k \leq 10\,\mathrm{Mpc}^{-1}$) with two halo-structure parameters $(A, \eta_0)$.
-- [planck-2016b](../sources/planck-2016b.md) — examined baryonic feedback among extensions to flat $\Lambda$CDM in interpreting Planck SZ cluster counts vs. primary CMB constraints.
-- [bigwood-2024](../sources/bigwood-2024.md) — compared scale cuts, `HMCode2020`, `SP(k)`, and `BCEmu` on DES Y3 cosmic shear and combined DES Y3 shear with ACT DR5 kSZ (`BCEmu7`), finding $S_8 = 0.823^{+0.019}_{-0.020}$ and tension with X-ray group gas fractions.
-- [euclid-2024b](../sources/euclid-2024b.md) — formulated a two-parameter quasi-adiabatic baryonic correction to cluster virial masses accurate to $1\%$ and quantified HMF biases for Euclid cluster count forecasts.
-- [grandis-2024](../sources/grandis-2024.md) — calibrated eRASS1 $\times$ DES Y3 cluster weak-lensing masses against TNG300 hydrodynamical maps, establishing a $\sim 2\%$ baryonic modeling floor at $z < 0.6$.
-- [to-2024b](../sources/to-2024b.md) — showed via a DMB halo model that WL-calibrated tSZ cluster mean masses $\langle M | Y_{500c} \rangle$ constrain matter clustering suppression at $1\,h^{-1}\,\mathrm{Mpc}$ to $\simeq 2\%$.
-- [adhikari-2025](../sources/adhikari-2025.md) — modeled DES Y3 $\times$ ACT DR5 cluster $\Delta\Sigma(R)$ down to $0.2\,h^{-1}\,\mathrm{Mpc}$ with DMO simulations, finding inner profiles at $R < 0.4\,h^{-1}\,\mathrm{Mpc}$ cuspier than DMO CDM predictions.
-- [salcedo-2025](../sources/salcedo-2025.md) — forward-modeled DES Y1 redMaPPer cluster abundances and lensing down to $\lambda \geq 10$ and $0.2\,h^{-1}\,\mathrm{Mpc}$ including baryonic feedback in AbacusSummit mocks.
-- [anbajagane-2026](../sources/anbajagane-2026.md) — evaluated six baryonic-suppression models across $13,000\,\mathrm{deg}^2$ of DECADE + DES Y3 cosmic shear, quantifying $\approx 0.3\sigma$ scale-cut bias and self-calibration absorption of small-scale information.
-- [des-2026a](../sources/des-2026a.md) — adopted `HMCode2020` ($\Theta_{\rm AGN} = 7.7$) for nonlinear modeling in the flagship DES Y6 $3\times2\mathrm{pt}$ cosmological analysis ($S_8 = 0.789 \pm 0.012$).
-- [shin-2026](../sources/shin-2026.md) — incorporated a forward-modeled gNFW baryonic feedback prescription in the DES Y3 weak-lensing mass calibration of 443 ACT DR5 SZ clusters.
-
-[^adhikari-2025]: Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey. Adhikari, Susmita. 2025.
-[^anbajagane-2026]: Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across 13,000 deg^2 of the sky. Anbajagane, D. 2026.
-[^bigwood-2024]: Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback. Bigwood, L. 2024.
-[^des-2026a]: Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing. DES Collaboration. 2026.
-[^euclid-2024b]: Euclid preparation. XXXIX. The effect of baryons on the halo mass function. Euclid Collaboration. 2024.
-[^grandis-2024]: The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters. Grandis, S. 2024.
-[^mead-2015]: An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models. Mead, A. J. 2015.
-[^planck-2016b]: Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts. Planck Collaboration. 2016.
-[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. Salcedo, Andrés N. 2025.
-[^semboloni-2011]: Quantifying the effect of baryon physics on weak lensing tomography. Semboloni, Elisabetta. 2011.
-[^shin-2026]: Weak Lensing Mass Calibration of the ACT DR5 Galaxy Clusters with the DES Year 3 Weak Lensing Data. Shin, T. 2026.
-[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. To, Chun-Hao. 2024.
+[^amodeo-2021]: Atacama Cosmology Telescope: Modeling the gas thermodynamics in BOSS CMASS galaxies from kinematic and thermal Sunyaev-Zel'dovich measurements. human:amodeo-stefania. 2021.
+[^asgari-2020]: KiDS+VIKING-450 and DES-Y1 combined: Mitigating baryon feedback uncertainty with COSEBIs. human:asgari-marika. 2020.
+[^bahar-2024]: The SRG/eROSITA All-Sky Survey: Constraints on AGN feedback in galaxy groups. human:bahar-y-e. 2024.
+[^bigwood-2024]: Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback. human:bigwood-l. 2024.
+[^bigwood-2026]: The kinetic Sunyaev Zeldovich effect as a benchmark for AGN feedback models in hydrodynamical simulations: insights from DESI + ACT. human:bigwood-leah. 2026.
+[^bolliet-2023]: Projected-field kinetic Sunyaev-Zel'dovich Cross-correlations: halo model and forecasts. human:bolliet-boris. 2023.
+[^bucko-2026]: Baryonification IV: Constraining baryonic feedback with X-ray gas fractions. human:bucko-jozef. 2026.
+[^calzadilla-2022]: Testing the Limits of AGN Feedback and the Onset of Thermal Instability in the Most Rapidly Star-forming Brightest Cluster Galaxies. human:calzadilla-michael-s. 2022.
+[^calzadilla-2024]: The SPT-Chandra BCG Spectroscopic Survey. I. Evolution of the Entropy Threshold for ICM Cooling and AGN Feedback in Galaxy Clusters over the Last 10 Gyr. human:calzadilla-michael-s. 2024.
+[^davies-2026]: The influence of feedback on the baryonic content of haloes in the COLIBRE simulations. human:davies-jonathan-j. 2026.
+[^donnari-2021a]: Quenched fractions in the IllustrisTNG simulations: the roles of AGN feedback, environment, and pre-processing. human:donnari-martina. 2021.
+[^ebina-2026]: Probing baryonic feedback using fast radio bursts and galaxy surveys. human:ebina-haruki. 2026.
+[^eckert-2026]: The impact of strong feedback on galaxy group scaling relations. human:eckert-d. 2026.
+[^euclid-2024b]: Euclid preparation. XXXIX. The effect of baryons on the halo mass function. human:euclid-collaboration. 2024.
+[^hadzhiyska-2025a]: Evidence for large baryonic feedback at low and intermediate redshifts from kinematic Sunyaev-Zel'dovich observations with ACT and DESI photometric galaxies. human:hadzhiyska-b. 2025.
+[^hadzhiyska-2025b]: Missing baryons recovered: A measurement of the gas fraction in galaxies and groups with the kinematic Sunyaev-Zel'dovich effect and CMB lensing. human:hadzhiyska-boryana. 2025.
+[^hadzhiyska-2026]: Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies. human:hadzhiyska-b. 2026.
+[^hernandez-aguayo-2023]: The MillenniumTNG Project: high-precision predictions for matter clustering and halo statistics. human:hernandez-aguayo-cesar. 2023.
+[^huang-2021]: Dark energy survey year 1 results: Constraining baryonic physics in the Universe. human:huang-hung-jin. 2021.
+[^khalil-2026]: eROSITA cosmology with galaxy groups: Hot gas budget out to the virial radius. human:khalil-h. 2026.
+[^kovac-2025]: Baryonification II: constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations. human:kovac-michael. 2025.
+[^kugel-2023]: FLAMINGO: calibrating large cosmological hydrodynamical simulations with machine learning. human:kugel-roi. 2023.
+[^marini-2024]: Detecting galaxy groups populating the local Universe in the eROSITA era. human:marini-i. 2024.
+[^mccarthy-2025]: FLAMINGO: combining kinetic SZ effect and galaxy─galaxy lensing measurements to gauge the impact of feedback on large-scale structure. human:mccarthy-ian-g. 2025.
+[^mcdonald-2026]: The FLAMINGO project: exploring the X-ray-cosmic-shear cross-correlation as a probe of large-scale structure. human:mcdonald-william. 2026.
+[^mead-2021]: HMCODE-2020: improved modelling of non-linear cosmological power spectra with baryonic feedback. human:mead-a-j. 2021.
+[^ondaro-mallea-2026b]: Interpreting the stacked kinetic SZ signal II: the degeneracy between satellite galaxies and baryonic feedback. human:ondaro-mallea-lurdes. 2026.
+[^popesso-2025b]: Average X-ray properties of galaxy groups: From Milky Way-like halos to massive clusters. human:popesso-p. 2025.
+[^popesso-2026]: The hot gas mass fraction in halos: From Milky Way-like groups to massive clusters. human:popesso-p. 2026.
+[^qu-2026a]: Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. I. Luminous red galaxies. human:qu-f-j. 2026.
+[^ried-guachalla-2025]: Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data. human:ried-guachalla-bernardita. 2025.
+[^roper-2026]: Mass dependence of halo baryon fractions from the kinetic Sunyaev-Zeldovich effect. human:roper-finn-a. 2026.
+[^ruppin-2023]: Redshift Evolution of the Feedback-Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra-SPT-ATCA Analysis. human:ruppin-f. 2023.
+[^schaan-2021]: Atacama Cosmology Telescope: Combined kinematic and thermal Sunyaev-Zel'dovich measurements from BOSS CMASS and LOWZ halos. human:schaan-emmanuel. 2021.
+[^seppi-2026a]: Bound or blown: The fate of hot gas in galaxy groups. human:seppi-r. 2026.
+[^shavelle-2026]: A two-component profile of baryonic feedback: hydrostatic and diffuse gas. human:shavelle-kaitlyn. 2026.
+[^siegel-2026a]: Joint X-Ray, Kinetic Sunyaev─Zeldovich, and Weak Lensing Measurements: Toward a Consensus Picture of Efficient Gas Expulsion from Groups and Clusters. human:siegel-jared-c. 2026.
+[^siegel-2026b]: The suppression of the matter power spectrum: strong feedback from X-ray gas mass fractions, kSZ effect profiles, and galaxy─galaxy lensing. human:siegel-jared. 2026.
+[^sunseri-2026]: Disentangling the halo: joint model for measurements of the kinetic Sunyaev─Zeldovich effect and galaxy─galaxy lensing. human:sunseri-james. 2026.
+[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. human:to-chun-hao. 2024.
+[^villaescusa-navarro-2021]: The CAMELS Project: Cosmology and Astrophysics with Machine-learning Simulations. human:villaescusa-navarro-francisco. 2021.

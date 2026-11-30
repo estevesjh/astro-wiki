@@ -1,20 +1,10 @@
 ---
 type: Concept
-title: "S8 Cosmological Tension"
-description: "Discrepancy in the late-time matter clustering amplitude parameter S_8 = sigma_8 sqrt(Omega_m / 0.3) inferred from weak lensing and galaxy cluster abundance probes relative to early-Universe CMB predictions under Lambda-CDM."
-tags: ["model", "cluster-cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:39:56Z }
+title: "S_8 / sigma_8 Cosmological Tension"
+description: "Discrepancy in late-time matter clustering and structure-growth amplitude (S_8, sigma_8, Omega_m) between low-redshift probes and primary cosmic microwave background measurements."
+tags: ["observable", "cosmology", "structure-growth"]
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:28:36Z }
 sources:
-  - id: "abbott-2018b"
-    resource: "../sources/abbott-2018b.md"
-    title: "Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing"
-    author: "human:abbott-t-m-c"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "abbott-2020"
-    resource: "../sources/abbott-2020.md"
-    title: "Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing"
-    author: "human:abbott-t-m-c"
-    last_modified: 2020-01-01T00:00:00Z
   - id: "abbott-2022"
     resource: "../sources/abbott-2022.md"
     title: "Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing"
@@ -25,21 +15,41 @@ sources:
     title: "Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints"
     author: "human:abbott-t-m-c"
     last_modified: 2023-01-01T00:00:00Z
+  - id: "abbott-2023b"
+    resource: "../sources/abbott-2023b.md"
+    title: "Dark Energy Survey Year 3 results: Constraints on extensions to Λ CDM with weak lensing and galaxy clustering"
+    author: "human:abbott-t-m-c"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "abbott-2025"
     resource: "../sources/abbott-2025.md"
     title: "Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering"
     author: "human:abbott-t-m-c"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "abdalla-2022"
+    resource: "../sources/abdalla-2022.md"
+    title: "Cosmology intertwined: A review of the particle physics, astrophysics, and cosmology associated with the cosmological tensions and anomalies"
+    author: "human:abdalla-elcio"
+    last_modified: 2022-01-01T00:00:00Z
   - id: "adame-2025b"
     resource: "../sources/adame-2025b.md"
     title: "DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations"
     author: "human:adame-a-g"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "akino-2022"
-    resource: "../sources/akino-2022.md"
-    title: "HSC-XXL: Baryon budget of the 136 XXL groups and clusters"
-    author: "human:akino-daichi"
+  - id: "adame-2025d"
+    resource: "../sources/adame-2025d.md"
+    title: "DESI 2024 VII: cosmological constraints from the full-shape modeling of clustering measurements"
+    author: "human:adame-a-g"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "amon-2022b"
+    resource: "../sources/amon-2022b.md"
+    title: "Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to data calibration"
+    author: "human:amon-a"
     last_modified: 2022-01-01T00:00:00Z
+  - id: "anbajagane-2025a"
+    resource: "../sources/anbajagane-2025a.md"
+    title: "The DECADE cosmic shear project I: A new weak lensing shape catalog of 107 million galaxies"
+    author: "human:anbajagane-d"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "anbajagane-2025d"
     resource: "../sources/anbajagane-2025d.md"
     title: "The DECADE cosmic shear project IV: cosmological constraints from 107 million galaxies across 5,400 deg 2 of the sky"
@@ -60,21 +70,6 @@ sources:
     title: "Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback"
     author: "human:bigwood-l"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "bocquet-2015"
-    resource: "../sources/bocquet-2015.md"
-    title: "Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements"
-    author: "human:bocquet-s"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "bocquet-2016"
-    resource: "../sources/bocquet-2016.md"
-    title: "Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology"
-    author: "human:bocquet-sebastian"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "bocquet-2019"
-    resource: "../sources/bocquet-2019.md"
-    title: "Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope"
-    author: "human:bocquet-s"
-    last_modified: 2019-01-01T00:00:00Z
   - id: "bocquet-2024b"
     resource: "../sources/bocquet-2024b.md"
     title: "SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos"
@@ -85,6 +80,21 @@ sources:
     title: "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing"
     author: "human:bocquet-s"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "calabrese-2025"
+    resource: "../sources/calabrese-2025.md"
+    title: "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models"
+    author: "human:calabrese-erminia"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "camphuis-2026"
+    resource: "../sources/camphuis-2026.md"
+    title: "SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT-3G main field"
+    author: "human:camphuis-e"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "carron-2022"
+    resource: "../sources/carron-2022.md"
+    title: "CMB lensing from Planck PR4 maps"
+    author: "human:carron-julien"
+    last_modified: 2022-01-01T00:00:00Z
   - id: "chang-2023"
     resource: "../sources/chang-2023.md"
     title: "Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints"
@@ -95,39 +105,29 @@ sources:
     title: "Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey"
     author: "human:chiu-i-non"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "costanzi-2019"
-    resource: "../sources/costanzi-2019.md"
-    title: "Modelling projection effects in optically selected cluster catalogues"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2019a"
-    resource: "../sources/costanzi-2019a.md"
-    title: "Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2021"
-    resource: "../sources/costanzi-2021.md"
-    title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
-    author: "human:costanzi-m"
-    last_modified: 2021-01-01T00:00:00Z
   - id: "costanzi-2026"
     resource: "../sources/costanzi-2026.md"
     title: "Forward analytical model for the optical selection bias on galaxy cluster lensing profiles"
     author: "human:costanzi-m"
     last_modified: 2026-01-01T00:00:00Z
-  - id: "cui-2014"
-    resource: "../sources/cui-2014.md"
-    title: "The effect of AGN feedback on the halo mass function"
-    author: "human:weiguang-cui"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "de-haan-2016"
-    resource: "../sources/de-haan-2016.md"
-    title: "Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey"
-    author: "human:de-haan-t"
-    last_modified: 2016-01-01T00:00:00Z
+  - id: "dalal-2023"
+    resource: "../sources/dalal-2023.md"
+    title: "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear power spectra"
+    author: "human:dalal-roohi"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "dark-2023"
+    resource: "../sources/dark-2023.md"
+    title: "DES Y3 + KiDS-1000: Consistent cosmology combining cosmic shear surveys"
+    author: "human:dark-energy-survey-and-kilo-degree-survey-collaboration"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "des-2026a"
     resource: "../sources/des-2026a.md"
     title: "Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing"
+    author: "human:des-collaboration"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "des-2026b"
+    resource: "../sources/des-2026b.md"
+    title: "Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear"
     author: "human:des-collaboration"
     last_modified: 2026-01-01T00:00:00Z
   - id: "des-2026c"
@@ -135,11 +135,11 @@ sources:
     title: "Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey"
     author: "human:des-collaboration"
     last_modified: 2026-01-01T00:00:00Z
-  - id: "eifler-2021"
-    resource: "../sources/eifler-2021.md"
-    title: "Cosmology with the Roman Space Telescope - multiprobe strategies"
-    author: "human:eifler-tim"
-    last_modified: 2021-01-01T00:00:00Z
+  - id: "dvornik-2023"
+    resource: "../sources/dvornik-2023.md"
+    title: "KiDS-1000: Combined halo-model cosmology constraints from galaxy abundance, galaxy clustering, and galaxy-galaxy lensing"
+    author: "human:dvornik-andrej"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "euclid-2024c"
     resource: "../sources/euclid-2024c.md"
     title: "Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies"
@@ -160,26 +160,51 @@ sources:
     title: "Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS"
     author: "human:fumagalli-a"
     last_modified: 2024-01-01T00:00:00Z
+  - id: "ge-2025"
+    resource: "../sources/ge-2025.md"
+    title: "Cosmology from CMB lensing and delensed <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mi>E</mml:mi></mml:math></inline-formula> power spectra using 2019-2020 SPT-3G polarization data"
+    author: "human:ge-f"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "ghirardini-2024"
     resource: "../sources/ghirardini-2024.md"
     title: "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere"
     author: "human:ghirardini-v"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "giles-2022"
-    resource: "../sources/giles-2022.md"
-    title: "The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations"
-    author: "human:giles-p-a"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "grandis-2025"
-    resource: "../sources/grandis-2025.md"
-    title: "Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections"
-    author: "human:grandis-s"
+  - id: "hadzhiyska-2025a"
+    resource: "../sources/hadzhiyska-2025a.md"
+    title: "Evidence for large baryonic feedback at low and intermediate redshifts from kinematic Sunyaev-Zel'dovich observations with ACT and DESI photometric galaxies"
+    author: "human:hadzhiyska-b"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "hadzhiyska-2025b"
+    resource: "../sources/hadzhiyska-2025b.md"
+    title: "Missing baryons recovered: A measurement of the gas fraction in galaxies and groups with the kinematic Sunyaev-Zel'dovich effect and CMB lensing"
+    author: "human:hadzhiyska-boryana"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "hadzhiyska-2026"
+    resource: "../sources/hadzhiyska-2026.md"
+    title: "Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies"
+    author: "human:hadzhiyska-b"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "kugel-2023"
+    resource: "../sources/kugel-2023.md"
+    title: "FLAMINGO: calibrating large cosmological hydrodynamical simulations with machine learning"
+    author: "human:kugel-roi"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "kwiecien-2025"
+    resource: "../sources/kwiecien-2025.md"
+    title: "Improving galaxy cluster selection with the outskirt stellar mass of galaxies"
+    author: "human:kwiecien-matthew"
     last_modified: 2025-01-01T00:00:00Z
   - id: "lee-2025"
     resource: "../sources/lee-2025.md"
     title: "Optical galaxy cluster mock catalogs with realistic projection effects: Validations with the SDSS clusters"
     author: "human:lee-andy"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "lemos-2023a"
+    resource: "../sources/lemos-2023a.md"
+    title: "Robust sampling for weak lensing and clustering analyses with the Dark Energy Survey"
+    author: "human:lemos-p"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "lesci-2022a"
     resource: "../sources/lesci-2022a.md"
     title: "AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing"
@@ -190,6 +215,11 @@ sources:
     title: "AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering"
     author: "human:lesci-g-f"
     last_modified: 2022-01-01T00:00:00Z
+  - id: "li-2023"
+    resource: "../sources/li-2023.md"
+    title: "Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear two-point correlation functions"
+    author: "human:li-xiangchong"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "liu-2026b"
     resource: "../sources/liu-2026b.md"
     title: "Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect"
@@ -200,16 +230,16 @@ sources:
     title: "Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data"
     author: "human:mazoun-a"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "mead-2015"
-    resource: "../sources/mead-2015.md"
-    title: "An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models"
-    author: "human:mead-a-j"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "miyatake-2019"
-    resource: "../sources/miyatake-2019.md"
-    title: "Weak-lensing Mass Calibration of ACTPol Sunyaev-Zel’dovich Clusters with the Hyper Suprime-Cam Survey"
-    author: "human:miyatake-hironao"
-    last_modified: 2019-01-01T00:00:00Z
+  - id: "mccarthy-2025"
+    resource: "../sources/mccarthy-2025.md"
+    title: "FLAMINGO: combining kinetic SZ effect and galaxy─galaxy lensing measurements to gauge the impact of feedback on large-scale structure"
+    author: "human:mccarthy-ian-g"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "mcdonald-2026"
+    resource: "../sources/mcdonald-2026.md"
+    title: "The FLAMINGO project: exploring the X-ray-cosmic-shear cross-correlation as a probe of large-scale structure"
+    author: "human:mcdonald-william"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "miyatake-2022"
     resource: "../sources/miyatake-2022.md"
     title: "Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS"
@@ -220,36 +250,66 @@ sources:
     title: "Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model"
     author: "human:miyatake-hironao"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "murata-2019"
-    resource: "../sources/murata-2019.md"
-    title: "The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data"
-    author: "human:murata-ryoma"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "myles-2021a"
-    resource: "../sources/myles-2021a.md"
-    title: "Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue"
-    author: "human:myles-j"
-    last_modified: 2021-01-01T00:00:00Z
+  - id: "more-2023"
+    resource: "../sources/more-2023.md"
+    title: "Hyper Suprime-Cam Year 3 results: Measurements of clustering of SDSS-BOSS galaxies, galaxy-galaxy lensing, and cosmic shear"
+    author: "human:more-surhud"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "myles-2025"
     resource: "../sources/myles-2025.md"
     title: "Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI"
     author: "human:myles-j"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "pandey-2022b"
+    resource: "../sources/pandey-2022b.md"
+    title: "Dark Energy Survey year 3 results: Constraints on cosmological parameters and galaxy-bias models from galaxy clustering and galaxy-galaxy lensing using the redMaGiC sample"
+    author: "human:pandey-s"
+    last_modified: 2022-01-01T00:00:00Z
   - id: "park-2023"
     resource: "../sources/park-2023.md"
     title: "Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters"
     author: "human:park-youngsoo"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "planck-2014b"
-    resource: "../sources/planck-2014b.md"
-    title: "Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts"
-    author: "human:planck-collaboration"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "planck-2016b"
-    resource: "../sources/planck-2016b.md"
-    title: "Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts"
-    author: "human:planck-collaboration"
-    last_modified: 2016-01-01T00:00:00Z
+  - id: "porredon-2022"
+    resource: "../sources/porredon-2022.md"
+    title: "Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and galaxy-galaxy lensing using the MAGLIM lens sample"
+    author: "human:porredon-a"
+    last_modified: 2022-01-01T00:00:00Z
+  - id: "porredon-2026"
+    resource: "../sources/porredon-2026.md"
+    title: "DESI-DR1 3 × 2 -pt analysis: consistent cosmology across weak lensing surveys"
+    author: "human:porredon-a"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "prat-2022"
+    resource: "../sources/prat-2022.md"
+    title: "Dark energy survey year 3 results: High-precision measurement and modeling of galaxy-galaxy lensing"
+    author: "human:prat-j"
+    last_modified: 2022-01-01T00:00:00Z
+  - id: "qu-2024"
+    resource: "../sources/qu-2024.md"
+    title: "The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth"
+    author: "human:qu-frank-j"
+    last_modified: 2024-01-01T00:00:00Z
+  - id: "qu-2026b"
+    resource: "../sources/qu-2026b.md"
+    title: "Unified and Consistent Structure Growth Measurements from Joint ACT, SPT, and Planck CMB Lensing"
+    author: "human:qu-frank-j"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ried-guachalla-2025"
+    resource: "../sources/ried-guachalla-2025.md"
+    title: "Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data"
+    author: "human:ried-guachalla-bernardita"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "roper-2026"
+    resource: "../sources/roper-2026.md"
+    title: "Mass dependence of halo baryon fractions from the kinetic Sunyaev-Zeldovich effect"
+    author: "human:roper-finn-a"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "sailer-2025"
+    resource: "../sources/sailer-2025.md"
+    title: "Cosmological constraints from the cross-correlation of DESI Luminous Red Galaxies with CMB lensing from Planck PR4 and ACT DR6"
+    author: "human:sailer-noah"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "salcedo-2024"
     resource: "../sources/salcedo-2024.md"
     title: "Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck"
@@ -265,36 +325,46 @@ sources:
     title: "The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys"
     author: "human:schaye-joop"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "schneider-2019"
-    resource: "../sources/schneider-2019.md"
-    title: "Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation"
-    author: "human:schneider-aurel"
-    last_modified: 2019-01-01T00:00:00Z
   - id: "schutt-2025"
     resource: "../sources/schutt-2025.md"
     title: "Dark Energy Survey Year 6 Results: Point-Spread Function Modeling"
     author: "human:schutt-t"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "sommer-2024"
-    resource: "../sources/sommer-2024.md"
-    title: "Weak lensing mass bias and the alignment of center proxies"
-    author: "human:martin-w-sommer"
-    last_modified: 2024-01-01T00:00:00Z
+  - id: "secco-2022"
+    resource: "../sources/secco-2022.md"
+    title: "Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to modeling uncertainty"
+    author: "human:secco-l-f"
+    last_modified: 2022-01-01T00:00:00Z
+  - id: "semenaite-2026"
+    resource: "../sources/semenaite-2026.md"
+    title: "Joint cosmological fits to DESI-DR1 full-shape clustering and weak gravitational lensing in configuration space"
+    author: "human:semenaite-a"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "siegel-2026b"
+    resource: "../sources/siegel-2026b.md"
+    title: "The suppression of the matter power spectrum: strong feedback from X-ray gas mass fractions, kSZ effect profiles, and galaxy─galaxy lensing"
+    author: "human:siegel-jared"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "srinivasan-2026"
     resource: "../sources/srinivasan-2026.md"
     title: "Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters"
     author: "human:srinivasan-radhakrishnan"
     last_modified: 2026-01-01T00:00:00Z
+  - id: "stolzner-2025"
+    resource: "../sources/stolzner-2025.md"
+    title: "KiDS-Legacy: Consistency of cosmic shear measurements and joint cosmological constraints with external probes"
+    author: "human:stolzner-benjamin"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "sugiyama-2023"
+    resource: "../sources/sugiyama-2023.md"
+    title: "Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the minimal bias model"
+    author: "human:sugiyama-sunao"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "sunayama-2024"
     resource: "../sources/sunayama-2024.md"
     title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
     author: "human:sunayama-tomomi"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "to-2021b"
-    resource: "../sources/to-2021b.md"
-    title: "Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations"
-    author: "human:to-c"
-    last_modified: 2021-01-01T00:00:00Z
   - id: "to-2024b"
     resource: "../sources/to-2024b.md"
     title: "Deciphering baryonic feedback with galaxy clusters"
@@ -310,161 +380,248 @@ sources:
     title: "Constraints on <inline-formula><mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST"
     author: "human:vogt-s-m-l"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "von-der-linden-2014b"
-    resource: "../sources/von-der-linden-2014b.md"
-    title: "Robust weak-lensing mass calibration of Planck galaxy clusters"
-    author: "human:von-der-linden-anja"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "weinberg-2013"
-    resource: "../sources/weinberg-2013.md"
-    title: "Observational probes of cosmic acceleration"
-    author: "human:weinberg-david-h"
-    last_modified: 2013-01-01T00:00:00Z
+  - id: "von-wietersheim-kramsta-2025"
+    resource: "../sources/von-wietersheim-kramsta-2025.md"
+    title: "KiDS-SBI: Simulation-based inference analysis of KiDS-1000 cosmic shear"
+    author: "human:von-wietersheim-kramsta-maximilian"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "wright-2025"
+    resource: "../sources/wright-2025.md"
+    title: "KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey"
+    author: "human:wright-angus-h"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "yin-2025"
     resource: "../sources/yin-2025.md"
     title: "Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies"
     author: "human:yin-b"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "zeng-2023"
-    resource: "../sources/zeng-2023.md"
-    title: "Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations"
-    author: "human:zeng-chenxiao"
-    last_modified: 2023-01-01T00:00:00Z
 ---
 
-# S8 Cosmological Tension
+# $S_8$ / $\sigma_8$ Cosmological Tension
 
 ## Definition
-The **$S_8$ tension** (also expressed in the $\Omega_{\rm m}$–$\sigma_8$ plane) refers to the tendency of late-time large-scale structure (LSS) and galaxy cluster probes—particularly cosmic shear, $3\times2\mathrm{pt}$ weak lensing plus galaxy clustering, and optically selected galaxy cluster abundance analyses—to favor lower values of the structure-growth parameter $S_8$ and/or matter density $\Omega_{\rm m}$ than inferred from primary cosmic microwave background (CMB) anisotropies measured by **Planck** (`entities/planck`, candidate) under a flat $\Lambda$CDM cosmology.[^abbott-2018b][^abbott-2020][^salcedo-2024][^sunayama-2024] The sharpest manifestation in **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate) occurred in the **DES Year 1** (`entities/des-y1`, candidate) **redMaPPer** (`entities/redmapper`, candidate) cluster abundance and stacked weak-lensing analysis, which yielded $S_8 = 0.650 \pm 0.037$ and $\Omega_{\rm m} = 0.179^{+0.031}_{-0.038}$—a $2.4\sigma$ ($2.9\sigma$ in $S_8$) tension with **DES Year 1** (`entities/des-y1`, candidate) $3\times2\mathrm{pt}$ and a $> 5\sigma$ ($5.6\sigma$) tension with **Planck** (`entities/planck`, candidate)—alongside similar low-$S_8$/low-$\Omega_{\rm m}$ offsets in **SDSS** (`entities/sdss`, candidate) optical cluster studies and $1$–$2\sigma$ lower clustering amplitudes in galaxy weak-lensing surveys.[^abbott-2018b][^abbott-2020][^costanzi-2021][^salcedo-2024][^sunayama-2024]
+The $S_8$ / $\sigma_8$ tension refers to reported discrepancies within the concordance $\Lambda$CDM framework between the amplitude of matter clustering and structure growth inferred from low-redshift large-scale structure probes and predictions extrapolated from primary cosmic microwave background (CMB) observations by [Planck](../entities/planck.md).[^abdalla-2022][^salcedo-2024][^sailer-2025] Across the literature, this tension has appeared in late-time measurements of $S_8$ and $(\Omega_{\mathrm{m}}, \sigma_8)$ from [Cosmic Shear](../concepts/cosmic-shear.md), galaxy clustering and galaxy-galaxy lensing ($2\times2\mathrm{pt}$ and $3\times2\mathrm{pt}$), CMB lensing cross-correlations, and optical [Cluster Cosmology](../concepts/cluster-cosmology.md), motivating extensive scrutiny of both astrophysical systematics and extensions beyond $\Lambda$CDM.[^amon-2022b][^abbott-2023b][^salcedo-2024][^sailer-2025][^kwiecien-2025]
 
 ## Mathematical Formulation
-$$S_8 \equiv \sigma_8 \sqrt{\frac{\Omega_{\rm m}}{0.3}}$$
-Here $\Omega_{\rm m}$ is the present-day cosmic matter density parameter and $\sigma_8$ is the linear matter power spectrum normalization (matter fluctuation amplitude on $8\,h^{-1}\mathrm{Mpc}$ scales).[^abbott-2020][^planck-2014b][^zeng-2023] Because cluster number counts and cosmic shear primarily constrain a degenerate combination of $\Omega_{\rm m}$ and $\sigma_8$, $S_8$ parametrizes the best-constrained amplitude direction perpendicular to the $\Omega_{\rm m}$–$\sigma_8$ degeneracy ridge, while combining counts with cluster clustering or multiwavelength mass calibration helps break the degeneracy between $\Omega_{\rm m}$ and $\sigma_8$.[^abbott-2018b][^abbott-2020][^fumagalli-2024][^to-2021b]
+In the provided analyses, structure-growth tensions are quantified through joint constraints on the matter density parameter $\Omega_{\mathrm{m}}$, the linear matter fluctuation amplitude $\sigma_8$, and the lensing-weighted amplitude parameter $S_8$ inferred under $\Lambda$CDM.[^amon-2022b][^salcedo-2024][^sailer-2025][^kwiecien-2025] Empirical probes test consistency in this parameter space using complementary two-point and abundance statistics:
+- **Cosmic shear and $3\times2\mathrm{pt}$ observables:** angular two-point correlation functions $\xi_\pm(\theta)$, pseudo-$C_\ell$ and harmonic power spectra $C_\ell$, tangential shear $\gamma_t(\theta)$, and projected clustering $w(\theta)$ or $w_{\mathrm{p}}(R)$.[^dalal-2023][^li-2023][^von-wietersheim-kramsta-2025][^des-2026a][^porredon-2026]
+- **Galaxy-cluster observables:** cluster number counts $N$ (or $N_c$), stacked weak-lensing excess surface mass density $\Delta\Sigma(R)$ and projected surface mass density $\Sigma(R)$, mean lensing masses $\overline{M}_{\mathrm{WL}}$, and cluster clustering $w_{\mathrm{p}}(R)$.[^park-2023][^fumagalli-2024][^sunayama-2024][^abbott-2025][^costanzi-2026]
+- **CMB lensing and small-scale suppression:** lensing potential and convergence spectra ($\phi\phi$, $\kappa$) alongside non-linear matter power spectrum suppression on small scales ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$) due to baryonic physics.[^bigwood-2024][^ge-2025][^qu-2026b][^siegel-2026b]
 
 ## How It Works
-Apparent and physical $S_8$ discrepancies between late-time probes and early-Universe CMB predictions arise through a combination of astrophysical systematics, survey selection biases, and potential extensions to standard $\Lambda$CDM physics:
+Testing whether low-redshift structure-growth tensions reflect new physics or unmodeled systematics relies on comparing independent growth probes that respond differently to observational and astrophysical uncertainties:[^abdalla-2022][^salcedo-2024][^kwiecien-2025]
 
-- **Optical Selection Bias and Line-of-Sight Projection Effects:** Photometric red-sequence cluster finders such as **redMaPPer** (`entities/redmapper`, candidate) have finite redshift resolution ($\sigma_z \sim 0.006\text{--}0.01$), admitting foreground and background galaxies into the observed richness $\lambda^{\rm ob}$ (`concepts/cluster-richness`, candidate) and preferentially selecting halos aligned with overdense lines of sight or triaxial halos oriented along the line of sight.[^costanzi-2019][^myles-2021a][^myles-2025][^srinivasan-2026] Because the same projected structures boost weak-lensing surface mass density profiles $\Sigma(R)$ (`concepts/weak-lensing-deltasigma`, candidate) by $10\text{--}20\%$ on mass-calibration scales, unmodeled **Optical Selection Bias** (`concepts/optical-selection-bias`, candidate) and **Projection Effects** (`concepts/projection-effects`, candidate) bias inferred cluster masses high at fixed richness—especially at low richness ($\lambda < 30$)—and drive inferred $\Omega_{\rm m}$ and $S_8$ artificially low.[^abbott-2020][^costanzi-2021][^costanzi-2026][^upsdell-2023]
-- **Baryonic Feedback on Small Scales:** Active galactic nuclei (AGN) feedback heats and ejects gas from galaxy groups and clusters, suppressing the non-linear matter power spectrum on small scales ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$) by up to $\sim 30\%$ relative to dark-matter-only predictions and modifying the **Halo Mass Function** (`concepts/halo-mass-function`, candidate).[^bigwood-2024][^bocquet-2016][^cui-2014][^schneider-2019] In cosmic shear analyses, conservatively excising small scales removes roughly one-third of the signal-to-noise, whereas unmodeled or overly rigid baryonic feedback models can bias $S_8$ low or absorb constraining power.[^bigwood-2024][^to-2024b]
-- **Mass Calibration and Weak-Lensing Systematics:** In Sunyaev-Zel'dovich (SZ) cluster counts from **Planck** (`entities/planck`, candidate), systematic uncertainties in the $Y$–$M$ relation, the **Halo Mass Function** (`concepts/halo-mass-function`, candidate), and the X-ray hydrostatic mass bias parameter $(1-b)$ exceed statistical uncertainties and mediate agreement or tension with primary CMB constraints.[^aymerich-2026][^planck-2014b][^planck-2016b][^von-der-linden-2014b] Additional observational systematics include alignment between intra-cluster medium center proxies and weak-lensing shear (**Miscentering**, `concepts/miscentering`, candidate), point-spread function (PSF) size and shape residuals (**PSF and Sensor Effects**, `concepts/psf-and-sensor-effects`, candidate), and tomographic source redshift calibration.[^schutt-2025][^sommer-2024][^yin-2025]
-- **Beyond-$\Lambda$CDM Physics:** Residual growth-rate discrepancies can also probe departures from standard cold dark matter and general relativity, including massive neutrinos, interacting dark matter–dark radiation within ETHOS, Hu & Sawicki $f(R)$ modified gravity, and dynamical dark energy ($w_0 w_a$CDM).[^des-2026c][^euclid-2024c][^euclid-2026c][^mazoun-2025][^vogt-2025]
+1. **Optical Selection and Projection Systematics in Clusters:** Optically selected cluster catalogs (such as [redMaPPer](../entities/redmapper.md)) rely on observed richness $\lambda^{\mathrm{ob}}$ estimated from photometric redshifts ($\sigma_z \sim 0.01$), which admits unassociated foreground and background structures along the line of sight.[^myles-2025][^costanzi-2026] Because the same projected structures and line-of-sight halo orientations boost both $\lambda^{\mathrm{ob}}$ and $\Sigma(R)$, richness selection biases stacked weak-lensing profiles high by $10\text{--}20\%$ on mass-calibration scales and can drive anomalously low $\Omega_{\mathrm{m}}$ and $\sigma_8$ constraints if unmodeled.[^park-2023][^salcedo-2024][^sunayama-2024][^costanzi-2026][^srinivasan-2026]
+2. **[Baryonic Feedback](../concepts/baryonic-feedback.md) in Cosmic Shear:** Active galactic nuclei (AGN) feedback heats and expels gas from dark matter halos, suppressing the non-linear matter power spectrum at $k > 0.1\,h\,\mathrm{Mpc}^{-1}$ by up to $\sim 30\%$ relative to dark-matter-only predictions.[^bigwood-2024][^siegel-2026b] Conservatively excising feedback-affected scales in [DES Year 1](../entities/des-y1.md) and [DES Year 3](../entities/des-y3.md) discards roughly one-third of the cosmic shear signal-to-noise, whereas joint analyses combining weak lensing with kinetic Sunyaev-Zel'dovich (kSZ), thermal Sunyaev-Zel'dovich (tSZ), and X-ray gas mass fraction measurements directly constrain the feedback strength.[^bigwood-2024][^to-2024b][^hadzhiyska-2025a][^mccarthy-2025][^siegel-2026b]
+3. **Shear, Redshift, and Sampling Calibration:** Weak-lensing $S_8$ inferences depend on controlling [Photometric Redshifts](../concepts/photometric-redshifts.md) (e.g., SOMPZ in [DES Year 3](../entities/des-y3.md) and [DES Year 6](../entities/des-y6.md), and `KiDZ` spectroscopic calibration in **KiDS-Legacy** (`entities/kids-legacy`, candidate)),[^yin-2025][^wright-2025] [PSF and Sensor Effects](../concepts/psf-and-sensor-effects.md) causing multiplicative size bias and additive shape bias,[^schutt-2025] and posterior sampler accuracy (**MultiNest** (`entities/multinest`, candidate) vs. **PolyChord** (`entities/polychord`, candidate)).[^lemos-2023a]
+4. **Independent Probes Avoiding Optical Shear Systematics:** **CMB Lensing** (`concepts/cmb-lensing`, candidate) from [Planck](../entities/planck.md), [ACT](../entities/act.md), and [SPT-3G](../entities/spt-3g.md) avoids optical [Intrinsic Alignments](../concepts/intrinsic-alignments.md), shape noise, and shear calibration uncertainties,[^hadzhiyska-2025b][^qu-2026b] while SZ-selected ([SPT-SZ](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), [ACT](../entities/act.md), [Planck](../entities/planck.md) PSZ2) and X-ray-selected ([eROSITA](../entities/erosita.md)) clusters provide mass-calibration baselines largely insensitive to optical richness projection.[^bocquet-2024b][^ghirardini-2024][^srinivasan-2026][^aymerich-2026]
 
 ## Key Points
-- **Scale and Richness Dependence of Optical Cluster Tension:** The $> 5\sigma$ tension between **DES Year 1** (`entities/des-y1`, candidate) **redMaPPer** (`entities/redmapper`, candidate) clusters and **Planck** (`entities/planck`, candidate) weakens when low-richness systems ($\lambda < 30$) are excluded, when small-scale weak lensing ($R < 2\,h^{-1}\mathrm{Mpc}$ or $< 8\text{--}10\,h^{-1}\mathrm{Mpc}$) is discarded in favor of large-scale clustering cross-correlations, or when **Multiwavelength Calibration** (`concepts/multiwavelength-calibration`, candidate) from SZ/X-ray surveys replaces small-scale optical lensing.[^abbott-2025][^costanzi-2021][^to-2021b][^upsdell-2023][^zeng-2023]
-- **Forward Modeling Resolves Optical Selection Biases:** Explicitly forward-modeling optical selection and **Projection Effects** (`concepts/projection-effects`, candidate) in $N$-body mocks (**AbacusSummit**, `entities/abacussummit`, candidate) or analytical frameworks predicts lensing boosts consistent with **Planck** (`entities/planck`, candidate) cosmology without invoking new physics.[^costanzi-2026][^park-2023][^salcedo-2024][^salcedo-2025]
-- **Multi-Probe Degeneracy Breaking:** Jointly fitting cluster counts with cluster auto- and cross-correlations, $3\times2\mathrm{pt}$, CMB lensing cross-correlations, and geometric baryon acoustic oscillations (BAO) breaks degeneracies in the $\Omega_{\rm m}$–$\sigma_8$ plane and isolates internal inconsistencies (such as `redMaGiC` vs. `MagLim` in **DES Year 3**, `entities/des-y3`, candidate).[^abbott-2022][^abbott-2023a][^adame-2025b][^bocquet-2025][^fumagalli-2024]
-- **Independent Optical Shear Footprint:** The **DECADE** (`entities/decade`, candidate) cosmic shear survey across $5,412\,\mathrm{deg}^2$ outside the **Dark Energy Survey (DES)** (`entities/des`, candidate) footprint yields $S_8 = 0.791^{+0.027}_{-0.032}$ under $\Lambda$CDM, providing an independent test of DECam weak-lensing constraints before combination with **DES Year 3** (`entities/des-y3`, candidate) over $13,000\,\mathrm{deg}^2$.[^anbajagane-2025d][^anbajagane-2026]
+- **Optical Cluster Anomaly in [DES Year 1](../entities/des-y1.md):** The [DES Year 1](../entities/des-y1.md) [redMaPPer](../entities/redmapper.md) cluster abundance and weak-lensing analysis produced $(\Omega_{\mathrm{m}}, \sigma_8)$ constraints in $5.6\sigma$ tension with [Planck](../entities/planck.md) and $2.4\sigma$ tension with [DES](../entities/des.md) $3\times2\mathrm{pt}$;[^salcedo-2024] this tension weakens when clusters with $\lambda < 30$ are excluded.[^upsdell-2023]
+- **Earlier CMB-Lensing Cross-Correlation Low-$S_8$ Hint:** An earlier [DESI](../entities/desi.md) LRG $\times$ [Planck](../entities/planck.md) PR3 cross-correlation study reported $S_8 = 0.725 \pm 0.030$ ($\sim 3\sigma$ below [Planck](../entities/planck.md) 2018 primary CMB), motivating updated analyses with lower-noise [Planck](../entities/planck.md) PR4 and [ACT](../entities/act.md) DR6 lensing maps.[^sailer-2025]
+- **Projection Boosts on Cluster Lensing:** [Optical Selection Bias](../concepts/optical-selection-bias.md) and [Projection Effects](../concepts/projection-effects.md) bias stacked cluster weak-lensing profiles $\Sigma(R)$ high by $10\text{--}20\%$ on mass-calibration scales,[^costanzi-2026] prompting forward-modeling and alternative mass proxies such as outskirt stellar mass $M_{\mathrm{out}}$.[^salcedo-2024][^kwiecien-2025][^salcedo-2025]
+- **Baryonic Suppression Scale:** Unmodeled [Baryonic Feedback](../concepts/baryonic-feedback.md) suppresses the small-scale non-linear matter power spectrum ($k > 0.1\,h\,\mathrm{Mpc}^{-1}$) by up to $\sim 30\%$, making small-scale feedback a leading systematic in cosmic shear $S_8$ inference.[^bigwood-2024][^siegel-2026b]
+- **Cross-Survey Consistency:** Unified $3\times2\mathrm{pt}$ and $\mathrm{shear}\times\mathrm{RSD}$ analyses combining [DESI](../entities/desi.md)-DR1 spectroscopic clustering with [DES Year 3](../entities/des-y3.md), **KiDS-1000** (`entities/kids-1000`, candidate), and [HSC-Y3](../entities/hsc-y3.md) achieve consistent cosmology across Stage-III weak-lensing surveys.[^dark-2023][^porredon-2026][^semenaite-2026]
 
 ## Measurement & Model Evolution
-- **2026:** **Dark Energy Survey (DES)** (`entities/des`, candidate) Y6 $3\times2\mathrm{pt}$ ($\sim 140$ million **Metadetection**, `entities/metadetection`, candidate, sources; $\sim 9$ million `MagLim++` lenses across $\sim 5,000\,\mathrm{deg}^2$) and multi-probe combinations ($3\times2\mathrm{pt}$ + DES-SN5YR + DES Y6 BAO) advance internal growth-versus-geometry tests of $\Lambda$CDM and dynamical dark energy.[^des-2026a][^des-2026c] **DECADE** (`entities/decade`, candidate) + **DES Year 3** (`entities/des-y3`, candidate) combines 270 million galaxies across $13,000\,\mathrm{deg}^2$.[^anbajagane-2026] Reanalysis of 439 **Planck** (`entities/planck`, candidate) PSZ2 clusters jointly fits counts and hydrostatic mass bias $(1-b)$ using **DES Year 3** (`entities/des-y3`, candidate) shear and **Chandra** (`entities/chandra`, candidate) calibrations.[^aymerich-2026] Free-parameter-free analytical modeling (`costanzi-2026`) and **Euclid** (`entities/euclid`, candidate) `CosmoPostProcess` simulation calibration (`euclid-2026`) forward-model optical selection bias on lensing profiles, while `CLOE` forecasts Stage-IV model selection and GGL+kSZ directly measures $f_{\rm gas}(R)$ for baryon mitigation.[^costanzi-2026][^euclid-2026][^euclid-2026c][^liu-2026b]
-- **2025:** **DES Year 3** (`entities/des-y3`, candidate) cluster cosmology (16,491 **redMaPPer**, `entities/redmapper`, candidate, clusters across $4,143\,\mathrm{deg}^2$) discards small-scale lensing ($R < 2\,h^{-1}\mathrm{Mpc}$) and combines counts with $\gamma_c$, $w_{cc}$, $w_{cg}$, and $w_{gg}$ to avoid the systematics behind the Y1 tension.[^abbott-2025] Simulation-based forward modeling is applied to 24,616 **DES Year 1** (`entities/des-y1`, candidate) clusters across 53 **AbacusSummit** (`entities/abacussummit`, candidate) boxes.[^salcedo-2025] **DECADE** (`entities/decade`, candidate) cosmic shear measures $S_8 = 0.791^{+0.027}_{-0.032}$ ($\Omega_{\rm m} = 0.269^{+0.034}_{-0.050}$).[^anbajagane-2025d] Multiprobe **SPT** + **DES Year 3** (`entities/des-y3`, candidate) $3\times2\mathrm{pt}$ combines 1,005 SZ clusters with 688 DES Y3 and 39 **HST** (`entities/hst`, candidate) weak-lensing clusters, while also testing ETHOS interacting dark matter and $f(R)$ gravity.[^bocquet-2025][^mazoun-2025][^vogt-2025] **DESI** (`entities/desi`, candidate) DR1 BAO and DR2 **redMaPPer** spectroscopy sharpen geometric and projection calibrations, alongside DES Y6 PSF (`Piff`) and SOMPZ redshift upgrades.[^adame-2025b][^grandis-2025][^lee-2025][^myles-2025][^schutt-2025][^yin-2025]
-- **2024:** Forward modeling of **DES Year 1** (`entities/des-y1`, candidate) clusters at fixed **Planck** (`entities/planck`, candidate) cosmology demonstrates consistency once optical selection and projection effects are included.[^salcedo-2024] Blind **SDSS** (`entities/sdss`, candidate) **redMaPPer** + **HSC-Y3** (`entities/hsc-y3`, candidate) lensing ($8,379$ clusters) and **SDSS** count + WL + clustering ($6,964$ clusters) address prior low-$S_8$/$\Omega_{\rm m}$ optical cluster results and break the $\Omega_{\rm m}$–$\sigma_8$ degeneracy.[^fumagalli-2024][^sunayama-2024] **SRG/eROSITA** (`entities/erosita`, candidate) eRASS1 constrains cosmology from 5,259 X-ray clusters ($12,791\,\mathrm{deg}^2$, 2,588 with WL), and SPT+DES/HST constrains 1,005 SZ clusters.[^bocquet-2024b][^ghirardini-2024] Baryonic feedback studies combine **DES Year 3** (`entities/des-y3`, candidate) shear with kSZ (`bigwood-2024`) and tSZ cluster mass calibration (`to-2024b`), while alignment of center proxies is quantified in **Magneticum** (`entities/magneticum`, candidate).[^bigwood-2024][^euclid-2024c][^sommer-2024][^to-2024b]
-- **2023:** **DES Year 3** (`entities/des-y3`, candidate) + SPT/Planck CMB lensing ($5\times2\mathrm{pt}$/$6\times2\mathrm{pt}$), **HSC-Y3** (`entities/hsc-y3`, candidate) + **SDSS** (`entities/sdss`, candidate) $3\times2\mathrm{pt}$, **eFEDS** (`entities/efeds`, candidate) X-ray clusters (455 systems), **XCS** (`entities/xcs`, candidate) completeness tests of low-richness DES Y3 clusters ($\lambda < 30$ vs. $\lambda > 20$), anisotropic-boost forward modeling (`park-2023`), large-scale ($r > 10\,h^{-1}\mathrm{Mpc}$) self-calibration (`zeng-2023`), and **FLAMINGO** (`entities/flamingo`, candidate) hydrodynamical suites expand systematic controls.[^abbott-2023a][^chang-2023][^chiu-2023][^miyatake-2023][^park-2023][^schaye-2023][^upsdell-2023][^zeng-2023]
-- **2022:** **DES Year 3** (`entities/des-y3`, candidate) $3\times2\mathrm{pt}$ (*superseded by* [des-2026a](../sources/des-2026a.md)) replaces `redMaGiC` with `MagLim` and upgrades blending/PSF/redshift calibration.[^abbott-2022] **HSC-Y1** + **SDSS** $2\times2\mathrm{pt}$ (*superseded by* [miyatake-2023](../sources/miyatake-2023.md)), **KiDS-DR3** (`entities/kids-dr3`, candidate) **AMICO** (`entities/amico`, candidate) counts/WL and clustering, **SDSS**–**XCS** scaling relations, and **HSC-XXL** baryon budgets refine cluster mass calibration.[^akino-2022][^giles-2022][^lesci-2022a][^lesci-2022b][^miyatake-2022]
-- **2021:** Reanalysis of **DES Year 1** (`entities/des-y1`, candidate) cluster counts with **SPT-SZ** (`entities/spt-sz`, candidate) multiwavelength mass calibration (`costanzi-2021`) and large-scale ($> 8\,h^{-1}\mathrm{Mpc}$) $4\times2\mathrm{pt}$+counts (`to-2021b`) resolve internal **DES Year 1** (`entities/des-y1`, candidate) tensions, while **SDSS** (`entities/sdss`, candidate) spectroscopy (`myles-2021a`, *superseded by* [myles-2025](../sources/myles-2025.md)) quantifies projection fractions.[^costanzi-2021][^eifler-2021][^myles-2021a][^to-2021b]
-- **2020:** **DES Year 1** (`entities/des-y1`, candidate) **redMaPPer** (`entities/redmapper`, candidate) cluster counts + stacked WL (*superseded by* [costanzi-2021](../sources/costanzi-2021.md), [salcedo-2024](../sources/salcedo-2024.md), [salcedo-2025](../sources/salcedo-2025.md), and [abbott-2025](../sources/abbott-2025.md)) reports $\Omega_{\rm m} = 0.179^{+0.031}_{-0.038}$ and $S_8 = 0.650 \pm 0.037$, establishing the flagship cluster $S_8$ tension ($2.4\sigma$ vs. DES Y1 $3\times2\mathrm{pt}$, $>5\sigma$ vs. **Planck**, `entities/planck`, candidate).[^abbott-2020][^costanzi-2021][^salcedo-2024]
-- **2019:** **SPT-SZ** (`entities/spt-sz`, candidate) $2500\,\mathrm{deg}^2$ with Magellan/**HST** (`entities/hst`, candidate) WL (*superseded by* [bocquet-2024b](../sources/bocquet-2024b.md)), **SDSS** (`entities/sdss`, candidate) blind cluster cosmology (`costanzi-2019a`, *superseded by* [fumagalli-2024](../sources/fumagalli-2024.md) and [sunayama-2024](../sources/sunayama-2024.md)), **HSC** (`entities/hsc-ssp`, candidate) **CAMIRA** (`entities/camira`, candidate) and **ACTPol** (`entities/actpol`, candidate) WL calibrations, probabilistic projection modeling (`costanzi-2019`, *superseded by* [costanzi-2026](../sources/costanzi-2026.md)), and the baryonic correction model (`schneider-2019`) establish baseline optical and SZ calibration frameworks.[^bocquet-2019][^costanzi-2019][^costanzi-2019a][^miyatake-2019][^murata-2019][^schneider-2019]
-- **2018:** **DES Year 1** (`entities/des-y1`, candidate) $3\times2\mathrm{pt}$ (*superseded by* [abbott-2022](../sources/abbott-2022.md) and [des-2026a](../sources/des-2026a.md)) achieves **Planck**-comparable $\Omega_{\rm m}$–$S_8$ precision and finds statistical compatibility with **Planck** (`entities/planck`, candidate) despite a $1$–$2\sigma$ offset toward lower clustering amplitude.[^abbott-2018b]
-- **2016:** **Planck** (`entities/planck`, candidate) 2015 SZ cluster counts (439 clusters, *superseded by* [aymerich-2026](../sources/aymerich-2026.md)) calibrate hydrostatic mass bias $(1-b)$ with weak-lensing priors, alongside **SPT-SZ** (`entities/spt-sz`, candidate) $2500\,\mathrm{deg}^2$ counts (*superseded by* [bocquet-2019](../sources/bocquet-2019.md) and [bocquet-2024b](../sources/bocquet-2024b.md)) and **Magneticum** (`entities/magneticum`, candidate) baryonic HMF calibrations.[^bocquet-2016][^de-haan-2016][^planck-2016b]
-- **2015:** **SPT-SZ** (`entities/spt-sz`, candidate) $720\,\mathrm{deg}^2$ mass calibration (*superseded by* [de-haan-2016](../sources/de-haan-2016.md)) and `HMCode` halo-model parameterization ($\simeq 5\%$ accuracy for $k \le 10\,\mathrm{Mpc}^{-1}$, $z \le 2$) with baryonic feedback extensions are introduced.[^bocquet-2015][^mead-2015]
-- **2014:** **Planck** (`entities/planck`, candidate) 2013 SZ cluster counts (189 clusters, *superseded by* [planck-2016b](../sources/planck-2016b.md) and [aymerich-2026](../sources/aymerich-2026.md)) highlight that $Y$–$M$ and HMF systematics dominate comparisons with primary CMB temperature anisotropies, while Weighing the Giants provides weak-lensing mass calibration and hydrodynamical runs isolate AGN feedback suppression of the HMF.[^cui-2014][^planck-2014b][^von-der-linden-2014b]
-- **2013:** Multi-probe frameworks for cosmic acceleration review how weak lensing, galaxy clustering, BAO, and cluster counts jointly test growth versus expansion history.[^weinberg-2013]
+- **2026:** [DES Year 6](../entities/des-y6.md) delivers legacy cosmic shear (~140 million galaxies over $4,031\,\mathrm{deg}^2$), $3\times2\mathrm{pt}$ (~5,000 $\mathrm{deg}^2$), and multi-probe growth-plus-geometry constraints across $\sim 4,300\,\mathrm{deg}^2$ with DES-SN5YR.[^des-2026a][^des-2026b][^des-2026c]
+- **2026:** **DECADE** (`entities/decade`, candidate) combines cosmic shear across the northern ($5,400\,\mathrm{deg}^2$) and southern ($3,400\,\mathrm{deg}^2$) Galactic caps using 270 million galaxies over $13,000\,\mathrm{deg}^2$.[^anbajagane-2026]
+- **2026:** Unified $3\times2\mathrm{pt}$ and configuration-space $\mathrm{shear}\times\mathrm{RSD}$ fits combining [DESI](../entities/desi.md)-DR1 with [DES Year 3](../entities/des-y3.md), **KiDS-1000** (`entities/kids-1000`, candidate), and [HSC-Y3](../entities/hsc-y3.md) yield consistent cosmology across weak-lensing surveys.[^porredon-2026][^semenaite-2026]
+- **2026:** Joint APS **CMB Lensing** (`concepts/cmb-lensing`, candidate) combining [ACT](../entities/act.md) DR6, [Planck](../entities/planck.md) PR4, and [SPT-3G](../entities/spt-3g.md) M2PM achieves the highest signal-to-noise CMB lensing measurement to date and constrains density fluctuations within $\Lambda$CDM,[^qu-2026b] complemented by [SPT-3G](../entities/spt-3g.md) D1 primary $TT$, $TE$, and $EE$ spectra.[^camphuis-2026]
+- **2026:** [Planck](../entities/planck.md) PSZ2 cluster cosmology combines 439 clusters with [Chandra](../entities/chandra.md) hydrostatic mass estimates and [DES Year 3](../entities/des-y3.md) tangential shear profiles;[^aymerich-2026] joint X-ray gas fraction, kSZ, and GGL studies find strong baryonic feedback suppressing small-scale power,[^siegel-2026b][^hadzhiyska-2026][^liu-2026b][^roper-2026] and forward models (`CosmoPostProcess` and analytical selection models) calibrate $10\text{--}20\%$ optical lensing selection biases.[^costanzi-2026][^euclid-2026]
+- **2025:** **KiDS-Legacy** (`entities/kids-legacy`, candidate) completes [KiDS](../entities/kids.md) DR5 cosmic shear ($1,347\,\mathrm{deg}^2$ with `KiDZ` spectroscopic calibration expanding KiDS-1000 spectra by $2.4\text{--}5.0\times$) and tests internal and external probe consistency,[^wright-2025][^stolzner-2025] alongside simulation-based inference (`KiDS-SBI`) on **KiDS-1000** (`entities/kids-1000`, candidate) (*superseded by* [KiDS](../entities/kids.md) DR5 **KiDS-Legacy** (`entities/kids-legacy`, candidate)[^wright-2025]).[^von-wietersheim-kramsta-2025]
+- **2025:** **DECADE** (`entities/decade`, candidate) constrains cosmic shear from 107 million NGC galaxies over $5,412\,\mathrm{deg}^2$ independent of [DES](../entities/des.md) (*superseded by* the $13,000\,\mathrm{deg}^2$ combined DECADE analysis[^anbajagane-2026]).[^anbajagane-2025a][^anbajagane-2025d]
+- **2025:** [DES Year 3](../entities/des-y3.md) presents blinded multi-probe optical cluster cosmology from 16,491 [redMaPPer](../entities/redmapper.md) clusters across $4,143\,\mathrm{deg}^2$ (nearly tripling [DES Year 1](../entities/des-y1.md)),[^abbott-2025] while simulation-based forward modeling is applied to 24,616 [DES Year 1](../entities/des-y1.md) clusters.[^salcedo-2025]
+- **2025:** 1,005 SPT tSZE-selected clusters are analyzed jointly with [DES Year 3](../entities/des-y3.md) $3\times2\mathrm{pt}$[^bocquet-2025] and used to test ETHOS dark-sector interactions and $f(R)$ modified gravity;[^mazoun-2025][^vogt-2025] [ACT](../entities/act.md) DR6 primary CMB reaches precision competitive with [Planck](../entities/planck.md);[^calabrese-2025] [DESI](../entities/desi.md) DR1 BAO and full-shape clustering constrain expansion and growth;[^adame-2025b][^adame-2025d] and [DESI](../entities/desi.md) LRG cross-correlations with [Planck](../entities/planck.md) PR4 and [ACT](../entities/act.md) DR6 update the earlier [DESI](../entities/desi.md) LRG $\times$ [Planck](../entities/planck.md) PR3 result ($S_8 = 0.725 \pm 0.030$),[^sailer-2025] while [ACT](../entities/act.md) DR6 $\times$ [DESI](../entities/desi.md) kSZ measurements detect $13\sigma$ evidence for strong low- and intermediate-redshift baryonic feedback.[^hadzhiyska-2025a][^mccarthy-2025][^ried-guachalla-2025]
+- **2024:** Forward-modeling of [DES Year 1](../entities/des-y1.md) [redMaPPer](../entities/redmapper.md) clusters addresses the $5.6\sigma$ [Planck](../entities/planck.md) and $2.4\sigma$ [DES](../entities/des.md) $3\times2\mathrm{pt}$ tensions (*superseded by* [DES Year 3](../entities/des-y3.md) cluster cosmology[^abbott-2025] and full DES Y1 forward-modeling inference[^salcedo-2025]).[^salcedo-2024]
+- **2024:** Blinded [SDSS](../entities/sdss.md) DR8 [redMaPPer](../entities/redmapper.md) + [HSC-Y3](../entities/hsc-y3.md) cluster cosmology,[^sunayama-2024] [SDSS](../entities/sdss.md) DR8 cluster clustering + lensing,[^fumagalli-2024] [eROSITA](../entities/erosita.md) eRASS1 X-ray cluster abundances (5,259 clusters),[^ghirardini-2024] and SPT tSZE cluster cosmology (1,005 clusters with DES and HST weak lensing; *superseded by* joint SPT + DES Y3 $3\times2\mathrm{pt}$[^bocquet-2025])[^bocquet-2024b] constrain structure growth, while [ACT](../entities/act.md) DR6 CMB lensing ($9,400\,\mathrm{deg}^2$, *superseded by* joint APS CMB lensing[^qu-2026b])[^qu-2024] and weak lensing + kSZ feedback studies evaluate small-scale suppression.[^bigwood-2024][^to-2024b]
+- **2023:** [DES Year 3](../entities/des-y3.md) and **KiDS-1000** (`entities/kids-1000`, candidate) perform their first joint collaborative cosmic shear analysis,[^dark-2023] alongside blinded [HSC-Y3](../entities/hsc-y3.md) cosmic shear ($C_\ell$ and $\xi_\pm$) and [HSC-Y3](../entities/hsc-y3.md) $\times$ [SDSS](../entities/sdss.md) DR11 $3\times2\mathrm{pt}$ analyses (*DES Y3 and KiDS-1000 cosmic shear superseded by* [DES Year 6](../entities/des-y6.md)[^des-2026b] and **KiDS-Legacy** (`entities/kids-legacy`, candidate)[^wright-2025]).[^dalal-2023][^li-2023][^miyatake-2023][^more-2023][^sugiyama-2023]
+- **2023:** Joint [DES Year 3](../entities/des-y3.md) $\times$ [SPT-SZ](../entities/spt-sz.md) / [Planck](../entities/planck.md) 5x2pt/6x2pt CMB lensing analyses,[^abbott-2023a][^chang-2023] [eROSITA](../entities/erosita.md) eFEDS cluster cosmology,[^chiu-2023] **KiDS-1000** (`entities/kids-1000`, candidate) `2x2pt+SMF`,[^dvornik-2023] and [XCS](../entities/xcs.md) follow-up of [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) clusters test low-richness ($\lambda < 30$) tension drivers.[^upsdell-2023]
+- **2022:** [DES Year 3](../entities/des-y3.md) cosmic shear constrains $S_8$ to 2–3% fractional uncertainty across $\sim 5,000\,\mathrm{deg}^2$ (*superseded by* [DES Year 6](../entities/des-y6.md)[^des-2026b])[^amon-2022b][^secco-2022] and delivers $3\times2\mathrm{pt}$ constraints (*superseded by* [DES Year 6](../entities/des-y6.md)[^des-2026a]),[^abbott-2022][^pandey-2022b][^porredon-2022][^prat-2022] while the Snowmass 2021 White Paper reviews cosmological tensions,[^abdalla-2022] and [Planck](../entities/planck.md) PR4 lensing,[^carron-2022] [AMICO](../entities/amico.md) [KiDS-DR3](../entities/kids-dr3.md) clusters,[^lesci-2022a][^lesci-2022b] and [HSC](../entities/hsc.md) Y1 $\times$ [SDSS](../entities/sdss.md) $2\times2\mathrm{pt}$[^miyatake-2022] provide complementary benchmarks.
 
 ## Applications
-- **Diagnosing Optical Cluster Systematics:** Testing whether low-$S_8$ results stem from low-richness ($\lambda < 30$) contamination, triaxiality, and projected structure has driven development of analytical selection-bias models, forward-modeled mock catalogs, large-scale cluster correlation analyses ($R > 2$ or $> 8\text{--}10\,h^{-1}\mathrm{Mpc}$), and **DESI** (`entities/desi`, candidate) spectroscopic follow-up.[^abbott-2025][^costanzi-2026][^myles-2025][^salcedo-2024][^upsdell-2023][^zeng-2023]
-- **Multi-Probe and Multi-Wavelength Joint Likelihoods:** Combining optical weak lensing with SZ- and X-ray-selected cluster catalogs (**SPT-SZ**, `entities/spt-sz`, candidate; **SRG/eROSITA**, `entities/erosita`, candidate; **Planck**, `entities/planck`, candidate), kSZ gas probes, CMB lensing, and BAO decouples astrophysical nuisance parameters (hydrostatic bias, baryonic feedback, mass-richness scatter) from cosmological growth parameters.[^aymerich-2026][^bigwood-2024][^bocquet-2025][^costanzi-2021][^des-2026c][^ghirardini-2024]
-- **Stage-IV Survey Readiness:** Calibration frameworks such as **Euclid** (`entities/euclid`, candidate) `CosmoPostProcess`, `CLOE`, and **Roman** (`entities/roman`, candidate) multi-probe likelihoods explicitly incorporate selection bias, baryonic suppression, and neutrino-dependent halo bias to prevent systematic $S_8$ biases in next-generation datasets.[^eifler-2021][^euclid-2024c][^euclid-2026][^euclid-2026c]
+- **Consistency Testing Across Independent Surveys:** Joint pipelines such as [DES Year 3](../entities/des-y3.md) + **KiDS-1000** (`entities/kids-1000`, candidate),[^dark-2023] [DESI](../entities/desi.md)-DR1 $\times$ ([DES Year 3](../entities/des-y3.md), **KiDS-1000** (`entities/kids-1000`, candidate), [HSC-Y3](../entities/hsc-y3.md)),[^porredon-2026][^semenaite-2026] and **DECADE** (`entities/decade`, candidate) outside the [DES](../entities/des.md) footprint[^anbajagane-2025d][^anbajagane-2026] isolate survey-specific photometric, PSF, and redshift systematics.
+- **Calibrating Small-Scale [Baryonic Feedback](../concepts/baryonic-feedback.md):** Combining cosmic shear or galaxy-galaxy lensing with kSZ, tSZ, and X-ray gas observations—supported by hydrodynamical simulations like [FLAMINGO](../entities/flamingo.md)—breaks degeneracies between $S_8$ and baryonic suppression.[^kugel-2023][^schaye-2023][^bigwood-2024][^to-2024b][^mccarthy-2025][^mcdonald-2026][^siegel-2026b]
+- **Forward Modeling Optical Cluster Selection:** Emulators and mock catalogs calibrated on [Dark Emulator](../entities/dark-emulator.md), **Uchuu** (`entities/uchuu`, candidate), and [Euclid](../entities/euclid.md) `Flagship2` (`CosmoPostProcess`) account for anisotropic boosts and [Projection Effects](../concepts/projection-effects.md) in optical cluster cosmology,[^park-2023][^salcedo-2024][^lee-2025][^salcedo-2025][^euclid-2026] alongside Stage-IV forecasting in [Euclid](../entities/euclid.md) (`CLOE`).[^euclid-2024c][^euclid-2026c]
+- **Multi-Probe and Extended-Cosmology Constraints:** Combining late-time growth probes with BAO, SN Ia, and CMB observations constrains neutrino mass, dynamical [Dark Energy Equation of State](../concepts/dark-energy-equation-of-state.md), interacting dark sectors, and modified gravity.[^abbott-2023b][^mazoun-2025][^vogt-2025][^des-2026c]
 
 ## Related Concepts
-- **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate) — primary arena where optical and SZ cluster counts probe $\Omega_{\rm m}$ and $\sigma_8$.
-- **Optical Selection Bias** (`concepts/optical-selection-bias`, candidate) — selection-induced $10\text{--}20\%$ lensing boost that drove low $S_8$ in **DES Year 1** (`entities/des-y1`, candidate).
-- **Projection Effects** (`concepts/projection-effects`, candidate) — line-of-sight interlopers inflating observed richness and correlating with projected mass.
-- **Mass-Richness Relation** (`concepts/mass-richness-relation`, candidate) — observable-mass scaling whose calibration directly shifts inferred $S_8$.
-- **Multiwavelength Calibration** (`concepts/multiwavelength-calibration`, candidate) — SZ and X-ray mass calibration used to cross-check optical weak-lensing mass scales.
-- **Halo Mass Function** (`concepts/halo-mass-function`, candidate) — theoretical abundance baseline sensitive to $\sigma_8$, $\Omega_{\rm m}$, and baryonic feedback.
-- [DES Y1 Tensions with Planck](../relationships/des-y1-tensions-with-planck.md) — detailed analysis of the $5.6\sigma$ **DES Year 1** (`entities/des-y1`, candidate) cluster discrepancy against **Planck** (`entities/planck`, candidate).
-- [DES Y1 vs SPT-SZ](../relationships/des-y1-vs-spt-sz.md) — comparison and multiwavelength recalibration of **DES Year 1** (`entities/des-y1`, candidate) clusters using **SPT-SZ** (`entities/spt-sz`, candidate).
-- [DES Y3 vs HSC-Y3](../relationships/des-y3-vs-hsc-y3.md) — comparison of **DES Year 3** (`entities/des-y3`, candidate) and **HSC-Y3** (`entities/hsc-y3`, candidate) weak-lensing cosmological constraints.
-- [Optical Selection Bias Biases Mass-Richness Relation](../relationships/optical-selection-bias-biases-mass-richness-relation.md) — mechanism linking selection bias to mass-calibration and $S_8$ shifts.
-- [Projection Effects Biases Weak Lensing DeltaSigma](../relationships/projection-effects-biases-weak-lensing-deltasigma.md) — impact of projected structure on stacked lensing profiles.
+- [Cosmic Shear](../concepts/cosmic-shear.md) — primary weak-lensing two-point probe of $S_8$
+- [Cluster Cosmology](../concepts/cluster-cosmology.md) — halo abundance and mass-calibration probe of $(\Omega_{\mathrm{m}}, \sigma_8)$ and $S_8$
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) — AGN-driven small-scale matter power suppression degenerating with $S_8$
+- [Optical Selection Bias](../concepts/optical-selection-bias.md) — richness-selection lensing boost driving optical cluster $(\Omega_{\mathrm{m}}, \sigma_8)$ discrepancies
+- [Projection Effects](../concepts/projection-effects.md) — line-of-sight contamination coupling optical richness to weak-lensing signals
+- **CMB Lensing** (`concepts/cmb-lensing`, candidate) — high-redshift gravitational lensing probe immune to optical shear systematics
+- [Photometric Redshifts](../concepts/photometric-redshifts.md) — tomographic redshift calibration directly impacting cosmic shear $S_8$ inference
+- [Baryonic Feedback Biases Cosmic Shear](../relationships/baryonic-feedback-biases-cosmic-shear.md) — mechanism by which small-scale gas expulsion alters cosmic shear constraints
+- [DES Year 1 Tensions with Planck](../relationships/des-y1-tensions-with-planck.md) — early optical cluster abundance tension relative to primary CMB
+- [DES Year 3 vs HSC-Y3](../relationships/des-y3-vs-hsc-y3.md) — cross-survey comparison of Stage-III weak-lensing growth constraints
 
 ## Source History
-- [abbott-2018b](../sources/abbott-2018b.md) — reported **DES Year 1** (`entities/des-y1`, candidate) $3\times2\mathrm{pt}$ compatibility with **Planck** (`entities/planck`, candidate) alongside a $1$–$2\sigma$ lower amplitude offset.
-- [abbott-2020](../sources/abbott-2020.md) — measured $S_8 = 0.650 \pm 0.037$ and $\Omega_{\rm m} = 0.179^{+0.031}_{-0.038}$ from **DES Year 1** (`entities/des-y1`, candidate) **redMaPPer** (`entities/redmapper`, candidate) clusters, triggering the flagship cluster tension.
-- [costanzi-2021](../sources/costanzi-2021.md) — recalibrated **DES Year 1** (`entities/des-y1`, candidate) cluster counts with **SPT-SZ** (`entities/spt-sz`, candidate) multiwavelength data to test low-richness weak-lensing systematics.
-- [to-2021b](../sources/to-2021b.md) — combined **DES Year 1** (`entities/des-y1`, candidate) cluster abundances with large-scale ($> 8\,h^{-1}\mathrm{Mpc}$) correlations, achieving consistency with $3\times2\mathrm{pt}$.
-- [abbott-2022](../sources/abbott-2022.md) — presented **DES Year 3** (`entities/des-y3`, candidate) $3\times2\mathrm{pt}$ constraints and lens-sample (`MagLim` vs. `redMaGiC`) consistency upgrades.
-- [upsdell-2023](../sources/upsdell-2023.md) — cross-matched **DES Year 3** (`entities/des-y3`, candidate) **redMaPPer** (`entities/redmapper`, candidate) with **XCS** (`entities/xcs`, candidate) to probe the $\lambda < 30$ origin of the Y1 tension.
-- [salcedo-2024](../sources/salcedo-2024.md) and [salcedo-2025](../sources/salcedo-2025.md) — forward-modeled optical selection and projection in **AbacusSummit** (`entities/abacussummit`, candidate) mocks, demonstrating **DES Year 1** (`entities/des-y1`, candidate) cluster consistency with **Planck** (`entities/planck`, candidate).
-- [sunayama-2024](../sources/sunayama-2024.md) and [fumagalli-2024](../sources/fumagalli-2024.md) — jointly analyzed **SDSS** (`entities/sdss`, candidate) **redMaPPer** (`entities/redmapper`, candidate) abundance, clustering, and weak lensing (including **HSC-Y3**, `entities/hsc-y3`, candidate) to break $\Omega_{\rm m}$–$\sigma_8$ degeneracies and address low-$S_8$ optical cluster discrepancies.
-- [bigwood-2024](../sources/bigwood-2024.md) and [to-2024b](../sources/to-2024b.md) — quantified baryonic feedback suppression on small-scale cosmic shear using kSZ and tSZ cluster mass calibrations.
-- [abbott-2025](../sources/abbott-2025.md) — analyzed 16,491 **DES Year 3** (`entities/des-y3`, candidate) clusters while excluding $R < 2\,h^{-1}\mathrm{Mpc}$ to mitigate selection/projection biases.
-- [anbajagane-2025d](../sources/anbajagane-2025d.md) and [anbajagane-2026](../sources/anbajagane-2026.md) — measured $S_8 = 0.791^{+0.027}_{-0.032}$ from **DECADE** (`entities/decade`, candidate) cosmic shear and combined DECADE with **DES Year 3** (`entities/des-y3`, candidate) across $13,000\,\mathrm{deg}^2$.
-- [bocquet-2024b](../sources/bocquet-2024b.md), [bocquet-2025](../sources/bocquet-2025.md), [ghirardini-2024](../sources/ghirardini-2024.md), and [aymerich-2026](../sources/aymerich-2026.md) — constrained $\Lambda$CDM and hydrostatic mass bias $(1-b)$ from **SPT-SZ** (`entities/spt-sz`, candidate)/SPTpol, **SRG/eROSITA** (`entities/erosita`, candidate) eRASS1, and **Planck** (`entities/planck`, candidate) PSZ2 clusters with weak-lensing calibration.
-- [des-2026a](../sources/des-2026a.md), [des-2026c](../sources/des-2026c.md), [costanzi-2026](../sources/costanzi-2026.md), and [euclid-2026](../sources/euclid-2026.md) — delivered full six-year DES $3\times2\mathrm{pt}$ + multi-probe dark energy constraints alongside predictive analytical and simulation-calibrated optical selection-bias frameworks.
+- [anbajagane-2026](../sources/anbajagane-2026.md) — combined NGC + SGC DECADE cosmic shear across $13,000\,\mathrm{deg}^2$
+- [aymerich-2026](../sources/aymerich-2026.md) — Planck PSZ2 cluster cosmology with Chandra hydrostatic masses and DES Y3 shear
+- [camphuis-2026](../sources/camphuis-2026.md) — SPT-3G D1 primary CMB $TT$/$TE$/$EE$ cosmology
+- [costanzi-2026](../sources/costanzi-2026.md) — forward analytical model of $10\text{--}20\%$ optical cluster lensing selection bias
+- [des-2026a](../sources/des-2026a.md) — DES Y6 flagship $3\times2\mathrm{pt}$ cosmological constraints
+- [des-2026b](../sources/des-2026b.md) — DES Y6 legacy cosmic shear constraints
+- [des-2026c](../sources/des-2026c.md) — DES Y6 multi-probe growth and geometry constraints
+- [euclid-2026](../sources/euclid-2026.md) — `CosmoPostProcess` forward modeling for Euclid cluster weak-lensing selection bias
+- [euclid-2026c](../sources/euclid-2026c.md) — Euclid CLOE likelihood forecasts and model selection
+- [hadzhiyska-2026](../sources/hadzhiyska-2026.md) — DESI DR2 + ACT DR6 kSZ gas measurements around BGS and ELGs
+- [liu-2026b](../sources/liu-2026b.md) — model-independent $f_{\mathrm{gas}}(R)$ from GGL and kSZ
+- [mcdonald-2026](../sources/mcdonald-2026.md) — FLAMINGO comparison to ROSAT RASS $\times$ DES Y3 cosmic shear
+- [pilling-2026](../sources/pilling-2026.md) — eROSITA and XMM-Newton cross-calibration on DES Y3 redMaPPer clusters
+- [porredon-2026](../sources/porredon-2026.md) — DESI-DR1 $3\times2\mathrm{pt}$ consistency across DES-Y3, KiDS-1000, and HSC-Y3
+- [qu-2026b](../sources/qu-2026b.md) — joint ACT DR6, Planck PR4, and SPT-3G CMB lensing structure-growth constraints
+- [roper-2026](../sources/roper-2026.md) — ACT DR6 $\times$ DESI-LS DR9 kSZ halo baryon fractions
+- [semenaite-2026](../sources/semenaite-2026.md) — DESI-DR1 full-shape clustering + weak lensing ($\mathrm{shear}\times\mathrm{RSD}$) across KiDS-1000, DES-Y3, and HSC-Y3
+- [siegel-2026b](../sources/siegel-2026b.md) — joint X-ray, kSZ, and GGL constraints on matter power spectrum suppression
+- [srinivasan-2026](../sources/srinivasan-2026.md) — orientation and selection effects comparing optical BCG ellipticity and SZ clusters
+- [abbott-2025](../sources/abbott-2025.md) — DES Y3 redMaPPer cluster abundance, lensing, and clustering cosmology
+- [adame-2025b](../sources/adame-2025b.md) — DESI DR1 BAO cosmological constraints
+- [adame-2025d](../sources/adame-2025d.md) — DESI DR1 full-shape clustering + BAO cosmology
+- [anbajagane-2025a](../sources/anbajagane-2025a.md) — DECADE 107-million-galaxy weak-lensing shape catalog
+- [anbajagane-2025d](../sources/anbajagane-2025d.md) — DECADE NGC cosmic shear cosmology independent of DES
+- [bocquet-2025](../sources/bocquet-2025.md) — joint SPT SZ cluster abundance + DES Y3 $3\times2\mathrm{pt}$ cosmology
+- [calabrese-2025](../sources/calabrese-2025.md) — ACT DR6 primary CMB constraints on $\Lambda$CDM extensions
+- [ge-2025](../sources/ge-2025.md) — SPT-3G polarization CMB lensing and delensed $EE$ inference
+- [grandis-2025](../sources/grandis-2025.md) — DES Y3 redMaPPer selection function and projection effects vs. SPT
+- [hadzhiyska-2025a](../sources/hadzhiyska-2025a.md) — $13\sigma$ ACT DR6 $\times$ DESI LRG kSZ evidence for strong baryonic feedback
+- [hadzhiyska-2025b](../sources/hadzhiyska-2025b.md) — ACT DR6 CMB lensing halo masses for DESI galaxies
+- [kwiecien-2025](../sources/kwiecien-2025.md) — outskirt stellar mass $M_{\mathrm{out}}$ to mitigate optical cluster $S_8$ selection bias
+- [lee-2025](../sources/lee-2025.md) — Uchuu optical cluster mocks with projection effects validated on SDSS
+- [mazoun-2025](../sources/mazoun-2025.md) — ETHOS interacting dark sector constraints from SPT + DES + HST clusters
+- [mccarthy-2025](../sources/mccarthy-2025.md) — FLAMINGO kSZ + GGL feedback tests against Planck/ACT and BOSS
+- [myles-2025](../sources/myles-2025.md) — DESI spectroscopic characterization of SDSS redMaPPer projection effects
+- [ried-guachalla-2025](../sources/ried-guachalla-2025.md) — DESI Y1 spectroscopic LRG $\times$ ACT DR6 kSZ gas profiles
+- [sailer-2025](../sources/sailer-2025.md) — DESI LRG $\times$ Planck PR4 / ACT DR6 CMB lensing updating earlier low-$S_8$ PR3 cross-correlation
+- [salcedo-2025](../sources/salcedo-2025.md) — simulation-based forward modeling of DES Y1 cluster abundance and lensing
+- [schutt-2025](../sources/schutt-2025.md) — DES Y6 `Piff` PSF modeling for weak-lensing shear bias control
+- [stolzner-2025](../sources/stolzner-2025.md) — KiDS-Legacy internal and external cosmic shear consistency
+- [vogt-2025](../sources/vogt-2025.md) — $f(R)$ gravity constraints from SPT clusters with DES + HST lensing
+- [von-wietersheim-kramsta-2025](../sources/von-wietersheim-kramsta-2025.md) — `KiDS-SBI` simulation-based inference of KiDS-1000 cosmic shear
+- [wright-2025](../sources/wright-2025.md) — KiDS-Legacy DR5 cosmic shear cosmological constraints
+- [yin-2025](../sources/yin-2025.md) — DES Y6 SOMPZ source redshift calibration
+- [bigwood-2024](../sources/bigwood-2024.md) — joint weak lensing and kSZ constraints on AGN matter power suppression
+- [bocquet-2024b](../sources/bocquet-2024b.md) — SPT SZ cluster cosmology with DES and HST weak-lensing mass calibration
+- [euclid-2024c](../sources/euclid-2024c.md) — Euclid halo linear bias calibration in $\Lambda(\nu)$CDM
+- [fumagalli-2024](../sources/fumagalli-2024.md) — SDSS DR8 cluster abundance, lensing mass, and clustering cosmology
+- [ghirardini-2024](../sources/ghirardini-2024.md) — SRG/eROSITA eRASS1 X-ray cluster abundance cosmology
+- [klein-2024a](../sources/klein-2024a.md) — ACT-DR5 MCMF tSZE cluster catalog
+- [qu-2024](../sources/qu-2024.md) — ACT DR6 CMB lensing power spectrum and structure-growth implications
+- [salcedo-2024](../sources/salcedo-2024.md) — forward modeling of DES Y1 redMaPPer cluster tension with Planck and DES $3\times2\mathrm{pt}$
+- [sommer-2024](../sources/sommer-2024.md) — alignment of ICM center proxies and weak-lensing mass bias
+- [sunayama-2024](../sources/sunayama-2024.md) — blinded SDSS redMaPPer + HSC-Y3 cluster cosmology addressing low-$\Omega_{\mathrm{m}}$ bias
+- [to-2024b](../sources/to-2024b.md) — calibrating baryonic feedback in cosmic shear with tSZ-selected clusters
+- [abbott-2023a](../sources/abbott-2023a.md) — DES Y3 + SPT/Planck CMB lensing 5x2pt/6x2pt cosmology
+- [abbott-2023b](../sources/abbott-2023b.md) — DES Y3 $3\times2\mathrm{pt}$ constraints on $\Lambda$CDM extensions
+- [chang-2023](../sources/chang-2023.md) — DES Y3 $\times$ SPT/Planck CMB lensing cross-correlations
+- [chiu-2023](../sources/chiu-2023.md) — eROSITA eFEDS X-ray cluster cosmology
+- [dalal-2023](../sources/dalal-2023.md) — HSC-Y3 cosmic shear $C_\ell$ cosmology
+- [dark-2023](../sources/dark-2023.md) — joint DES Y3 + KiDS-1000 collaborative cosmic shear cosmology
+- [dvornik-2023](../sources/dvornik-2023.md) — KiDS-1000 `2x2pt+SMF` halo-model cosmology
+- [kugel-2023](../sources/kugel-2023.md) — FLAMINGO emulator calibration of stellar and AGN feedback
+- [lemos-2023a](../sources/lemos-2023a.md) — MultiNest vs. PolyChord sampler validation for DES Y3 $3\times2\mathrm{pt}$
+- [li-2023](../sources/li-2023.md) — HSC-Y3 cosmic shear $\xi_\pm$ cosmology
+- [miyatake-2023](../sources/miyatake-2023.md) — HSC-Y3 $\times$ SDSS DR11 emulator-based $3\times2\mathrm{pt}$ cosmology
+- [more-2023](../sources/more-2023.md) — HSC-Y3 $\times$ SDSS-BOSS measurements, mocks, and systematic tests
+- [pan-2023](../sources/pan-2023.md) — first SPT-3G 2018 CMB lensing measurement
+- [park-2023](../sources/park-2023.md) — SDSS redMaPPer cluster cosmology forward-modeling anisotropic LSS boosts
+- [schaye-2023](../sources/schaye-2023.md) — FLAMINGO cosmological hydrodynamical simulation suite
+- [sugiyama-2023](../sources/sugiyama-2023.md) — HSC-Y3 $\times$ SDSS DR11 minimal-bias $3\times2\mathrm{pt}$ cosmology
+- [upsdell-2023](../sources/upsdell-2023.md) — XCS follow-up of DES Y3 redMaPPer completeness and low-richness tension sensitivity
+- [zeng-2023](../sources/zeng-2023.md) — self-calibrating optical cluster selection bias with 2-point cross-correlations
+- [abbott-2022](../sources/abbott-2022.md) — DES Y3 $3\times2\mathrm{pt}$ cosmology
+- [abdalla-2022](../sources/abdalla-2022.md) — Snowmass 2021 White Paper reviewing cosmological tensions and anomalies
+- [akino-2022](../sources/akino-2022.md) — HSC-XXL baryon budget across 136 groups and clusters
+- [amon-2022b](../sources/amon-2022b.md) — DES Y3 cosmic shear $S_8$ constraints and calibration robustness
+- [carron-2022](../sources/carron-2022.md) — Planck PR4 (NPIPE) full-sky CMB lensing reconstruction
+- [giles-2022](../sources/giles-2022.md) — XCS analysis of SDSS DR8 redMaPPer scatter, selection bias, and isotropy
+- [lesci-2022a](../sources/lesci-2022a.md) — AMICO KiDS-DR3 cluster counts and stacked weak-lensing cosmology
+- [lesci-2022b](../sources/lesci-2022b.md) — AMICO KiDS-DR3 cluster clustering cosmology
+- [miyatake-2022](../sources/miyatake-2022.md) — HSC-Y1 $\times$ SDSS DR11 emulator-based $2\times2\mathrm{pt}$ cosmology
+- [pandey-2022a](../sources/pandey-2022a.md) — DES Y3 lensing $\times$ ACT/Planck tSZ Compton-$y$ pressure profile modeling
+- [pandey-2022b](../sources/pandey-2022b.md) — DES Y3 $2\times2\mathrm{pt}$ cosmology with redMaGiC lenses
+- [porredon-2022](../sources/porredon-2022.md) — DES Y3 $2\times2\mathrm{pt}$ cosmology with MagLim lenses
+- [prat-2022](../sources/prat-2022.md) — DES Y3 high-precision galaxy-galaxy lensing measurements
+- [salcedo-2022](../sources/salcedo-2022.md) — GP emulator forecast for non-linear DES GGL and clustering
+- [secco-2022](../sources/secco-2022.md) — DES Y3 cosmic shear astrophysical modeling robustness
 
-[^abbott-2018b]: Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing. Abbott, T. M. C. et al. 2018.
-[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. Abbott, T. M. C. et al. 2020.
-[^abbott-2022]: Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing. Abbott, T. M. C. et al. 2022.
-[^abbott-2023a]: Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints. Abbott, T. M. C. et al. 2023.
-[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. Abbott, T. M. C. et al. 2025.
-[^adame-2025b]: DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations. Adame, A. G. et al. 2025.
-[^akino-2022]: HSC-XXL: Baryon budget of the 136 XXL groups and clusters. Akino, Daichi et al. 2022.
-[^anbajagane-2025d]: The DECADE cosmic shear project IV: cosmological constraints from 107 million galaxies across 5,400 deg 2 of the sky. Anbajagane, D. et al. 2025.
-[^anbajagane-2026]: Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across 13,000 deg^2 of the sky. Anbajagane, D. et al. 2026.
-[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. Aymerich, G. et al. 2026.
-[^bigwood-2024]: Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback. Bigwood, L. et al. 2024.
-[^bocquet-2015]: Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion sigma_v and X-Ray Y_X Measurements. Bocquet, S. et al. 2015.
-[^bocquet-2016]: Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology. Bocquet, Sebastian et al. 2016.
-[^bocquet-2019]: Cluster Cosmology Constraints from the 2500 deg^2 SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope. Bocquet, S. et al. 2019.
-[^bocquet-2024b]: SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos. Bocquet, S. et al. 2024.
-[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. Bocquet, S. et al. 2025.
-[^chang-2023]: Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints. Chang, C. et al. 2023.
-[^chiu-2023]: Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey. Chiu, I-Non et al. 2023.
-[^costanzi-2019]: Modelling projection effects in optically selected cluster catalogues. Costanzi, M. et al. 2019.
-[^costanzi-2019a]: Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release. Costanzi, M. et al. 2019.
-[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. Costanzi, M. et al. 2021.
-[^costanzi-2026]: Forward analytical model for the optical selection bias on galaxy cluster lensing profiles. Costanzi, M. et al. 2026.
-[^cui-2014]: The effect of AGN feedback on the halo mass function. Cui, Weiguang et al. 2014.
-[^de-haan-2016]: Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey. de Haan, T. et al. 2016.
-[^des-2026a]: Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing. DES Collaboration. 2026.
-[^des-2026c]: Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey. DES Collaboration. 2026.
-[^eifler-2021]: Cosmology with the Roman Space Telescope - multiprobe strategies. Eifler, Tim et al. 2021.
-[^euclid-2024c]: Euclid preparation: L. Calibration of the halo linear bias in Lambda(nu)CDM cosmologies. Euclid Collaboration. 2024.
-[^euclid-2026]: Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters. Euclid Collaboration. 2026.
-[^euclid-2026c]: Euclid preparation: XCVI. Cosmology Likelihood for Observables in Euclid (CLOE). 3. Inference and forecasts. Euclid Collaboration. 2026.
-[^fumagalli-2024]: Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS. Fumagalli, A. et al. 2024.
-[^ghirardini-2024]: The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere. Ghirardini, V. et al. 2024.
-[^giles-2022]: The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations. Giles, P. A. et al. 2022.
-[^grandis-2025]: Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections. Grandis, S. et al. 2025.
-[^lee-2025]: Optical galaxy cluster mock catalogs with realistic projection effects: Validations with the SDSS clusters. Lee, Andy et al. 2025.
-[^lesci-2022a]: AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing. Lesci, G. F. et al. 2022.
-[^lesci-2022b]: AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering. Lesci, G. F. et al. 2022.
-[^liu-2026b]: Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect. Liu, R. Henry et al. 2026.
-[^mazoun-2025]: Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data. Mazoun, A. et al. 2025.
-[^mead-2015]: An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models. Mead, A. J. et al. 2015.
-[^miyatake-2019]: Weak-lensing Mass Calibration of ACTPol Sunyaev-Zel’dovich Clusters with the Hyper Suprime-Cam Survey. Miyatake, Hironao et al. 2019.
-[^miyatake-2022]: Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS. Miyatake, Hironao et al. 2022.
-[^miyatake-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model. Miyatake, Hironao et al. 2023.
-[^murata-2019]: The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data. Murata, Ryoma et al. 2019.
-[^myles-2021a]: Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue. Myles, J. et al. 2021.
-[^myles-2025]: Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI. Myles, J. et al. 2025.
-[^park-2023]: Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters. Park, Youngsoo et al. 2023.
-[^planck-2014b]: Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts. Planck Collaboration. 2014.
-[^planck-2016b]: Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts. Planck Collaboration. 2016.
-[^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. Salcedo, Andres N. et al. 2024.
-[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. Salcedo, Andres N. et al. 2025.
-[^schaye-2023]: The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys. Schaye, Joop et al. 2023.
-[^schneider-2019]: Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation. Schneider, Aurel et al. 2019.
-[^schutt-2025]: Dark Energy Survey Year 6 Results: Point-Spread Function Modeling. Schutt, T. et al. 2025.
-[^sommer-2024]: Weak lensing mass bias and the alignment of center proxies. Sommer, Martin W. 2024.
-[^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. Srinivasan, Radhakrishnan et al. 2026.
-[^sunayama-2024]: Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements. Sunayama, Tomomi et al. 2024.
-[^to-2021b]: Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations. To, C. et al. 2021.
-[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. To, Chun-Hao et al. 2024.
-[^upsdell-2023]: The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue. Upsdell, E. W. et al. 2023.
-[^vogt-2025]: Constraints on f(R) gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST. Vogt, S. M. L. et al. 2025.
-[^von-der-linden-2014b]: Robust weak-lensing mass calibration of Planck galaxy clusters. von der Linden, Anja et al. 2014.
-[^weinberg-2013]: Observational probes of cosmic acceleration. Weinberg, David H. et al. 2013.
-[^yin-2025]: Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies. Yin, B. et al. 2025.
-[^zeng-2023]: Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations. Zeng, Chenxiao et al. 2023.
+[^abbott-2022]: Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing. human:abbott-t-m-c. 2022.
+[^abbott-2023a]: Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints. human:abbott-t-m-c. 2023.
+[^abbott-2023b]: Dark Energy Survey Year 3 results: Constraints on extensions to Λ CDM with weak lensing and galaxy clustering. human:abbott-t-m-c. 2023.
+[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. human:abbott-t-m-c. 2025.
+[^abdalla-2022]: Cosmology intertwined: A review of the particle physics, astrophysics, and cosmology associated with the cosmological tensions and anomalies. human:abdalla-elcio. 2022.
+[^adame-2025b]: DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations. human:adame-a-g. 2025.
+[^adame-2025d]: DESI 2024 VII: cosmological constraints from the full-shape modeling of clustering measurements. human:adame-a-g. 2025.
+[^amon-2022b]: Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to data calibration. human:amon-a. 2022.
+[^anbajagane-2025a]: The DECADE cosmic shear project I: A new weak lensing shape catalog of 107 million galaxies. human:anbajagane-d. 2025.
+[^anbajagane-2025d]: The DECADE cosmic shear project IV: cosmological constraints from 107 million galaxies across 5,400 deg 2 of the sky. human:anbajagane-d. 2025.
+[^anbajagane-2026]: Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across <inline-formula><mml:math><mml:mn>13,000</mml:mn><mml:mtext> </mml:mtext><mml:mrow><mml:msup><mml:mrow><mml:mi>deg</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> of the sky. human:anbajagane-d. 2026.
+[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. human:aymerich-g. 2026.
+[^bigwood-2024]: Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback. human:bigwood-l. 2024.
+[^bocquet-2024b]: SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos. human:bocquet-s. 2024.
+[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. human:bocquet-s. 2025.
+[^calabrese-2025]: The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models. human:calabrese-erminia. 2025.
+[^camphuis-2026]: SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT-3G main field. human:camphuis-e. 2026.
+[^carron-2022]: CMB lensing from Planck PR4 maps. human:carron-julien. 2022.
+[^chang-2023]: Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints. human:chang-c. 2023.
+[^chiu-2023]: Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey. human:chiu-i-non. 2023.
+[^costanzi-2026]: Forward analytical model for the optical selection bias on galaxy cluster lensing profiles. human:costanzi-m. 2026.
+[^dalal-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear power spectra. human:dalal-roohi. 2023.
+[^dark-2023]: DES Y3 + KiDS-1000: Consistent cosmology combining cosmic shear surveys. human:dark-energy-survey-and-kilo-degree-survey-collaboration. 2023.
+[^des-2026a]: Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing. human:des-collaboration. 2026.
+[^des-2026b]: Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear. human:des-collaboration. 2026.
+[^des-2026c]: Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey. human:des-collaboration. 2026.
+[^dvornik-2023]: KiDS-1000: Combined halo-model cosmology constraints from galaxy abundance, galaxy clustering, and galaxy-galaxy lensing. human:dvornik-andrej. 2023.
+[^euclid-2024c]: Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies. human:euclid-collaboration. 2024.
+[^euclid-2026]: Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters. human:euclid-collaboration. 2026.
+[^euclid-2026c]: Euclid preparation: XCVI. Cosmology Likelihood for Observables in Euclid (CLOE). 3. Inference and forecasts. human:euclid-collaboration. 2026.
+[^fumagalli-2024]: Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS. human:fumagalli-a. 2024.
+[^ge-2025]: Cosmology from CMB lensing and delensed <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mi>E</mml:mi></mml:math></inline-formula> power spectra using 2019-2020 SPT-3G polarization data. human:ge-f. 2025.
+[^ghirardini-2024]: The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere. human:ghirardini-v. 2024.
+[^hadzhiyska-2025a]: Evidence for large baryonic feedback at low and intermediate redshifts from kinematic Sunyaev-Zel'dovich observations with ACT and DESI photometric galaxies. human:hadzhiyska-b. 2025.
+[^hadzhiyska-2025b]: Missing baryons recovered: A measurement of the gas fraction in galaxies and groups with the kinematic Sunyaev-Zel'dovich effect and CMB lensing. human:hadzhiyska-boryana. 2025.
+[^hadzhiyska-2026]: Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies. human:hadzhiyska-b. 2026.
+[^kugel-2023]: FLAMINGO: calibrating large cosmological hydrodynamical simulations with machine learning. human:kugel-roi. 2023.
+[^kwiecien-2025]: Improving galaxy cluster selection with the outskirt stellar mass of galaxies. human:kwiecien-matthew. 2025.
+[^lee-2025]: Optical galaxy cluster mock catalogs with realistic projection effects: Validations with the SDSS clusters. human:lee-andy. 2025.
+[^lemos-2023a]: Robust sampling for weak lensing and clustering analyses with the Dark Energy Survey. human:lemos-p. 2023.
+[^lesci-2022a]: AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing. human:lesci-g-f. 2022.
+[^lesci-2022b]: AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering. human:lesci-g-f. 2022.
+[^li-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from cosmic shear two-point correlation functions. human:li-xiangchong. 2023.
+[^liu-2026b]: Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect. human:liu-r-henry. 2026.
+[^mazoun-2025]: Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data. human:mazoun-a. 2025.
+[^mccarthy-2025]: FLAMINGO: combining kinetic SZ effect and galaxy─galaxy lensing measurements to gauge the impact of feedback on large-scale structure. human:mccarthy-ian-g. 2025.
+[^mcdonald-2026]: The FLAMINGO project: exploring the X-ray-cosmic-shear cross-correlation as a probe of large-scale structure. human:mcdonald-william. 2026.
+[^miyatake-2022]: Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS. human:miyatake-hironao. 2022.
+[^miyatake-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model. human:miyatake-hironao. 2023.
+[^more-2023]: Hyper Suprime-Cam Year 3 results: Measurements of clustering of SDSS-BOSS galaxies, galaxy-galaxy lensing, and cosmic shear. human:more-surhud. 2023.
+[^myles-2025]: Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI. human:myles-j. 2025.
+[^pandey-2022b]: Dark Energy Survey year 3 results: Constraints on cosmological parameters and galaxy-bias models from galaxy clustering and galaxy-galaxy lensing using the redMaGiC sample. human:pandey-s. 2022.
+[^park-2023]: Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters. human:park-youngsoo. 2023.
+[^porredon-2022]: Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and galaxy-galaxy lensing using the MAGLIM lens sample. human:porredon-a. 2022.
+[^porredon-2026]: DESI-DR1 3 × 2 -pt analysis: consistent cosmology across weak lensing surveys. human:porredon-a. 2026.
+[^prat-2022]: Dark energy survey year 3 results: High-precision measurement and modeling of galaxy-galaxy lensing. human:prat-j. 2022.
+[^qu-2024]: The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth. human:qu-frank-j. 2024.
+[^qu-2026b]: Unified and Consistent Structure Growth Measurements from Joint ACT, SPT, and Planck CMB Lensing. human:qu-frank-j. 2026.
+[^ried-guachalla-2025]: Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data. human:ried-guachalla-bernardita. 2025.
+[^roper-2026]: Mass dependence of halo baryon fractions from the kinetic Sunyaev-Zeldovich effect. human:roper-finn-a. 2026.
+[^sailer-2025]: Cosmological constraints from the cross-correlation of DESI Luminous Red Galaxies with CMB lensing from Planck PR4 and ACT DR6. human:sailer-noah. 2025.
+[^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. human:salcedo-andres-n. 2024.
+[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. human:salcedo-andres-n. 2025.
+[^schaye-2023]: The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys. human:schaye-joop. 2023.
+[^schutt-2025]: Dark Energy Survey Year 6 Results: Point-Spread Function Modeling. human:schutt-t. 2025.
+[^secco-2022]: Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to modeling uncertainty. human:secco-l-f. 2022.
+[^semenaite-2026]: Joint cosmological fits to DESI-DR1 full-shape clustering and weak gravitational lensing in configuration space. human:semenaite-a. 2026.
+[^siegel-2026b]: The suppression of the matter power spectrum: strong feedback from X-ray gas mass fractions, kSZ effect profiles, and galaxy─galaxy lensing. human:siegel-jared. 2026.
+[^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. human:srinivasan-radhakrishnan. 2026.
+[^stolzner-2025]: KiDS-Legacy: Consistency of cosmic shear measurements and joint cosmological constraints with external probes. human:stolzner-benjamin. 2025.
+[^sugiyama-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the minimal bias model. human:sugiyama-sunao. 2023.
+[^sunayama-2024]: Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements. human:sunayama-tomomi. 2024.
+[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. human:to-chun-hao. 2024.
+[^upsdell-2023]: The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue. human:upsdell-e-w. 2023.
+[^vogt-2025]: Constraints on <inline-formula><mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST. human:vogt-s-m-l. 2025.
+[^von-wietersheim-kramsta-2025]: KiDS-SBI: Simulation-based inference analysis of KiDS-1000 cosmic shear. human:von-wietersheim-kramsta-maximilian. 2025.
+[^wright-2025]: KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey. human:wright-angus-h. 2025.
+[^yin-2025]: Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies. human:yin-b. 2025.

@@ -72,18 +72,18 @@ When expressed in terms of the rescaled peak-height variable $\nu \equiv \delta_
 
 ## Data, Mocks & Tools Used
 - **Le SBARBINE simulations** (`entities/le-sbarbine`, candidate) — Primary $1024^3$-particle suite (`Ada`, `Bice`, `Cloe`, `Dora`, `Emma`, `Flora`) and secondary $512^3$-particle cosmology suite (`Tea`, `Tina`, `Vera`, `Viola`, `Wanda`).[^raw]
-- **GADGET-2** (`entities/gadget-2`, candidate) — $N$-body tree-PM code used to run all dark-matter-only simulations.[^raw]
+- [GADGET-2](../entities/gadget-2.md) — $N$-body tree-PM code used to run all dark-matter-only simulations.[^raw]
 - [CAMB](../entities/camb.md) — Used to generate the linear initial matter power spectrum.[^raw]
 - **N-GenIC** (`entities/n-genic`, candidate) — Used to generate Zel'dovich Approximation initial conditions from a glass distribution.[^raw]
-- **2LPTic** (`entities/2lptic`, candidate) — Used to generate second-order Lagrangian Perturbation Theory initial conditions for convergence tests (`Bice` and `WMAP7` copies).[^raw]
+- [2LPTic](../entities/2lptic.md) — Used to generate second-order Lagrangian Perturbation Theory initial conditions for convergence tests (`Bice` and `WMAP7` copies).[^raw]
 
 ## Entities Mentioned
 - [Planck Collaboration / CMB](../entities/planck.md) — Source of the fiducial Planck13 cosmological parameters used in the main simulation suite.
 - [CAMB](../entities/camb.md) — Boltzmann code used to compute the input linear power spectrum.
 - **Le SBARBINE simulations** (`entities/le-sbarbine`, candidate) — Simulation suite analyzed in this work.
-- **GADGET-2** (`entities/gadget-2`, candidate) — Cosmological $N$-body simulation code.
+- [GADGET-2](../entities/gadget-2.md) — Cosmological $N$-body simulation code.
 - **N-GenIC** (`entities/n-genic`, candidate) — Initial-conditions generator using the Zel'dovich Approximation.
-- **2LPTic** (`entities/2lptic`, candidate) — Initial-conditions generator using 2LPT.
+- [2LPTic](../entities/2lptic.md) — Initial-conditions generator using 2LPT.
 - **WMAP7** (`entities/wmap7`, candidate) — Cosmological parameter set used in the `Wanda` secondary runs.
 
 ## Concepts Covered

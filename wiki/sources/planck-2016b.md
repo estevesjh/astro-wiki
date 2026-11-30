@@ -77,7 +77,7 @@ To calibrate the hydrostatic mass bias parameter $(1-b)$, the analysis incorpora
 - [MCXC](../entities/mcxc.md) — X-ray cluster catalogue used for selection-function tests
 - **Weighing the Giants (WtG)** (`entities/wtg`, candidate) — Weak-lensing mass calibration survey
 - **Canadian Cluster Comparison Project (CCCP)** (`entities/cccp`, candidate) — Weak-lensing mass calibration survey
-- **REFLEX** (`entities/reflex`, candidate) — X-ray cluster luminosity function survey cited in comparison
+- [REFLEX](../entities/reflex.md) — X-ray cluster luminosity function survey cited in comparison
 - **WMAP9** (`entities/wmap9`, candidate) — CMB data set referenced in comparison with SPT constraints
 - [Dark Energy Survey (DES)](../entities/des.md) — Near-term gravitational shear survey for cluster mass calibration
 - [Euclid](../entities/euclid.md) — Future space lensing mission targeting 1% cluster mass calibration

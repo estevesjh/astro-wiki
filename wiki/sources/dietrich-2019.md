@@ -84,7 +84,7 @@ To control weak lensing systematics, the analysis introduces a method for estima
 - [Chandra X-ray Observatory](../entities/chandra.md) — X-ray $M_\mathrm{gas}$ and $Y_\mathrm{X}$ measurements for 89 SPT-SZ clusters.[^raw]
 - [2MASS](../entities/2mass.md) — Cross-matched with stellar locus regression for optical photometric calibration.[^raw]
 - **COSMOS30+UltraVISTA** (`entities/cosmos30-ultravista`, candidate) — Photo-$z$ catalogue used to estimate the background galaxy redshift distribution.[^raw]
-- **Astropy** (`entities/astropy`, candidate) and **pyGTC** (`entities/pygtc`, candidate) — Python analysis and posterior contour plotting.[^raw]
+- [Astropy](../entities/astropy.md) and **pyGTC** (`entities/pygtc`, candidate) — Python analysis and posterior contour plotting.[^raw]
 
 ## Entities Mentioned
 

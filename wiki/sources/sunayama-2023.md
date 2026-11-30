@@ -77,7 +77,7 @@ Applying this estimator to 8,648 spectroscopic [SDSS](../entities/sdss.md) DR8 [
 ## Data, Mocks & Tools Used
 
 - [SDSS](../entities/sdss.md) — DR8 photometric catalog for [redMaPPer](../entities/redmapper.md) v5.10 clusters ($0.1 \le z \le 0.33$, $20 \le \lambda \le 200$, 8,648 clusters with $z_{\rm spec}$) and **BOSS DR12 LOWZ** (`entities/boss-lowz`, candidate) spectroscopic galaxies ($0.1 \le z \le 0.33$) for cross-correlation.[^raw]
-- [Dark Emulator](../entities/dark-emulator.md) — Suite of 19 $N$-body simulations ($2048^3$ particles, $1\,h^{-1}\mathrm{Gpc}$ boxes at $z = 0.251$) run with **Gadget2** (`entities/gadget2`, candidate) and [CAMB](../entities/camb.md) under a [Planck](../entities/planck.md) 2015 flat $\Lambda$CDM cosmology ($\Omega_{\rm m} = 0.3156$, $\sigma_8 = 0.831$, $h = 0.672$).[^raw]
+- [Dark Emulator](../entities/dark-emulator.md) — Suite of 19 $N$-body simulations ($2048^3$ particles, $1\,h^{-1}\mathrm{Gpc}$ boxes at $z = 0.251$) run with [Gadget2](../entities/gadget2.md) and [CAMB](../entities/camb.md) under a [Planck](../entities/planck.md) 2015 flat $\Lambda$CDM cosmology ($\Omega_{\rm m} = 0.3156$, $\sigma_8 = 0.831$, $h = 0.672$).[^raw]
 - [Rockstar](../entities/rockstar.md) — 6D phase-space halo finder used to identify $M_{\rm 200m} \ge 10^{12}\,h^{-1}M_\odot$ halos for HOD galaxy mocks.[^raw]
 - [redMaPPer](../entities/redmapper.md) — Used both for the observed SDSS DR8 v5.10 catalog and as a mock cluster finder with $d_{\rm proj} = 30, 60, 120\,h^{-1}\mathrm{Mpc}$.[^raw]
 

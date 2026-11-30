@@ -75,7 +75,7 @@ Within $\Lambda$CDM, DES Y3 3$\times$2pt constraints are consistent with externa
 - [S8 / sigma_8 cosmological tension across probes](../concepts/s8-tension.md) — tests low- vs. high-redshift $S_8$ consistency between DES Y3 3$\times$2pt and *Planck* CMB
 - **3x2pt Galaxy Clustering and Weak Lensing** (`concepts/3x2pt`, candidate) — joint analysis of galaxy clustering, galaxy--galaxy lensing, and cosmic shear
 - [Cosmic Shear](../concepts/cosmic-shear.md) — weak lensing two-point correlation probe included in 3$\times$2pt
-- **Galaxy-Galaxy Lensing** (`concepts/galaxy-galaxy-lensing`, candidate) — tangential shear $\gamma_t$ probe included in 3$\times$2pt
+- [Galaxy-Galaxy Lensing](../concepts/galaxy-galaxy-lensing.md) — tangential shear $\gamma_t$ probe included in 3$\times$2pt
 - **Photometric Redshift Calibration** (`concepts/photo-z-calibration`, candidate) — redshift inference combining deep fields, spectroscopy, cross-clustering, and shear ratios
 
 ## Limitations & Caveats

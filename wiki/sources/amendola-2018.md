@@ -72,9 +72,9 @@ The review is organized around five broad theoretical and methodological pillars
 ## Data, Mocks & Tools Used
 - [Euclid](../entities/euclid.md) — Primary space mission under study ($15\,000\,\mathrm{deg}^2$ imaging and spectroscopic survey).[^raw]
 - [CAMB](../entities/camb.md) — Boltzmann code for computing CMB and matter power spectra.[^raw]
-- **CLASS** (`entities/class`, candidate) — Cosmic Linear Anisotropy Solving System Boltzmann solver.[^raw]
+- [CLASS](../entities/class.md) — Cosmic Linear Anisotropy Solving System Boltzmann solver.[^raw]
 - **PKDGRAV** (`entities/pkdgrav`, candidate) — Parallel K-D tree N-body gravity simulation code.[^raw]
-- **MultiNest** (`entities/multinest`, candidate) — Nested sampling algorithm for Bayesian evidence computation and model selection.[^raw]
+- [MultiNest](../entities/multinest.md) — Nested sampling algorithm for Bayesian evidence computation and model selection.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Ground-based wide-field imaging survey context.[^raw]
@@ -89,7 +89,7 @@ The review is organized around five broad theoretical and methodological pillars
 - [Cosmology from galaxy cluster counts and mass calibration](../concepts/cluster-cosmology.md) — Galaxy cluster abundance and properties as complementary Euclid probes.[^raw]
 - [Halo mass function](../concepts/halo-mass-function.md) — Mass function (MF) formalism for structure abundance.[^raw]
 - [Halo model](../concepts/halo-model.md) — Nonlinear structure formation and NFW profile modeling.[^raw]
-- **Dark Energy** (`concepts/dark-energy`, candidate) — Primary science driver, including $\Lambda$, quintessence, coupled dark energy, and $w(z)$ reconstruction.[^raw]
+- [Dark Energy](../concepts/dark-energy.md) — Primary science driver, including $\Lambda$, quintessence, coupled dark energy, and $w(z)$ reconstruction.[^raw]
 - **Modified Gravity** (`concepts/modified-gravity`, candidate) — $f(R)$, DGP, Horndeski/Galileon, TeVeS, and parameterized $(Q, \eta, \mu)$ frameworks.[^raw]
 - [Redshift-Space Distortions](../concepts/redshift-space-distortions.md) — Linear growth rate $f_g$ and $\beta(z)$ probes from spectroscopic clustering.[^raw]
 

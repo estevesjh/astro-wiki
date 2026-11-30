@@ -72,19 +72,19 @@ The authors measure non-linear power spectra and two-point correlation functions
 
 ## Data, Mocks & Tools Used
 - [IllustrisTNG](../entities/illustristng.md) — Primary cosmological magnetohydrodynamical simulation suite (TNG300-1/2/3, TNG100-1/2/3, and matched DM-only counterparts) analysed for matter, halo, and galaxy clustering.[^raw]
-- **AREPO** (`entities/arepo`, candidate) — Moving-mesh hydrodynamics and TreePM gravity code used to run IllustrisTNG and compute CIC-assigned FFT power spectra.[^raw]
+- [AREPO](../entities/arepo.md) — Moving-mesh hydrodynamics and TreePM gravity code used to run IllustrisTNG and compute CIC-assigned FFT power spectra.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Low-redshift ($z \simeq 0.1$) galaxy clustering observational benchmark as a function of stellar mass and colour.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — Source of the adopted cosmological parameters ($\Omega_{\rm m}$, $\Omega_{\rm b}$, $\Omega_\Lambda$, $h$, $\sigma_8$, $n_s$).[^raw]
 
 ## Entities Mentioned
 - [IllustrisTNG](../entities/illustristng.md) — Simulation suite analysed in this paper (TNG300, TNG100, and TNG50).
-- **AREPO** (`entities/arepo`, candidate) — Moving-mesh hydrodynamical simulation code.
+- [AREPO](../entities/arepo.md) — Moving-mesh hydrodynamical simulation code.
 - [Illustris](../entities/illustris.md) — Predecessor hydrodynamical simulation suite.
-- **EAGLE** (`entities/eagle`, candidate) — Comparison cosmological hydrodynamical simulation (including power spectrum ratio comparison).
+- [EAGLE](../entities/eagle.md) — Comparison cosmological hydrodynamical simulation (including power spectrum ratio comparison).
 - [Magneticum](../entities/magneticum.md) — Comparison cosmological hydrodynamical simulation project.
-- **Horizon-AGN** (`entities/horizon-agn`, candidate) — Comparison cosmological hydrodynamical simulation.
+- [Horizon-AGN](../entities/horizon-agn.md) — Comparison cosmological hydrodynamical simulation.
 - **MassiveBlack-II** (`entities/massiveblack-ii`, candidate) — Comparison cosmological hydrodynamical simulation.
-- **Millennium** (`entities/millennium`, candidate) — Dark-matter-only reference simulation for mass-resolution comparison.
+- [Millennium](../entities/millennium.md) — Dark-matter-only reference simulation for mass-resolution comparison.
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Observational galaxy clustering dataset at $z \simeq 0.1$.
 - [Dark Energy Survey (DES)](../entities/des.md) — Forthcoming/current survey motivation for precision non-linear galaxy bias predictions.
 - [Euclid](../entities/euclid.md) — Forthcoming galaxy redshift survey motivation.
@@ -94,7 +94,7 @@ The authors measure non-linear power spectra and two-point correlation functions
 
 ## Concepts Covered
 - [Halo Assembly Bias](../concepts/assembly-bias.md) — Secondary environmental/formation-history dependence of clustering beyond halo mass, naturally captured in hydrodynamical simulations unlike standard HOD/SHAM models.
-- **Galaxy Bias** (`concepts/galaxy-bias`, candidate) — Scale-, mass-, SFR-, and redshift-dependent relation between galaxy/halo clustering and the underlying matter field.
+- [Galaxy Bias](../concepts/galaxy-bias.md) — Scale-, mass-, SFR-, and redshift-dependent relation between galaxy/halo clustering and the underlying matter field.
 - **Baryonic Feedback Effects on Matter Power Spectrum** (`concepts/baryonic-effects-matter-power`, candidate) — Back-reaction of AGN feedback and galactic winds damping the total matter power spectrum up to $k \sim 10\,h\,\mathrm{Mpc}^{-1}$ while boosting small-scale dark matter clustering.
 - [Baryon Acoustic Oscillations (BAO)](../concepts/baryon-acoustic-oscillations.md) — Acoustic-scale distortions in Fourier-space tracer power spectra induced by scale-dependent bias and non-linear evolution.
 

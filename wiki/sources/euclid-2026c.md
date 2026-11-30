@@ -24,7 +24,7 @@ sources:
 # Euclid Collaboration (2026): Euclid preparation: XCVI. Cosmology Likelihood for Observables in Euclid (CLOE). 3. Inference and forecasts
 
 ## Summary
-This paper presents cosmological forecasts and Bayesian model-selection analyses for [Euclid](../entities/euclid.md) primary probes using the Cosmology Likelihood for Observables in Euclid (**CLOE** (`entities/cloe`, candidate)) coupled with the **cobaya** (`entities/cobaya`, candidate) framework and the **nautilus** (`entities/nautilus`, candidate) nested sampler, deployed reproducibly with **ESA datalabs** (`entities/esa-datalabs`, candidate).[^raw] The analysis evaluates weak lensing (WL), photometric galaxy clustering (GCph), galaxy-galaxy lensing (GGL), their photometric 3x2pt combination, and spectroscopic galaxy clustering (GCsp) across flat $\Lambda$CDM, time-varying dark energy ($w_0 w_a$CDM), non-flat ($\Omega_K$), and modified growth index ($\gamma_{\mathrm{MG}}$) cosmological models.[^raw]
+This paper presents cosmological forecasts and Bayesian model-selection analyses for [Euclid](../entities/euclid.md) primary probes using the Cosmology Likelihood for Observables in Euclid (**CLOE** (`entities/cloe`, candidate)) coupled with the [cobaya](../entities/cobaya.md) framework and the [nautilus](../entities/nautilus.md) nested sampler, deployed reproducibly with **ESA datalabs** (`entities/esa-datalabs`, candidate).[^raw] The analysis evaluates weak lensing (WL), photometric galaxy clustering (GCph), galaxy-galaxy lensing (GGL), their photometric 3x2pt combination, and spectroscopic galaxy clustering (GCsp) across flat $\Lambda$CDM, time-varying dark energy ($w_0 w_a$CDM), non-flat ($\Omega_K$), and modified growth index ($\gamma_{\mathrm{MG}}$) cosmological models.[^raw]
 
 The authors demonstrate strong complementarity between photometric and spectroscopic probes: WL tightly constrains $\Omega_{\mathrm{m}}$ and $\sigma_8$, whereas GCsp sharpens constraints on primordial parameters such as $\ln(10^{10} A_{\mathrm{s}})$ and spatial curvature $\Omega_K$.[^raw] Combining angular clustering and galaxy-galaxy lensing with shear in the 3x2pt analysis provides most of the photometric constraining power, while the full 3x2pt + GCsp combination achieves a dark energy Figure of Merit (FoM) exceeding 400 and delivers constraining power comparable to or surpassing [Planck Collaboration / CMB](../entities/planck.md).[^raw]
 
@@ -36,7 +36,7 @@ The authors demonstrate strong complementarity between photometric and spectrosc
 - **Photometric vs. spectroscopic nuisance priors:** Photometric nuisance parameters (multiplicative shear bias and per-bin redshift shifts) are prior-dominated by [Euclid](../entities/euclid.md) science requirements and are not significantly tightened by adding GCsp, though 3x2pt breaks degeneracies with cosmological parameters.[^raw]
 
 ## Key Equations & Formalism
-- *(Note: Explicit displayed equations were omitted from the truncated source excerpt provided for compilation.)* The formalism in the provided text evaluates likelihoods and Bayesian evidence $\ln E$ across cosmological parameter spaces spanning $\Lambda$CDM, time-varying dark energy $(w_0, w_a)$, spatial curvature $\Omega_K$, and growth index $\gamma_{\mathrm{MG}}$ extensions, sampled in 58–61 dimensions with **CLOE** (`entities/cloe`, candidate) and **nautilus** (`entities/nautilus`, candidate).[^raw]
+- *(Note: Explicit displayed equations were omitted from the truncated source excerpt provided for compilation.)* The formalism in the provided text evaluates likelihoods and Bayesian evidence $\ln E$ across cosmological parameter spaces spanning $\Lambda$CDM, time-varying dark energy $(w_0, w_a)$, spatial curvature $\Omega_K$, and growth index $\gamma_{\mathrm{MG}}$ extensions, sampled in 58–61 dimensions with **CLOE** (`entities/cloe`, candidate) and [nautilus](../entities/nautilus.md).[^raw]
 
 ## Table of Notations
 
@@ -57,8 +57,8 @@ The authors demonstrate strong complementarity between photometric and spectrosc
 ## Data, Mocks & Tools Used
 - [Euclid](../entities/euclid.md) — primary target survey for synthetic 3x2pt (WL, GCph, GGL) and GCsp forecast data vectors generated under flat $\Lambda$CDM.[^raw]
 - **CLOE** (`entities/cloe`, candidate) — Cosmology Likelihood for Observables in Euclid used to compute theoretical predictions and likelihoods.[^raw]
-- **cobaya** (`entities/cobaya`, candidate) — Bayesian inference framework interfacing with **CLOE** (`entities/cloe`, candidate).[^raw]
-- **nautilus** (`entities/nautilus`, candidate) — nested sampling engine used for high-dimensional (58–61 parameters) posterior sampling and Bayesian evidence $\ln E$ evaluation.[^raw]
+- [cobaya](../entities/cobaya.md) — Bayesian inference framework interfacing with **CLOE** (`entities/cloe`, candidate).[^raw]
+- [nautilus](../entities/nautilus.md) — nested sampling engine used for high-dimensional (58–61 parameters) posterior sampling and Bayesian evidence $\ln E$ evaluation.[^raw]
 - **ESA datalabs** (`entities/esa-datalabs`, candidate) — Open Science platform used for reproducible execution of the forecast pipeline.[^raw]
 
 ## Entities Mentioned
@@ -67,8 +67,8 @@ The authors demonstrate strong complementarity between photometric and spectrosc
 - [Dark Energy Survey (DES)](../entities/des.md) — current-generation galaxy survey benchmarked for $\sigma_8$ and $\Omega_{\mathrm{m}}$ precision gains.[^raw]
 - [KiDS](../entities/kids.md) — current-generation weak lensing survey benchmarked against [Euclid](../entities/euclid.md) 3x2pt forecasts.[^raw]
 - **CLOE** (`entities/cloe`, candidate) — likelihood code evaluated in this paper.[^raw]
-- **cobaya** (`entities/cobaya`, candidate) — cosmological sampling framework.[^raw]
-- **nautilus** (`entities/nautilus`, candidate) — nested sampler for posterior and evidence estimation.[^raw]
+- [cobaya](../entities/cobaya.md) — cosmological sampling framework.[^raw]
+- [nautilus](../entities/nautilus.md) — nested sampler for posterior and evidence estimation.[^raw]
 - **ESA datalabs** (`entities/esa-datalabs`, candidate) — Open Science computing environment.[^raw]
 
 ## Concepts Covered

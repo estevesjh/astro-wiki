@@ -108,7 +108,7 @@ Combining the weak lensing mass measurements with [Chandra X-ray Observatory](..
 - [Cluster miscentering](../concepts/miscentering.md) — impact of centre offsets on mass modelling and comparison of centre proxies against weak lensing mass maps.[^raw]
 - [Halo mass function](../concepts/halo-mass-function.md) — redshift evolution of cluster counts sensitive to dark energy.[^raw]
 - **Weak lensing magnification** (`concepts/weak-lensing-magnification`, candidate) — impact of $\mu$ on source density and redshift distribution.[^raw]
-- **Concentration-mass relation** (`concepts/concentration-mass-relation`, candidate) — impact of $c(M)$ priors and direct stacked constraint $c_\mathrm{200c} = 5.6^{+3.7}_{-1.8}$.[^raw]
+- [Concentration-mass relation](../concepts/concentration-mass-relation.md) — impact of $c(M)$ priors and direct stacked constraint $c_\mathrm{200c} = 5.6^{+3.7}_{-1.8}$.[^raw]
 - **Charge-transfer inefficiency (CTI)** (`concepts/charge-transfer-inefficiency`, candidate) — new diagnostic test for residual CTI in pointed cluster shear catalogues.[^raw]
 - **Photometric redshift calibration** (`concepts/photometric-redshift-calibration`, candidate) — CANDELS selection-matched $n(z)$ with HUDF outlier correction and cross-correlation validation.[^raw]
 

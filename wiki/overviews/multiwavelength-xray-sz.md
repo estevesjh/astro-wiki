@@ -3,97 +3,122 @@ type: Overview
 title: "Multiwavelength X-Ray & SZ Cluster Studies"
 description: "Synthesis of X-ray and Sunyaev-Zel'dovich galaxy cluster surveys, intracluster medium scaling relations, hydrostatic mass bias, and joint optical-weak-lensing mass calibration."
 tags: ["overview", "multiwavelength-calibration"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:51:16Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:33:38Z }
 sources:
-  - id: "bocquet-2019"
-    resource: "../sources/bocquet-2019.md"
-    title: "Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope"
-    author: "human:bocquet-s"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "shin-2019"
-    resource: "../sources/shin-2019.md"
-    title: "Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT"
-    author: "human:shin-t"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "klein-2019"
-    resource: "../sources/klein-2019.md"
-    title: "A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region"
-    author: "human:klein-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "grandis-2021a"
-    resource: "../sources/grandis-2021a.md"
-    title: "Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters"
-    author: "human:grandis-s"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "costanzi-2021"
-    resource: "../sources/costanzi-2021.md"
-    title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
-    author: "human:costanzi-m"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "chiu-2022"
-    resource: "../sources/chiu-2022.md"
-    title: "The eROSITA Final Equatorial-Depth Survey (eFEDS). X-ray observable-to-mass-and-redshift relations of galaxy clusters and groups with weak-lensing mass calibration from the Hyper Suprime-Cam Subaru Strategic Program survey"
-    author: "human:chiu-i-non"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "pop-2022"
-    resource: "../sources/pop-2022.md"
-    title: "Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations"
-    author: "human:ana-roxana-pop"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "chang-2023"
-    resource: "../sources/chang-2023.md"
-    title: "Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints"
-    author: "human:chang-c"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "grandis-2024"
-    resource: "../sources/grandis-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters"
-    author: "human:grandis-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "kluge-2024"
-    resource: "../sources/kluge-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey. Optical identification and properties of galaxy clusters and groups in the western galactic hemisphere"
-    author: "human:kluge-m"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "ghirardini-2024"
-    resource: "../sources/ghirardini-2024.md"
-    title: "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere"
-    author: "human:ghirardini-v"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "bocquet-2024a"
-    resource: "../sources/bocquet-2024a.md"
-    title: "SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets"
-    author: "human:bocquet-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "bocquet-2024b"
-    resource: "../sources/bocquet-2024b.md"
-    title: "SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos"
-    author: "human:bocquet-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "kleinebreil-2025"
-    resource: "../sources/kleinebreil-2025.md"
-    title: "The SRG/eROSITA All-Sky Survey: Weak lensing of eRASS1 galaxy clusters in KiDS-1000 and consistency checks with DES Y3 and HSC-Y3"
-    author: "human:kleinebreil-f"
-    last_modified: 2025-01-01T00:00:00Z
+  - id: "aymerich-2026"
+    resource: "../sources/aymerich-2026.md"
+    title: "Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations"
+    author: "human:aymerich-g"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "bleem-2026"
+    resource: "../sources/bleem-2026.md"
+    title: "Galaxy Clusters Selected via the Sunyaev-Zel'dovich Effect in 5 year data from the SPT-3G Main Survey"
+    author: "human:bleem-l-e"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "bocquet-2025"
     resource: "../sources/bocquet-2025.md"
     title: "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing"
     author: "human:bocquet-s"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "aymerich-2026"
-    resource: "../sources/aymerich-2026.md"
-    title: "Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations"
-    author: "human:aymerich-g"
+  - id: "camphuis-2026"
+    resource: "../sources/camphuis-2026.md"
+    title: "SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT-3G main field"
+    author: "human:camphuis-e"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ge-2025"
+    resource: "../sources/ge-2025.md"
+    title: "Cosmology from CMB lensing and delensed <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mi>E</mml:mi></mml:math></inline-formula> power spectra using 2019-2020 SPT-3G polarization data"
+    author: "human:ge-f"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "giles-2026"
+    resource: "../sources/giles-2026.md"
+    title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
+    author: "human:giles-p-a"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "hadzhiyska-2026"
+    resource: "../sources/hadzhiyska-2026.md"
+    title: "Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies"
+    author: "human:hadzhiyska-b"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "khalil-2026"
+    resource: "../sources/khalil-2026.md"
+    title: "eROSITA cosmology with galaxy groups: Hot gas budget out to the virial radius"
+    author: "human:khalil-h"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "kornoelje-2026"
+    resource: "../sources/kornoelje-2026.md"
+    title: "The SPT-deep Cluster Catalog: Sunyaev─Zel'dovich Selected Clusters from Combined SPT-3G and SPTpol Measurements over 100 Square Degrees"
+    author: "human:kornoelje-k"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "kovac-2025"
+    resource: "../sources/kovac-2025.md"
+    title: "Baryonification II: constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations"
+    author: "human:kovac-michael"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "marini-2025"
+    resource: "../sources/marini-2025.md"
+    title: "The impact of assembly history on the X-ray detectability of halos: From galaxy groups to galaxy clusters"
+    author: "human:marini-i"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "pilling-2026"
+    resource: "../sources/pilling-2026.md"
+    title: "The XMM Cluster Survey: Cross-Calibration of eROSITA and XMM using Dark Energy Survey Y3 Galaxy Clusters"
+    author: "human:pilling-j-e"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "popesso-2025a"
+    resource: "../sources/popesso-2025a.md"
+    title: "The perils of stacking optically selected groups in eROSITA data: The Magneticum perspective"
+    author: "human:popesso-p"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "popesso-2025b"
+    resource: "../sources/popesso-2025b.md"
+    title: "Average X-ray properties of galaxy groups: From Milky Way-like halos to massive clusters"
+    author: "human:popesso-p"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "qu-2026a"
+    resource: "../sources/qu-2026a.md"
+    title: "Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. I. Luminous red galaxies"
+    author: "human:qu-f-j"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "qu-2026b"
+    resource: "../sources/qu-2026b.md"
+    title: "Unified and Consistent Structure Growth Measurements from Joint ACT, SPT, and Planck CMB Lensing"
+    author: "human:qu-frank-j"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ramos-ceja-2026"
+    resource: "../sources/ramos-ceja-2026.md"
+    title: "The SRG/eROSITA all-sky survey: X-ray scaling relations of galaxy groups and clusters in the western Galactic hemisphere"
+    author: "human:ramos-ceja-m-e"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "ried-guachalla-2025"
+    resource: "../sources/ried-guachalla-2025.md"
+    title: "Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data"
+    author: "human:ried-guachalla-bernardita"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "sailer-2025"
+    resource: "../sources/sailer-2025.md"
+    title: "Cosmological constraints from the cross-correlation of DESI Luminous Red Galaxies with CMB lensing from Planck PR4 and ACT DR6"
+    author: "human:sailer-noah"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "seppi-2026a"
+    resource: "../sources/seppi-2026a.md"
+    title: "Bound or blown: The fate of hot gas in galaxy groups"
+    author: "human:seppi-r"
+    last_modified: 2026-01-01T00:00:00Z
+  - id: "siegel-2026a"
+    resource: "../sources/siegel-2026a.md"
+    title: "Joint X-Ray, Kinetic Sunyaev─Zeldovich, and Weak Lensing Measurements: Toward a Consensus Picture of Efficient Gas Expulsion from Groups and Clusters"
+    author: "human:siegel-jared-c"
     last_modified: 2026-01-01T00:00:00Z
   - id: "srinivasan-2026"
     resource: "../sources/srinivasan-2026.md"
     title: "Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters"
     author: "human:srinivasan-radhakrishnan"
     last_modified: 2026-01-01T00:00:00Z
-  - id: "giles-2026"
-    resource: "../sources/giles-2026.md"
-    title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
-    author: "human:giles-p-a"
+  - id: "zhang-2026a"
+    resource: "../sources/zhang-2026a.md"
+    title: "The SRG/eROSITA All-Sky Survey: Detection of shock-heated gas beyond the halo boundary into the accretion region"
+    author: "human:zhang-x"
     last_modified: 2026-01-01T00:00:00Z
 ---
 
@@ -101,74 +126,77 @@ sources:
 
 ## Big Picture
 
-Intracluster medium (ICM) selection via the thermal Sunyaev-Zel'dovich (SZ) effect and X-ray emission provides a physically grounded complement to optical cluster finding, because hot gas observables trace the three-dimensional gravitational potential with reduced sensitivity to line-of-sight [projection effects](../concepts/projection-effects.md) and aperture-induced [optical selection bias](../concepts/optical-selection-bias.md).[^shin-2019][^costanzi-2021] Across millimeter-wave surveys such as [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), [Atacama Cosmology Telescope (ACT)](../entities/act.md), and [Planck Collaboration / CMB](../entities/planck.md), and X-ray surveys from [ROSAT](../entities/rosat.md)/[RASS](../entities/rass.md) to [SRG/eROSITA (eRASS1)](../entities/erosita.md), modern [cluster cosmology](../concepts/cluster-cosmology.md) combines ICM detection with optical confirmation and weak gravitational lensing mass calibration from [Dark Energy Survey (DES)](../entities/des.md), [Hyper Suprime-Cam (HSC)](../entities/hsc.md), [KiDS](../entities/kids.md), and [Hubble Space Telescope (HST)](../entities/hst.md).[^bocquet-2019][^klein-2019][^bocquet-2024a][^ghirardini-2024]
+Galaxy clusters and groups selected via the [Sunyaev-Zel'dovich Effect](../concepts/sunyaev-zeldovich-effect.md) (SZ) and X-ray bremsstrahlung emission provide complementary windows into the intracluster medium (ICM), intragroup medium (IGrM), and [Cluster Cosmology](../concepts/cluster-cosmology.md).[^aymerich-2026][^bocquet-2025][^ramos-ceja-2026] Millimeter-wave SZ surveys—spanning all-sky [Planck](../entities/planck.md) catalogs and deep arcminute-resolution observations from [SPT-SZ](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), [SPT-3G](../entities/spt-3g.md), and [ACT](../entities/act.md)—select nearly mass-limited cluster samples out to $z \sim 2$ that are relatively insensitive to line-of-sight [Projection Effects](../concepts/projection-effects.md).[^bleem-2026][^kornoelje-2026][^srinivasan-2026] In parallel, X-ray observatories—building from the [ROSAT](../entities/rosat.md) All-Sky Survey ([RASS](../entities/rass.md)) to [Chandra](../entities/chandra.md), [XMM-Newton](../entities/xmm-newton.md), and the [eROSITA](../entities/erosita.md) All-Sky Survey (**eRASS1**, `entities/erass1`, candidate)—resolve thermodynamic ICM profiles, hot gas fractions ($f_{\mathrm{gas}}$), and X-ray scaling relations down into the galaxy group regime ($M_{500} \sim 10^{13}\text{--}10^{14}\,M_\odot$).[^aymerich-2026][^khalil-2026][^ramos-ceja-2026][^seppi-2026a]
 
-The field has progressed from early targeted weak-lensing and [Chandra](../entities/chandra.md) X-ray calibrations of 343 confirmed [SPT-SZ](../entities/spt-sz.md) clusters[^bocquet-2019] to large-area hierarchical Bayesian population analyses of 1,005 SPT clusters[^bocquet-2024a][^bocquet-2024b] and 5,259 eRASS1 cosmology clusters calibrated over thousands of square degrees with [DES Year 3](../entities/des-y3.md), [HSC-Y3](../entities/hsc-y3.md), and **KiDS-1000** (`entities/kids-1000`, candidate).[^grandis-2024][^ghirardini-2024][^kleinebreil-2025] Simultaneously, cross-matching ICM and optical catalogs—alongside [IllustrisTNG](../entities/illustristng.md) and [Magneticum](../entities/magneticum.md) hydrodynamical simulations—has clarified how AGN-driven breaks in ICM scaling relations, [hydrostatic mass bias](../concepts/hydrostatic-mass-bias.md), low-richness optical contaminants, and halo orientation or [assembly bias](../concepts/assembly-bias.md) govern both individual cluster masses and cosmological constraints on $\Omega_{\mathrm{m}}$, $\sigma_8$, and $S_8$.[^grandis-2021a][^pop-2022][^aymerich-2026][^srinivasan-2026]
+Because X-ray hydrostatic mass estimates suffer from [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md) ($1-b$) and ICM observables are shaped by non-gravitational [Baryonic Feedback](../concepts/baryonic-feedback.md), modern analyses anchor cluster mass scales through [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) with weak gravitational lensing from [DES](../entities/des.md) ([DES Y3](../entities/des-y3.md)), [KiDS](../entities/kids.md), [HSC](../entities/hsc.md), and [HST](../entities/hst.md).[^aymerich-2026][^bocquet-2025][^siegel-2026a] Combining SZ/X-ray cluster abundance, weak-lensing mass calibration, optical [redMaPPer](../entities/redmapper.md) and [MCMF](../entities/mcmf.md) follow-up, and spectroscopic kinematic SZ (kSZ) measurements with [DESI](../entities/desi.md) both tightens cosmological constraints on $S_8$ and $\Omega_{\rm m}$ and exposes sharp systematic questions regarding instrument cross-calibration, [Assembly Bias](../concepts/assembly-bias.md), and the efficiency of AGN gas expulsion.[^aymerich-2026][^pilling-2026][^siegel-2026a][^srinivasan-2026]
 
 ## Key Concepts
 
-- [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) — Jointly models SZ, X-ray, optical richness, and weak-lensing observables within hierarchical Bayesian population likelihoods while accounting for selection functions, contamination mixture models, and correlated intrinsic scatter.[^bocquet-2019][^bocquet-2024a][^ghirardini-2024]
-- [Cluster Cosmology](../concepts/cluster-cosmology.md) — Constrains $\Omega_{\mathrm{m}}$, $\sigma_8$, neutrino mass $\sum m_\nu$, and the [dark energy equation of state](../concepts/dark-energy-equation-of-state.md) by comparing unbinned ICM-selected cluster abundances against the [halo mass function](../concepts/halo-mass-function.md).[^bocquet-2019][^bocquet-2024b][^ghirardini-2024] Combining 1,005 SPT clusters with [DES Year 3](../entities/des-y3.md) $3\times 2\mathrm{pt}$ breaks the $\Omega_{\mathrm{m}}$–$\sigma_8$ degeneracy to reach $S_8 = 0.796 \pm 0.013$.[^bocquet-2025]
-- [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md) — Quantifies departures from hydrostatic equilibrium via $(1-b)$ in X-ray mass proxies and [Planck](../entities/planck.md) SZ–mass relations.[^aymerich-2026] Jointly fitting [Planck](../entities/planck.md) PSZ2 counts with [Chandra](../entities/chandra.md) hydrostatic masses and [DES Year 3](../entities/des-y3.md) shear profiles yields $(1-b) = 0.844^{+0.055}_{-0.062}$ for fixed bias and favors a mass-evolving slope $\alpha = 0.272 \pm 0.094$.[^aymerich-2026]
-- [Stacked Cluster Weak Lensing ($\Delta\Sigma$)](../concepts/weak-lensing-deltasigma.md) — Anchors absolute ICM observable–mass scaling relations across [DES Year 3](../entities/des-y3.md), [HSC-Y3](../entities/hsc-y3.md), **KiDS-1000** (`entities/kids-1000`, candidate), Magellan/Megacam, and [HST](../entities/hst.md), achieving $5.6\%$–$9.4\%$ systematic mass precision in targeted follow-up and a $\sim 2\%$ baryonic systematic floor at $z < 0.6$ in eRASS1.[DES Y3 + eRASS1][^bocquet-2019][^chiu-2022][^grandis-2024][^kleinebreil-2025]
-- [Mass-Richness Relation](../concepts/mass-richness-relation.md) and [Cluster Richness](../concepts/cluster-richness.md) — Calibrated independently using SZ and X-ray selected samples to reveal low-mass group contaminants ($\sim 3\text{--}5 \times 10^{13}\,M_\odot$) at low optical richness that flatten the inferred optical richness–mass slope ($B \sim 0.75$).[^grandis-2021a][^costanzi-2021]
-- [Optical Selection Bias](../concepts/optical-selection-bias.md) and [Projection Effects](../concepts/projection-effects.md) — Explain both the low $S_8 = 0.65 \pm 0.04$ inferred in purely optical [DES Year 1](../entities/des-y1.md) cluster cosmology (shifted upward by projection modeling when anchored to [SPT-SZ](../entities/spt-sz.md)) and the $\sim 10\%$ richness boost ($\lambda_{\rm round}/\lambda_{\rm ellip} \approx 1.10 \pm 0.03$) in round-BCG clusters matched to SZ detections.[^costanzi-2021][^srinivasan-2026]
-- [Baryonic Feedback](../concepts/baryonic-feedback.md) — Drives a smooth break in ICM X-ray and SZ scaling relations between $M_{500{\rm crit}} \sim 3\times 10^{13}\,M_\odot$ and $2\times 10^{14}\,M_\odot$ in TNG300, steepening simple power-law $Y_{\rm SZ}$–$M$ fits ($\alpha_{\rm SPL} = 2.036^{+0.021}_{-0.016}$) above self-similarity ($5/3$), while eFEDS observations confirm steeper-than-self-similar $L_{\mathrm{X}}$–$M_{500}$ scaling at $\approx 3\sigma$.[^chiu-2022][^pop-2022]
-- [Miscentering](../concepts/miscentering.md) and [Percolation](../concepts/percolation.md) — Require joint calibration using [Chandra](../entities/chandra.md) X-ray centroids, [Magneticum](../entities/magneticum.md) offsets, and SZ–optical separations to avoid biasing inner weak-lensing shear profiles and optical counterpart matching.[^bocquet-2024a][^grandis-2024][^aymerich-2026][^giles-2026]
-- [Splashback Radius](../concepts/splashback-radius.md) — Measured around [SPT-SZ](../entities/spt-sz.md) ($r_{\rm sp, SPT} = 2.37^{+0.51}_{-0.48}\,h^{-1}\mathrm{Mpc}$) and **ACTPol** (`entities/actpol`, candidate) clusters in agreement with $\Lambda$CDM simulations, demonstrating that the $\sim 2\sigma$ smaller $r_{\rm sp}$ around [redMaPPer](../entities/redmapper.md) clusters stems from optical selection systematics rather than dark matter physics.[^shin-2019]
-- [Assembly Bias](../concepts/assembly-bias.md) — Manifests when splitting SZ-selected [SPT-SZ](../entities/spt-sz.md) and [ACT](../entities/act.md) clusters by BCG ellipticity: round-BCG systems show $\sim 30\%$ higher galaxy concentrations and lower blue fractions, while elliptical-BCG systems exhibit an unexpected 2-halo excess at $R > 6\,h^{-1}\mathrm{Mpc}$.[^srinivasan-2026]
-- [$S_8$ Tension](../concepts/s8-tension.md) — Tested directly across ICM probes, with SPT+DES+HST ($1.1\sigma$ from [Planck](../entities/planck.md) CMB), eRASS1 ($S_8 = 0.86 \pm 0.01$, consistent with CMB), and [Planck](../entities/planck.md) PSZ2+DES Y3 ($S_8 = 0.791^{+0.023}_{-0.021}$, $1.6\sigma$ from CMB) showing no severe CMB discrepancy, yet exhibiting a $2.9\sigma$ tension between PSZ2 and eRASS1.[^ghirardini-2024][^bocquet-2024b][^aymerich-2026]
-- [Photometric Redshifts](../concepts/photometric-redshifts.md) and [Cosmic Shear](../concepts/cosmic-shear.md) — Form the shared weak-lensing infrastructure (`SOM-PZ`, [BPZ](../entities/bpz.md), [DNF](../entities/dnf.md), [Metacalibration](../entities/metacalibration.md), [GalSim](../entities/galsim.md) obscuration modeling) across [DES Year 3](../entities/des-y3.md), [HSC-Y3](../entities/hsc-y3.md), and **KiDS-1000** (`entities/kids-1000`, candidate), where photo-$z$ calibration dominates systematic uncertainties at $z > 0.6$ and negligible cross-covariance with large-scale $3\times 2\mathrm{pt}$ enables multiprobe combinations.[^chang-2023][^grandis-2024][^kleinebreil-2025][^bocquet-2025]
+- [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) — Jointly constrains cluster mass–observable scaling relations by linking SZ detections and X-ray ICM observables to stacked weak-lensing shear profiles ([DES Y3](../entities/des-y3.md), [HST](../entities/hst.md)) and optical/IR counterparts ([MCMF](../entities/mcmf.md), [redMaPPer](../entities/redmapper.md)).[^aymerich-2026][^bleem-2026][^bocquet-2025]
+- [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md) — Quantifies departures from hydrostatic equilibrium in X-ray mass estimates via $(1-b)$; combining *Planck* PSZ2 counts with *Chandra* hydrostatic masses, DES Y3 shear, and BAO yields $(1-b) = 0.844^{+0.055}_{-0.062}$ globally, with data favoring a mass-evolving slope $\alpha = 0.272 \pm 0.094$.[^aymerich-2026]
+- [Sunyaev-Zel'dovich Effect](../concepts/sunyaev-zeldovich-effect.md) — Both thermal SZ (tSZ) cluster selection (reaching 4.5 confirmed clusters $\mathrm{deg}^{-2}$ in 5-year [SPT-3G](../entities/spt-3g.md) data and $M_{500c}$ down to $1.0 \times 10^{14}\,M_\odot/h_{70}$ in SPT-Deep) and stacked spectroscopic kSZ profiles (up to $18\sigma$ in [DESI](../entities/desi.md) DR2 LRGs $\times$ [ACT](../entities/act.md) DR6) probe gas pressure and ionized baryon density.[^bleem-2026][^kornoelje-2026][^qu-2026a]
+- **ICM Scaling Relations** (`concepts/icm-scaling-relations`, candidate) — Relations among $L_{\mathrm{X}}$, $T_{\mathrm{X}}$, $M_{\mathrm{gas}}$, $Y_{\mathrm{X}}$, and $M_{500}$ measured across 3,061 eRASS1 systems ($0.05 < z < 1.07$) and down to Milky Way-mass halos via [eROSITA](../entities/erosita.md) eFEDS stacking show slopes significantly flatter than self-similarity due to non-gravitational feedback, while redshift evolution remains broadly self-similar to $z \sim 1.2$.[^popesso-2025b][^ramos-ceja-2026]
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) — AGN feedback redistributes hot gas out to and beyond $R_{500}$ and $r_{200\mathrm{m}}$, flattening inner X-ray surface brightness profiles ($\beta = 0.38 \pm 0.04$ within $[0.15\text{--}1]\,R_{500c}$ vs. $\beta = 0.76 \pm 0.19$ across $R_{500c}\text{--}R_{200c}$), driving sub-cosmic $f_{\mathrm{gas}}$, and suppressing the small-scale matter power spectrum by $\sim 10\%\text{--}25\%$ at $k = 1\text{--}5\,h\,\mathrm{Mpc}^{-1}$.[^khalil-2026][^kovac-2025][^siegel-2026a]
+- [Weak Lensing Excess Surface Mass Density](../concepts/weak-lensing-deltasigma.md) and [Galaxy-Galaxy Lensing](../concepts/galaxy-galaxy-lensing.md) — Anchor absolute halo masses for [Planck](../entities/planck.md) PSZ2, [SPT-SZ](../entities/spt-sz.md)/[SPTpol](../entities/sptpol.md)/[SPT-3G](../entities/spt-3g.md), [eROSITA](../entities/erosita.md), and [DESI](../entities/desi.md) kSZ samples while marginalizing over [Photometric Redshifts](../concepts/photometric-redshifts.md) ([BPZ](../entities/bpz.md)) and [metacalibration](../entities/metacalibration.md) shear systematics.[^aymerich-2026][^bocquet-2025][^siegel-2026a]
+- [Cluster Cosmology](../concepts/cluster-cosmology.md) and [S8 Tension](../concepts/s8-tension.md) — SPT cluster abundance + DES Y3 $3\times 2\mathrm{pt}$ breaks $\Omega_{\rm m}$–$\sigma_8$ degeneracies to yield $S_8 = 0.796 \pm 0.013$ ($1.6\%$ precision), consistent with *Planck* PSZ2 + *Chandra* + DES Y3 + BAO ($S_8 = 0.791^{+0.023}_{-0.021}$ for fixed $1-b$), while APS joint [CMB Lensing](../concepts/cmb-lensing.md) reaches $1.6\%$ precision on $S_8^{\mathrm{CMBL}}$.[^aymerich-2026][^bocquet-2025][^qu-2026b]
+- [Optical Selection Bias](../concepts/optical-selection-bias.md), [Projection Effects](../concepts/projection-effects.md), [Miscentering](../concepts/miscentering.md), and [Percolation](../concepts/percolation.md) — Joint optical–SZ/X-ray tests quantify line-of-sight richness boosts ($\lambda_{\rm round}/\lambda_{\rm ellip} \approx 1.10 \pm 0.03$), miscentering distributions calibrated against X-ray peaks, mis-percolation pairs, and scatter in optical luminosity proxies ($M_{\mathrm{lum}}$) that contaminates stacked X-ray bins below $10^{13}\,M_\odot$.[^aymerich-2026][^giles-2026][^popesso-2025a][^srinivasan-2026]
+- [Assembly Bias](../concepts/assembly-bias.md) and [Brightest Cluster Galaxy](../concepts/brightest-cluster-galaxy.md) Properties — BCG ellipticity at fixed SZ mass traces both line-of-sight orientation and halo formation history, separating earlier-forming, higher-concentration round-BCG clusters from elliptical-BCG systems with elevated 2-halo bias; similarly, X-ray detectability in groups correlates with late-time accretion versus early AGN gas expulsion.[^marini-2025][^srinivasan-2026]
+- [Halo Mass Function](../concepts/halo-mass-function.md), [Halo Model](../concepts/halo-model.md), and [NFW Profile](../concepts/nfw-profile.md) — Underpin forward modeling of cluster counts and stacked profiles; eRASS:4 X-ray stacking detects shock-heated accretion gas at $12\sigma$ in $1\text{--}2\,r_{200\mathrm{m}}$, placing the 1-halo to 2-halo transition at $\sim r_{200\mathrm{m}}$, while kSZ profiles reject dark-matter-tracing NFW gas distributions.[^qu-2026a][^ried-guachalla-2025][^zhang-2026a]
+- [Bayesian Inference](../concepts/bayesian-inference.md) and [Baryon Acoustic Oscillations](../concepts/baryon-acoustic-oscillations.md) — Hierarchical Bayesian likelihoods, `MBProj2D` multi-band posteriors, normalizing-flow posterior combination, and DESI DR2 BAO anchors tie cluster/CMB probes together across [Dark Energy](../concepts/dark-energy.md) parameter space.[^aymerich-2026][^bocquet-2025][^camphuis-2026][^ramos-ceja-2026]
 
 ## Key Entities
 
-- [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), and [SPT-3G](../entities/spt-3g.md) — Provide deep millimeter-wave SZ cluster catalogs spanning $2500\,\mathrm{deg}^2$ (SPT-SZ, $\sim 18\,\mu\mathrm{K}\text{-arcmin}$), $2800\,\mathrm{deg}^2$ (SPTpol ECS, $\sim 30\text{--}40\,\mu\mathrm{K}\text{-arcmin}$), and $500\,\mathrm{deg}^2$ (SPTpol 500d, $\sim 5\text{--}6\,\mu\mathrm{K}\text{-arcmin}$), totaling 1,005 confirmed clusters across $0.25 < z < 1.78$ ($>98\%$ purity in the $3567\,\mathrm{deg}^2$ [DES](../entities/des.md) overlap), plus CMB lensing maps cross-correlated with [DES Year 3](../entities/des-y3.md).[^bocquet-2019][^chang-2023][^bocquet-2024a][^bocquet-2025]
-- [SRG/eROSITA (eRASS1)](../entities/erosita.md) — Delivers the largest ICM-selected cluster catalog to date: 434 secure clusters/groups in the $140\,\mathrm{deg}^2$ eFEDS verification field and 12,247 optically confirmed clusters over $13,116\,\mathrm{deg}^2$ in eRASS1 (with a 5,259-cluster cosmology sample at $\sim 94\%$ purity over $12,791\,\mathrm{deg}^2$), probing down into the galaxy group regime ($\bar{M}_{500c} \approx 1.5 \times 10^{14}\,h^{-1}M_\odot$).[^chiu-2022][^grandis-2024][^kluge-2024][^ghirardini-2024]
-- [Planck Collaboration / CMB](../entities/planck.md) — Supplies the 439-cluster PSZ2 cosmological sample, primary CMB anisotropy benchmarks, and CMB lensing maps used in [DES Year 3](../entities/des-y3.md) cross-correlations.[^bocquet-2019][^chang-2023][^aymerich-2026]
-- [Atacama Cosmology Telescope (ACT)](../entities/act.md) and **Atacama Cosmology Telescope Polarimeter (ACTPol)** (`entities/actpol`, candidate) — Provide SZ-selected cluster catalogs for splashback radius measurements, BCG-ellipticity orientation/assembly bias tests, and confirmation of virialised gas in [redMaPPer](../entities/redmapper.md) clusters below the eRASS1 extended-source threshold.[^shin-2019][^srinivasan-2026][^giles-2026]
-- [Chandra X-ray Observatory](../entities/chandra.md) and [XMM-Newton](../entities/xmm-newton.md) — Provide high-resolution X-ray follow-up for $Y_\mathrm{X}$ and $M_{\mathrm{gas}}$ scaling relations (89 SPT-SZ clusters), hydrostatic mass calibration of PSZ2 clusters, 70 X-ray centroids for miscentering calibration, and deep verification of unmatched [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) systems.[^bocquet-2019][^bocquet-2024a][^aymerich-2026][^giles-2026]
-- [ROSAT](../entities/rosat.md) and [RASS](../entities/rass.md) — Preceded [eROSITA](../entities/erosita.md) in all-sky X-ray surveys; optical follow-up of 20,152 2RXS candidates in [DES Year 3](../entities/des-y3.md) produced the MARD-Y3 catalog of 1,086–2,171 clusters out to $z \sim 1.1$.[^klein-2019]
-- [Dark Energy Survey (DES)](../entities/des.md), [DES Year 1](../entities/des-y1.md), and [DES Year 3](../entities/des-y3.md) — Provide the optical photometry, [Metacalibration](../entities/metacalibration.md) weak-lensing shear profiles (288–688 SPT clusters, 2,201 eRASS1 clusters, and 439 PSZ2 clusters), $3\times 2\mathrm{pt}$ probes, and [redMaPPer](../entities/redmapper.md) catalogs central to multiwavelength cross-calibration.[^grandis-2021a][^grandis-2024][^bocquet-2025][^aymerich-2026]
-- [Hyper Suprime-Cam (HSC)](../entities/hsc.md), [HSC-Y3](../entities/hsc-y3.md), [KiDS](../entities/kids.md), **KiDS-1000** (`entities/kids-1000`, candidate), [HST](../entities/hst.md), [WISE](../entities/wise.md), [Spitzer](../entities/spitzer.md), and [DESI](../entities/desi.md) — Supply complementary weak-lensing mass calibration (313 eFEDS clusters in HSC S19A, 237 eRASS1 clusters in KiDS-1000, 39 high-$z$ SPT clusters in HST-39), mid-IR high-$z$ confirmation ($z > 1.1$), and Legacy Surveys DR9/DR10 imaging for eRASS1 optical identification.[^chiu-2022][^bocquet-2024a][^kluge-2024][^kleinebreil-2025]
-- [MCMF](../entities/mcmf.md), [redMaPPer](../entities/redmapper.md), and **eROMaPPer** (`entities/erompper`, candidate) — Perform optical cluster identification and richness estimation: [MCMF](../entities/mcmf.md) cleans RASS/2RXS and SPT candidates to $>98\%$ purity via $f_{\rm cont}$ thresholds, while **eROMaPPer** (`entities/erompper`, candidate) extends [redMaPPer](../entities/redmapper.md) to 12,247 eRASS1 clusters over $13,116\,\mathrm{deg}^2$ with $\delta z/(1+z) \lesssim 0.005$ photo-$z$ accuracy.[^klein-2019][^bocquet-2024a][^kluge-2024]
-- [IllustrisTNG](../entities/illustristng.md), [Illustris](../entities/illustris.md), and [Magneticum](../entities/magneticum.md) — Provide magnetohydrodynamical mocks (`Mock-X`, TNG300 surface mass density maps, and X-ray miscentering offsets) used to model AGN-driven scaling-relation breaks and calibrate weak-lensing mass biases.[^pop-2022][^grandis-2024]
+- [Planck](../entities/planck.md) — Space-based CMB mission whose PSZ2 catalog (439 cosmological clusters) and PR4 lensing maps anchor hydrostatic mass bias studies and joint CMB lensing constraints.[^aymerich-2026][^qu-2026b][^sailer-2025]
+- [SPT-SZ](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), and [SPT-3G](../entities/spt-3g.md) — South Pole Telescope surveys spanning $5,200~\mathrm{deg}^2$ (1,005 clusters in `bocquet-2025`), the $100~\mathrm{deg}^2$ SPT-Deep field (500 candidates at [CMB-S4](../entities/cmb-s4.md)-like noise levels), and the $1,500~\mathrm{deg}^2$ 5-year SPT-3G Main catalog ($4,480$ candidates at $\xi \ge 5$ with $>99\%$ purity).[^bleem-2026][^bocquet-2025][^camphuis-2026][^ge-2025][^kornoelje-2026]
+- [ACT](../entities/act.md) — Atacama Cosmology Telescope DR6 maps provide high-resolution tSZ cluster selections, CMB lensing, and high-significance ($7.5\sigma\text{--}18\sigma$) spectroscopic kSZ measurements when cross-correlated with [DESI](../entities/desi.md) LRGs, BGS, and ELGs.[^hadzhiyska-2026][^qu-2026a][^qu-2026b][^ried-guachalla-2025][^srinivasan-2026]
+- [eROSITA](../entities/erosita.md) (and [eSASS](../entities/esass.md)) — Delivers the western Galactic hemisphere **eRASS1** (`entities/erass1`, candidate) catalog (12,247 primary clusters; 3,061 high-purity scaling-relation systems), high-exposure DES Y3 overlap censuses, eRASS:4 circumcluster outskirts stacking, 2MRS group gas budgets, and deep eFEDS stacking.[^giles-2026][^khalil-2026][^pilling-2026][^popesso-2025b][^ramos-ceja-2026][^zhang-2026a]
+- [XMM-Newton](../entities/xmm-newton.md) and [XCS](../entities/xcs.md) — Provide pointed and serendipitous X-ray spectroscopy/imaging for the 49-group **X-GAP** (`entities/x-gap`, candidate) project, external confirmation of eRASS1-unmatched [DES Y3](../entities/des-y3.md) clusters, and direct cross-calibration with [eROSITA](../entities/erosita.md) across 114 DES-XCS-eRO clusters using **XGA** (`entities/xga`, candidate) and **DAXA** (`entities/daxa`, candidate).[^giles-2026][^pilling-2026][^seppi-2026a]
+- [Chandra](../entities/chandra.md) — Calibrates X-ray hydrostatic masses for *Planck* PSZ2 clusters and anchors cluster miscentering priors alongside X-ray peaks.[^aymerich-2026]
+- [ROSAT](../entities/rosat.md) and [RASS](../entities/rass.md) — Underpin legacy X-ray all-sky selection models (such as the RASS/[SDSS](../entities/sdss.md) selection function forward-modeled for X-GAP) and pre-eROSITA reference samples (**eeHIFLUGCS**, `entities/eehiflugcs`, candidate).[^pilling-2026][^seppi-2026a]
+- [DES](../entities/des.md) ([DES Y3](../entities/des-y3.md)), [KiDS](../entities/kids.md), [HSC](../entities/hsc.md), [HST](../entities/hst.md), [Spitzer](../entities/spitzer.md), [WISE](../entities/wise.md), [GAMA](../entities/gama.md), [SDSS](../entities/sdss.md), and [DESI](../entities/desi.md) — Optical, infrared, and spectroscopic surveys providing weak-lensing shear calibration, photometric/spectroscopic redshifts, optical group priors, and kSZ velocity reconstructions.[^bleem-2026][^bocquet-2025][^kornoelje-2026][^popesso-2025b][^qu-2026a][^siegel-2026a]
+- [redMaPPer](../entities/redmapper.md) and [MCMF](../entities/mcmf.md) — Optical/IR cluster finders and confirmation algorithms cross-matched against eRASS1, SPT-3G, SPT-Deep, and ACT.[^bleem-2026][^giles-2026][^kornoelje-2026][^pilling-2026][^srinivasan-2026]
+- [FLAMINGO](../entities/flamingo.md), [BAHAMAS](../entities/bahamas.md), [Magneticum](../entities/magneticum.md), [IllustrisTNG](../entities/illustristng.md), [Illustris](../entities/illustris.md), [EAGLE](../entities/eagle.md), and [SIMBA](../entities/simba.md) — Hydrodynamical simulation suites and synthetic lightcones used to test AGN feedback models, mock X-ray/kSZ selection functions, and interpret $f_{\mathrm{gas}}$, $L_{\mathrm{X}}$–$T$, and outskirts gas profiles.[^khalil-2026][^marini-2025][^popesso-2025a][^ramos-ceja-2026][^seppi-2026a][^siegel-2026a][^zhang-2026a]
+- [Rubin Observatory / LSST](../entities/rubin-lsst.md) and [CMB-S4](../entities/cmb-s4.md) — Next-generation optical and CMB surveys whose anticipated depth and precision are benchmarked by SPT-Deep noise levels and DESI kSZ forecasts ($S/N \sim 48$ for LSST `redMaGiC`).[^kornoelje-2026][^ried-guachalla-2025]
 
 ## Relationships
 
-- [Multiwavelength Calibration calibrates Cluster Cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — Jointly constrains scaling relations, selection functions, and cosmological parameters across SPT, Planck, eROSITA, and RASS samples without relying on external informative mass priors.[^bocquet-2019][^bocquet-2024b][^ghirardini-2024]
-- [Weak Lensing ($\Delta\Sigma$) calibrates Hydrostatic Mass Bias](../relationships/weak-lensing-deltasigma-calibrates-hydrostatic-mass-bias.md) — Combines [DES Year 3](../entities/des-y3.md) tangential shear profiles with [Chandra](../entities/chandra.md) hydrostatic masses on [Planck](../entities/planck.md) PSZ2 clusters to measure $(1-b) = 0.844^{+0.055}_{-0.062}$ and test mass-dependent bias evolution.[^aymerich-2026]
-- [SPT-SZ calibrates redMaPPer](../relationships/spt-sz-calibrates-redmapper.md) and [DES Y1 vs SPT-SZ](../relationships/des-y1-vs-spt-sz.md) — Cross-matching 1,005 [DES Year 1](../entities/des-y1.md) [redMaPPer](../entities/redmapper.md) clusters ($\hat{\lambda} > 40$) with [SPT-SZ](../entities/spt-sz.md) yields 207 confirmations, diagnosing low-richness contamination and resolving the [DES Y1 tensions with Planck](../relationships/des-y1-tensions-with-planck.md) when projection effects are modeled.[^grandis-2021a][^costanzi-2021]
-- [Multiwavelength Calibration calibrates redMaPPer](../relationships/multiwavelength-calibration-calibrates-redmapper.md) — Uses ICM-selected [SPT-SZ](../entities/spt-sz.md), [ACT](../entities/act.md), and [eROSITA](../entities/erosita.md) datasets to separate optical projection/orientation boosts ($\sim 10\%$ in round-BCG systems), splashback bias, and survey flux limits from genuine halo physics.[^shin-2019][^srinivasan-2026][^giles-2026]
-- [DES Y3 calibrates eROSITA](../relationships/des-y3-calibrates-erosita.md) and [Multiwavelength Calibration calibrates eROSITA](../relationships/multiwavelength-calibration-calibrates-erosita.md) — Anchors the eRASS1 X-ray count-rate–to–mass relation across 2,588 overlapping clusters in [DES Year 3](../entities/des-y3.md) (2,201 clusters, raw WL S/N $= 92$), [KiDS](../entities/kids.md) (237 clusters), and [HSC-Y3](../entities/hsc-y3.md), establishing cross-survey consistency across Stage-III lensing datasets.[^grandis-2024][^ghirardini-2024][^kleinebreil-2025]
-- **eROMaPPer extends redMaPPer** — Adapts red-sequence cluster finding to X-ray-selected [eROSITA](../entities/erosita.md) candidates across DESI Legacy Surveys DR9/DR10, achieving $>95\%$ optical completeness at $z > 0.05$.[^kluge-2024]
-- [Chandra calibrates Miscentering](../relationships/chandra-calibrates-miscentering.md) — Uses 70 [Chandra](../entities/chandra.md) X-ray centroids in SPT analyses and X-ray centers in [Planck](../entities/planck.md) PSZ2 analyses to empirically anchor optical and SZ miscentering distributions.[^bocquet-2024a][^aymerich-2026]
-- [DES Y3 cross-correlates ACT](../relationships/des-y3-cross-correlates-act.md) and [DES Y3 vs HSC-Y3](../relationships/des-y3-vs-hsc-y3.md) — Extends optical–CMB cross-correlations to [SPT-SZ](../entities/spt-sz.md) and [Planck](../entities/planck.md) CMB lensing maps with systematics 1–2 orders of magnitude below statistical errors, while cross-checking eRASS1 lensing profiles across DES Y3, KiDS-1000, and HSC-Y3.[^chang-2023][^kleinebreil-2025]
-- [Projection Effects biases Optical Selection Bias](../relationships/projection-effects-biases-optical-selection-bias.md), [Mass-Richness Relation](../relationships/projection-effects-biases-mass-richness-relation.md), and [Assembly Bias](../relationships/projection-effects-biases-assembly-bias.md) — Demonstrate that correlated large-scale structure, orientation, and halo assembly history intertwine in optical richness selection, motivating multiwavelength SZ/X-ray validation.[^costanzi-2021][^srinivasan-2026]
+- [Multiwavelength Calibration calibrates Cluster Cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — Weak-lensing mass calibration and multi-probe combinations break mass-observable and $\Omega_{\rm m}$–$\sigma_8$ degeneracies in *Planck* and SPT cosmology.[^aymerich-2026][^bocquet-2025]
+- [DES Y3 calibrates Hydrostatic Mass Bias](../relationships/des-y3-calibrates-hydrostatic-mass-bias.md) and [Weak Lensing DeltaSigma calibrates Hydrostatic Mass Bias](../relationships/weak-lensing-deltasigma-calibrates-hydrostatic-mass-bias.md) — DES Y3 tangential shear profiles directly constrain $(1-b)$ and its mass dependence in *Planck* PSZ2 clusters.[^aymerich-2026]
+- [DES Y3 calibrates eROSITA](../relationships/des-y3-calibrates-erosita.md) and [Multiwavelength Calibration calibrates eROSITA](../relationships/multiwavelength-calibration-calibrates-erosita.md) — Shared DES Y3 weak-lensing mass calibration frames both eRASS1 cosmology/scaling relations and direct comparisons with *Planck* PSZ2.[^aymerich-2026][^ramos-ceja-2026]
+- [eROSITA vs XMM-Newton](../relationships/erosita-vs-xmm-newton.md) — Across 114 matched DES Y3 `redMaPPer` clusters, [XMM-Newton](../entities/xmm-newton.md) measures $28 \pm 7\%$ higher $T_{\rm X}$, $19 \pm 6\%$ higher $L_{\mathrm{X,soft}}$, and $34 \pm 7\%$ higher $L_{\mathrm{X,bol}}$ than [eROSITA](../entities/erosita.md), producing a normalization offset in $T_{\rm X}$–$\lambda_{\rm RM}$.[^pilling-2026]
+- [SPT-SZ calibrates redMaPPer](../relationships/spt-sz-calibrates-redmapper.md) and [Multiwavelength Calibration calibrates redMaPPer](../relationships/multiwavelength-calibration-calibrates-redmapper.md) — SZ/X-ray-selected samples benchmark optical richness completeness, selection bias, and BCG orientation/assembly effects in DES `redMaPPer`.[^bleem-2026][^giles-2026][^kornoelje-2026][^srinivasan-2026]
+- [Chandra calibrates Miscentering](../relationships/chandra-calibrates-miscentering.md) — X-ray centers calibrate optical and SZ cluster miscentering distributions used in weak-lensing mass modeling.[^aymerich-2026]
+- [DES Y3 cross-correlates ACT](../relationships/des-y3-cross-correlates-act.md) and [DESI cross-correlates ACT](../relationships/desi-cross-correlates-act.md) — Combining DES/KiDS/HSC galaxy-galaxy lensing and DESI spectroscopy with ACT DR6 kSZ and CMB lensing maps pins down halo masses and circumgalactic gas expulsion.[^hadzhiyska-2026][^qu-2026a][^ried-guachalla-2025][^sailer-2025][^siegel-2026a]
+- [Baryonic Feedback tensions-with FLAMINGO](../relationships/baryonic-feedback-tensions-with-flamingo.md) — Joint ACT kSZ + eRASS1 $f_{\mathrm{gas}}$ measurements conflict at $>8\sigma$ with fiducial FLAMINGO and favor its strongest-feedback ($-8\sigma$) run, whereas local unstacked group X-ray samples disagree with that extreme model.[^khalil-2026][^kovac-2025][^seppi-2026a][^siegel-2026a]
 
 ## Open Questions and Contradictions
 
-- **Tension between Planck PSZ2 and eROSITA eRASS1 cluster cosmology:** Despite sharing the [DES Year 3](../entities/des-y3.md) weak-lensing mass calibration framework, the [Planck](../entities/planck.md) PSZ2 + [Chandra](../entities/chandra.md) + DES Y3 analysis ($S_8 = 0.791^{+0.023}_{-0.021}$ baseline; $S_8 = 0.814^{+0.019}_{-0.020}$ with mass-evolving bias) is in $2.9\sigma$ tension with [eROSITA](../entities/erosita.md) eRASS1 ($S_8 = 0.86 \pm 0.01$), and cluster-by-cluster mass comparisons indicate that mass calibration differences are not the origin of this discrepancy.[^ghirardini-2024][^aymerich-2026]
-- **Mass-dependent hydrostatic bias evolution vs. constant $(1-b)$:** [Planck](../entities/planck.md) PSZ2 counts combined with [Chandra](../entities/chandra.md) and [DES Year 3](../entities/des-y3.md) data favor a positive mass-evolution slope $\alpha = 0.272 \pm 0.094$ for $(1-b)$ over a constant hydrostatic mass bias, raising $S_8$ and shifting $\Omega_{\mathrm{m}}$ from $0.312^{+0.018}_{-0.024}$ to $0.353^{+0.025}_{-0.031}$, requiring tighter physical calibration of non-thermal pressure support across mass and redshift.[^aymerich-2026]
-- **Low-mass group scaling breaks and AGN feedback:** TNG300 simulations predict a smooth AGN-driven break in X-ray and SZ scaling relations across $M_{500{\rm crit}} \sim 3\times 10^{13}\text{--}2\times 10^{14}\,M_\odot$, while eFEDS finds $L_{\mathrm{X}}$ steeper than self-similarity at $\approx 3\sigma$ even as $T_{\mathrm{X}}$, $M_{\mathrm{g}}$, and $Y_{\mathrm{X}}$ remain within $\lesssim 1.7\sigma$ of self-similar trends; constraining these group-scale breaks and high-$z$ ($z > 0.6$) photo-$z$ errors is critical for eRASS1 cosmology.[^chiu-2022][^pop-2022][^grandis-2024]
-- **BCG ellipticity as a mixed tracer of orientation and assembly bias:** Matching SZ-selected [SPT-SZ](../entities/spt-sz.md) and [ACT](../entities/act.md) clusters to [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) confirms the predicted $\sim 10\%$ richness orientation boost for round-BCG systems, yet the identical 1-halo $\Delta\Sigma$ profiles and unexpected 2-halo excess ($R > 6\,h^{-1}\mathrm{Mpc}$) for elliptical-BCG clusters diverge from pure-orientation simulations and point to coupled concentration and SZ selection effects.[^srinivasan-2026]
-- **Unmatched optical clusters in shallow X-ray surveys:** High-exposure ($\approx 500\,\mathrm{s}$) eRASS1 observations confirm that unmatched [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) clusters ($\lambda_{\rm RM} > 50$) follow the same $L_\mathrm{X}$–richness relation as matched systems and drop out primarily due to higher redshift, lower richness, and point-source confusion (7 of 12 unmatched clusters coincide with eRASS1 point sources within $30''$), underscoring the need to model AGN point-source blending and flux limits in joint optical–X-ray censuses.[^giles-2026]
-- **Mild dark-energy extensions in SPT + Planck fits:** While flat $\Lambda$CDM fits to SPT + DES + HST and SPT + DES $3\times 2\mathrm{pt}$ are concordant with CMB measurements, flat $w$CDM combinations of SPT clusters with [Planck](../entities/planck.md) yield $w = -1.34^{+0.22}_{-0.15}$ ($2.2\sigma$ from $w = -1$), leaving open whether residual high-redshift mass-calibration systematics or statistical fluctuations drive the shift.[^bocquet-2024b][^bocquet-2025]
+- **$2.9\sigma$ *Planck* PSZ2 vs. eROSITA eRASS1 $S_8$ Tension:** Even though *Planck* PSZ2 + *Chandra* (`aymerich-2026`, yielding $S_8 = 0.791^{+0.023}_{-0.021}$ for fixed $1-b$ and $0.814^{+0.019}_{-0.020}$ for mass-evolving $1-b$) uses the same DES Y3 weak-lensing mass calibration framework as eRASS1, the two cluster cosmology constraints differ by $2.9\sigma$, and cluster-by-cluster mass comparisons rule out mass-calibration offsets as the underlying cause.[^aymerich-2026]
+- **Contradictory AGN Feedback Constraints Between kSZ + Stacked eRASS1 and Local Group X-ray Studies:** Joint ACT kSZ + eRASS1 $f_{\mathrm{gas}}$ + GGL analyses (`siegel-2026a`) and baryonification fits (`kovac-2025`) reject fiducial FLAMINGO ($>8\sigma$) in favor of extreme gas expulsion matching FLAMINGO $f_{\mathrm{gas}}-8\sigma$, and eRASS1 $L_{\mathrm{X}}$–$T$ (`ramos-ceja-2026`) favors strong/stronger FLAMINGO feedback at $kT > 3~\mathrm{keV}$. Conversely, unstacked individual-group X-ray analyses rule out FLAMINGO $f_{\mathrm{gas}}-8\sigma$ at $4.4\sigma$ in X-GAP (`seppi-2026a`, favoring $\mathrm{f_{gas}}-2\sigma$ with $f_{\mathrm{gas}} = 6.1\%$) and at $2.5\sigma\text{--}8.6\sigma$ in 2MRS–eRASS1 (`khalil-2026`, matching fiducial FLAMINGO and BAHAMAS), leaving selection effects, mass/redshift trends, and radial coverage ($R_{500}$ vs. $>R_{200}$) under active debate.[^khalil-2026][^kovac-2025][^ramos-ceja-2026][^seppi-2026a][^siegel-2026a]
+- **Unresolved X-ray Observatory Temperature and Luminosity Offsets:** Systematic differences between [XMM-Newton](../entities/xmm-newton.md) and [eROSITA](../entities/erosita.md) ($28 \pm 7\%$ in $T_{\rm X}$, $19 \pm 6\%$ in $L_{\mathrm{X,soft}}$, and $34 \pm 7\%$ in $L_{\mathrm{X,bol}}$) complicate joint thermodynamic scaling relations and highlight the need to reconcile pre-eROSITA and eROSITA gas-fraction calibrations.[^kovac-2025][^pilling-2026][^siegel-2026a]
+- **Mass Dependence of Hydrostatic Bias and ICM Concentration:** Evidence for a mass-evolving hydrostatic bias slope ($\alpha = 0.272 \pm 0.094$) in *Planck* PSZ2 clusters[^aymerich-2026] and unresolved tension over whether X-ray-undetected groups possess higher or lower dark-matter concentrations than detected systems[^popesso-2025b] remain open challenges for forward-modeling selection functions.[^marini-2025]
+- **Optical Proxy Contamination, Assembly Bias, and Dusty SZ Fill-In:** Below $10^{13}\,M_\odot$, optical mass-proxy ($M_{\mathrm{lum}}$) scatter and AGN/XRB emission ($63\text{--}66\%$ AGN, $5\text{--}15\%$ XRB) dominate stacked X-ray profiles[^popesso-2025a]; at cluster scales, BCG ellipticity couples SZ selection to [Assembly Bias](../concepts/assembly-bias.md)[^srinivasan-2026], and high-redshift dusty star-forming galaxies partially fill in $z > 1$ tSZ decrements unless controlled with multi-band 220 GHz or cILC cleaning.[^bleem-2026][^kornoelje-2026]
 
-[^bocquet-2019]: Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope. S. Bocquet et al. 2019.
-[^shin-2019]: Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT. T. Shin et al. 2019.
-[^klein-2019]: A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region. M. Klein et al. 2019.
-[^grandis-2021a]: Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters. S. Grandis et al. 2021.
-[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. M. Costanzi et al. 2021.
-[^chiu-2022]: The eROSITA Final Equatorial-Depth Survey (eFEDS). X-ray observable-to-mass-and-redshift relations of galaxy clusters and groups with weak-lensing mass calibration from the Hyper Suprime-Cam Subaru Strategic Program survey. I.-N. Chiu et al. 2022.
-[^pop-2022]: Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations. A.-R. Pop et al. 2022.
-[^chang-2023]: Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints. C. Chang et al. 2023.
-[^grandis-2024]: The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters. S. Grandis et al. 2024.
-[^kluge-2024]: The SRG/eROSITA All-Sky Survey. Optical identification and properties of galaxy clusters and groups in the western galactic hemisphere. M. Kluge et al. 2024.
-[^ghirardini-2024]: The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere. V. Ghirardini et al. 2024.
-[^bocquet-2024a]: SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets. S. Bocquet et al. 2024.
-[^bocquet-2024b]: SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos. S. Bocquet et al. 2024.
-[^kleinebreil-2025]: The SRG/eROSITA All-Sky Survey: Weak lensing of eRASS1 galaxy clusters in KiDS-1000 and consistency checks with DES Y3 and HSC-Y3. F. Kleinebreil et al. 2025.
-[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. S. Bocquet et al. 2025.
-[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. G. Aymerich et al. 2026.
-[^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. R. Srinivasan et al. 2026.
-[^giles-2026]: A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region. P. A. Giles et al. 2026.
+[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. human:aymerich-g. 2026.
+[^bleem-2026]: Galaxy Clusters Selected via the Sunyaev-Zel'dovich Effect in 5 year data from the SPT-3G Main Survey. human:bleem-l-e. 2026.
+[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. human:bocquet-s. 2025.
+[^camphuis-2026]: SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT-3G main field. human:camphuis-e. 2026.
+[^ge-2025]: Cosmology from CMB lensing and delensed <inline-formula><mml:math><mml:mi>E</mml:mi><mml:mi>E</mml:mi></mml:math></inline-formula> power spectra using 2019-2020 SPT-3G polarization data. human:ge-f. 2025.
+[^giles-2026]: A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region. human:giles-p-a. 2026.
+[^hadzhiyska-2026]: Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. II. Bright galaxy survey and emission-line galaxies. human:hadzhiyska-b. 2026.
+[^khalil-2026]: eROSITA cosmology with galaxy groups: Hot gas budget out to the virial radius. human:khalil-h. 2026.
+[^kornoelje-2026]: The SPT-deep Cluster Catalog: Sunyaev─Zel'dovich Selected Clusters from Combined SPT-3G and SPTpol Measurements over 100 Square Degrees. human:kornoelje-k. 2026.
+[^kovac-2025]: Baryonification II: constraining feedback with X-ray and kinematic Sunyaev-Zel'dovich observations. human:kovac-michael. 2025.
+[^marini-2025]: The impact of assembly history on the X-ray detectability of halos: From galaxy groups to galaxy clusters. human:marini-i. 2025.
+[^pilling-2026]: The XMM Cluster Survey: Cross-Calibration of eROSITA and XMM using Dark Energy Survey Y3 Galaxy Clusters. human:pilling-j-e. 2026.
+[^popesso-2025a]: The perils of stacking optically selected groups in eROSITA data: The Magneticum perspective. human:popesso-p. 2025.
+[^popesso-2025b]: Average X-ray properties of galaxy groups: From Milky Way-like halos to massive clusters. human:popesso-p. 2025.
+[^qu-2026a]: Precision kinematic Sunyaev-Zel'dovich measurements across halo mass and redshift with DESI DR2 and ACT DR6. I. Luminous red galaxies. human:qu-f-j. 2026.
+[^qu-2026b]: Unified and Consistent Structure Growth Measurements from Joint ACT, SPT, and Planck CMB Lensing. human:qu-frank-j. 2026.
+[^ramos-ceja-2026]: The SRG/eROSITA all-sky survey: X-ray scaling relations of galaxy groups and clusters in the western Galactic hemisphere. human:ramos-ceja-m-e. 2026.
+[^ried-guachalla-2025]: Backlighting extended gas halos around luminous red galaxies: Kinematic Sunyaev-Zel'dovich effect from DESI Y1 and ACT data. human:ried-guachalla-bernardita. 2025.
+[^sailer-2025]: Cosmological constraints from the cross-correlation of DESI Luminous Red Galaxies with CMB lensing from Planck PR4 and ACT DR6. human:sailer-noah. 2025.
+[^seppi-2026a]: Bound or blown: The fate of hot gas in galaxy groups. human:seppi-r. 2026.
+[^siegel-2026a]: Joint X-Ray, Kinetic Sunyaev─Zeldovich, and Weak Lensing Measurements: Toward a Consensus Picture of Efficient Gas Expulsion from Groups and Clusters. human:siegel-jared-c. 2026.
+[^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. human:srinivasan-radhakrishnan. 2026.
+[^zhang-2026a]: The SRG/eROSITA All-Sky Survey: Detection of shock-heated gas beyond the halo boundary into the accretion region. human:zhang-x. 2026.

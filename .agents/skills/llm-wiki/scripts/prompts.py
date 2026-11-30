@@ -7,12 +7,20 @@ ASTRO_VOCABULARY = """Canonical Entity IDs (use these exact slugs whenever appli
   entities/des-y1         DES Year 1
   entities/des-y3         DES Year 3
   entities/sdss           Sloan Digital Sky Survey (SDSS)
+  entities/boss           BOSS / eBOSS
+  entities/2df            2dF Galaxy Redshift Survey
+  entities/desi           Dark Energy Spectroscopic Instrument (DESI)
+  entities/euclid         Euclid Mission
   entities/rubin-lsst     Vera C. Rubin Observatory / LSST
   entities/lsstcam        LSST Camera (LSSTCam)
   entities/lsst-desc      LSST Dark Energy Science Collaboration (DESC)
+  entities/hsc            Hyper Suprime-Cam (HSC)
+  entities/kids           Kilo-Degree Survey (KiDS)
   entities/spt-sz         South Pole Telescope (SPT-SZ)
   entities/sptpol         SPTpol
+  entities/act            Atacama Cosmology Telescope (ACT)
   entities/erosita        SRG/eROSITA (eRASS1)
+  entities/rosat          ROSAT
   entities/chandra        Chandra X-ray Observatory
   entities/xmm-newton     XMM-Newton
   entities/hst            Hubble Space Telescope (HST)
@@ -22,26 +30,53 @@ ASTRO_VOCABULARY = """Canonical Entity IDs (use these exact slugs whenever appli
   entities/buzzard        Buzzard mock galaxy catalogs
   entities/cardinal       Cardinal mock galaxy catalogs
   entities/aardvark       Aardvark simulations
+  entities/illustristng   IllustrisTNG simulations
+  entities/eagle          EAGLE simulations
+  entities/flamingo       FLAMINGO simulations
+  entities/bahamas        BAHAMAS simulations
+  entities/magneticum     Magneticum simulations
+  entities/millennium     Millennium / Millennium-XXL simulations
   entities/dark-emulator  Dark Emulator
   entities/ccl            Core Cosmology Library (CCL)
+  entities/camb           CAMB Boltzmann solver
+  entities/emcee          emcee MCMC sampler
+  entities/multinest      MultiNest nested sampler
   entities/detf           Dark Energy Task Force (DETF)
 
 Canonical Concept IDs (use these exact slugs whenever applicable):
-  concepts/cluster-cosmology          Cosmology from galaxy cluster counts and mass calibration
-  concepts/cluster-richness           Optical richness estimator (lambda)
-  concepts/weak-lensing-deltasigma    Stacked cluster weak lensing excess surface mass density (DeltaSigma)
-  concepts/optical-selection-bias     Optical cluster selection bias (b_sel / DeltaSigma boost)
-  concepts/projection-effects         Line-of-sight projection effects (uncorrelated + correlated LSS)
-  concepts/miscentering               Cluster miscentering offset P(R_mis) and f_cen
-  concepts/mass-richness-relation     Mass-observable / richness-mass scaling relation P(lambda|M,z)
-  concepts/halo-mass-function         Halo mass function dn/dM
-  concepts/splashback-radius          Splashback radius R_sp / physical halo boundary
-  concepts/percolation                Cluster finder percolation / masking and blending
-  concepts/halo-model                 1-halo + 2-halo + halo-matter correlation model
-  concepts/multiwavelength-calibration Joint optical + SZ / X-ray mass calibration
-  concepts/s8-tension                 S_8 / sigma_8 cosmological tension across probes
-  concepts/assembly-bias              Halo assembly bias
-  concepts/psf-and-sensor-effects     PSF, brighter-fatter effect, and focal-plane sensor systematics"""
+  concepts/cluster-cosmology             Cosmology from galaxy cluster counts and mass calibration
+  concepts/cluster-richness              Optical richness estimator (lambda)
+  concepts/weak-lensing-deltasigma       Stacked cluster weak lensing excess surface mass density (DeltaSigma)
+  concepts/optical-selection-bias        Optical cluster selection bias (b_sel / DeltaSigma boost)
+  concepts/projection-effects            Line-of-sight projection effects (uncorrelated + correlated LSS)
+  concepts/miscentering                  Cluster miscentering offset P(R_mis) and f_cen
+  concepts/mass-richness-relation        Mass-observable / richness-mass scaling relation P(lambda|M,z)
+  concepts/halo-mass-function            Halo mass function dn/dM
+  concepts/nfw-profile                   Navarro-Frenk-White (NFW) density profile
+  concepts/splashback-radius             Splashback radius R_sp / physical halo boundary
+  concepts/percolation                   Cluster finder percolation / masking and blending
+  concepts/halo-model                    1-halo + 2-halo + halo-matter correlation model
+  concepts/multiwavelength-calibration   Joint optical + SZ / X-ray mass calibration
+  concepts/hydrostatic-mass-bias         X-ray / SZ hydrostatic equilibrium mass bias (1 - b)
+  concepts/s8-tension                    S_8 / sigma_8 cosmological tension across probes
+  concepts/assembly-bias                 Halo assembly bias
+  concepts/galaxy-quenching              Environmental and satellite galaxy quenching in groups/clusters
+  concepts/brightest-cluster-galaxy      Brightest Cluster Galaxies (BCGs) and central assembly
+  concepts/intracluster-light            Intracluster light (ICL) and diffuse stellar component
+  concepts/ram-pressure-stripping        Ram-pressure stripping of cluster galaxies
+  concepts/morphology-density-relation   Galaxy morphology-density relation in clusters
+  concepts/stellar-mass-function         Galaxy stellar mass function and luminosity function
+  concepts/baryon-acoustic-oscillations  Baryon Acoustic Oscillations (BAO) standard ruler
+  concepts/cosmic-shear                  Cosmic shear 2-point correlation and power spectra
+  concepts/intrinsic-alignments          Intrinsic galaxy alignments in weak lensing
+  concepts/redshift-space-distortions    Redshift-space distortions (RSD) and growth rate
+  concepts/baryonic-feedback             AGN/supernova baryonic feedback on matter power & profiles
+  concepts/cmb-lensing                   CMB gravitational lensing and cluster CMB-lensing mass
+  concepts/dark-energy                   Dark energy equation of state (w0, wa) & cosmic acceleration
+  concepts/photometric-redshifts         Photometric redshift estimation and calibration
+  concepts/bayesian-inference            Bayesian hierarchical modeling, MCMC, and SBI
+  concepts/covariance-estimation         Covariance estimation, Hartlap correction, and Fisher forecasts
+  concepts/psf-and-sensor-effects        PSF, brighter-fatter effect, and focal-plane sensor systematics"""
 
 
 def system_prompt(schema: str, templates: str) -> str:
@@ -144,14 +179,18 @@ Each object MUST have these exact keys:
 
 ENTITY_PROMPT = """Create the OKF v0.2 `Entity` page `{cid}` using ONLY the supporting source summaries below.
 
-Copy these frontmatter keys verbatim:
-  generated: {generated}
-  sources:
-{sources_block}
-
-Set `type: Entity` first, `title`, one-sentence `description`, and `tags: ["<survey|telescope|simulation|code|catalog|collaboration>", "<domain>"]`.
+Output frontmatter with ONLY these keys:
+```
+---
+type: Entity
+title: "<Display Title>"
+description: "<One crisp sentence summarizing this entity.>"
+tags: ["<survey|telescope|simulation|code|catalog|collaboration>", "<domain>"]
+---
+```
+Do NOT output `sources:`, `generated:`, or bottom `[^id]: ...` footnote definition lines (Python injects all three deterministically).
 Follow the Entity template (`Overview`, `Key Facts`, `Relevance`, `Related`, `Source History`).
-Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` definitions.
+Cite factual claims inline with `[^<id>]` using ONLY allowed source IDs: {source_ids}.
 
 <existing_pages>
 {existing_pages}
@@ -164,15 +203,20 @@ Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` defi
 
 CONCEPT_PROMPT = """Create the OKF v0.2 `Concept` page `{cid}` using ONLY the supporting source summaries below.
 
-Copy these frontmatter keys verbatim:
-  generated: {generated}
-  sources:
-{sources_block}
-
-Set `type: Concept` first, `title`, one-sentence `description`, and `tags: ["<physical-effect|observable|method|scaling-relation|systematic|model>", "<domain>"]`.
+Output frontmatter with ONLY these keys:
+```
+---
+type: Concept
+title: "<Display Title>"
+description: "<One crisp sentence summarizing this concept.>"
+tags: ["<physical-effect|observable|method|scaling-relation|systematic|model>", "<domain>"]
+---
+```
+Do NOT output `sources:`, `generated:`, or bottom `[^id]: ...` footnote definition lines (Python injects all three deterministically).
 Follow the Concept template (`Definition`, `Mathematical Formulation`, `How It Works`, `Key Points`, `Measurement & Model Evolution`, `Applications`, `Related Concepts`, `Source History`).
+Write all inline math directly with `$...$` (never wrap `$...$` in backticks).
 In `Measurement & Model Evolution`, order results newest-first and mark older constraints/models `*superseded by*` newer sources where applicable.
-Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` definitions.
+Cite factual claims inline with `[^<id>]` using ONLY allowed source IDs: {source_ids}.
 
 <existing_pages>
 {existing_pages}
@@ -183,7 +227,7 @@ Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` defi
 </supporting_sources>"""
 
 
-REL_PLAN_PROMPT = """Given these ingested astrophysics source summaries and the promoted Entity/Concept IDs, propose 8 to 12 high-value `Relationship` pages capturing explicit scientific comparisons, tensions, calibration chains, bias mechanisms, or extensions.
+REL_PLAN_PROMPT = """Given these ingested astrophysics source summaries and the promoted Entity/Concept IDs, propose 10 to 16 high-value `Relationship` pages capturing explicit scientific comparisons, tensions, calibration chains, bias mechanisms, or extensions across all covered astrophysics themes (cluster cosmology, optical selection, weak lensing, multiwavelength X-ray/SZ, galaxy evolution/BCG/ICL, LSS/BAO/cosmic shear, baryonic feedback/CMB lensing, and statistical inference/photo-z/ML).
 
 Return ONLY a JSON array of objects:
 [
@@ -214,16 +258,18 @@ Only reference IDs in `<promoted_ids>` and source IDs in `<source_ids>`.
 
 RELATIONSHIP_PROMPT = """Create the OKF v0.2 `Relationship` page `{cid}` (`{a}` `{relation}` `{b}`) using ONLY the supporting source summaries below.
 
-Copy these frontmatter keys verbatim:
-  generated: {generated}
-  relation: "{relation}"
-  between: ["{a}", "{b}"]
-  sources:
-{sources_block}
-
-Set `type: Relationship` first, `title: "{title}"`, one-sentence `description`, and `tags`.
+Output frontmatter with ONLY these keys:
+```
+---
+type: Relationship
+title: "{title}"
+description: "<One crisp sentence summarizing this relationship.>"
+tags: ["relationship", "{relation}"]
+---
+```
+Do NOT output `sources:`, `generated:`, `relation:`, `between:`, or bottom `[^id]: ...` footnote definition lines (Python injects them deterministically).
 Follow the Relationship template (`Summary`, `Key Differences`, `Evidence`, `Tradeoffs / Physical Mechanism`, `Related`, `Source History`).
-Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` definitions.
+Cite factual claims inline with `[^<id>]` using ONLY allowed source IDs: {source_ids}.
 
 <existing_pages>
 {existing_pages}
@@ -236,15 +282,19 @@ Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` defi
 
 OVERVIEW_PROMPT = """Create the OKF v0.2 `Overview` page `{cid}` titled "{title}" focusing on: {scope}.
 
-Copy these frontmatter keys verbatim:
-  generated: {generated}
-  sources:
-{sources_block}
-
-Set `type: Overview` first, `title: "{title}"`, one-sentence `description`, and `tags: ["overview", "{domain_tag}"]`.
+Output frontmatter with ONLY these keys:
+```
+---
+type: Overview
+title: "{title}"
+description: "<One crisp sentence summarizing this overview.>"
+tags: ["overview", "{domain_tag}"]
+---
+```
+Do NOT output `sources:`, `generated:`, or bottom `[^id]: ...` footnote definition lines (Python injects all three deterministically).
 Follow the Overview template (`Big Picture`, `Key Concepts`, `Key Entities`, `Relationships`, `Open Questions and Contradictions`).
 Link generously to existing pages under `../concepts/`, `../entities/`, `../relationships/`, and `../sources/` using ONLY paths listed in `<existing_pages>`.
-Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` definitions.
+Cite factual claims inline with `[^<id>]` using ONLY allowed source IDs: {source_ids}.
 
 <existing_pages>
 {existing_pages}
@@ -262,12 +312,14 @@ Do NOT output YAML frontmatter (`---`) and do NOT output bottom `[^id]: ...` foo
 
 Structure the body with:
 1. `# Master Table of Notations`
-2. `## Conventions & Cross-Paper Discrepancies` — concise bullets noting key notation splits (e.g., $\\lambda$ vs $\\lambda^{{\\rm ob}}$ vs $\\lambda^{{\\rm tr}}$, $M_{{200m}}$ vs $M_{{500c}}$, $h$-scaling in $\\Delta\\Sigma$ and $R_\\lambda$), cited with `[^<source-id>]` and linked to relevant `../concepts/*.md` pages.
+2. `## Conventions & Cross-Paper Discrepancies` — concise bullets noting key notation splits (e.g., $\\lambda$ vs $\\lambda^{{\\rm ob}}$ vs $\\lambda^{{\\rm tr}}$, $M_{{200m}}$ vs $M_{{500c}}$, $h$-scaling in $\\Delta\\Sigma$ and $R_\\lambda$, IMF/stellar-mass conventions, BAO $\\alpha_\\parallel/\\alpha_\\perp$), cited with `[^<source-id>]` and linked to relevant `../concepts/*.md` pages.
 3. Grouped Markdown tables (`| Symbol | Meaning | Units / Convention | Key Papers |`) under:
    - `## Cosmology & Background`
    - `## Cluster Richness, Projection & Selection Bias`
    - `## Weak Lensing & Halo Structure`
    - `## Multiwavelength (X-ray, SZ) & Scaling Relations`
+   - `## Galaxy Evolution, Stellar Populations & ICM`
+   - `## Large-Scale Structure, BAO, Cosmic Shear & Statistics`
    - `## Instrumentation, Surveys & PSF`
 4. In `Key Papers`, link top papers as `[<sid>](../sources/<sid>.md)` and cite claims/rows with `[^<source-id>]` using ONLY valid IDs from `{source_ids}`.
 5. Write every mathematical symbol directly as `$...$` with NO backticks around `$...$` (e.g., `$\\lambda$`, `$b_{{\\rm sel}}$`, NEVER `` `$b_{{\\rm sel}}$` ``), so Obsidian renders KaTeX properly.

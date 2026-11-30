@@ -61,7 +61,7 @@ The stacked lensing signal is detected for both the flux-limited and volume-limi
 
 - [DES Year 3](../entities/des-y3.md) — Flux-limited and volume-limited [redMaPPer cluster finder](../entities/redmapper.md) galaxy cluster catalogs.[^raw]
 - [SPTpol](../entities/sptpol.md) — 500 $\mathrm{deg}^2$ CMB temperature maps at 95 GHz and 150 GHz used to construct the tSZ-free gradient map and small-scale lensing reconstruction.[^raw]
-- **HEALPix** (`entities/healpix`, candidate) — Spherical pixelization and harmonic analysis routines.[^raw]
+- [HEALPix](../entities/healpix.md) — Spherical pixelization and harmonic analysis routines.[^raw]
 - [CAMB](../entities/camb.md) — Cosmological Boltzmann calculations.[^raw]
 - **Sehgal Simulations** (`entities/sehgal-sims`, candidate) — Used for tSZ bias checks in CMB-cluster lensing reconstruction (per `tsz_bias_checks_sehgal_sims.pdf`).[^raw]
 
@@ -76,7 +76,7 @@ The stacked lensing signal is detected for both the flux-limited and volume-limi
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — CMB experiment referenced for Eddington/Malmquist bias corrections in cluster abundance analyses.
 - [CMB-S4](../entities/cmb-s4.md) — Future low-noise CMB experiment motivated for polarization- and temperature-based cluster lensing.
 - [CAMB](../entities/camb.md) — Cosmological Boltzmann solver acknowledged in the analysis.
-- **HEALPix** (`entities/healpix`, candidate) — Pixelization library acknowledged in the analysis.
+- [HEALPix](../entities/healpix.md) — Pixelization library acknowledged in the analysis.
 
 ## Concepts Covered
 

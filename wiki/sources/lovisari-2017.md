@@ -28,14 +28,14 @@ Lovisari et al. (2017) investigate the X-ray morphological properties of galaxy 
 
 Starting from the 189 clusters in the ESZ catalog (188 true detections above $S/N > 6$ and $|b| > 15^\circ$ spanning $0.01 \le z \le 0.55$), the authors analyze 150 clusters with usable [XMM-Newton](../entities/xmm-newton.md) data (155 observed, excluding 5 completely flared observations).[^raw] They extract background-subtracted, vignetting-corrected 0.3–2 keV images at 4.1 arcsec resolution, fit surface brightness profiles with a double $\beta$-model after removing point sources and visible substructures, and determine $R_{500}$ and $M_{500}$ iteratively from spectral temperatures and the $M$–$Y_X$ relation.[^raw]
 
-Across eight morphological parameters—central electron density ($n_e$), cuspiness ($cusp$), surface-brightness concentration ($c$), centroid shift ($w$), multipole power ratios ($P_3/P_0$, $P_4/P_0$, and $P_2/P_0$), Gini coefficient ($Gini$), and ellipticity ($ell$)—the authors find that $c$ and $w$ are the most effective indicators for distinguishing relaxed and disturbed clusters.[^raw] They report no mass dependence in cluster dynamical state and confirm, through comparison with **REXCESS** (`entities/rexcess`, candidate), that Planck ESZ clusters tend to be more disturbed than X-ray-selected samples.[^raw]
+Across eight morphological parameters—central electron density ($n_e$), cuspiness ($cusp$), surface-brightness concentration ($c$), centroid shift ($w$), multipole power ratios ($P_3/P_0$, $P_4/P_0$, and $P_2/P_0$), Gini coefficient ($Gini$), and ellipticity ($ell$)—the authors find that $c$ and $w$ are the most effective indicators for distinguishing relaxed and disturbed clusters.[^raw] They report no mass dependence in cluster dynamical state and confirm, through comparison with [REXCESS](../entities/rexcess.md), that Planck ESZ clusters tend to be more disturbed than X-ray-selected samples.[^raw]
 
 ## Key Claims & Measurements
 - Analyzed 150 Planck ESZ clusters with usable [XMM-Newton](../entities/xmm-newton.md) observations out of 188 true ESZ clusters ($S/N > 6$, $|b| > 15^\circ$, $0.01 \le z \le 0.55$; 155 observed in total, 5 excluded due to complete soft-proton flaring).[^raw]
 - Computed eight morphological parameters ($n_e$, $cusp$, $c$, $w$, $P_3/P_0$, $P_4/P_0$, $Gini$, $ell$) within $0.5 R_{500}$ (and $R_{500}$ when the cluster fits within the [XMM-Newton](../entities/xmm-newton.md) field of view) and classified clusters dynamically into relaxed (`R`), mixed (`M`), and disturbed (`D`) states.[^raw]
 - Found that concentration ($c$) and centroid shift ($w$) are the two best morphological parameters for separating relaxed and disturbed galaxy clusters, and provided selection thresholds for isolating the most relaxed or most disturbed systems.[^raw]
 - Found no dependence of the cluster dynamical state on cluster mass.[^raw]
-- Confirmed by comparison with **REXCESS** (`entities/rexcess`, candidate) clusters that SZ-selected Planck ESZ clusters include a higher fraction of disturbed systems than X-ray-selected samples.[^raw]
+- Confirmed by comparison with [REXCESS](../entities/rexcess.md) clusters that SZ-selected Planck ESZ clusters include a higher fraction of disturbed systems than X-ray-selected samples.[^raw]
 - Assumed a flat $\Lambda$CDM cosmology with $H_0 = 70\text{ km s}^{-1}\text{ Mpc}^{-1}$, $\Omega_\Lambda = 0.7$, and $\Omega_m = 0.3$.[^raw]
 
 ## Key Equations & Formalism
@@ -77,7 +77,7 @@ Across eight morphological parameters—central electron density ($n_e$), cuspin
 ## Data, Mocks & Tools Used
 - [Planck Collaboration / CMB](../entities/planck.md) — Early Sunyaev-Zel'dovich (ESZ) cluster catalog (188 true clusters, $S/N > 6$, $|b| > 15^\circ$) used as the parent sample.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — Archival EPIC MOS and pn X-ray observations (processed with XMM SAS v16.0.0) for 150 ESZ clusters.[^raw]
-- **REXCESS** (`entities/rexcess`, candidate) — Representative X-ray-selected cluster sample used as the morphological comparison benchmark.[^raw]
+- [REXCESS](../entities/rexcess.md) — Representative X-ray-selected cluster sample used as the morphological comparison benchmark.[^raw]
 - [XSPEC](../entities/xspec.md) — X-ray spectral fitting package used with an absorbed APEC thermal plasma model in 0.3–10 keV.[^raw]
 - [CIAO](../entities/ciao.md) — Used via `dmfilth` to refill holes left after removing point-like X-ray sources.[^raw]
 
@@ -87,7 +87,7 @@ Across eight morphological parameters—central electron density ($n_e$), cuspin
 - [Chandra X-ray Observatory](../entities/chandra.md) — Referenced for comparison regarding PSF effects on concentration measurements.[^raw]
 - [SRG/eROSITA (eRASS1)](../entities/erosita.md) — Discussed as a future survey where low photon counts will require scaling relations rather than direct temperature/mass profiles.[^raw]
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Referenced via previous morphological comparisons between SPT-selected and X-ray-selected samples.[^raw]
-- **REXCESS** (`entities/rexcess`, candidate) — X-ray-selected reference sample compared against Planck ESZ.[^raw]
+- [REXCESS](../entities/rexcess.md) — X-ray-selected reference sample compared against Planck ESZ.[^raw]
 
 ## Concepts Covered
 - **X-Ray Cluster Morphology** (`concepts/xray-cluster-morphology`, candidate) — Continuous quantification of cluster dynamical state using eight image- and profile-based parameters.[^raw]

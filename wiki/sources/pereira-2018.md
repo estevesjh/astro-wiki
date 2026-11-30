@@ -80,7 +80,7 @@ To prepare the VT catalogue for weak-lensing mass calibration, the authors intro
 - **Voronoi Tessellation (VT) cluster finder** (`entities/voronoi-tessellation`, candidate) — Geometric, colour-agnostic cluster finder applied to the SDSS Stripe 82 co-add (136 clusters with $N_{\mathrm{VT}} > 20$ at $0.1 \leq z < 0.6$).[^raw]
 - **UKIRT Infrared Deep Sky Survey (UKIDSS)** (`entities/ukidss`, candidate) — $YJHK$ NIR photometry combined with SDSS co-add for CS82 photometric redshifts.[^raw]
 - [BPZ](../entities/bpz.md) — Bayesian photometric redshift code used for CS82 galaxy photo-$z$s.[^raw]
-- **Lensfit** (`entities/lensfit`, candidate) — Bayesian surface-brightness profile-fitting code used to measure CS82 galaxy shapes.[^raw]
+- [Lensfit](../entities/lensfit.md) — Bayesian surface-brightness profile-fitting code used to measure CS82 galaxy shapes.[^raw]
 - **kcorrect** (`entities/kcorrect`, candidate) — Template-fitting code (`v4_2`) used for $K$-corrections to rest-frame $M_r$.[^raw]
 - **FSPS** (`entities/fsps`, candidate) — Stellar population synthesis code (with Padova isochrones and Miles libraries) used in BMA stellar mass estimation.[^raw]
 

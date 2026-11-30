@@ -1,15 +1,10 @@
 ---
 type: Entity
 title: "DES Year 1"
-description: "The first-year imaging dataset and cosmological analysis campaign of the Dark Energy Survey, covering roughly 1,450–1,500 deg² and catalyzing key advances in galaxy clustering, weak lensing, and optical cluster systematics."
-tags: ["survey", "cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:30:52Z }
+description: "First-year data release of the Dark Energy Survey (DES Y1), delivering wide-field optical photometry, dual weak-lensing shape catalogs, and galaxy cluster catalogs for cosmological analyses."
+tags: ["survey", "cluster-cosmology"]
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:23:02Z }
 sources:
-  - id: "abbott-2018b"
-    resource: "../sources/abbott-2018b.md"
-    title: "Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing"
-    author: "human:abbott-t-m-c"
-    last_modified: 2018-01-01T00:00:00Z
   - id: "abbott-2020"
     resource: "../sources/abbott-2020.md"
     title: "Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing"
@@ -30,196 +25,56 @@ sources:
     title: "The WaZP galaxy cluster sample of the dark energy survey year 1"
     author: "human:aguena-m"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "aguena-2023"
-    resource: "../sources/aguena-2023.md"
-    title: "Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing"
-    author: "human:aguena-m"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "anbajagane-2025b"
-    resource: "../sources/anbajagane-2025b.md"
-    title: "The DECADE cosmic shear project II: photometric redshift calibration of the source galaxy sample"
-    author: "human:anbajagane-d"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "ansarinejad-2024"
-    resource: "../sources/ansarinejad-2024.md"
-    title: "Mass calibration of DES Year-3 clusters via SPT-3G CMB cluster lensing"
-    author: "human:ansarinejad-b"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "benoist-2025"
-    resource: "../sources/benoist-2025.md"
-    title: "The final WaZP galaxy cluster catalog of the Dark Energy Survey and comparison with SZE data"
-    author: "human:benoist-c"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "bocquet-2025"
-    resource: "../sources/bocquet-2025.md"
-    title: "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing"
-    author: "human:bocquet-s"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "cao-2025"
-    resource: "../sources/cao-2025.md"
-    title: "Association between optically identified galaxy clusters and the underlying dark matter halos"
-    author: "human:cao-shulei"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "chang-2018"
-    resource: "../sources/chang-2018.md"
-    title: "The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles"
-    author: "human:chang-c"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "costanzi-2019"
-    resource: "../sources/costanzi-2019.md"
-    title: "Modelling projection effects in optically selected cluster catalogues"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2019a"
-    resource: "../sources/costanzi-2019a.md"
-    title: "Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
+  - id: "asgari-2020"
+    resource: "../sources/asgari-2020.md"
+    title: "KiDS+VIKING-450 and DES-Y1 combined: Mitigating baryon feedback uncertainty with COSEBIs"
+    author: "human:asgari-marika"
+    last_modified: 2020-01-01T00:00:00Z
   - id: "costanzi-2021"
     resource: "../sources/costanzi-2021.md"
     title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
     author: "human:costanzi-m"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "costanzi-2026"
-    resource: "../sources/costanzi-2026.md"
-    title: "Forward analytical model for the optical selection bias on galaxy cluster lensing profiles"
-    author: "human:costanzi-m"
-    last_modified: 2026-01-01T00:00:00Z
   - id: "derose-2019b"
     resource: "../sources/derose-2019b.md"
     title: "The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs"
     author: "human:derose-joseph"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "des-2026a"
-    resource: "../sources/des-2026a.md"
-    title: "Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing"
-    author: "human:des-collaboration"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "esteves-2025"
-    resource: "../sources/esteves-2025.md"
-    title: "Copacabana: a probabilistic membership assignment method for galaxy clusters"
-    author: "human:esteves-j-h"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "euclid-2026"
-    resource: "../sources/euclid-2026.md"
-    title: "Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters"
-    author: "human:euclid-collaboration"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "fu-2024"
-    resource: "../sources/fu-2024.md"
-    title: "Towards quantifying the impact of triaxiality on optical signatures of galaxy clusters: weak lensing and galaxy distributions"
-    author: "human:fu-shenming"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "fumagalli-2024"
-    resource: "../sources/fumagalli-2024.md"
-    title: "Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS"
-    author: "human:fumagalli-a"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "giles-2022"
-    resource: "../sources/giles-2022.md"
-    title: "The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations"
-    author: "human:giles-p-a"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "giles-2026"
-    resource: "../sources/giles-2026.md"
-    title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
-    author: "human:giles-p-a"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "gonzalez-2021"
-    resource: "../sources/gonzalez-2021.md"
-    title: "Measuring the surface mass density ellipticity of redMaPPer galaxy clusters using weak lensing"
-    author: "human:gonzalez-elizabeth-j"
+  - id: "farahi-2019"
+    resource: "../sources/farahi-2019.md"
+    title: "Mass variance from archival X-ray properties of Dark Energy Survey Year-1 galaxy clusters"
+    author: "human:farahi-a"
+    last_modified: 2019-01-01T00:00:00Z
+  - id: "gatti-2021"
+    resource: "../sources/gatti-2021.md"
+    title: "Dark energy survey year 3 results: weak lensing shape catalogue"
+    author: "human:gatti-m"
     last_modified: 2021-01-01T00:00:00Z
   - id: "grandis-2021a"
     resource: "../sources/grandis-2021a.md"
     title: "Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters"
     author: "human:grandis-s"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "grandis-2021b"
-    resource: "../sources/grandis-2021b.md"
-    title: "Calibration of bias and scatter involved in cluster mass measurements using optical weak gravitational lensing"
-    author: "human:grandis-sebastian"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "grandis-2024"
-    resource: "../sources/grandis-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters"
-    author: "human:grandis-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "grandis-2025"
-    resource: "../sources/grandis-2025.md"
-    title: "Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections"
-    author: "human:grandis-s"
-    last_modified: 2025-01-01T00:00:00Z
   - id: "gruen-2019"
     resource: "../sources/gruen-2019.md"
     title: "Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing"
     author: "human:gruen-d"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "kelly-2024"
-    resource: "../sources/kelly-2024.md"
-    title: "Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters"
-    author: "human:kelly-p-m"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "klein-2019"
-    resource: "../sources/klein-2019.md"
-    title: "A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region"
-    author: "human:klein-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "lee-2025"
-    resource: "../sources/lee-2025.md"
-    title: "Optical galaxy cluster mock catalogs with realistic projection effects: Validations with the SDSS clusters"
-    author: "human:lee-andy"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "lesci-2022a"
-    resource: "../sources/lesci-2022a.md"
-    title: "AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing"
-    author: "human:lesci-g-f"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "mcclintock-2019"
-    resource: "../sources/mcclintock-2019.md"
-    title: "Dark Energy Survey Year 1 results: weak lensing mass calibration of redMaPPer galaxy clusters"
-    author: "human:mcclintock-t"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "mcclintock-2019a"
-    resource: "../sources/mcclintock-2019a.md"
-    title: "The Aemulus Project. II. Emulating the Halo Mass Function"
-    author: "human:mcclintock-thomas"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "melchior-2017"
-    resource: "../sources/melchior-2017.md"
-    title: "Weak-lensing mass calibration of redMaPPer galaxy clusters in Dark Energy Survey Science Verification data"
-    author: "human:melchior-p"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "myles-2021a"
-    resource: "../sources/myles-2021a.md"
-    title: "Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue"
-    author: "human:myles-j"
+  - id: "huang-2021"
+    resource: "../sources/huang-2021.md"
+    title: "Dark energy survey year 1 results: Constraining baryonic physics in the Universe"
+    author: "human:huang-hung-jin"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "myles-2025"
-    resource: "../sources/myles-2025.md"
-    title: "Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI"
-    author: "human:myles-j"
-    last_modified: 2025-01-01T00:00:00Z
   - id: "palmese-2020"
     resource: "../sources/palmese-2020.md"
     title: "Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters"
     author: "human:palmese-a"
     last_modified: 2020-01-01T00:00:00Z
-  - id: "park-2023"
-    resource: "../sources/park-2023.md"
-    title: "Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters"
-    author: "human:park-youngsoo"
-    last_modified: 2023-01-01T00:00:00Z
   - id: "pereira-2020"
     resource: "../sources/pereira-2020.md"
     title: "μ<SUB>⋆</SUB> masses: weak-lensing calibration of the Dark Energy Survey Year 1 redMaPPer clusters using stellar masses"
     author: "human:pereira-m-e-s"
     last_modified: 2020-01-01T00:00:00Z
-  - id: "raghunathan-2019a"
-    resource: "../sources/raghunathan-2019a.md"
-    title: "Mass Calibration of Optically Selected DES Clusters Using a Measurement of CMB-cluster Lensing with SPTpol Data"
-    author: "human:raghunathan-s"
-    last_modified: 2019-01-01T00:00:00Z
   - id: "salcedo-2024"
     resource: "../sources/salcedo-2024.md"
     title: "Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck"
@@ -230,36 +85,16 @@ sources:
     title: "Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling"
     author: "human:salcedo-andres-n"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "shin-2019"
-    resource: "../sources/shin-2019.md"
-    title: "Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT"
-    author: "human:shin-t"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "srinivasan-2026"
-    resource: "../sources/srinivasan-2026.md"
-    title: "Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters"
-    author: "human:srinivasan-radhakrishnan"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "sunayama-2024"
-    resource: "../sources/sunayama-2024.md"
-    title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
-    author: "human:sunayama-tomomi"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "to-2021a"
-    resource: "../sources/to-2021a.md"
-    title: "Combination of cluster number counts and two-point correlations: validation on mock Dark Energy Survey"
-    author: "human:to-chun-hao"
+  - id: "sampaio-santos-2021"
+    resource: "../sources/sampaio-santos-2021.md"
+    title: "Is diffuse intracluster light a good tracer of the galaxy cluster matter distribution?"
+    author: "human:sampaio-santos-h"
     last_modified: 2021-01-01T00:00:00Z
   - id: "to-2021b"
     resource: "../sources/to-2021b.md"
     title: "Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations"
     author: "human:to-c"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "to-2024a"
-    resource: "../sources/to-2024a.md"
-    title: "Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys"
-    author: "human:to-chun-hao"
-    last_modified: 2024-01-01T00:00:00Z
   - id: "to-2024b"
     resource: "../sources/to-2024b.md"
     title: "Deciphering baryonic feedback with galaxy clusters"
@@ -270,140 +105,96 @@ sources:
     title: "The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue"
     author: "human:upsdell-e-w"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "varga-2019"
-    resource: "../sources/varga-2019.md"
-    title: "Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition"
-    author: "human:varga-t-n"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "wetzell-2022"
-    resource: "../sources/wetzell-2022.md"
-    title: "Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue"
-    author: "human:wetzell-v"
-    last_modified: 2022-01-01T00:00:00Z
   - id: "wu-2022"
     resource: "../sources/wu-2022.md"
     title: "Optical selection bias and projection effects in stacked galaxy cluster weak lensing"
     author: "human:wu-hao-yi"
     last_modified: 2022-01-01T00:00:00Z
-  - id: "zeng-2023"
-    resource: "../sources/zeng-2023.md"
-    title: "Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations"
-    author: "human:zeng-chenxiao"
+  - id: "zhou-2023b"
+    resource: "../sources/zhou-2023b.md"
+    title: "The intrinsic alignment of red galaxies in DES Y1 redMaPPer galaxy clusters"
+    author: "human:zhou-c"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "zhang-2019"
-    resource: "../sources/zhang-2019.md"
-    title: "Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues"
-    author: "human:zhang-y"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "zhang-2019a"
-    resource: "../sources/zhang-2019a.md"
-    title: "Dark Energy Survey Year 1 Results: Detection of Intracluster Light at Redshift ∼ 0.25"
-    author: "human:zhang-y"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "zhang-2023"
-    resource: "../sources/zhang-2023.md"
-    title: "Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses"
-    author: "human:zhang-zhuowen"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "zhou-2024"
-    resource: "../sources/zhou-2024.md"
-    title: "Forecasting the constraints on optical selection bias and projection effects of galaxy cluster lensing with multiwavelength data"
-    author: "human:zhou-conghao"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "zuntz-2018"
-    resource: "../sources/zuntz-2018.md"
-    title: "Dark Energy Survey Year 1 results: weak lensing shape catalogues"
-    author: "human:zuntz-j"
-    last_modified: 2018-01-01T00:00:00Z
 ---
 
 # DES Year 1
 
 ## Overview
-**DES Year 1** (DES Y1) is the first-year optical imaging dataset and cosmological analysis campaign of the **Dark Energy Survey (DES)** (`entities/des`, candidate), spanning roughly $1,451\text{--}1,500\,\mathrm{deg}^2$ across the South Pole Telescope (SPT) and Stripe 82 (S82) regions.[^abbott-2018b][^mcclintock-2019][^abbott-2020] In galaxy clustering and weak gravitational lensing ($3\times2\mathrm{pt}$), DES Y1 achieved constraining power in the $\Omega_m$–$S_8$ plane comparable to cosmic microwave background (CMB) measurements from **Planck Collaboration / CMB** (`entities/planck`, candidate) and proved statistically compatible with Planck within $\Lambda$CDM.[^abbott-2018b]
+DES Year 1 (DES Y1) is the first-year observing dataset of the [Dark Energy Survey (DES)](../entities/des.md)[^abbott-2020]. It provides the Y1A1 GOLD photometric catalog[^zhou-2023b], coadd galaxy catalogs[^aguena-2021], and two independent weak gravitational lensing shape catalogs constructed with [Metacalibration](../entities/metacalibration.md) and **im3shape** (`entities/im3shape`, candidate)[^gatti-2021][^zhou-2023b]. In its primary [cluster cosmology](../concepts/cluster-cosmology.md) analysis, DES Y1 spans an effective unmasked footprint of $1,451\,\mathrm{deg}^2$[^abbott-2020] (modeled over $1321 + 116\,\mathrm{deg}^2$ in simulation-based forward-modeling reanalyses)[^salcedo-2025] and uses $\sim 26$ million background source galaxies for stacked weak-lensing mass calibration[^abbott-2020].
 
-In **Cosmology from galaxy cluster counts and mass calibration** (`concepts/cluster-cosmology`, candidate), DES Y1 produced flagship **redMaPPer cluster finder** (`entities/redmapper`, candidate) and **WaZP** (`entities/wazp`, candidate) cluster catalogs, weak-lensing mass calibrations, splashback-radius detections, and intracluster light (ICL) measurements.[^chang-2018][^mcclintock-2019][^zhang-2019a][^aguena-2021] Crucially, the DES Y1 joint cluster abundance and stacked weak-lensing analysis yielded an unexpectedly low $\Omega_{\rm m} = 0.179^{+0.031}_{-0.038}$ and $S_8 = 0.650 \pm 0.037$—creating a $2.4\sigma$ tension with DES Y1 $3\times2\mathrm{pt}$ and a $>5\sigma$ ($5.6\sigma$) tension with Planck—which motivated extensive follow-up on **Optical cluster selection bias** (`concepts/optical-selection-bias`, candidate), **Line-of-sight projection effects** (`concepts/projection-effects`, candidate), multiwavelength calibration, and large-scale clustering probes.[^abbott-2020][^costanzi-2021][^salcedo-2024]
+Across the literature, DES Y1 serves as a foundational benchmark for optical [cluster cosmology](../concepts/cluster-cosmology.md), [cosmic shear](../concepts/cosmic-shear.md), and joint $3\times2\mathrm{pt}$ analyses[^abbott-2020][^huang-2021][^to-2021b]. Its fiducial joint analysis of [redMaPPer](../entities/redmapper.md) cluster abundances and stacked [weak lensing](../concepts/weak-lensing-deltasigma.md) yielded $S_8 = 0.65 \pm 0.04$[^abbott-2020][^costanzi-2021], creating significant tension with [Planck](../entities/planck.md) and motivating extensive follow-up work on [optical selection bias](../concepts/optical-selection-bias.md), [projection effects](../concepts/projection-effects.md), and multiwavelength mass calibration[^costanzi-2021][^salcedo-2024][^salcedo-2025].
 
 ## Key Facts
-- **Subtype:** survey[^abbott-2018b]
-- **Domain:** Optical wide-field imaging cosmology ($3\times2\mathrm{pt}$ galaxy clustering and cosmic shear, galaxy cluster abundances, and stacked weak-lensing mass calibration)[^abbott-2018b][^mcclintock-2019][^abbott-2020]
-- **Key Specifications:**
-  - **Footprint:** $1,451\,\mathrm{deg}^2$ effective unmasked cluster cosmology footprint (often cited as $\sim 1,500\,\mathrm{deg}^2$, or $1321 + 116\,\mathrm{deg}^2$ split between the SPT and S82 regions; $1,463\,\mathrm{deg}^2$ overlap with **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate)).[^mcclintock-2019][^abbott-2020][^grandis-2021a][^salcedo-2025]
-  - **Primary Optical Cluster Sample (`redMaPPer` v6.4.17):** $6,464$ volume-limited clusters with richness $\lambda \ge 20$ and photometric redshift $z_\lambda \in [0.20, 0.65]$ (over $76,000$ down to $\lambda > 5$ in the v6.4.17 catalog, and $87,297$ down to $\lambda > 5$ in stellar-mass follow-up; $24,616$ in later forward-modeling analyses).[^mcclintock-2019][^abbott-2020][^palmese-2020][^salcedo-2025]
-  - **Weak-Lensing Source Sample:** `METACALIBRATION` shear catalog with effective source density $6.28\,\mathrm{arcmin}^{-2}$ and $\sim 26$ million background galaxies used for stacked cluster lensing over $R \in [0.20, 3.2]\,h^{-1}\mathrm{Mpc}$ (in cosmological fits) and out to $30\,h^{-1}\mathrm{Mpc}$ (in mass calibration).[^mcclintock-2019][^abbott-2020]
-  - **Supporting Synthetic Catalogs:** 18 **Buzzard mock galaxy catalogs** (`entities/buzzard`, candidate) generated with `ADDGALS` for DES Y1 cosmological and systematic-error validation.[^derose-2019b]
+- **Subtype:** survey[^abbott-2020]
+- **Domain:** cluster-cosmology, cosmic-shear, large-scale-structure[^abbott-2020][^asgari-2020][^to-2021b]
+- **Footprint:** $1,451\,\mathrm{deg}^2$ effective unmasked area in the primary cluster abundance and weak-lensing release[^abbott-2020] ($1321 + 116\,\mathrm{deg}^2$ in forward-modeling analyses)[^salcedo-2025].
+- **Shape Catalogs:** Two independent weak-lensing shear catalogs—[Metacalibration](../entities/metacalibration.md) and **im3shape** (`entities/im3shape`, candidate)[^gatti-2021][^zhou-2023b]—including $\sim 26$ million background galaxies used for stacked cluster mass calibration[^abbott-2020].
+- **Cluster Catalogs:** $6,464$ [redMaPPer](../entities/redmapper.md) (v6.4.17) clusters with [richness](../concepts/cluster-richness.md) $\lambda \ge 20$ and photometric redshift $z_\lambda \in [0.20, 0.65]$ in the fiducial cosmology sample[^abbott-2020]; $87,297$ [redMaPPer](../entities/redmapper.md) clusters down to $\lambda > 5$ for stellar-mass proxy ($\mu_\star$) studies[^palmese-2020]; and the [WaZP](../entities/wazp.md) wavelet-based cluster catalog constructed on Y1A1 coadd imaging[^aguena-2021].
+- **Cosmological Tension:** Fiducial DES Y1 [redMaPPer](../entities/redmapper.md) counts plus stacked weak lensing returned $S_8 = 0.65 \pm 0.04$, in $2.4\sigma$ tension with DES Y1 cosmic shear / $3\times2\mathrm{pt}$ and $> 5\sigma$ ($5.6\sigma$) tension with [Planck](../entities/planck.md) 2018 CMB measurements[^costanzi-2021][^salcedo-2024].
+- **Mock Catalogs:** Supported by the [Buzzard](../entities/buzzard.md) suite of 18 synthetic sky catalogs built for DES Y1 cosmological and systematic-error analyses[^derose-2019b].
 
 ## Relevance
-DES Year 1 serves as a foundational benchmark across both $3\times2\mathrm{pt}$ and optical cluster cosmology:
-- **Baseline for Later DES Releases:** Subsequent DES campaigns expanded directly upon Y1, with **DES Year 3** (`entities/des-y3`, candidate) tripling the sky area ($4,143\,\mathrm{deg}^2$ for clusters, $16,491$ clusters) and introducing upgraded PSF modeling, shear/redshift image simulations, and small-scale lensing cuts ($R < 2\,h^{-1}\mathrm{Mpc}$) specifically to avoid the small-scale optical selection and projection biases uncovered in DES Y1.[^abbott-2022][^abbott-2025] Conservatively excising baryonic-feedback-affected scales in DES Y1 and DES Y3 cosmic shear removes roughly one-third of the signal-to-noise.[^to-2024b]
-- **Catalyst for Optical Cluster Systematics Research:** The tension between DES Y1 cluster counts plus small-scale weak lensing ($S_8 = 0.650 \pm 0.037$) and both DES Y1 $3\times2\mathrm{pt}$ ($2.4\sigma$; $2.9\sigma$ in $S_8$) and Planck ($>5\sigma$ / $5.6\sigma$)—which weakens when excluding $\lambda < 30$ clusters—became the primary driver for re-examining **Optical cluster selection bias** (`concepts/optical-selection-bias`, candidate), **Line-of-sight projection effects** (`concepts/projection-effects`, candidate), and **Cluster miscentering** (`concepts/miscentering`, candidate).[^abbott-2020][^costanzi-2021][^upsdell-2023][^salcedo-2024]
-- **Multiwavelength, Large-Scale, and Simulation-Based Resolutions:** Reanalyses of DES Y1 data demonstrated that replacing small-scale optical weak lensing with **Multiwavelength mass calibration** (`concepts/multiwavelength-calibration`, candidate) from SPT-SZ, combining cluster abundances with large-scale ($> 8\,h^{-1}\mathrm{Mpc}$) cluster and galaxy correlations, or applying simulation-based forward modeling on **AbacusSummit** (`entities/abacussummit`, candidate) resolves or tests the Y1 cluster tension.[^costanzi-2021][^to-2021b][^salcedo-2024][^salcedo-2025]
-- **Cluster Astrophysics & Alternative Proxies:** DES Y1 enabled the first weak-lensing detection of the **Splashback radius** (`concepts/splashback-radius`, candidate) around $3,684$ `redMaPPer` clusters ($r_{\rm sp}$ found $\sim 20\%$ smaller than $\Lambda$CDM $N$-body predictions), the detection of intracluster light at $0.2 < z < 0.3$ across $\sim 280$ stacked clusters, calibration of `redMaPPer` miscentering via 67 **Chandra X-ray Observatory** (`entities/chandra`, candidate) detections, validation of $P(z)$ member-contamination boost factors and ICL photo-$z$ biases, measurements of plane-of-sky halo triaxiality, and testing of stellar mass ($\mu_\star$) and non-red-sequence (`WaZP`) cluster catalogs.[^chang-2018][^gruen-2019][^shin-2019][^varga-2019][^zhang-2019][^zhang-2019a][^palmese-2020][^pereira-2020][^aguena-2021][^fu-2024]
+DES Y1 plays a central role in optical cluster cosmology because the discrepancy between its fiducial cluster-count constraints and both DES $3\times2\mathrm{pt}$ and [Planck](../entities/planck.md) measurements pointed directly toward unmodeled systematics in optical cluster selection and low-richness weak-lensing mass calibration[^costanzi-2021][^upsdell-2023][^salcedo-2024]. This tension motivated joint reanalyses with [SPT-SZ](../entities/spt-sz.md) multiwavelength data[^costanzi-2021][^grandis-2021a], archival X-ray constraints on the mass-richness intrinsic scatter $\sigma_{\ln M|\lambda}$[^farahi-2019], stellar-mass cluster mass proxies ($\mu_\star$)[^palmese-2020][^pereira-2020], and simulation-based forward modeling of [optical selection bias](../concepts/optical-selection-bias.md) and [projection effects](../concepts/projection-effects.md)[^wu-2022][^salcedo-2024][^salcedo-2025].
+
+Beyond cluster counts, DES Y1 served as a testbed for multi-probe large-scale-structure and weak-lensing systematics studies. It enabled the first joint analysis of cluster abundances with large-scale ($> 8\,h^{-1}\mathrm{Mpc}$) galaxy, shear, and cluster auto- and cross-correlations[^to-2021b], joint tomographic COSEBIs [cosmic shear](../concepts/cosmic-shear.md) constraints with [KiDS](../entities/kids.md)+VIKING-450[^asgari-2020], small-scale $3\times2\mathrm{pt}$ constraints on [baryonic feedback](../concepts/baryonic-feedback.md)[^huang-2021][^to-2024b], and measurements of **Intracluster Light** (`concepts/intracluster-light`, candidate) effects on [photometric redshifts](../concepts/photometric-redshifts.md) and intracluster [intrinsic alignments](../concepts/intrinsic-alignments.md)[^gruen-2019][^sampaio-santos-2021][^zhou-2023b]. Methodologically, DES Y1 established the baseline that [DES Year 3](../entities/des-y3.md) expanded by roughly tripling the sky area and cluster sample size ($16,491$ clusters) while consolidating onto a single [Metacalibration](../entities/metacalibration.md) shape catalog with upgraded PSF and blending calibration[^gatti-2021][^abbott-2022][^abbott-2025].
 
 ## Related
-- **Dark Energy Survey (DES)** (`entities/des`, candidate) — parent wide-field survey of which DES Year 1 is the first-year cosmological data release.[^abbott-2018b]
-- **DES Year 3** (`entities/des-y3`, candidate) — successor DES data release tripling the sky area and modifying cluster lensing scale cuts in response to DES Y1 systematics.[^abbott-2022][^abbott-2025]
-- **redMaPPer cluster finder** (`entities/redmapper`, candidate) — primary optical red-sequence cluster catalog (v6.4.17) used in DES Y1 cluster cosmology, mass calibration, and systematics studies.[^mcclintock-2019][^abbott-2020]
-- **Buzzard mock galaxy catalogs** (`entities/buzzard`, candidate) — 18 synthetic sky catalogs constructed to validate DES Y1 cosmology and optical selection bias.[^derose-2019b][^wu-2022]
-- **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) — overlaps DES Y1 over $1,463\,\mathrm{deg}^2$, providing independent SZ cluster confirmation and multiwavelength mass calibration.[^costanzi-2021][^grandis-2021a]
-- **Chandra X-ray Observatory** (`entities/chandra`, candidate) and **XMM-Newton** (`entities/xmm-newton`, candidate) — archival X-ray observations used to calibrate DES Y1 `redMaPPer` miscentering and stellar-mass scaling.[^zhang-2019][^palmese-2020]
-- [DES Y1 tensions with Planck](../relationships/des-y1-tensions-with-planck.md) — documents the $2.4\sigma$ ($3\times2\mathrm{pt}$) and $>5\sigma$ / $5.6\sigma$ (Planck) cosmological discrepancies from DES Y1 cluster counts and weak lensing.[^abbott-2020][^costanzi-2021][^salcedo-2024]
-- [DES Y1 vs SPT-SZ](../relationships/des-y1-vs-spt-sz.md) — compares DES Y1 optical cluster selection against SZ-selected SPT-SZ clusters across their overlap.[^costanzi-2021][^grandis-2021a]
-- [Chandra calibrates miscentering](../relationships/chandra-calibrates-miscentering.md) — empirical calibration of `redMaPPer` miscentering in DES Y1 and SDSS using archival Chandra X-ray peaks.[^zhang-2019]
-- [Optical selection bias validates on Buzzard](../relationships/optical-selection-bias-validates-on-buzzard.md) — simulation tests of DES Y1 and Y3 `redMaPPer` lensing selection bias on Buzzard mocks.[^wu-2022]
-- [Weak lensing DeltaSigma calibrates mass-richness relation](../relationships/weak-lensing-deltasigma-calibrates-mass-richness-relation.md) — stacked weak-lensing calibration of DES Y1 `redMaPPer` clusters.[^mcclintock-2019]
-- [Multiwavelength calibration calibrates cluster cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — joint DES Y1 cluster abundance and SPT-SZ multiwavelength cosmology analysis.[^costanzi-2021]
-- **S_8 cosmological tension** (`concepts/s8-tension`, candidate) — cosmological amplitude discrepancy highlighted by DES Y1 cluster abundances and weak lensing.[^abbott-2020][^salcedo-2024]
+- [Dark Energy Survey (DES)](../entities/des.md) — Parent wide-field optical survey
+- [DES Year 3](../entities/des-y3.md) — Successor three-year data release tripling the sky area and cluster sample
+- [redMaPPer](../entities/redmapper.md) — Primary red-sequence cluster finder applied to DES Y1 imaging
+- [WaZP](../entities/wazp.md) — Wavelet-based cluster finder applied to the DES Y1 (Y1A1) coadd galaxy catalog
+- [Metacalibration](../entities/metacalibration.md) — Primary weak-lensing shear catalog method in DES Y1
+- **im3shape** (`entities/im3shape`, candidate) — Second independent weak-lensing shape catalog produced in DES Y1
+- [Buzzard](../entities/buzzard.md) — Suite of 18 synthetic sky catalogs constructed for DES Y1 validation
+- [SPT-SZ](../entities/spt-sz.md) — SZ cluster catalog cross-matched against DES Y1 to test purity and mass calibration
+- [Planck](../entities/planck.md) — CMB dataset in $5.6\sigma$ tension with fiducial DES Y1 cluster cosmology
+- [DES Y1 Tensions With Planck](../relationships/des-y1-tensions-with-planck.md) — Relationship examining the cluster-count tension between DES Y1 and Planck
+- [DES Y1 vs SPT-SZ](../relationships/des-y1-vs-spt-sz.md) — Multiwavelength cross-matching and comparison between DES Y1 redMaPPer and SPT-SZ
+- [Optical Selection Bias](../concepts/optical-selection-bias.md) — Richness-selection lensing bias highlighted by DES Y1 cluster cosmology
 
 ## Source History
-- [abbott-2018b](../sources/abbott-2018b.md) — First-year DES $3\times2\mathrm{pt}$ galaxy clustering and weak-lensing cosmological constraints consistent with Planck.[^abbott-2018b]
-- [chang-2018](../sources/chang-2018.md) — Detection of the splashback feature in both galaxy density and weak-lensing profiles of 3,684 DES Y1 `redMaPPer` clusters.[^chang-2018]
-- [costanzi-2019a](../sources/costanzi-2019a.md) — Blind SDSS DR8 cluster cosmology pipeline developed in preparation for the DES Year 1 release.[^costanzi-2019a]
-- [derose-2019b](../sources/derose-2019b.md) — Construction of the 18 Buzzard synthetic sky catalogs supporting DES Y1 cosmological and systematic-error analyses.[^derose-2019b]
-- [gruen-2019](../sources/gruen-2019.md) — Quantification of intracluster light contamination on background source photometric redshifts for DES Y1 cluster weak lensing.[^gruen-2019]
-- [mcclintock-2019](../sources/mcclintock-2019.md) — Stacked weak-lensing mass calibration ($\Delta\Sigma(R)$) of DES Y1 `redMaPPer` v6.4.17 clusters using the `METACALIBRATION` shear catalog.[^mcclintock-2019]
-- [shin-2019](../sources/shin-2019.md) — Compares SZ-selected splashback measurements against earlier DES Y1 and SDSS `redMaPPer` splashback results.[^shin-2019]
-- [varga-2019](../sources/varga-2019.md) — Validation of $P(z)$ decomposition cluster-member contamination and boost factors in DES Y1 `redMaPPer` weak lensing.[^varga-2019]
-- [zhang-2019](../sources/zhang-2019.md) — Calibration of `redMaPPer` cluster miscentering in DES Y1 using 67 archival Chandra X-ray detections.[^zhang-2019]
-- [zhang-2019a](../sources/zhang-2019a.md) — Detection and radial profiling of intracluster light at $0.2 < z < 0.3$ using $\sim 280$ stacked DES Y1 `redMaPPer` clusters.[^zhang-2019a]
-- [abbott-2020](../sources/abbott-2020.md) — Primary DES Y1 cluster abundance and weak-lensing cosmological analysis ($6,464$ clusters over $1,451\,\mathrm{deg}^2$), yielding $\Omega_{\rm m} = 0.179^{+0.031}_{-0.038}$ and $S_8 = 0.650 \pm 0.037$.[^abbott-2020]
-- [palmese-2020](../sources/palmese-2020.md) — Application of the stellar-mass proxy $\mu_\star$ to 87,297 DES Y1 `redMaPPer` clusters ($\lambda > 5$) using deeper DES Y3 MOF photometry.[^palmese-2020]
-- [pereira-2020](../sources/pereira-2020.md) — Blinded DES Y1 weak-lensing calibration of $\mu_\star$ for 6,124 `redMaPPer` clusters in the SPT region.[^pereira-2020]
-- [aguena-2021](../sources/aguena-2021.md) — Construction and characterization of the `WaZP` galaxy cluster catalog on DES Y1 (Y1A1) coadd imaging.[^aguena-2021]
-- [costanzi-2021](../sources/costanzi-2021.md) — Reanalysis of DES Y1 cluster abundances ($\sim 6500$ clusters) with SPT-SZ multiwavelength mass calibration.[^costanzi-2021]
-- [grandis-2021a](../sources/grandis-2021a.md) — Cross-matching DES Y1 `redMaPPer` ($\hat{\lambda} > 40$) with SPT-SZ over $1,463\,\mathrm{deg}^2$ to constrain purity and richness-mass scatter.[^grandis-2021a]
-- [to-2021b](../sources/to-2021b.md) — Joint cosmological analysis of DES Y1 cluster counts with large-scale ($> 8\,h^{-1}\mathrm{Mpc}$) cluster and galaxy correlations, restoring consistency with DES Y1 $3\times2\mathrm{pt}$.[^to-2021b]
-- [abbott-2022](../sources/abbott-2022.md) — Contrasts DES Y3 $3\times2\mathrm{pt}$ area ($\sim 3\times$ larger) and pipeline upgrades relative to DES Y1.[^abbott-2022]
-- [wu-2022](../sources/wu-2022.md) — Simulation study of optical selection bias and projection effects in DES Y1 and DES Y3 `redMaPPer` Buzzard mocks.[^wu-2022]
-- [upsdell-2023](../sources/upsdell-2023.md) — Notes weakening of the DES Y1 cluster tension when $\lambda < 30$ clusters are excluded, motivating DES Y3 XCS completeness tests.[^upsdell-2023]
-- [fu-2024](../sources/fu-2024.md) — Measures plane-of-the-sky halo triaxiality around relaxed DES Y1 `redMaPPer` clusters ($\max\{\texttt{P\_CEN}\} \ge 0.8$) using DES Y3 profiles.[^fu-2024]
-- [salcedo-2024](../sources/salcedo-2024.md) — Tests DES Y1 cluster consistency with Planck via simulation-based forward modeling of optical selection and projection effects.[^salcedo-2024]
-- [to-2024b](../sources/to-2024b.md) — Quantifies the roughly one-third signal-to-noise loss from excising baryonic-feedback-affected scales in DES Y1 and Y3 cosmic shear.[^to-2024b]
-- [abbott-2025](../sources/abbott-2025.md) — Contrasts DES Y3 cluster cosmology (nearly triple the DES Y1 sample, $R < 2\,h^{-1}\mathrm{Mpc}$ cut) against DES Y1 small-scale biases.[^abbott-2025]
-- [salcedo-2025](../sources/salcedo-2025.md) — Simulation-based forward-modeling inference on 24,616 DES Y1 `redMaPPer` clusters ($1321 + 116\,\mathrm{deg}^2$).[^salcedo-2025]
+- [salcedo-2025](../sources/salcedo-2025.md) — Applies simulation-based forward modeling to 24,616 DES Y1 redMaPPer clusters ($1321 + 116\,\mathrm{deg}^2$).
+- [salcedo-2024](../sources/salcedo-2024.md) — Investigates the $5.6\sigma$ DES Y1 cluster–Planck tension using simulation-based forward modeling of optical selection.
+- [to-2024b](../sources/to-2024b.md) — Notes that excising baryonic-feedback-affected small scales removes roughly one-third of the signal-to-noise in DES Y1 and DES Y3 cosmic shear.
+- [zhou-2023b](../sources/zhou-2023b.md) — Measures intracluster intrinsic alignments of red galaxies in DES Y1 redMaPPer clusters using Y1A1 GOLD, Metacalibration, and im3shape.
+- [wu-2022](../sources/wu-2022.md) — Quantifies optical selection bias and projection effects using Buzzard redMaPPer mocks for DES Y1 and DES Y3.
+- [abbott-2022](../sources/abbott-2022.md) — Contrasts DES Y3 $3\times2\mathrm{pt}$ area and shear/redshift calibration upgrades against DES Y1.
+- [aguena-2021](../sources/aguena-2021.md) — Applies the WaZP cluster finder to the DES Y1 (Y1A1) coadd galaxy catalog.
+- [costanzi-2021](../sources/costanzi-2021.md) — Reanalyzes DES Y1 cluster abundances jointly with SPT multiwavelength data.
+- [gatti-2021](../sources/gatti-2021.md) — Contrasts the single DES Y3 Metacalibration shape catalog with the two independent shape catalogs of DES Y1.
+- [grandis-2021a](../sources/grandis-2021a.md) — Cross-matches DES Y1 redMaPPer clusters ($\hat{\lambda} > 40$) with SPT-SZ detections to test purity and scatter.
+- [huang-2021](../sources/huang-2021.md) — Jointly constrains cosmological parameters and baryonic physics using DES Y1 $3\times2\mathrm{pt}$ observables with external BAO and Planck EE data.
+- [porredon-2021](../sources/porredon-2021.md) — Assumes the DES Y1 Metacalibration source sample when optimizing the DES Y3 $2\times2\mathrm{pt}$ lens sample.
+- [sampaio-santos-2021](../sources/sampaio-santos-2021.md) — Uses 528 DES Y1 redMaPPer clusters at $0.2 \le z \le 0.35$ to test whether intracluster light traces cluster mass.
+- [to-2021b](../sources/to-2021b.md) — Presents the first joint DES Y1 cosmological analysis combining cluster counts with galaxy, shear, and cluster correlations on $> 8\,h^{-1}\mathrm{Mpc}$ scales.
+- [abbott-2020](../sources/abbott-2020.md) — Presents the primary DES Y1 cosmological constraints from 6,464 redMaPPer cluster abundances and stacked weak lensing over $1,451\,\mathrm{deg}^2$.
+- [asgari-2020](../sources/asgari-2020.md) — Combines DES Y1 and KV450 in a tomographic COSEBIs cosmic shear analysis.
+- [palmese-2020](../sources/palmese-2020.md) — Applies the stellar-mass proxy $\mu_\star$ to 87,297 DES Y1 redMaPPer clusters ($\lambda > 5$).
+- [pereira-2020](../sources/pereira-2020.md) — Calibrates $\mu_\star$ via blinded stacked weak lensing for 6,124 DES Y1 redMaPPer clusters in the SPT region.
+- [costanzi-2019a](../sources/costanzi-2019a.md) — Develops the cluster cosmology pipeline serving as the methodological foundation for the DES Y1 release.
+- [derose-2019b](../sources/derose-2019b.md) — Introduces the Buzzard suite of 18 synthetic sky catalogs built for DES Y1 analyses.
+- [farahi-2019](../sources/farahi-2019.md) — Constrains the intrinsic mass scatter $\sigma_{\ln M|\lambda}$ of DES Y1 redMaPPer clusters using archival X-ray data.
+- [gruen-2019](../sources/gruen-2019.md) — Quantifies how intracluster light in DES Y1 clusters biases background source photometric redshifts and lensing distance ratios.
 
-[^abbott-2018b]: Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing. T. M. C. Abbott et al. 2018.
-[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. T. M. C. Abbott et al. 2020.
-[^abbott-2022]: Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing. T. M. C. Abbott et al. 2022.
-[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. T. M. C. Abbott et al. 2025.
-[^aguena-2021]: The WaZP galaxy cluster sample of the dark energy survey year 1. M. Aguena et al. 2021.
-[^chang-2018]: The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles. C. Chang et al. 2018.
-[^costanzi-2019a]: Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release. M. Costanzi et al. 2019.
-[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. M. Costanzi et al. 2021.
-[^derose-2019b]: The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs. J. DeRose et al. 2019.
-[^fu-2024]: Towards quantifying the impact of triaxiality on optical signatures of galaxy clusters: weak lensing and galaxy distributions. S. Fu et al. 2024.
-[^grandis-2021a]: Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters. S. Grandis et al. 2021.
-[^gruen-2019]: Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing. D. Gruen et al. 2019.
-[^mcclintock-2019]: Dark Energy Survey Year 1 results: weak lensing mass calibration of redMaPPer galaxy clusters. T. McClintock et al. 2019.
-[^palmese-2020]: Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters. A. Palmese et al. 2020.
-[^pereira-2020]: μ<SUB>⋆</SUB> masses: weak-lensing calibration of the Dark Energy Survey Year 1 redMaPPer clusters using stellar masses. M. E. S. Pereira et al. 2020.
-[^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. A. N. Salcedo et al. 2024.
-[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. A. N. Salcedo et al. 2025.
-[^shin-2019]: Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT. T. Shin et al. 2019.
-[^to-2021b]: Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations. C. To et al. 2021.
-[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. C.-H. To et al. 2024.
-[^upsdell-2023]: The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue. E. W. Upsdell et al. 2023.
-[^varga-2019]: Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition. T. N. Varga et al. 2019.
-[^wu-2022]: Optical selection bias and projection effects in stacked galaxy cluster weak lensing. H.-Y. Wu et al. 2022.
-[^zhang-2019]: Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues. Y. Zhang et al. 2019.
-[^zhang-2019a]: Dark Energy Survey Year 1 Results: Detection of Intracluster Light at Redshift ∼ 0.25. Y. Zhang et al. 2019.
+[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. human:abbott-t-m-c. 2020.
+[^abbott-2022]: Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing. human:abbott-t-m-c. 2022.
+[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. human:abbott-t-m-c. 2025.
+[^aguena-2021]: The WaZP galaxy cluster sample of the dark energy survey year 1. human:aguena-m. 2021.
+[^asgari-2020]: KiDS+VIKING-450 and DES-Y1 combined: Mitigating baryon feedback uncertainty with COSEBIs. human:asgari-marika. 2020.
+[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. human:costanzi-m. 2021.
+[^derose-2019b]: The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs. human:derose-joseph. 2019.
+[^farahi-2019]: Mass variance from archival X-ray properties of Dark Energy Survey Year-1 galaxy clusters. human:farahi-a. 2019.
+[^gatti-2021]: Dark energy survey year 3 results: weak lensing shape catalogue. human:gatti-m. 2021.
+[^grandis-2021a]: Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters. human:grandis-s. 2021.
+[^gruen-2019]: Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing. human:gruen-d. 2019.
+[^huang-2021]: Dark energy survey year 1 results: Constraining baryonic physics in the Universe. human:huang-hung-jin. 2021.
+[^palmese-2020]: Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters. human:palmese-a. 2020.
+[^pereira-2020]: μ<SUB>⋆</SUB> masses: weak-lensing calibration of the Dark Energy Survey Year 1 redMaPPer clusters using stellar masses. human:pereira-m-e-s. 2020.
+[^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. human:salcedo-andres-n. 2024.
+[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. human:salcedo-andres-n. 2025.
+[^sampaio-santos-2021]: Is diffuse intracluster light a good tracer of the galaxy cluster matter distribution?. human:sampaio-santos-h. 2021.
+[^to-2021b]: Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations. human:to-c. 2021.
+[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. human:to-chun-hao. 2024.
+[^upsdell-2023]: The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue. human:upsdell-e-w. 2023.
+[^wu-2022]: Optical selection bias and projection effects in stacked galaxy cluster weak lensing. human:wu-hao-yi. 2022.
+[^zhou-2023b]: The intrinsic alignment of red galaxies in DES Y1 redMaPPer galaxy clusters. human:zhou-c. 2023.

@@ -88,7 +88,7 @@ Without external datasets, the WFIRST reference survey achieves a cumulative dar
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Referenced via BOSS spectroscopic survey context.[^raw]
 - [DESI](../entities/desi.md) — Stage 4 spectroscopic survey providing the ELG linear bias model $b_{\mathrm{ELG}}(z)D(z) = 0.84$.[^raw]
 - [Euclid](../entities/euclid.md) — Stage 4 space-based cosmology mission preceding/complementing WFIRST.[^raw]
-- [KiDS](../entities/kids.md), [HSC](../entities/hsc.md), [ACT](../entities/act.md), **PFS** (`entities/pfs`, candidate), **SPHEREx** (`entities/spherex`, candidate), **4MOST** (`entities/4most`, candidate), [Simons Observatory](../entities/simons-observatory.md), [CMB-S4](../entities/cmb-s4.md), [Spitzer](../entities/spitzer.md), [JWST](../entities/jwst.md) — Contemporary and upcoming missions referenced in the survey landscape.[^raw]
+- [KiDS](../entities/kids.md), [HSC](../entities/hsc.md), [ACT](../entities/act.md), **PFS** (`entities/pfs`, candidate), **SPHEREx** (`entities/spherex`, candidate), [4MOST](../entities/4most.md), [Simons Observatory](../entities/simons-observatory.md), [CMB-S4](../entities/cmb-s4.md), [Spitzer](../entities/spitzer.md), [JWST](../entities/jwst.md) — Contemporary and upcoming missions referenced in the survey landscape.[^raw]
 
 ## Concepts Covered
 - [Cluster Cosmology](../concepts/cluster-cosmology.md) — Included via 1-point cluster number counts ($0.4 < z < 1.2$, $40 < \lambda < 220$) combined with cluster weak lensing.[^raw]

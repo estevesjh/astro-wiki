@@ -1,99 +1,124 @@
 ---
 type: Overview
 title: "Halo Model, Splashback & Mock Simulations"
-description: "Synthesis of halo mass function calibration, emulator-based 1h/2h halo modeling, splashback and assembly bias systematics, baryonic feedback, and cosmological simulation and mock suites."
+description: "Synthesis of dark matter halo abundance, internal density profiles, dynamical splashback boundaries, emulator-based halo models, and synthetic survey mock catalogs."
 tags: ["overview", "halo-model"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:51:16Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:33:38Z }
 sources:
-  - id: "alam-2017"
-    resource: "../sources/alam-2017.md"
-    title: "The clustering of galaxies in the completed SDSS-III Baryon Oscillation Spectroscopic Survey: cosmological analysis of the DR12 galaxy sample"
-    author: "human:alam-shadab"
-    last_modified: 2017-01-01T00:00:00Z
+  - id: "adhikari-2021"
+    resource: "../sources/adhikari-2021.md"
+    title: "Probing Galaxy Evolution in Massive Clusters Using ACT and DES: Splashback as a Cosmic Clock"
+    author: "human:adhikari-susmita"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "aung-2021"
+    resource: "../sources/aung-2021.md"
+    title: "The phase-space structure of dark matter haloes"
+    author: "human:aung-han"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "bocquet-2020"
+    resource: "../sources/bocquet-2020.md"
+    title: "The Mira-Titan Universe. III. Emulation of the Halo Mass Function"
+    author: "human:bocquet-sebastian"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "brown-2020"
+    resource: "../sources/brown-2020.md"
+    title: "Connecting the structure of dark matter haloes to the primordial power spectrum"
+    author: "human:brown-shaun-t"
+    last_modified: 2020-01-01T00:00:00Z
   - id: "busch-2017"
     resource: "../sources/busch-2017.md"
     title: "Assembly bias and splashback in galaxy clusters"
     author: "human:busch-philipp"
     last_modified: 2017-01-01T00:00:00Z
-  - id: "springel-2018"
-    resource: "../sources/springel-2018.md"
-    title: "First results from the IllustrisTNG simulations: matter and galaxy clustering"
-    author: "human:springel-volker"
+  - id: "castro-2021"
+    resource: "../sources/castro-2021.md"
+    title: "On the impact of baryons on the halo mass function, bias, and cluster cosmology"
+    author: "human:castro-tiago"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "child-2018"
+    resource: "../sources/child-2018.md"
+    title: "Halo Profiles and the Concentration-Mass Relation for a ΛCDM Universe"
+    author: "human:child-hillary-l"
+    last_modified: 2018-01-01T00:00:00Z
+  - id: "diemer-2019a"
+    resource: "../sources/diemer-2019a.md"
+    title: "An Accurate Physical Model for Halo Concentrations"
+    author: "human:diemer-benedikt"
+    last_modified: 2019-01-01T00:00:00Z
+  - id: "diemer-2020a"
+    resource: "../sources/diemer-2020a.md"
+    title: "Universal at Last? The Splashback Mass Function of Dark Matter Halos"
+    author: "human:diemer-benedikt"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "diemer-2020b"
+    resource: "../sources/diemer-2020b.md"
+    title: "The Splashback Radius of Halos from Particle Dynamics. III. Halo Catalogs, Merger Trees, and Host-Subhalo Relations"
+    author: "human:diemer-benedikt"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "diemer-2021"
+    resource: "../sources/diemer-2021.md"
+    title: "Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary"
+    author: "human:diemer-benedikt"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "diemer-2024"
+    resource: "../sources/diemer-2024.md"
+    title: "Haunted haloes: tracking the ghosts of subhaloes lost by halo finders"
+    author: "human:diemer-benedikt"
+    last_modified: 2024-01-01T00:00:00Z
+  - id: "euclid-2023"
+    resource: "../sources/euclid-2023.md"
+    title: "Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies"
+    author: "human:euclid-collaboration"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "fortuna-2021"
+    resource: "../sources/fortuna-2021.md"
+    title: "The halo model as a versatile tool to predict intrinsic alignments"
+    author: "human:fortuna-maria-cristina"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "gordon-2018"
+    resource: "../sources/gordon-2018.md"
+    title: "Galaxy And Mass Assembly (GAMA): the effect of galaxy group environment on active galactic nuclei"
+    author: "human:gordon-yjan-a"
     last_modified: 2018-01-01T00:00:00Z
   - id: "mcclintock-2019a"
     resource: "../sources/mcclintock-2019a.md"
     title: "The Aemulus Project. II. Emulating the Halo Mass Function"
     author: "human:mcclintock-thomas"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "schneider-2019"
-    resource: "../sources/schneider-2019.md"
-    title: "Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation"
-    author: "human:schneider-aurel"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "du-mas-des-bourboux-2020"
-    resource: "../sources/du-mas-des-bourboux-2020.md"
-    title: "The Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey: Baryon Acoustic Oscillations with Lyα Forests"
-    author: "human:du-mas-des-bourboux-helion"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "castro-2021"
-    resource: "../sources/castro-2021.md"
-    title: "On the impact of baryons on the halo mass function, bias, and cluster cosmology"
-    author: "human:castro-tiago"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "akino-2022"
-    resource: "../sources/akino-2022.md"
-    title: "HSC-XXL: Baryon budget of the 136 XXL groups and clusters"
-    author: "human:akino-daichi"
-    last_modified: 2022-01-01T00:00:00Z
   - id: "miyatake-2022"
     resource: "../sources/miyatake-2022.md"
     title: "Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS"
     author: "human:miyatake-hironao"
     last_modified: 2022-01-01T00:00:00Z
-  - id: "euclid-2023"
-    resource: "../sources/euclid-2023.md"
-    title: "Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies"
-    author: "human:euclid-collaboration"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "schaye-2023"
-    resource: "../sources/schaye-2023.md"
-    title: "The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys"
-    author: "human:schaye-joop"
-    last_modified: 2023-01-01T00:00:00Z
   - id: "miyatake-2023"
     resource: "../sources/miyatake-2023.md"
     title: "Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model"
     author: "human:miyatake-hironao"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "euclid-2024b"
-    resource: "../sources/euclid-2024b.md"
-    title: "Euclid preparation. XXXIX. The effect of baryons on the halo mass function"
-    author: "human:euclid-collaboration"
-    last_modified: 2024-01-01T00:00:00Z
+  - id: "shin-2023"
+    resource: "../sources/shin-2023.md"
+    title: "What sets the splashback radius of dark matter haloes: accretion history or other properties?"
+    author: "human:shin-tae-hyeon"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "to-2024a"
     resource: "../sources/to-2024a.md"
     title: "Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys"
     author: "human:to-chun-hao"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "to-2024b"
-    resource: "../sources/to-2024b.md"
-    title: "Deciphering baryonic feedback with galaxy clusters"
-    author: "human:to-chun-hao"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "bigwood-2024"
-    resource: "../sources/bigwood-2024.md"
-    title: "Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback"
-    author: "human:bigwood-l"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "mazengo-2026"
-    resource: "../sources/mazengo-2026.md"
-    title: "What's missing in AGN feedback: Lessons learnt from Magneticum, IllustrisTNG, and Simba"
-    author: "human:mazengo-d-t"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "liu-2026b"
-    resource: "../sources/liu-2026b.md"
-    title: "Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect"
-    author: "human:liu-r-henry"
+  - id: "wechsler-2022"
+    resource: "../sources/wechsler-2022.md"
+    title: "ADDGALS: Simulated Sky Catalogs for Wide Field Galaxy Surveys"
+    author: "human:wechsler-risa-h"
+    last_modified: 2022-01-01T00:00:00Z
+  - id: "xhakaj-2020"
+    resource: "../sources/xhakaj-2020.md"
+    title: "How accurately can we detect the splashback radius of dark matter haloes and its correlation with accretion rate?"
+    author: "human:xhakaj-enia"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "zhang-2026b"
+    resource: "../sources/zhang-2026b.md"
+    title: "A Splashback-like Feature of Central Galaxies in Galaxy Clusters"
+    author: "human:zhang-yuanyuan"
     last_modified: 2026-01-01T00:00:00Z
 ---
 
@@ -101,69 +126,67 @@ sources:
 
 ## Big Picture
 
-Modern [Cluster Cosmology](../concepts/cluster-cosmology.md) and large-scale structure (LSS) analyses bridge linear perturbation theory and the deeply nonlinear small-scale regime through calibrated halo statistics, emulator-backed [Halo Model](../concepts/halo-model.md) frameworks, and cosmological simulation and mock suites.[^mcclintock-2019a][^miyatake-2022][^schaye-2023] On linear and [Baryon Acoustic Oscillations](../concepts/baryon-acoustic-oscillations.md) (BAO) scales, completed spectroscopic surveys such as [SDSS](../entities/sdss.md)-III/[BOSS](../entities/boss.md) DR12 (1.2 million galaxies over $9329\,\mathrm{deg}^2$, measuring transverse and radial distance scales to $1.0\%$ and $1.6\%$ and $f\sigma_8$ to $\le 9.2\%$ per bin) and SDSS-IV eBOSS DR16 Ly$\alpha$ forests at $z \approx 2.4$ tightly anchor background expansion and linear growth within $\Lambda\mathrm{CDM}$.[^alam-2017][^du-mas-des-bourboux-2020] Extracting cosmological information from galaxy cluster counts, [Weak Lensing DeltaSigma](../concepts/weak-lensing-deltasigma.md), and [Cosmic Shear](../concepts/cosmic-shear.md) on mildly nonlinear and 1-halo scales ($R \lesssim 1\text{--}30\,h^{-1}\mathrm{Mpc}$ or $k > 0.1\,h\,\mathrm{Mpc}^{-1}$), however, requires sub-percent control over the [Halo Mass Function](../concepts/halo-mass-function.md), non-universal halo clustering, observational [Projection Effects](../concepts/projection-effects.md), and [Baryonic Feedback](../concepts/baryonic-feedback.md).[^mcclintock-2019a][^euclid-2023][^bigwood-2024]
+Modern cluster and large-scale structure cosmology relies on connecting dark matter halo populations in $N$-body simulations to observed galaxy distributions and weak-lensing observables across linear to deeply nonlinear scales.[^mcclintock-2019a][^miyatake-2022][^miyatake-2023] Traditional universal analytic approximations for the [Halo Mass Function](../concepts/halo-mass-function.md) and spherical-overdensity (SO) halo boundaries break down at the precision required by Stage-III and Stage-IV surveys, exhibiting non-universality with cosmology and redshift as well as artificial boundary pseudo-evolution.[^diemer-2019a][^mcclintock-2019a][^bocquet-2020][^diemer-2020a] To meet percent-level theoretical error budgets, recent work replaces universal fitting functions with cosmological emulators trained on large simulation suites—such as **Aemulus** (`entities/aemulus`, candidate), Mira-Titan, and [Dark Emulator](../entities/dark-emulator.md)—while explicitly modeling baryonic mass shifts and halo-finder dependencies.[^mcclintock-2019a][^bocquet-2020][^castro-2021][^euclid-2023]
 
-To meet Stage-III and Stage-IV survey requirements across [DES](../entities/des.md), [HSC](../entities/hsc.md), [Euclid](../entities/euclid.md), [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), and [Roman](../entities/roman.md), the field has converged on three complementary pillars.[^euclid-2023][^to-2024a][^to-2024b] First, $N$-body emulators—including the **Aemulus** (`entities/aemulus`, candidate) HMF emulator, the [Euclid](../entities/euclid.md) $\Lambda(\nu)\mathrm{CDM}$ HMF calibration, and [Dark Emulator](../entities/dark-emulator.md)—replace universal analytic fits with percent-level predictions that capture non-universality and 1-halo/2-halo transitions down to quasi-nonlinear scales.[^mcclintock-2019a][^miyatake-2022][^euclid-2023] Second, wide-field synthetic sky catalogs such as [Cardinal](../entities/cardinal.md) (superseding [Buzzard](../entities/buzzard.md)) validate cluster finders and quantify how [Projection Effects](../concepts/projection-effects.md) mimic [Halo Assembly Bias](../concepts/assembly-bias.md) and alter apparent [Splashback Radius](../concepts/splashback-radius.md) signatures.[^busch-2017][^to-2024a] Third, large-volume hydrodynamical simulations ([IllustrisTNG](../entities/illustristng.md), [Magneticum](../entities/magneticum.md), **SIMBA** (`entities/simba`, candidate), and [FLAMINGO](../entities/flamingo.md)) and analytical baryonic correction models (`BCEmu`, DMB halo models, and quasi-adiabatic mass corrections) quantify how active galactic nuclei (AGN) gas expulsion shifts halo masses and suppresses small-scale matter power by $15\text{--}25\%$ around $k \sim 10\,h\,\mathrm{Mpc}^{-1}$.[^schneider-2019][^schaye-2023][^euclid-2024b]
+In parallel, dynamical particle-tracking frameworks have shifted halo definitions away from arbitrary SO thresholds toward physical phase-space boundaries such as the [Splashback Radius](../concepts/splashback-radius.md) ($R_{\rm sp}$) and the outermost kinematic halo edge ($r_{\rm edge}$).[^diemer-2020b][^aung-2021][^diemer-2021] Because $R_{\rm sp}$ traces the first apocenter of orbiting matter and directly reflects mass accretion over the past crossing time, it reduces mass-function non-universality, reclassifies backsplash "flyby" halos as subhalos, and serves as a cosmic clock for satellite [Galaxy Quenching](../concepts/galaxy-quenching.md) and central stellar assembly.[^diemer-2020a][^adhikari-2021][^diemer-2021][^shin-2023][^zhang-2026b] On the synthetic-sky front, wide-field mock catalogs have progressed from density-conditioned lightcones ([Buzzard](../entities/buzzard.md) via ADDGALS) to orphan-augmented subhalo abundance matching ([Cardinal](../entities/cardinal.md)) and particle-tracked "ghost" subhalo restoration, bridging simulation predictions and survey systematics.[^wechsler-2022][^diemer-2024][^to-2024a]
 
 ## Key Concepts
 
-- [Halo Mass Function](../concepts/halo-mass-function.md) — Calibrating $dn/dM$ to better than $1\%$ for cluster-mass halos ($M > 3 \times 10^{13}\,M_\odot$, or $> 4 \times 10^{13}\,M_\odot$ with massive neutrinos) exposes explicit non-universality with redshift, $\Omega_{\rm m}$, $\sigma_8$, power-spectrum shape, and halo-finder definition, while baryonic gas expulsion shifts virial and overdensity masses enough to bias $(\Omega_{\rm m}, \sigma_8)$ at $>3\sigma$ in [Euclid](../entities/euclid.md)-like forecasts if uncorrected.[^mcclintock-2019a][^castro-2021][^euclid-2023][^euclid-2024b]
-- [Halo Model](../concepts/halo-model.md) — Combining $N$-body-trained [Dark Emulator](../entities/dark-emulator.md) predictions with [Halo Occupation Distribution](../concepts/halo-occupation-distribution.md) (HOD) parameterizations models galaxy-galaxy lensing ($\Delta\Sigma$) and projected clustering ($w_{\rm p}$ / $w_{gg}$) across the 1-halo to 2-halo regime ($2\text{--}30\,h^{-1}\mathrm{Mpc}$), while dark matter + baryon (DMB) and baryonification halo models decompose small-scale matter clustering into gas, stellar, collisionless, and 2-halo components.[^schneider-2019][^miyatake-2022][^miyatake-2023][^to-2024b]
-- [Halo Occupation Distribution](../concepts/halo-occupation-distribution.md) — Couples dark-matter halo statistics to observed luminosity-limited lens samples (such as [SDSS](../entities/sdss.md) LOWZ and CMASS) using $\sim 20$ nuisance parameters in emulator-based $2\times 2\mathrm{pt}$ and $3\times 2\mathrm{pt}$ analyses, enabling cosmological inference in the presence of galaxy bias uncertainties.[^miyatake-2022][^miyatake-2023]
-- [Baryonic Feedback](../concepts/baryonic-feedback.md) — AGN heating and gas ejection deplete group-scale halos ($M_{500} \sim 10^{13}\,M_\odot$) to roughly $20\text{--}50\%$ of the universal baryon fraction $\Omega_b/\Omega_m$, damping the matter power spectrum by up to $\approx 20\text{--}25\%$ on small scales ($k \sim 10\,h\,\mathrm{Mpc}^{-1}$) and suppressing the HMF by up to $\approx 20\%$.[^springel-2018][^schneider-2019][^akino-2022][^schaye-2023][^mazengo-2026]
-- [Splashback Radius](../concepts/splashback-radius.md) — Physical halo boundary traced by the steepest logarithmic slope of cluster density profiles, whose apparent location and dependence on projected member concentration $c_{\rm gal}$ in [SDSS](../entities/sdss.md) [redMaPPer](../entities/redmapper.md) clusters can be strongly imprinted by the cluster-identification limiting radius $R_c$ and $c_{\rm gal}$ selection.[^busch-2017]
-- [Halo Assembly Bias](../concepts/assembly-bias.md) — Secondary dependence of halo clustering on formation history or concentration at fixed mass; forward modeling in the **Millennium Simulation** (`entities/millennium-simulation`, candidate) shows that strong 2D bias splits ($b_{\rm lo}/b_{\rm hi} \sim 1.5$) in projected optical catalogs largely reflect line-of-sight [Projection Effects](../concepts/projection-effects.md) rather than the much weaker 3D signal ($b \sim 1.15$).[^busch-2017]
-- [Projection Effects](../concepts/projection-effects.md) — Foreground and background galaxy groups aligned along the line of sight preferentially contaminate low-concentration optical clusters, inflating 2D assembly bias measurements and biasing richness-selected cluster counts and lensing profiles.[^busch-2017][^to-2024a]
-- [Weak Lensing DeltaSigma](../concepts/weak-lensing-deltasigma.md) — Stacked excess surface mass density $\Delta\Sigma(R)$ traces the halo-matter cross-correlation across $3\text{--}30\,h^{-1}\mathrm{Mpc}$ in [HSC](../entities/hsc.md) $\times$ [SDSS](../entities/sdss.md) $2\times 2\mathrm{pt}$ and $3\times 2\mathrm{pt}$ cosmology, calibrates group/cluster baryon budgets within $r_{500}^{\rm WL}$, and—when paired with identical compensated aperture filters on kSZ maps—yields model-independent radial gas fraction profiles $f_{\rm gas}(R)$.[^akino-2022][^miyatake-2022][^miyatake-2023][^liu-2026b]
-- [Cosmic Shear](../concepts/cosmic-shear.md) — Two-point shear correlations $\xi_{\pm}(\vartheta)$ are acutely sensitive to matter clustering below $1\,h^{-1}\mathrm{Mpc}$; conservatively discarding feedback-contaminated scales removes roughly one-third of the signal-to-noise in [DES-Y1](../entities/des-y1.md) and [DES-Y3](../entities/des-y3.md), while differing baryonic model assumptions shift inferred $S_8$ by $\sim 0.5\text{--}2\sigma$.[^bigwood-2024][^to-2024b]
-- [S8 Tension](../concepts/s8-tension.md) — Emulator-based [HSC-Y3](../entities/hsc-y3.md) $\times$ [SDSS](../entities/sdss.md) $3\times 2\mathrm{pt}$ modeling finds $S_8 = 0.763^{+0.040}_{-0.036}$ ($\sim 2.5\sigma$ below [Planck](../entities/planck.md)), whereas joint [DES-Y3](../entities/des-y3.md) weak lensing + kSZ constraints that allow stronger baryonic feedback shift $S_8$ upward relative to weak-lensing-only analyses.[^miyatake-2023][^bigwood-2024]
-- [Baryon Acoustic Oscillations](../concepts/baryon-acoustic-oscillations.md) and [Redshift-Space Distortions](../concepts/redshift-space-distortions.md) — Standard-ruler distance and anisotropic growth measurements from [BOSS](../entities/boss.md) DR12 and SDSS-IV eBOSS DR16 Ly$\alpha$ forests provide high-precision geometric and linear-growth anchors complementary to nonlinear halo-model probes.[^alam-2017][^du-mas-des-bourboux-2020]
-- **Subhalo Abundance Matching (SHAM)** (`concepts/subhalo-abundance-matching`, candidate) and **Conditional Abundance Matching (CAM)** (`concepts/conditional-abundance-matching`, candidate) — Galaxy-halo connection techniques extended in [Cardinal](../entities/cardinal.md) with orphan subhalos and [DES-Y3](../entities/des-y3.md) photometric color matching to recover small-scale galaxy clustering ($<1\,h^{-1}\mathrm{Mpc}$) and [redMaPPer](../entities/redmapper.md) abundances.[^to-2024a]
+- [Halo Mass Function](../concepts/halo-mass-function.md) — Traditional universal fitting functions can suffer biases of up to $30\%$ at $M \simeq 10^{14}\,M_\odot/h$ at $z = 0$ and exceed $50\%$–$500\%$ non-universality at the highest peak heights $\nu$ under SO definitions.[^bocquet-2020][^diemer-2020a] Gaussian-process emulators (`Aemulus` for $M_{\rm 200b}$ and `MiraTitanHMFemulator` for $M_{\rm 200c}$) and Bayesian calibrations for [Euclid](../entities/euclid.md) achieve sub-percent to $\lesssim 2\%$ precision over group and cluster scales, including dynamical [Dark Energy](../concepts/dark-energy.md) and massive neutrinos ($\sum m_\nu \in [0.0, 0.6]\,\mathrm{eV}$).[^mcclintock-2019a][^bocquet-2020][^euclid-2023]
+- [Navarro-Frenk-White (NFW) Profile](../concepts/nfw-profile.md) & [Concentration-Mass Relation](../concepts/concentration-mass-relation.md) — Across eight decades in $M/M_\star$ ($0 \le z \le 4$), stacked halo profiles are better described by the Einasto form than NFW, while the $c$–$M/M_\star$ relation transitions from a power law to a constant floor $c_0 \sim 3$ above $M_T \simeq 500$–$1000\,M_\star$.[^child-2018] A six-parameter semianalytical model incorporating pure pseudo-evolution at $\nu \lesssim 1.4$ and linear growth exponent $\alpha_{\rm eff}$ reproduces $c_{200\rm c}$ to $\le 5\%$ across $\Lambda$CDM and scale-free cosmologies, though pushing primordial fluctuation amplitudes far from CMB normalization steepens outer slopes beyond $\gamma = -3$ and breaks NFW universality.[^diemer-2019a][^brown-2020]
+- [Splashback Radius](../concepts/splashback-radius.md) — Defined dynamically via particle apocenters ($R_{\rm sp,75\%}$, $R_{\rm sp,87\%}$, $R_{\rm sp,90\%}$) or observationally via the steepest-slope radius $R_{\rm steep}$ of density and [Weak Lensing Excess Surface Mass Density](../concepts/weak-lensing-deltasigma.md) profiles, $R_{\rm sp}/R_{\rm 200m}$ strongly anti-correlates with the dynamical mass accretion rate $\Gamma_{\rm 200m,Tdyn}$ over the past crossing time.[^diemer-2020b][^xhakaj-2020][^shin-2023] In phase space, the true outermost kinematic boundary lies further out at $r_{\rm edge} \approx 1.6\,r_{\rm sp,87\%} = 1.96\,r_{\rm 200m}$, while adopting $R_{\rm sp}$ instead of $R_{\rm vir}$ boosts low-mass subhalo fractions by $50\%$–$100\%$ and absorbs most flyby halos.[^aung-2021][^diemer-2021]
+- [Halo Model](../concepts/halo-model.md) & [Halo Occupation Distribution](../concepts/halo-occupation-distribution.md) — Coupling [Dark Emulator](../entities/dark-emulator.md) with an HOD enables joint modeling of projected clustering ($w_{\rm p}$ / $w_{\rm gg}$), [Galaxy-Galaxy Lensing](../concepts/galaxy-galaxy-lensing.md) ($\Delta\Sigma$), and [Cosmic Shear](../concepts/cosmic-shear.md) ($\xi_\pm$) down to mildly nonlinear scales ($R \simeq 2$–$3\,h^{-1}\mathrm{Mpc}$), yielding $S_8 = 0.763^{+0.040}_{-0.036}$ in HSC-Y3 $\times$ SDSS while self-calibrating [Photometric Redshifts](../concepts/photometric-redshifts.md).[^miyatake-2022][^miyatake-2023] Extended halo-model decompositions separating central/satellite and red/blue galaxies also predict [Intrinsic Alignments](../concepts/intrinsic-alignments.md) across Stage-III and Stage-IV source selections.[^fortuna-2021]
+- [Halo Assembly Bias](../concepts/assembly-bias.md) — At fixed mass accretion rate, normalized splashback radius shows weak secondary correlations with formation epoch, ellipticity, tidal perturbation, and $T/|U|$, while observed $b_{\rm lo}/b_{\rm hi} \sim 1.5$ signals in [redMaPPer](../entities/redmapper.md) clusters split by galaxy concentration are largely amplified by 2D [Line-of-Sight Projection Effects](../concepts/projection-effects.md) above an intrinsic 3D bias of $b \sim 1.15$.[^busch-2017][^shin-2023]
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) — Hydrodynamical vs. dark-matter-only comparisons in [Magneticum](../entities/magneticum.md) show that AGN feedback reduces low-redshift halo masses without directly altering linear clustering ($<0.3\%$), shifting the HMF and linear [Galaxy Bias](../concepts/galaxy-bias.md) indirectly through mass loss.[^castro-2021]
+- [Galaxy Quenching](../concepts/galaxy-quenching.md), [Brightest Cluster Galaxies](../concepts/brightest-cluster-galaxy.md) & [Intracluster Light](../concepts/intracluster-light.md) — Splashback radii act as a cosmic clock in ACT DR5 $\times$ DES clusters (with red galaxies at $r_{\rm smin} = 2.2\,\mathrm{Mpc}\,h^{-1}$ having resided $>3.2\,\mathrm{Gyr}$ vs. $1.1$–$1.5\,\mathrm{Gyr}$ infall for blue galaxies), optical AGN are depleted in virialized cores via [Ram-Pressure Stripping](../concepts/ram-pressure-stripping.md) and suppressed interactions above $\log_{10}(M_{200}/M_\odot) \approx 13.5$, and central-galaxy surface brightness profiles in DES exhibit a splashback-like outer edge dip at $40$–$60\,\mathrm{kpc}$ marking the transition to actively accreting ICL.[^gordon-2018][^adhikari-2021][^zhang-2026b]
+- **Subhalo Abundance Matching (SHAM)** (`concepts/subhalo-abundance-matching`, candidate) & **Conditional Abundance Matching (CAM)** (`concepts/conditional-abundance-matching`, candidate) — SHAM maps luminosities onto high-resolution subhalos (including semi-analytic orphan tracking in [Cardinal](../entities/cardinal.md)), while CAM assigns galaxy colors and SEDs conditioned on local density or photometry to reproduce color-dependent clustering and red-sequence selection.[^wechsler-2022][^to-2024a]
 
 ## Key Entities
 
-- [Dark Emulator](../entities/dark-emulator.md) — $N$-body-trained emulator package predicting halo-matter and halo-halo statistics down to mildly nonlinear scales, paired with HOD models in HSC-Y1 and [HSC-Y3](../entities/hsc-y3.md) $\times$ [SDSS](../entities/sdss.md) cosmological analyses.[^miyatake-2022][^miyatake-2023]
-- **Aemulus** (`entities/aemulus`, candidate) — Suite of 40 training and 35 validation $N$-body simulations ($L = 1050\,h^{-1}\mathrm{Mpc}$, $1400^3$ particles) spanning a 7-parameter $w\mathrm{CDM}$ space to emulate the $M_{200\mathrm{b}}$ HMF with sub-percent power-law accuracy.[^mcclintock-2019a]
-- **Piccolo** (`entities/piccolo`, candidate) — Nine-cosmology $N$-body calibration suite achieving percent-level convergence for the [Euclid](../entities/euclid.md) $\Lambda(\nu)\mathrm{CDM}$ HMF, tested alongside multiple gravity solvers including **RAMSES** (`entities/ramses`, candidate), which systematically underpredicts halos at $M \lesssim 10^{14}\,M_\odot$ at lower resolutions.[^euclid-2023]
-- [Buzzard](../entities/buzzard.md) and [Cardinal](../entities/cardinal.md) — Wide-field synthetic sky catalog lineage for [DES](../entities/des.md), [DESI](../entities/desi.md), and [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md); [Cardinal](../entities/cardinal.md) spans one-quarter of the sky to $z = 2.35$ ($m_r = 27$) across three lightcone boxes (`L1`–`L3`) and fixes [Buzzard](../entities/buzzard.md) v2.0's $3\text{--}4\times$ [redMaPPer](../entities/redmapper.md) cluster deficit.[^to-2024a]
-- **Millennium Simulation** (`entities/millennium-simulation`, candidate) — $N$-body simulation populated with semi-analytic galaxies at $z = 0.24$ used to test projected [redMaPPer](../entities/redmapper.md)-like cluster selection, [Halo Assembly Bias](../concepts/assembly-bias.md), and [Splashback Radius](../concepts/splashback-radius.md) biases.[^busch-2017]
-- [FLAMINGO](../entities/flamingo.md) — Virgo Consortium hydrodynamical simulation suite built with SWIFT and calibrated via `swift-emulator` to the $z=0$ stellar mass function, $z \approx 0.1\text{--}0.3$ cluster gas fractions, and black-hole–stellar-mass relation across 12 $(1\,\mathrm{Gpc})^3$ astrophysics and cosmology variations; its fiducial run closely tracks [DESI](../entities/desi.md) DR2 $\times$ [ACT](../entities/act.md) $\times$ [HSC-Y3](../entities/hsc-y3.md) kSZ+GGL $f_{\rm gas}(R)$ measurements.[^schaye-2023][^liu-2026b]
-- [Magneticum](../entities/magneticum.md) — Hydrodynamical and paired DMO simulation suite spanning boxes from $48$ to $2688\,\mathrm{Mpc}/h$; used to separate direct clustering effects from halo mass shifts in the HMF, validate DMB and quasi-adiabatic baryonic corrections, and match [eROSITA](../entities/erosita.md) group gas fractions (though with excessive galaxy quenching).[^castro-2021][^euclid-2024b][^to-2024b][^mazengo-2026]
-- [IllustrisTNG](../entities/illustristng.md) (and [Illustris](../entities/illustris.md)) — AREPO magnetohydrodynamical suite (`TNG300` at $205\,h^{-1}\mathrm{Mpc}$ and `TNG100` at $75\,h^{-1}\mathrm{Mpc}$) featuring low-accretion kinetic AGN feedback; matches [SDSS](../entities/sdss.md) $z \simeq 0.1$ galaxy clustering, the **MaNGA** (`entities/manga`, candidate) star-forming main sequence, and the $28\%$ green valley fraction, while retaining higher hot gas fractions in groups than [Magneticum](../entities/magneticum.md) and bracketing kSZ+GGL observations from above at small radii.[^springel-2018][^mazengo-2026][^liu-2026b]
-- **SIMBA** (`entities/simba`, candidate) — Hydrodynamical simulation suite compared alongside [Magneticum](../entities/magneticum.md) and [IllustrisTNG](../entities/illustristng.md), exhibiting intermediate group gas fractions relative to [eROSITA](../entities/erosita.md) while over-quenching central and satellite galaxies relative to **MaNGA** (`entities/manga`, candidate) DR17.[^mazengo-2026][^liu-2026b]
-- [DES](../entities/des.md) ([DES-Y1](../entities/des-y1.md), [DES-Y3](../entities/des-y3.md)), [HSC](../entities/hsc.md) ([HSC-Y3](../entities/hsc-y3.md)), [SDSS](../entities/sdss.md) ([BOSS](../entities/boss.md)), [DESI](../entities/desi.md), [ACT](../entities/act.md), [SPT-3G](../entities/spt-3g.md), [eROSITA](../entities/erosita.md), [*XMM-Newton*](../entities/xmm-newton.md), and [Euclid](../entities/euclid.md) — Observational surveys and facilities providing the clustering, weak lensing, X-ray, and SZ datasets that calibrate and test halo-model and feedback prescriptions.[^alam-2017][^akino-2022][^euclid-2023][^bigwood-2024][^to-2024b][^liu-2026b]
+- [Dark Emulator](../entities/dark-emulator.md) — $N$-body-trained emulator predicting halo-matter and halo-halo statistics for 2$\times$2pt and 3$\times$2pt HOD cosmological analyses of [HSC](../entities/hsc.md) ([HSC-Y3](../entities/hsc-y3.md)) and [SDSS](../entities/sdss.md)/[BOSS](../entities/boss.md) galaxies.[^miyatake-2022][^miyatake-2023]
+- [Buzzard](../entities/buzzard.md) & [Cardinal](../entities/cardinal.md) — Wide-field lightcone mock suites covering one-quarter of the sky ($10{,}313\,\mathrm{deg}^2$, to $z = 2.35$ and $m_r = 27$ in Cardinal) for [DES](../entities/des.md), [DESI](../entities/desi.md), and [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md).[^wechsler-2022][^to-2024a] Built using the ADDGALS density-conditioned algorithm, Buzzard exhibited a $3$–$4\times$ deficit in [redMaPPer](../entities/redmapper.md) counts at fixed richness due to suppressed clustering at $<1\,h^{-1}\mathrm{Mpc}$, which Cardinal fixes via orphan-augmented SHAM, normalized halo-distance color assignment, Poisson flux noise, shear corrections, and [DES Year 3](../entities/des-y3.md) CAM calibration for [redMaGiC](../entities/redmagic.md) and redMaPPer.[^wechsler-2022][^to-2024a]
+- [SPARTA](../entities/sparta.md), [Rockstar](../entities/rockstar.md), [Consistent Trees](../entities/consistent-trees.md), **MORIA** (`entities/moria`, candidate) & [Colossus](../entities/colossus.md) — Particle-tracking pipeline (`SPARTA` + `MORIA`) built atop `Rockstar` and `Consistent Trees` across the **Erebos** (`entities/erebos`, candidate) suite ($14$ $1024^3$-particle boxes in [WMAP](../entities/wmap.md), [Planck](../entities/planck.md), and self-similar cosmologies) to compute $R_{\rm sp}$ percentiles, tracer masses, and recovered "ghost" subhalos, with concentration models implemented in `Colossus`.[^diemer-2019a][^diemer-2020b][^diemer-2024]
+- **Aemulus** (`entities/aemulus`, candidate), **Piccolo** (`entities/piccolo`, candidate), [Bolshoi](../entities/bolshoi.md), [MultiDark](../entities/multidark.md) (**MDPL2** (`entities/mdpl2`, candidate)), [Millennium](../entities/millennium.md) & **RAMSES** (`entities/ramses`, candidate) — Gravity-only simulation suites and codes underpinning HMF emulators (`Aemulus`, `Mira-Titan`, `Piccolo`), concentration benchmarks (`Bolshoi`, `MultiDark`, `Q Continuum`, `Outer Rim`), splashback/phase-space studies (`MDPL2`, `Erebos`), and projection-bias tests (`Millennium`), with AMR solver `RAMSES` predicting systematically fewer halos at $M \lesssim 10^{14}\,M_\odot$ than other solvers.[^busch-2017][^child-2018][^diemer-2019a][^mcclintock-2019a][^bocquet-2020][^xhakaj-2020][^aung-2021][^euclid-2023]
+- [Magneticum](../entities/magneticum.md) & [IllustrisTNG](../entities/illustristng.md) — Hydrodynamical simulation suites used to calibrate baryonic mass shifts on the HMF and bias (`Magneticum` paired Hydro/DMO boxes) and to verify accretion-stream origins of the central-galaxy splashback dip (`IllustrisTNG` TNG50 and TNG300).[^castro-2021][^zhang-2026b]
+- Survey & Calibration Anchors — [DES Year 1](../entities/des-y1.md), [DES Year 3](../entities/des-y3.md), [DES Year 6](../entities/des-y6.md), [ACT](../entities/act.md), [SDSS](../entities/sdss.md), [GAMA](../entities/gama.md), [KiDS](../entities/kids.md), [HSC-Y3](../entities/hsc-y3.md), [Euclid Mission](../entities/euclid.md), [WFIRST](../entities/wfirst.md), and [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md).[^gordon-2018][^xhakaj-2020][^adhikari-2021][^fortuna-2021][^euclid-2023][^miyatake-2023][^zhang-2026b]
 
 ## Relationships
 
-- [Cardinal Supersedes Buzzard](../relationships/cardinal-supersedes-buzzard.md) — [Cardinal](../entities/cardinal.md) resolves [Buzzard](../entities/buzzard.md) v2.0's suppressed $<1\,h^{-1}\mathrm{Mpc}$ clustering and $3\text{--}4\times$ deficit in [redMaPPer](../entities/redmapper.md) counts through orphan-augmented SHAM calibrated on [SDSS](../entities/sdss.md) DR7 $w_{\rm gg}$ and $w_{\rm cg}$, improved environmental color assignment, Poisson flux noise, small-scale shear corrections, and a [DES-Y3](../entities/des-y3.md) CAM afterburner.[^to-2024a]
-- [Projection Effects Biases Assembly Bias](../relationships/projection-effects-biases-assembly-bias.md) and [Splashback Radius Cross-Correlates Assembly Bias](../relationships/splashback-radius-cross-correlates-assembly-bias.md) — Forward-modeled **Millennium Simulation** (`entities/millennium-simulation`, candidate) projections (`CS60`, `CS120`, `CS250`) show that foreground/background line-of-sight contamination of low-concentration clusters inflates 2D assembly bias ($b_{\rm lo}/b_{\rm hi} \sim 1.5$ vs. 3D $b \sim 1.15$), while the cluster-finding radius $R_c$ and concentration splitting imprint artificial splashback-like slope minima.[^busch-2017]
-- [Baryonic Feedback Biases Cosmic Shear](../relationships/baryonic-feedback-biases-cosmic-shear.md) — Hydrodynamical AGN gas expulsion suppresses small-scale matter power ($15\text{--}25\%$ at $k \sim 10\,h\,\mathrm{Mpc}^{-1}$) and shifts virial halo masses; in [DES-Y3](../entities/des-y3.md) cosmic shear, different feedback models shift $S_8$ by $\sim 0.5\text{--}2\sigma$, whereas in [Euclid](../entities/euclid.md) cluster counts, ignoring baryons creates Index of Inconsistency tensions of $1.8 \pm 0.1$ (TNG300) to $4.1 \pm 0.2$ ([Magneticum](../entities/magneticum.md)) under a $1\%$ richness–mass prior unless corrected via a quasi-adiabatic baryon-fraction model.[^schneider-2019][^castro-2021][^bigwood-2024][^euclid-2024b]
-- [Weak Lensing DeltaSigma Calibrates Hydrostatic Mass Bias](../relationships/weak-lensing-deltasigma-calibrates-hydrostatic-mass-bias.md) and cluster tSZ mass calibration — Weak-lensing masses within $r_{500}^{\rm WL}$ anchor group/cluster baryon budgets across $10^{13}\text{--}10^{15}\,M_\odot$ (revealing a gas mass slope $\beta = 1.29^{+0.16}_{-0.10}$ steeper than self-similar unity), while weak-lensing-calibrated tSZ masses $\langle M | Y_{500c} \rangle$ in massive clusters ($7\%$ of the cosmic matter budget) constrain the $1\,h^{-1}\mathrm{Mpc}$ matter correlation suppression to $\simeq 2\%$ and keep $S_8$ biases below $0.3\sigma$ for [DES-Y3](../entities/des-y3.md) and LSST-Y1.[^akino-2022][^to-2024b]
-- Halo mass shift vs. intrinsic clustering invariance — Paired Hydro and DMO [Magneticum](../entities/magneticum.md) runs demonstrate that baryonic physics alters large-scale linear halo clustering directly by less than $0.3\%$ (consistent with null), meaning baryons modify the HMF and halo bias almost entirely indirectly by shifting individual halo masses (downward at low $z$ due to AGN feedback, reversing at low masses around $z \simeq 2$ due to rapid cooling).[^castro-2021]
+- [Cardinal Supersedes Buzzard](../relationships/cardinal-supersedes-buzzard.md) — Cardinal resolves Buzzard's factor of $3$–$4$ deficit in [Cluster Richness](../concepts/cluster-richness.md)-selected [redMaPPer](../entities/redmapper.md) counts by tracking orphan subhalos in SHAM and calibrating photometry/colors to [DES Year 3](../entities/des-y3.md) via CAM.[^to-2024a]
+- [Splashback Radius Extends Halo Mass Function](../relationships/splashback-radius-extends-halo-mass-function.md) — Defining halo boundaries at $R_{\rm sp,90\%}$ eliminates SO pseudo-evolution induced by dark energy, reducing HMF non-universality to $<10\%$ at $z \lesssim 2$ in $\Lambda$CDM and $40\%$–$60\%$ across extreme self-similar spectra (versus $180\%$–$450\%$ for SO masses).[^diemer-2020a]
+- [Splashback Radius Cross-Correlates Assembly Bias](../relationships/splashback-radius-cross-correlates-assembly-bias.md) — While $R_{\rm sp}/R_{\rm 200m}$ primarily tracks recent accretion $\Gamma_{\rm 200m,Tdyn}$, secondary variations at fixed accretion rate link it weakly to formation time, halo shape, and tidal environment, whereas concentration $c_{\rm 200m}$ traces earlier assembly.[^shin-2023]
+- [Projection Effects Biases Assembly Bias](../relationships/projection-effects-biases-assembly-bias.md) — In [Millennium](../entities/millennium.md) mock projections, foreground/background group contamination along the line of sight amplifies a modest 3D assembly bias ($b \sim 1.15$) into an apparent 2D signal ($b_{\rm lo}/b_{\rm hi} \sim 1.5$) and imprints artificial steepest-slope features near the cluster-finder aperture.[^busch-2017]
+- [Optical Selection Bias Validates on Buzzard](../relationships/optical-selection-bias-validates-on-buzzard.md) — Wide-field ADDGALS lightcones ([Buzzard](../entities/buzzard.md) and its successor [Cardinal](../entities/cardinal.md)) provide end-to-end testbeds for [Optical Selection Bias](../concepts/optical-selection-bias.md) and [Mass-Richness Relation](../concepts/mass-richness-relation.md) calibration in [Cluster Cosmology](../concepts/cluster-cosmology.md).[^wechsler-2022][^to-2024a]
+- [Brightest Cluster Galaxy vs Intracluster Light](../relationships/brightest-cluster-galaxy-vs-intracluster-light.md) — Stacked [DES Year 6](../entities/des-y6.md) imaging and [IllustrisTNG](../entities/illustristng.md) halos identify a splashback-like slope minimum at $40$–$60\,\mathrm{kpc}$ separating the bound central galaxy from the actively accreting ICL envelope.[^zhang-2026b]
+- [Cosmic Shear Tensions with Planck](../relationships/cosmic-shear-tensions-with-planck.md) — Emulator-based halo-model $3\times 2\mathrm{pt}$ constraints from [HSC-Y3](../entities/hsc-y3.md) $\times$ [SDSS](../entities/sdss.md) yield $S_8 = 0.763^{+0.040}_{-0.036}$, maintaining a $\sim 2.5\sigma$ [S8 Tension](../concepts/s8-tension.md) with [Planck](../entities/planck.md).[^miyatake-2023]
 
 ## Open Questions and Contradictions
 
-- **Galaxy Demographics vs. Group Gas Fractions in AGN Feedback:** No current subgrid AGN feedback model simultaneously matches both hot gas expulsion and local galaxy populations: [Magneticum](../entities/magneticum.md) reproduces [eROSITA](../entities/erosita.md) group gas fractions ($20\text{--}40\%$ of cosmic baryon fraction at $10^{12}\text{--}10^{14}\,M_\odot$) and **SIMBA** (`entities/simba`, candidate) provides an intermediate match, yet both severely over-quench central and satellite galaxies and deplete the green valley; conversely, [IllustrisTNG](../entities/illustristng.md)100 matches the **MaNGA** (`entities/manga`, candidate) star-forming main sequence, $28\%$ green valley fraction, and stellar-to-halo mass relation, yet retains too much hot gas in massive groups and poor clusters.[^mazengo-2026]
-- **WL + kSZ vs. X-Ray Feedback Strength:** Joint [DES-Y3](../entities/des-y3.md) cosmic shear and **Atacama Cosmology Telescope DR5** (`entities/act-dr5`, candidate) kSZ measurements (`BCEmu7`) prefer stronger mean baryonic feedback and lower gas/baryon fractions in $M_{500} \approx 10^{13}\,M_\odot$ groups than predicted by most hydrodynamical simulations or inferred from X-ray samples, whereas model-independent [HSC-Y3](../entities/hsc-y3.md) GGL + [ACT](../entities/act.md) DR6 kSZ ratios on [DESI](../entities/desi.md) DR2 BGS and LRGs track fiducial [FLAMINGO](../entities/flamingo.md) closely while being bracketed by Illustris-1 and TNG300-1 at small radii.[^bigwood-2024][^liu-2026b]
-- **Stage-IV HMF Definition and Baryonic Error Budgets:** For [Euclid](../entities/euclid.md), LSST-Y10, and [Roman](../entities/roman.md), statistical HMF emulation uncertainties are subdominant, but discrepancies across halo-finder definitions become comparable to formal cosmological errors once richness–mass calibration reaches $<3\%$ precision, and DMB halo-model uncertainties still inflate Stage-IV $S_8$ cosmic shear uncertainties by $>0.5\sigma$ without joint cluster or gas-profile constraints.[^mcclintock-2019a][^euclid-2023][^to-2024b]
-- **Hydrostatic Bias and X-Ray Calibration Spread:** Constraining baryonic correction parameters such as the gas ejection radius ($\theta_{\rm ej} = 2\text{--}8$) from X-ray group gas fractions remains degenerate with an assumed $0\text{--}40\%$ [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md), motivating weak-lensing-anchored overdensity radii ($r_{500}^{\rm WL}$) and direct kSZ + GGL measurements.[^schneider-2019][^akino-2022][^liu-2026b]
-- **Projection-Induced Degeneracies in Optical Clusters:** Separating physical [Halo Assembly Bias](../concepts/assembly-bias.md) and true [Splashback Radius](../concepts/splashback-radius.md) caustics from line-of-sight [Projection Effects](../concepts/projection-effects.md) and [Optical Selection Bias](../concepts/optical-selection-bias.md) in [redMaPPer](../entities/redmapper.md) catalogs remains essential, requiring forward-modeled mock suites such as [Cardinal](../entities/cardinal.md).[^busch-2017][^to-2024a]
+- **Halo-Finder Systematics vs. Stage-IV Precision:** While statistical HMF emulator errors are subdominant to mass calibration through DES-Y5 and LSST-Y1, differences among halo-finder definitions introduce cosmological parameter biases comparable to formal uncertainties for [Euclid](../entities/euclid.md) once the richness–mass relation is calibrated below $3\%$.[^mcclintock-2019a][^euclid-2023] Furthermore, premature subhalo loss in standard finders like [Rockstar](../entities/rockstar.md) underpredicts subhalo mass functions by $40$–$50\%$ and small-scale clustering by up to a factor of two unless tracked ghosts are restored.[^diemer-2024]
+- **Baryonic Mass Shifts in Cluster Counts:** Neglecting AGN-driven halo mass reductions at low redshift biases $(\Omega_m, \sigma_8)$ at a $3\sigma$ threshold in Euclid-like cluster count and clustering forecasts, requiring deterministic Hydro-to-DMO mass corrections whose astrophysical dependence remains model-sensitive.[^castro-2021]
+- **Interpreting Observed Splashback Features:** In $\Lambda$CDM, the steepest-slope radius of $\rho^{\rm 3D}$ shifts from $R^{75}_{\rm SPARTA}$ to $R^{87}_{\rm SPARTA}$ across accretion rates due to a second caustic while subhalos trace $R^{63}_{\rm SPARTA}$, and no physically motivated splashback-free null model exists.[^xhakaj-2020] Moreover, projected cluster-finder apertures and concentration splits can mimic or distort physical splashback caustics, and weak-lensing tests of the $R_{\rm sp}$–$\Gamma_{\rm dyn}$ relation in [HSC](../entities/hsc.md), [Euclid](../entities/euclid.md), [WFIRST](../entities/wfirst.md), and [LSST](../entities/rubin-lsst.md) await low-scatter accretion-rate proxies (such as magnitude gaps).[^busch-2017][^xhakaj-2020][^shin-2023]
+- **Faint-End Intrinsic Alignment Modeling:** Because faint-end IA luminosity scalings remain poorly constrained, applying a redshift-independent NLA model to Stage-IV cosmic shear data vectors induces $>2\sigma$ biases in $\Omega_m$, demanding halo-model IA parametrizations or redshift-dependent amplitudes.[^fortuna-2021]
 
-[^alam-2017]: The clustering of galaxies in the completed SDSS-III Baryon Oscillation Spectroscopic Survey: cosmological analysis of the DR12 galaxy sample. Shadab Alam et al. 2017.
-[^busch-2017]: Assembly bias and splashback in galaxy clusters. Philipp Busch. 2017.
-[^springel-2018]: First results from the IllustrisTNG simulations: matter and galaxy clustering. Volker Springel et al. 2018.
-[^mcclintock-2019a]: The Aemulus Project. II. Emulating the Halo Mass Function. Thomas McClintock et al. 2019.
-[^schneider-2019]: Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation. Aurel Schneider et al. 2019.
-[^du-mas-des-bourboux-2020]: The Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey: Baryon Acoustic Oscillations with Lyα Forests. Hélion du Mas des Bourboux et al. 2020.
-[^castro-2021]: On the impact of baryons on the halo mass function, bias, and cluster cosmology. Tiago Castro et al. 2021.
-[^akino-2022]: HSC-XXL: Baryon budget of the 136 XXL groups and clusters. Daichi Akino et al. 2022.
-[^miyatake-2022]: Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS. Hironao Miyatake et al. 2022.
-[^euclid-2023]: Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies. Euclid Collaboration. 2023.
-[^schaye-2023]: The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys. Joop Schaye et al. 2023.
-[^miyatake-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model. Hironao Miyatake et al. 2023.
-[^euclid-2024b]: Euclid preparation. XXXIX. The effect of baryons on the halo mass function. Euclid Collaboration. 2024.
-[^to-2024a]: Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys. Chun-Hao To et al. 2024.
-[^to-2024b]: Deciphering baryonic feedback with galaxy clusters. Chun-Hao To et al. 2024.
-[^bigwood-2024]: Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback. L. Bigwood et al. 2024.
-[^mazengo-2026]: What's missing in AGN feedback: Lessons learnt from Magneticum, IllustrisTNG, and Simba. D. T. Mazengo et al. 2026.
-[^liu-2026b]: Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect. R. Henry Liu et al. 2026.
+[^adhikari-2021]: Probing Galaxy Evolution in Massive Clusters Using ACT and DES: Splashback as a Cosmic Clock. human:adhikari-susmita. 2021.
+[^aung-2021]: The phase-space structure of dark matter haloes. human:aung-han. 2021.
+[^bocquet-2020]: The Mira-Titan Universe. III. Emulation of the Halo Mass Function. human:bocquet-sebastian. 2020.
+[^brown-2020]: Connecting the structure of dark matter haloes to the primordial power spectrum. human:brown-shaun-t. 2020.
+[^busch-2017]: Assembly bias and splashback in galaxy clusters. human:busch-philipp. 2017.
+[^castro-2021]: On the impact of baryons on the halo mass function, bias, and cluster cosmology. human:castro-tiago. 2021.
+[^child-2018]: Halo Profiles and the Concentration-Mass Relation for a ΛCDM Universe. human:child-hillary-l. 2018.
+[^diemer-2019a]: An Accurate Physical Model for Halo Concentrations. human:diemer-benedikt. 2019.
+[^diemer-2020a]: Universal at Last? The Splashback Mass Function of Dark Matter Halos. human:diemer-benedikt. 2020.
+[^diemer-2020b]: The Splashback Radius of Halos from Particle Dynamics. III. Halo Catalogs, Merger Trees, and Host-Subhalo Relations. human:diemer-benedikt. 2020.
+[^diemer-2021]: Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary. human:diemer-benedikt. 2021.
+[^diemer-2024]: Haunted haloes: tracking the ghosts of subhaloes lost by halo finders. human:diemer-benedikt. 2024.
+[^euclid-2023]: Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies. human:euclid-collaboration. 2023.
+[^fortuna-2021]: The halo model as a versatile tool to predict intrinsic alignments. human:fortuna-maria-cristina. 2021.
+[^gordon-2018]: Galaxy And Mass Assembly (GAMA): the effect of galaxy group environment on active galactic nuclei. human:gordon-yjan-a. 2018.
+[^mcclintock-2019a]: The Aemulus Project. II. Emulating the Halo Mass Function. human:mcclintock-thomas. 2019.
+[^miyatake-2022]: Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS. human:miyatake-hironao. 2022.
+[^miyatake-2023]: Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model. human:miyatake-hironao. 2023.
+[^shin-2023]: What sets the splashback radius of dark matter haloes: accretion history or other properties?. human:shin-tae-hyeon. 2023.
+[^to-2024a]: Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys. human:to-chun-hao. 2024.
+[^wechsler-2022]: ADDGALS: Simulated Sky Catalogs for Wide Field Galaxy Surveys. human:wechsler-risa-h. 2022.
+[^xhakaj-2020]: How accurately can we detect the splashback radius of dark matter haloes and its correlation with accretion rate?. human:xhakaj-enia. 2020.
+[^zhang-2026b]: A Splashback-like Feature of Central Galaxies in Galaxy Clusters. human:zhang-yuanyuan. 2026.

@@ -73,7 +73,7 @@ The authors extract both core-included ($<R_{500}$) and core-excised ($0.15\,R_{
 - **XMM-SAS** (`entities/xmm-sas`, candidate) — SAS v16.0.0 and ESAS tools (`mos-spectra`, `rmfgen`, `arfgen`) for data reduction and QPB subtraction.[^raw]
 - [XSPEC](../entities/xspec.md) — XSPEC v12.9.0 with ATOMDB v3.0.8 and `apec` thermal plasma models using *C-stat*.[^raw]
 - [CIAO / wavdetect](../entities/ciao.md) — Point-source detection convolved with the XMM-Newton PSF.[^raw]
-- [emcee](../entities/emcee.md), **ChainConsumer** (`entities/chainconsumer`, candidate), **Sherpa** (`entities/sherpa`, candidate), **Astropy** (`entities/astropy`, candidate), **TOPCAT** (`entities/topcat`, candidate) — MCMC sampling, posterior visualization, and analysis utilities.[^raw]
+- [emcee](../entities/emcee.md), [ChainConsumer](../entities/chainconsumer.md), **Sherpa** (`entities/sherpa`, candidate), [Astropy](../entities/astropy.md), **TOPCAT** (`entities/topcat`, candidate) — MCMC sampling, posterior visualization, and analysis utilities.[^raw]
 
 ## Entities Mentioned
 - [XMM-Newton](../entities/xmm-newton.md) — Primary X-ray observatory for cluster follow-up.[^raw]

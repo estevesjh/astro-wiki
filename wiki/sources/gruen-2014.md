@@ -73,7 +73,7 @@ To handle fields with limited photometric band coverage, the authors develop a p
 - [CFHTLS / CFHTLenS](../entities/cfhtls.md) — Public *ugriz* imaging for 4 *Planck* clusters (`PSZ1 G168.02-59.95`, `PSZ1 G230.73+27.70`, `PSZ1 G099.84+58.45`, `PSZ1 G099.48+55.62`).[^raw]
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — SZ cluster detections and significance-mass calibration comparison for 5 clusters.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — Early SZ and 2013 PSZ1 cluster detections and Compton parameters for 7 clusters.[^raw]
-- **CLASH** (`entities/clash`, candidate) — Parent survey for strong-lensing clusters MACS J0416.1--2403 and RXC J2248.7--4431.[^raw]
+- [CLASH](../entities/clash.md) — Parent survey for strong-lensing clusters MACS J0416.1--2403 and RXC J2248.7--4431.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — Frontier Fields observations for MACS J0416.1--2403 and RXC J2248.7--4431.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — SDSS-III spectroscopic redshifts for secondary components in cluster fields.[^raw]
 - [2MASS](../entities/2mass.md) — *JHK* infrared magnitudes used with stellar locus colours for photometric zero-point calibration in WFI fields lacking standard star observations.[^raw]

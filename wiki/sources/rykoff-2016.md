@@ -78,7 +78,7 @@ In DES SVA1, redMaPPer is applied to a fiducial footprint of $148\,\mathrm{deg}^
 - [XMM-Newton](../entities/xmm-newton.md) — 29 matched XCS X-ray clusters used for centering and X-ray scaling validation.[^raw]
 - [DECam](../entities/decam.md) — Dark Energy Camera on the 4-m Blanco Telescope at CTIO used for DES imaging.[^raw]
 - [SExtractor](../entities/sextractor.md) — Object detection and `MAG_AUTO` coadd photometry in DESDM.[^raw]
-- **ngmix** (`entities/ngmix`, candidate) — Multi-band, multi-epoch image fitting used for fiducial DES star/galaxy separation.[^raw]
+- [ngmix](../entities/ngmix.md) — Multi-band, multi-epoch image fitting used for fiducial DES star/galaxy separation.[^raw]
 - [2MASS](../entities/2mass.md) — Bright star catalog ($J < 13$) used for geometric masking in SVA1 Gold.[^raw]
 - **OzDES** (`entities/ozdes`, candidate), [GAMA](../entities/gama.md), [BOSS](../entities/boss.md) — Spectroscopic redshift surveys and mask definitions used for calibration and footprint cuts.[^raw]
 

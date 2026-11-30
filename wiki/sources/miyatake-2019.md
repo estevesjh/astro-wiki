@@ -62,7 +62,7 @@ To infer the average weak-lensing mass $\langle M_{\rm WL} \rangle$ from the sta
 - **Atacama Cosmology Telescope Polarimeter (ACTPol)** (`entities/actpol`, candidate) — Two-season 148 GHz SZ cluster catalog (987.5 deg$^2$ equatorial field, including the deep D6 region) providing the eight $\mathrm{SNR}_{2.4} > 5$ clusters and $M^{\rm UPP}_{\rm 500c}$ mass estimates.[^raw]
 - **Hyper Suprime-Cam (HSC) SSP S16A** (`entities/hsc-s16a`, candidate) — First-year Wide XMM field imaging (29.5 deg$^2$ after bright-star masking) providing source galaxy shapes for weak-lensing measurements.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR13 optical/IR data used in the parent ACTPol catalog for cluster confirmation and redshift measurements.[^raw]
-- **CAMIRA** (`entities/camira`, candidate) — Optical cluster catalog on HSC Wide S16A matched within $2\arcmin$ to provide optical richnesses ($N_{\rm cor}$) for the eight ACTPol clusters.[^raw]
+- [CAMIRA](../entities/camira.md) — Optical cluster catalog on HSC Wide S16A matched within $2\arcmin$ to provide optical richnesses ($N_{\rm cor}$) for the eight ACTPol clusters.[^raw]
 - [Dark Emulator](../entities/dark-emulator.md) — N-body simulation-based halo profile emulator used to fit the stacked weak-lensing mass.[^raw]
 
 ## Entities Mentioned
@@ -73,7 +73,7 @@ To infer the average weak-lensing mass $\langle M_{\rm WL} \rangle$ from the sta
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Comparison SZ cluster survey with distinct filter shape and scaling relation.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — High-redshift ($z \gtrsim 1$) weak-lensing calibration of SPT clusters.[^raw]
 - [Dark Emulator](../entities/dark-emulator.md) — N-body simulation profile model for weak-lensing mass fitting.[^raw]
-- **CAMIRA** (`entities/camira`, candidate) — HSC optical cluster finder providing $N_{\rm cor}$ richnesses.[^raw]
+- [CAMIRA](../entities/camira.md) — HSC optical cluster finder providing $N_{\rm cor}$ richnesses.[^raw]
 
 ## Concepts Covered
 - [Joint optical + SZ / X-ray mass calibration](../concepts/multiwavelength-calibration.md) — Weak-lensing mass calibration of SZ-selected clusters and measurement of the hydrostatic mass bias $1 - b$.[^raw]

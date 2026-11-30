@@ -65,7 +65,7 @@ Within $\Lambda$CDM, the [DES Year 1](../entities/des-y1.md) constraints on $\Om
 - [Planck Collaboration / CMB](../entities/planck.md) — CMB temperature/polarization constraints combined and tested for consistency against DES Y1.[^raw]
 - [KiDS-450 / KiDS+GAMA / KiDS+2dFLenS+BOSS](../entities/kids.md) — External weak lensing and spectroscopic galaxy clustering datasets compared on $S_8$.[^raw]
 - **JLA & BAO** (`entities/jla-bao`, candidate) — Supernova (JLA) and baryon acoustic oscillation datasets combined with DES Y1 and Planck.[^raw]
-- **chainconsumer** (`entities/chainconsumer`, candidate) — Plotting package used to generate many of the paper's figures.[^raw]
+- [chainconsumer](../entities/chainconsumer.md) — Plotting package used to generate many of the paper's figures.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Parent optical imaging survey.[^raw]

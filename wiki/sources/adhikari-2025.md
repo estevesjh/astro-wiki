@@ -26,7 +26,7 @@ sources:
 ## Summary
 This paper constrains self-interacting dark matter (SIDM) models—both elastic, isotropic scattering (eSIDM) and dissipative scattering (dSIDM)—using stacked cluster weak-lensing measurements across a wide radial range ($0.2\,h^{-1}\mathrm{Mpc}$ to $10\,h^{-1}\mathrm{Mpc}$).[^raw] The observational dataset consists of [DES Year 3](../entities/des-y3.md) galaxy shapes measured with [Metacalibration](../entities/metacalibration.md) cross-correlated with 908 Sunyaev–Zeldovich (SZ)-selected galaxy clusters from the [Atacama Cosmology Telescope (ACT) DR5](../entities/act.md) catalog over $4552\ \mathrm{deg}^2$ ($\mathrm{SNR} > 4$, $0.15 < z < 0.7$, mean mass $3.1 \times 10^{14}\,h^{-1}M_\odot$).[^raw]
 
-To model the resulting excess surface mass density $\Delta\Sigma(R)$, the authors combine two simulation frameworks: full cosmological dark-matter-only (DMO) N-body simulations using a modified **Gadget-2** (`entities/gadget-2`, candidate) for CDM and eSIDM ($\sigma/m \in \{0.2, 0.5, 1.0, 2.0\}\,\mathrm{cm}^2\,\mathrm{g}^{-1}$), and semi-analytical DMO fluid simulations initialized from CDM halos for dSIDM ($\sigma/m = \sigma'/m = 1.0\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ with velocity-loss parameters $\nu_{\mathrm{loss}} = 300, 600, 2000\,\mathrm{km}\,\mathrm{s}^{-1}$).[^raw] While eSIDM produces an inner core and an adjacent steepening out to $\mathcal{O}(1\,h^{-1}\mathrm{Mpc})$, dSIDM can trigger accelerated gravothermal core collapse within a Hubble time via bulk cooling, steepening the inner profile relative to CDM.[^raw]
+To model the resulting excess surface mass density $\Delta\Sigma(R)$, the authors combine two simulation frameworks: full cosmological dark-matter-only (DMO) N-body simulations using a modified [Gadget-2](../entities/gadget-2.md) for CDM and eSIDM ($\sigma/m \in \{0.2, 0.5, 1.0, 2.0\}\,\mathrm{cm}^2\,\mathrm{g}^{-1}$), and semi-analytical DMO fluid simulations initialized from CDM halos for dSIDM ($\sigma/m = \sigma'/m = 1.0\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ with velocity-loss parameters $\nu_{\mathrm{loss}} = 300, 600, 2000\,\mathrm{km}\,\mathrm{s}^{-1}$).[^raw] While eSIDM produces an inner core and an adjacent steepening out to $\mathcal{O}(1\,h^{-1}\mathrm{Mpc})$, dSIDM can trigger accelerated gravothermal core collapse within a Hubble time via bulk cooling, steepening the inner profile relative to CDM.[^raw]
 
 Forward-modeling the full redshift and mass distribution of the ACT DR5 cluster sample yields an upper limit on the elastic cross section of $\sigma/m < 1.05\,\mathrm{cm}^2\,\mathrm{g}^{-1}$ at 95% confidence level (CL), comparable to Bullet Cluster and strong-lensing bounds.[^raw] At smaller radii ($R < 0.4\,h^{-1}\mathrm{Mpc}$), the observed stacked profile is cuspier than DMO CDM predictions and is best fit by the dSIDM-600 benchmark ($\chi^2/\mathrm{d.o.f.}$ better than CDM), demonstrating that weak lensing of outer and intermediate cluster regions is a competitive probe of dark matter microphysics.[^raw]
 
@@ -72,7 +72,7 @@ Forward-modeling the full redshift and mass distribution of the ACT DR5 cluster 
 ## Data, Mocks & Tools Used
 - [DES Year 3](../entities/des-y3.md) — source galaxy shape catalog (DES Y3 Gold + [Metacalibration](../entities/metacalibration.md) shapes and BPZ photometric redshifts).[^raw]
 - [Atacama Cosmology Telescope (ACT) DR5](../entities/act.md) — SZ-selected cluster catalog providing 908 lens clusters ($\mathrm{SNR} > 4$, $0.15 < z < 0.7$) across $4552\ \mathrm{deg}^2$.[^raw]
-- **Gadget-2** (`entities/gadget-2`, candidate) — modified cosmological DMO N-body code incorporating SIDM scattering for CDM and eSIDM benchmarks.[^raw]
+- [Gadget-2](../entities/gadget-2.md) — modified cosmological DMO N-body code incorporating SIDM scattering for CDM and eSIDM benchmarks.[^raw]
 - [Rockstar](../entities/rockstar.md) — halo finder used to extract cluster-mass halos from the N-body simulations.[^raw]
 - [Colossus](../entities/colossus.md) — used to generate Diemer & Kravtsov (2014) CDM density profiles for comparison.[^raw]
 
@@ -87,7 +87,7 @@ Forward-modeling the full redshift and mass distribution of the ACT DR5 cluster 
 - [Simons Observatory](../entities/simons-observatory.md) — upcoming CMB experiment for larger SZ cluster samples.
 - [CMB-S4](../entities/cmb-s4.md) — next-generation CMB experiment for SZ cluster samples.
 - [Illustris](../entities/illustris.md) — hydrodynamical simulation suite referenced for evaluating baryonic feedback impacts on cluster profiles.
-- **Gadget-2** (`entities/gadget-2`, candidate) — N-body simulation code.
+- [Gadget-2](../entities/gadget-2.md) — N-body simulation code.
 - [Rockstar](../entities/rockstar.md) — halo finder.
 - [Colossus](../entities/colossus.md) — cosmology/halo profile toolkit.
 

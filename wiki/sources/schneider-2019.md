@@ -89,7 +89,7 @@ Compared to ST15, the updated model adopts a new empirical parametrisation for t
 - [KiDS](../entities/kids.md) — Stage-II/III weak-lensing survey referenced for $n_s(z)$ and baryon systematics.
 - [HSC survey](../entities/hsc.md) — Weak-lensing survey referenced regarding small-scale baryon effects.
 - [OWLS](../entities/owls.md) — Hydrodynamical simulation suite compared against the BC model.
-- **Horizon-AGN** (`entities/horizon-agn`, candidate) — Hydrodynamical simulation referenced in the acknowledgements.
+- [Horizon-AGN](../entities/horizon-agn.md) — Hydrodynamical simulation referenced in the acknowledgements.
 
 ## Concepts Covered
 - [Halo Model](../concepts/halo-model.md) — Baseline 1-halo (truncated NFW) plus 2-halo decomposition modified by the BC model.

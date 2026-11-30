@@ -75,7 +75,7 @@ Finally, they evaluate the cosmological impact of their Hydro, DMonly, and previ
 ## Data, Mocks & Tools Used
 
 - [Magneticum](../entities/magneticum.md) — Hydrodynamical and dark-matter-only cosmological simulation suite (`Box4/uhr` through `Box0/mr`) used to calibrate the HMF.[^raw]
-- **P-GADGET3** (`entities/p-gadget3`, candidate) — Parallel TreePM-SPH code used to run the Magneticum simulations.[^raw]
+- [P-GADGET3](../entities/p-gadget3.md) — Parallel TreePM-SPH code used to run the Magneticum simulations.[^raw]
 - [SUBFIND](../entities/subfind.md) — Parallel halo/subhalo finder used to compute SO masses around the deepest gravitational potential point.[^raw]
 - **CLOUDY** (`entities/cloudy`, candidate) — Photo-ionization code used to pre-compute element-by-element radiative cooling rates.[^raw]
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Idealized SZE-selected cluster sample used to test HMF cosmological sensitivity.[^raw]
@@ -88,7 +88,7 @@ Finally, they evaluate the cosmological impact of their Hydro, DMonly, and previ
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Idealized SZE cluster survey benchmark.
 - [Planck Collaboration / CMB](../entities/planck.md) — Idealized SZE cluster survey benchmark and CMB $\sigma_8$–$\Omega_{\mathrm{m}}$ reference.
 - [SRG/eROSITA](../entities/erosita.md) — Idealized X-ray cluster survey benchmark sensitive to low-mass baryonic effects.
-- **P-GADGET3** (`entities/p-gadget3`, candidate) — Cosmological TreePM-SPH simulation code.
+- [P-GADGET3](../entities/p-gadget3.md) — Cosmological TreePM-SPH simulation code.
 - [SUBFIND](../entities/subfind.md) — Spherical overdensity halo mass extraction algorithm.
 - **WMAP7** (`entities/wmap7`, candidate) — Cosmological parameter baseline ($\Omega_{\mathrm{m}}=0.272$, $\Omega_{\mathrm{b}}=0.0456$, $\sigma_8=0.809$, $n_s=0.963$, $H_0=70.4~\mathrm{km\,s^{-1}\,Mpc^{-1}}$) for Magneticum initial conditions.
 

@@ -71,7 +71,7 @@ Using Bayesian forward modeling, the authors simultaneously fit multivariate sca
 | $E(z)$ | Dimensionless Hubble parameter $H(z)/H_0$ | dimensionless |
 
 ## Data, Mocks & Tools Used
-- **XXL Survey** (`entities/xxl`, candidate) — X-ray-selected DR2 cluster catalog (136 C1+C2 clusters) and *XMM-Newton* gas mass and luminosity data.[^raw]
+- [XXL Survey](../entities/xxl.md) — X-ray-selected DR2 cluster catalog (136 C1+C2 clusters) and *XMM-Newton* gas mass and luminosity data.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — X-ray observatory providing the XXL survey observations down to $6\times 10^{-15}\,\mathrm{erg\,cm^{-2}\,s^{-1}}$ in $[0.5$–$2]\,\mathrm{keV}$.[^raw]
 - **HSC-SSP** (`entities/hsc-ssp`, candidate) — Optical $grizy$ photometry (S19A / 2nd DR) for stellar masses and shape catalog for weak-lensing masses.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — SDSS DR16 photometry used to supplement bright galaxies saturated in HSC-SSP.[^raw]
@@ -80,7 +80,7 @@ Using Bayesian forward modeling, the authors simultaneously fit multivariate sca
 - [XMM-Newton](../entities/xmm-newton.md) — X-ray facility for the XXL survey.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Supplementary optical photometry for bright cluster members.[^raw]
 - [redMaPPer cluster finder](../entities/redmapper.md) — Cited among optically selected cluster samples for future baryon-physics selection studies.[^raw]
-- **XXL Survey** (`entities/xxl`, candidate) — Primary $50\,\mathrm{deg}^2$ X-ray cluster survey.[^raw]
+- [XXL Survey](../entities/xxl.md) — Primary $50\,\mathrm{deg}^2$ X-ray cluster survey.[^raw]
 - **HSC-SSP** (`entities/hsc-ssp`, candidate) — Primary optical imaging and weak-lensing survey ($25\,\mathrm{deg}^2$ overlap with XXL).[^raw]
 
 ## Concepts Covered

@@ -73,7 +73,7 @@ To evaluate completeness, purity, centering, and multiplicity, the [DES-Y6](../e
 - [WaZP](../entities/wazp.md) — Non-red-sequence optical galaxy cluster finder applied to DES-Y6.[^raw]
 - [DNF](../entities/dnf.md) — Directional Neighborhood Fitting machine-learning photometric redshift estimator.[^raw]
 - **ClEvaR** (`entities/clevar`, candidate) — Cluster cross-matching software used for optical-optical and optical-SZE comparisons.[^raw]
-- **HEALPix** (`entities/healpix`, candidate) — Sky pixelization ($\mathrm{NSIDE}=4096$) for footprint, depth, and $z_{\max}$ maps.[^raw]
+- [HEALPix](../entities/healpix.md) — Sky pixelization ($\mathrm{NSIDE}=4096$) for footprint, depth, and $z_{\max}$ maps.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR16 spectroscopic redshifts providing $>50\%$ of the DNF training sample.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — HFI 857 GHz all-sky map used to mask Galactic cirrus regions.[^raw]
 

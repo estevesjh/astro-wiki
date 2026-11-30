@@ -64,7 +64,7 @@ _Note: The explicit numbered equations from the body of the paper (referred to a
 - **PINOCCHIO** (`entities/pinocchio`, candidate) — Approximate LPT-based code used to generate 200 mock catalogs of the Euclid cluster survey for covariance modeling.[^raw]
 - [Rockstar](../entities/rockstar.md) — Phase-space halo finder used for halo catalog construction and cross-checked against SUBFIND and Comparat et al. (2017).[^raw]
 - [SUBFIND](../entities/subfind.md) — Subhalo/halo finder compared against Rockstar to test halo-finder sensitivity of the PBS prescription.[^raw]
-- **MONOFONIC** (`entities/monofonic`, candidate) — Initial-conditions generator acknowledged for supporting the simulation setup.[^raw]
+- [MONOFONIC](../entities/monofonic.md) — Initial-conditions generator acknowledged for supporting the simulation setup.[^raw]
 - **PyMC** (`entities/pymc`, candidate) — Probabilistic programming framework acknowledged for Bayesian inference / parameter calibration.[^raw]
 - **CCToolkit** (`entities/cctoolkit`, candidate) — Public Python repository implementing the calibrated HB model alongside the Euclid HMF and baryonic feedback mass models.[^raw]
 
@@ -73,7 +73,7 @@ _Note: The explicit numbered equations from the body of the paper (referred to a
 - **PINOCCHIO** (`entities/pinocchio`, candidate) — LPT mock catalog generator.[^raw]
 - [Rockstar](../entities/rockstar.md) — Halo finder.[^raw]
 - [SUBFIND](../entities/subfind.md) — Halo finder.[^raw]
-- **MONOFONIC** (`entities/monofonic`, candidate) — Initial conditions code.[^raw]
+- [MONOFONIC](../entities/monofonic.md) — Initial conditions code.[^raw]
 - **PyMC** (`entities/pymc`, candidate) — Bayesian inference library.[^raw]
 - **CCToolkit** (`entities/cctoolkit`, candidate) — Software package hosting the calibrated model.[^raw]
 

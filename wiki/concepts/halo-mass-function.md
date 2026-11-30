@@ -1,9 +1,9 @@
 ---
 type: Concept
 title: "Halo Mass Function"
-description: "Theoretical and simulation-calibrated comoving number density of dark matter halos as a function of mass, redshift, and cosmology."
+description: "Comoving number density of dark matter halos as a function of mass and redshift, anchoring galaxy cluster abundance cosmology and halo-model predictions."
 tags: ["model", "cluster-cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:37:05Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:27:16Z }
 sources:
   - id: "abbott-2020"
     resource: "../sources/abbott-2020.md"
@@ -20,51 +20,11 @@ sources:
     title: "Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing"
     author: "human:aguena-m"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "albrecht-2006"
-    resource: "../sources/albrecht-2006.md"
-    title: "Report of the Dark Energy Task Force"
-    author: "human:albrecht-andreas"
-    last_modified: 2006-01-01T00:00:00Z
-  - id: "amendola-2018"
-    resource: "../sources/amendola-2018.md"
-    title: "Cosmology and fundamental physics with the Euclid satellite"
-    author: "human:amendola-luca"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "bellagamba-2018"
-    resource: "../sources/bellagamba-2018.md"
-    title: "AMICO: optimized detection of galaxy clusters in photometric surveys"
-    author: "human:bellagamba-fabio"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "benoist-2025"
-    resource: "../sources/benoist-2025.md"
-    title: "The final WaZP galaxy cluster catalog of the Dark Energy Survey and comparison with SZE data"
-    author: "human:benoist-c"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "benson-2013"
-    resource: "../sources/benson-2013.md"
-    title: "Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey"
-    author: "human:benson-b-a"
-    last_modified: 2013-01-01T00:00:00Z
-  - id: "bocquet-2015"
-    resource: "../sources/bocquet-2015.md"
-    title: "Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements"
-    author: "human:bocquet-s"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "bocquet-2016"
-    resource: "../sources/bocquet-2016.md"
-    title: "Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology"
+  - id: "bocquet-2020"
+    resource: "../sources/bocquet-2020.md"
+    title: "The Mira-Titan Universe. III. Emulation of the Halo Mass Function"
     author: "human:bocquet-sebastian"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "bocquet-2019"
-    resource: "../sources/bocquet-2019.md"
-    title: "Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope"
-    author: "human:bocquet-s"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "bocquet-2024a"
-    resource: "../sources/bocquet-2024a.md"
-    title: "SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets"
-    author: "human:bocquet-s"
-    last_modified: 2024-01-01T00:00:00Z
+    last_modified: 2020-01-01T00:00:00Z
   - id: "bocquet-2024b"
     resource: "../sources/bocquet-2024b.md"
     title: "SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos"
@@ -75,101 +35,36 @@ sources:
     title: "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing"
     author: "human:bocquet-s"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "bulbul-2019"
-    resource: "../sources/bulbul-2019.md"
-    title: "X-ray Properties of SPT Selected Galaxy Clusters at 0.2<z<1.5 Observed with XMM-Newton"
-    author: "human:esra-bulbul"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "campa-2017"
-    resource: "../sources/campa-2017.md"
-    title: "Measuring the Scatter of the Mass-Richness Relation in Galaxy Clusters in Photometric Imaging Surveys by Means of Their Correlation Function"
-    author: "human:campa-julia"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "cao-2025"
-    resource: "../sources/cao-2025.md"
-    title: "Association between optically identified galaxy clusters and the underlying dark matter halos"
-    author: "human:cao-shulei"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "castignani-2016"
-    resource: "../sources/castignani-2016.md"
-    title: "A new method to assign galaxy cluster membership using photometric redshifts"
-    author: "human:castignani-g"
-    last_modified: 2016-01-01T00:00:00Z
   - id: "castro-2021"
     resource: "../sources/castro-2021.md"
     title: "On the impact of baryons on the halo mass function, bias, and cluster cosmology"
     author: "human:castro-tiago"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "chisari-2019"
-    resource: "../sources/chisari-2019.md"
-    title: "Core Cosmology Library: Precision Cosmological Predictions for LSST"
-    author: "human:chisari-nora-elisa"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "chiu-2022"
-    resource: "../sources/chiu-2022.md"
-    title: "The eROSITA Final Equatorial-Depth Survey (eFEDS). X-ray observable-to-mass-and-redshift relations of galaxy clusters and groups with weak-lensing mass calibration from the Hyper Suprime-Cam Subaru Strategic Program survey"
-    author: "human:chiu-i-non"
-    last_modified: 2022-01-01T00:00:00Z
   - id: "chiu-2023"
     resource: "../sources/chiu-2023.md"
     title: "Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey"
     author: "human:chiu-i-non"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "costanzi-2019"
-    resource: "../sources/costanzi-2019.md"
-    title: "Modelling projection effects in optically selected cluster catalogues"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2019a"
-    resource: "../sources/costanzi-2019a.md"
-    title: "Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
   - id: "costanzi-2021"
     resource: "../sources/costanzi-2021.md"
     title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
     author: "human:costanzi-m"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "costanzi-2026"
-    resource: "../sources/costanzi-2026.md"
-    title: "Forward analytical model for the optical selection bias on galaxy cluster lensing profiles"
-    author: "human:costanzi-m"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "cui-2014"
-    resource: "../sources/cui-2014.md"
-    title: "The effect of AGN feedback on the halo mass function"
-    author: "human:weiguang-cui"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "de-haan-2016"
-    resource: "../sources/de-haan-2016.md"
-    title: "Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey"
-    author: "human:de-haan-t"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "derose-2019b"
-    resource: "../sources/derose-2019b.md"
-    title: "The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs"
-    author: "human:derose-joseph"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "despali-2016"
-    resource: "../sources/despali-2016.md"
-    title: "The universality of the virial halo mass function and models for non-universality of other halo definitions"
-    author: "human:giulia-despali"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "dietrich-2014"
-    resource: "../sources/dietrich-2014.md"
-    title: "Orientation bias of optically selected galaxy clusters and its impact on stacked weak-lensing analyses"
-    author: "human:dietrich-jorg-p"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "dietrich-2019"
-    resource: "../sources/dietrich-2019.md"
-    title: "Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters"
-    author: "human:dietrich-j-p"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "euclid-2019"
-    resource: "../sources/euclid-2019.md"
-    title: "Euclid preparation. III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection"
-    author: "human:euclid-collaboration"
-    last_modified: 2019-01-01T00:00:00Z
+  - id: "diemer-2020a"
+    resource: "../sources/diemer-2020a.md"
+    title: "Universal at Last? The Splashback Mass Function of Dark Matter Halos"
+    author: "human:diemer-benedikt"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "diemer-2020b"
+    resource: "../sources/diemer-2020b.md"
+    title: "The Splashback Radius of Halos from Particle Dynamics. III. Halo Catalogs, Merger Trees, and Host-Subhalo Relations"
+    author: "human:diemer-benedikt"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "diemer-2021"
+    resource: "../sources/diemer-2021.md"
+    title: "Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary"
+    author: "human:diemer-benedikt"
+    last_modified: 2021-01-01T00:00:00Z
   - id: "euclid-2023"
     resource: "../sources/euclid-2023.md"
     title: "Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies"
@@ -185,26 +80,11 @@ sources:
     title: "Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies"
     author: "human:euclid-collaboration"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "euclid-2025a"
-    resource: "../sources/euclid-2025a.md"
-    title: "Euclid preparation: LXV. Determining the weak lensing mass accuracy and precision for galaxy clusters"
-    author: "human:euclid-collaboration"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "euclid-2026"
-    resource: "../sources/euclid-2026.md"
-    title: "Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters"
-    author: "human:euclid-collaboration"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "evrard-2014"
-    resource: "../sources/evrard-2014.md"
-    title: "A model for multiproperty galaxy cluster statistics"
-    author: "human:evrard-august-e"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "fu-2026"
-    resource: "../sources/fu-2026.md"
-    title: "Constraining Galaxy Cluster Triaxiality via Weak Lensing --- I. Preparation for the Rubin Data Beyond Leading Order"
-    author: "human:fu-shenming"
-    last_modified: 2026-01-01T00:00:00Z
+  - id: "fumagalli-2021"
+    resource: "../sources/fumagalli-2021.md"
+    title: "Euclid : Effects of sample covariance on the number counts of galaxy clusters"
+    author: "human:fumagalli-a"
+    last_modified: 2021-01-01T00:00:00Z
   - id: "fumagalli-2024"
     resource: "../sources/fumagalli-2024.md"
     title: "Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS"
@@ -220,191 +100,26 @@ sources:
     title: "The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere"
     author: "human:ghirardini-v"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "giles-2026"
-    resource: "../sources/giles-2026.md"
-    title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
-    author: "human:giles-p-a"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "grandis-2019"
-    resource: "../sources/grandis-2019.md"
-    title: "Impact of weak lensing mass calibration on eROSITA galaxy cluster cosmological studies - a forecast"
-    author: "human:grandis-s"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "grandis-2020"
-    resource: "../sources/grandis-2020.md"
-    title: "Validation of selection function, sample contamination and mass calibration in galaxy cluster samples"
-    author: "human:grandis-s"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "grandis-2021a"
-    resource: "../sources/grandis-2021a.md"
-    title: "Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters"
-    author: "human:grandis-s"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "grandis-2021b"
-    resource: "../sources/grandis-2021b.md"
-    title: "Calibration of bias and scatter involved in cluster mass measurements using optical weak gravitational lensing"
-    author: "human:grandis-sebastian"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "grandis-2024"
-    resource: "../sources/grandis-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters"
-    author: "human:grandis-s"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "grandis-2025"
-    resource: "../sources/grandis-2025.md"
-    title: "Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections"
-    author: "human:grandis-s"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "gruen-2014"
-    resource: "../sources/gruen-2014.md"
-    title: "Weak lensing analysis of SZ-selected clusters of galaxies from the SPT and Planck surveys"
-    author: "human:gruen-d"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "hollowood-2019"
-    resource: "../sources/hollowood-2019.md"
-    title: "Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline"
-    author: "human:hollowood-devon-l"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "johnston-2007"
-    resource: "../sources/johnston-2007.md"
-    title: "Cross-correlation Weak Lensing of SDSS galaxy Clusters II: Cluster Density Profiles and the Mass--Richness Relation"
-    author: "human:johnston-david-e"
-    last_modified: 2007-01-01T00:00:00Z
-  - id: "klein-2019"
-    resource: "../sources/klein-2019.md"
-    title: "A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region"
-    author: "human:klein-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "kleinebreil-2025"
-    resource: "../sources/kleinebreil-2025.md"
-    title: "The SRG/eROSITA All-Sky Survey: Weak lensing of eRASS1 galaxy clusters in KiDS-1000 and consistency checks with DES Y3 and HSC-Y3"
-    author: "human:kleinebreil-f"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "kluge-2024"
-    resource: "../sources/kluge-2024.md"
-    title: "The SRG/eROSITA All-Sky Survey. Optical identification and properties of galaxy clusters and groups in the western galactic hemisphere"
-    author: "human:kluge-m"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "laureijs-2011"
-    resource: "../sources/laureijs-2011.md"
-    title: "Euclid Definition Study Report"
-    author: "human:laureijs-r"
-    last_modified: 2011-01-01T00:00:00Z
+  - id: "hernandez-aguayo-2023"
+    resource: "../sources/hernandez-aguayo-2023.md"
+    title: "The MillenniumTNG Project: high-precision predictions for matter clustering and halo statistics"
+    author: "human:hernandez-aguayo-cesar"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "lesci-2022a"
     resource: "../sources/lesci-2022a.md"
     title: "AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing"
     author: "human:lesci-g-f"
     last_modified: 2022-01-01T00:00:00Z
-  - id: "lesci-2022b"
-    resource: "../sources/lesci-2022b.md"
-    title: "AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering"
-    author: "human:lesci-g-f"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "maturi-2019"
-    resource: "../sources/maturi-2019.md"
-    title: "AMICO galaxy clusters in KiDS-DR3: sample properties and selection function"
-    author: "human:maturi-matteo"
-    last_modified: 2019-01-01T00:00:00Z
   - id: "mazoun-2025"
     resource: "../sources/mazoun-2025.md"
     title: "Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data"
     author: "human:mazoun-a"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "mcclintock-2019a"
-    resource: "../sources/mcclintock-2019a.md"
-    title: "The Aemulus Project. II. Emulating the Halo Mass Function"
-    author: "human:mcclintock-thomas"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "mead-2015"
-    resource: "../sources/mead-2015.md"
-    title: "An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models"
+  - id: "mead-2021"
+    resource: "../sources/mead-2021.md"
+    title: "HMCODE-2020: improved modelling of non-linear cosmological power spectra with baryonic feedback"
     author: "human:mead-a-j"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "melchior-2017"
-    resource: "../sources/melchior-2017.md"
-    title: "Weak-lensing mass calibration of redMaPPer galaxy clusters in Dark Energy Survey Science Verification data"
-    author: "human:melchior-p"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "miyatake-2019"
-    resource: "../sources/miyatake-2019.md"
-    title: "Weak-lensing Mass Calibration of ACTPol Sunyaev-Zel’dovich Clusters with the Hyper Suprime-Cam Survey"
-    author: "human:miyatake-hironao"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "miyatake-2022"
-    resource: "../sources/miyatake-2022.md"
-    title: "Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS"
-    author: "human:miyatake-hironao"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "miyatake-2023"
-    resource: "../sources/miyatake-2023.md"
-    title: "Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model"
-    author: "human:miyatake-hironao"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "more-2015"
-    resource: "../sources/more-2015.md"
-    title: "The Splashback Radius as a Physical Halo Boundary and the Growth of Halo Mass"
-    author: "human:more-surhud"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "murata-2018"
-    resource: "../sources/murata-2018.md"
-    title: "Constraints on the Mass-Richness Relation from the Abundance and Weak Lensing of SDSS Clusters"
-    author: "human:murata-ryoma"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "murata-2019"
-    resource: "../sources/murata-2019.md"
-    title: "The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data"
-    author: "human:murata-ryoma"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "myles-2021a"
-    resource: "../sources/myles-2021a.md"
-    title: "Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue"
-    author: "human:myles-j"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "oguri-2011b"
-    resource: "../sources/oguri-2011b.md"
-    title: "Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties"
-    author: "human:oguri-masamune"
-    last_modified: 2011-01-01T00:00:00Z
-  - id: "palmese-2020"
-    resource: "../sources/palmese-2020.md"
-    title: "Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters"
-    author: "human:palmese-a"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "park-2023"
-    resource: "../sources/park-2023.md"
-    title: "Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters"
-    author: "human:park-youngsoo"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "philcox-2020"
-    resource: "../sources/philcox-2020.md"
-    title: "Effective halo model: Creating a physical and accurate model of the matter power spectrum and cluster counts"
-    author: "human:philcox-oliver-h-e"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "planck-2014b"
-    resource: "../sources/planck-2014b.md"
-    title: "Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts"
-    author: "human:planck-collaboration"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "planck-2016b"
-    resource: "../sources/planck-2016b.md"
-    title: "Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts"
-    author: "human:planck-collaboration"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "pop-2022"
-    resource: "../sources/pop-2022.md"
-    title: "Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations"
-    author: "human:ana-roxana-pop"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "rozo-2009"
-    resource: "../sources/rozo-2009.md"
-    title: "Constraining the Scatter in the Mass-richness Relation of maxBCG Clusters with Weak Lensing and X-ray Data"
-    author: "human:rozo-eduardo"
-    last_modified: 2009-01-01T00:00:00Z
-  - id: "salcedo-2020"
-    resource: "../sources/salcedo-2020.md"
-    title: "Cosmology with stacked cluster weak lensing and cluster-galaxy cross-correlations"
-    author: "human:salcedo-andres-n"
-    last_modified: 2020-01-01T00:00:00Z
   - id: "salcedo-2024"
     resource: "../sources/salcedo-2024.md"
     title: "Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck"
@@ -415,56 +130,16 @@ sources:
     title: "Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling"
     author: "human:salcedo-andres-n"
     last_modified: 2025-01-01T00:00:00Z
-  - id: "saro-2017"
-    resource: "../sources/saro-2017.md"
-    title: "Optical-SZE scaling relations for DES optically selected clusters within the SPT-SZ Survey"
-    author: "human:saro-a"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "sartoris-2016"
-    resource: "../sources/sartoris-2016.md"
-    title: "Next generation cosmology: constraints from the Euclid galaxy cluster survey"
-    author: "human:sartoris-b"
-    last_modified: 2016-01-01T00:00:00Z
   - id: "schaye-2023"
     resource: "../sources/schaye-2023.md"
     title: "The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys"
     author: "human:schaye-joop"
     last_modified: 2023-01-01T00:00:00Z
-  - id: "schrabback-2018"
-    resource: "../sources/schrabback-2018.md"
-    title: "Cluster mass calibration at high redshift: HST weak lensing analysis of 13 distant galaxy clusters from the South Pole Telescope Sunyaev-Zel'dovich Survey"
-    author: "human:schrabback-t"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "shin-2019"
-    resource: "../sources/shin-2019.md"
-    title: "Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT"
-    author: "human:shin-t"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "singh-2025"
-    resource: "../sources/singh-2025.md"
-    title: "Galaxy cluster matter profiles: I. Self-similarity, mass calibration, and observable-mass relation validation employing cluster mass posteriors"
-    author: "human:singh-a"
-    last_modified: 2025-01-01T00:00:00Z
-  - id: "sunayama-2020"
-    resource: "../sources/sunayama-2020.md"
-    title: "The impact of projection effects on cluster observables: stacked lensing and projected clustering"
-    author: "human:sunayama-tomomi"
-    last_modified: 2020-01-01T00:00:00Z
   - id: "sunayama-2024"
     resource: "../sources/sunayama-2024.md"
     title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
     author: "human:sunayama-tomomi"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "the-2018"
-    resource: "../sources/the-2018.md"
-    title: "The LSST Dark Energy Science Collaboration (DESC) Science Requirements Document"
-    author: "human:the-lsst-dark-energy-science-collaboration"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "tinker-2008"
-    resource: "../sources/tinker-2008.md"
-    title: "Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality"
-    author: "human:tinker-jeremy"
-    last_modified: 2008-01-01T00:00:00Z
   - id: "to-2021a"
     resource: "../sources/to-2021a.md"
     title: "Combination of cluster number counts and two-point correlations: validation on mock Dark Energy Survey"
@@ -475,16 +150,16 @@ sources:
     title: "Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations"
     author: "human:to-c"
     last_modified: 2021-01-01T00:00:00Z
-  - id: "upsdell-2023"
-    resource: "../sources/upsdell-2023.md"
-    title: "The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue"
-    author: "human:upsdell-e-w"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "vitorelli-2026"
-    resource: "../sources/vitorelli-2026.md"
-    title: "Joint Fit of Galaxy Cluster Scaling Relations from Individual Weak Lensing Data: Comparison with Stacked Analysis and a Real Data Test"
-    author: "human:vitorelli-andre-z"
-    last_modified: 2026-01-01T00:00:00Z
+  - id: "to-2025"
+    resource: "../sources/to-2025.md"
+    title: "Dark energy survey: Modeling strategy for multiprobe cluster cosmology and validation for the full six-year dataset"
+    author: "human:to-chun-hao"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "vladimir-2025"
+    resource: "../sources/vladimir-2025.md"
+    title: "Distinguishing Orbiting and Infalling Dark Matter Particles with Machine Learning"
+    author: "human:vladimir-ze-ev"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "vogt-2025"
     resource: "../sources/vogt-2025.md"
     title: "Constraints on <inline-formula><mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST"
@@ -495,128 +170,135 @@ sources:
     title: "Constraints on the normal branch of DGP gravity from SPT galaxy clusters with DES and HST weak-lensing mass calibration and from <inline-formula><mml:math><mml:mi>P</mml:mi><mml:mi>l</mml:mi><mml:mi>a</mml:mi><mml:mi>n</mml:mi><mml:mi>c</mml:mi><mml:mi>k</mml:mi></mml:math></inline-formula> PR4 CMB anisotropies"
     author: "human:vogt-s-m-l"
     last_modified: 2026-01-01T00:00:00Z
-  - id: "weinberg-2013"
-    resource: "../sources/weinberg-2013.md"
-    title: "Observational probes of cosmic acceleration"
-    author: "human:weinberg-david-h"
-    last_modified: 2013-01-01T00:00:00Z
-  - id: "wetzell-2022"
-    resource: "../sources/wetzell-2022.md"
-    title: "Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue"
-    author: "human:wetzell-v"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "wu-2021"
-    resource: "../sources/wu-2021.md"
-    title: "Cosmology with Galaxy Cluster Weak Lensing: Statistical Limits and Experimental Design"
-    author: "human:wu-hao-yi"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "wu-2022"
-    resource: "../sources/wu-2022.md"
-    title: "Optical selection bias and projection effects in stacked galaxy cluster weak lensing"
-    author: "human:wu-hao-yi"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "zeng-2023"
-    resource: "../sources/zeng-2023.md"
-    title: "Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations"
-    author: "human:zeng-chenxiao"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "zhang-2023"
-    resource: "../sources/zhang-2023.md"
-    title: "Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses"
-    author: "human:zhang-zhuowen"
-    last_modified: 2023-01-01T00:00:00Z
-  - id: "zhou-2024"
-    resource: "../sources/zhou-2024.md"
-    title: "Forecasting the constraints on optical selection bias and projection effects of galaxy cluster lensing with multiwavelength data"
-    author: "human:zhou-conghao"
-    last_modified: 2024-01-01T00:00:00Z
 ---
 
 # Halo Mass Function
 
 ## Definition
-The **halo mass function** (HMF), denoted $n(M, z)$ or $\mathrm{d}n/\mathrm{d}M$, describes the comoving number density of dark matter halos as a function of halo mass $M$ and redshift $z$, serving as the foundational theoretical link between cosmological models and observed galaxy cluster abundances.[^mcclintock-2019a][^de-haan-2016] Its shape and amplitude depend sensitively on the underlying cosmology, halo mass definition (such as Spherical Overdensity thresholds), and baryonic feedback physics.[^despali-2016][^bocquet-2016][^castro-2021]
+
+The **halo mass function** (HMF), denoted $\mathrm{d}n/\mathrm{d}M$ or expressed in dimensionless multiplicity form $f(\nu)$, describes the comoving abundance of dark matter halos as a function of halo mass $M$ and redshift $z$ across cosmological volumes.[^diemer-2020a][^euclid-2023] Alongside observable–mass scaling relations and survey selection functions, the HMF serves as the core theoretical ingredient connecting cosmological parameters to observed galaxy cluster and group number counts in wide-field optical, X-ray, and millimeter-wave surveys.[^aguena-2023][^ghirardini-2024][^bocquet-2024b]
 
 ## Mathematical Formulation
-$$n(M, z), \qquad G(\sigma, a), \qquad M_{\rm 200b} \ (\Delta = 200\,\bar{\rho}_{\rm m})$$
-In simulation-calibrated analytic and emulator approaches, the HMF is frequently parameterized through a halo multiplicity function $G(\sigma)$ (as in modified Tinker et al. 2008 formulations) whose parameters evolve with scale factor $a$ rather than modeling $n(M, z)$ directly.[^mcclintock-2019a] Halos are commonly defined via a Spherical Overdensity (SO) criterion such as $\Delta = 200$ times the mean background matter density ($M_{\rm 200b}$) or via virial overdensity definitions.[^mcclintock-2019a][^despali-2016]
+
+Within the provided corpus summaries, the HMF is denoted $\mathrm{d}n/\mathrm{d}M$ and parameterized in terms of the multiplicity function $f(\nu)$ as a function of peak height $\nu$ (while full explicit analytic fitting equations are not reproduced in the source summaries).[^diemer-2020a][^mead-2021] Across recent calibrations and cosmological extensions, its functional dependencies are modeled through four complementary formulations:
+
+- **Peak-height universality and mass definition dependence:** Writing the HMF as $f(\nu)$ tests whether halo abundance is a universal function of peak height across cosmologies, or whether apparent non-universality arises from conventional spherical overdensity (SO) mass definitions ($R_{\rm 500c}$, $R_{\rm 200c}$, $R_{\rm vir}$, $R_{\rm 200m}$) rather than dynamical boundaries such as the [Splashback Radius](../concepts/splashback-radius.md).[^diemer-2020a][^diemer-2020b] In cosmologies with massive neutrinos ($\omega_\nu$), `HMCODE-2020` evaluates peak height using the cold-matter variance rather than the total-matter variance.[^mead-2021]
+- **Multi-parameter emulation:** `MiraTitanHMFemulator` emulates the HMF over galaxy group and cluster mass scales across an eight-dimensional spatially flat cosmological parameter space spanning $\Omega_\mathrm{m}h^2$, $\Omega_\mathrm{b}h^2$, $\Omega_\nu h^2$, $\sigma_8$, $h$, $n_s$, $w_0$, and dynamical dark energy.[^bocquet-2020]
+- **Baryonic mass-shift parameterization:** To capture [Baryonic Feedback](../concepts/baryonic-feedback.md) effects on cluster virial masses for [Euclid](../entities/euclid.md), a phenomenological quasi-adiabatic model introduces two free parameters: one governing minimum baryonic depletion in non-radiative simulations and a second governing deviations from adiabatic behavior.[^euclid-2024b]
+- **Peak-background split (PBS) coupling to halo bias:** In joint analyses of cluster number counts and cluster clustering, the calibrated [Euclid](../entities/euclid.md) HMF provides the baseline for the PBS prescription predicting linear halo bias in $\Lambda$CDM and $\Lambda(\nu)$CDM cosmologies with varying neutrino mass sums, augmented by a simulation-calibrated parametric correction.[^euclid-2024c]
 
 ## How It Works
-To predict observable cluster counts from the theoretical HMF, forward-modeling pipelines convolve $n(M, z)$ with an observable–mass scaling relation—such as the richness–mass distribution $P(\ln \lambda \mid M)$ or SZ/X-ray scaling relations—alongside survey selection functions, redshift uncertainties, and miscentering models.[^murata-2018][^de-haan-2016][^aguena-2023] Because Markov Chain Monte Carlo (MCMC) likelihood inference requires $\sim 10^6$ model evaluations over high-dimensional parameter spaces, fast analytic calibrations, Gaussian Process emulators, and optimized libraries such as the **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) are used to evaluate the HMF rapidly and accurately.[^aguena-2023][^mcclintock-2019a][^chisari-2019]
 
-At precision-cosmology levels, three physical and numerical effects govern HMF accuracy:
-- **Halo definition and non-universality:** Apparent departures from universality across redshift and cosmological models depend on how halos are defined in SO halo finders.[^despali-2016]
-- **Numerical systematics in $N$-body simulations:** Gravity solvers, Lagrangian Perturbation Theory initial condition orders, box sizes, mass resolutions, and round-off errors in initial particle positions all affect HMF calibration convergence.[^euclid-2023]
-- **Baryonic physics:** Radiative cooling, star formation, supernova feedback, and active galactic nuclei (AGN) feedback redistribute intracluster gas and alter halo masses relative to dark-matter-only (DMO) simulations, modifying both the HMF and linear halo bias.[^bocquet-2016][^castro-2021][^euclid-2024b]
+Gravity-only $N$-body simulations provide the baseline prediction for dark matter halo abundances, which must be carefully checked for numerical convergence across gravity solvers, Lagrangian Perturbation Theory initial-condition orders, simulation box sizes, mass resolutions, and particle-position round-off errors.[^euclid-2023] Because MCMC likelihood sampling in wide-field surveys like [DES](../entities/des.md) and the [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) evaluates theoretical predictions $\sim 10^6$ times over high-dimensional parameter spaces, forward-modeling pipelines rely on fast analytic calibrations or emulators such as `MiraTitanHMFemulator` rather than running simulations on the fly.[^bocquet-2020][^aguena-2023]
+
+A central physical subtlety lies in how halo boundaries and masses are defined in simulations and observations.[^diemer-2020b][^diemer-2021] Conventional SO boundaries ($R_{\rm 500c}$, $R_{\rm 200c}$, $R_{\rm vir}$, $R_{\rm 200m}$) suffer from pseudo-evolution of halo radii and masses, omit backsplash halos outside $R_{\rm vir}$, miss tidal stripping that begins near $2\,R_{\rm vir}$, and introduce unphysical breaks in halo models.[^diemer-2020b][^diemer-2021][^vladimir-2025] Defining halos dynamically via the [Splashback Radius](../concepts/splashback-radius.md) or by separating orbiting from infalling particles at first pericentric passage removes sharp radial boundaries and tests the physical universality of $f(\nu)$.[^diemer-2020a][^vladimir-2025]
+
+In real clusters, baryonic processes—radiative cooling, star formation, supernova feedback, and active galactic nuclei (AGN) feedback—redistribute gas and alter halo masses relative to dark-matter-only predictions, shifting both the HMF and linear halo bias.[^castro-2021][^euclid-2024b] When inferring cosmology from observed cluster catalogs, the theoretical HMF is convolved with an empirical or forward-modeled observable–mass relation (such as the [Mass-Richness Relation](../concepts/mass-richness-relation.md), X-ray $L_{\mathrm{X}}/Y_{\mathrm{X}}$, or thermal Sunyaev–Zel'dovich detection significance $\xi$), survey selection effects, and sample covariance combining shot noise with sample variance.[^fumagalli-2021][^ghirardini-2024][^bocquet-2024b]
 
 ## Key Points
-- **Universality vs. mass definition:** Using the **Le SBARBINE simulations** (`entities/le-sbarbine`, candidate), **Despali et al.** ([despali-2016](../sources/despali-2016.md)) show how halo mass definitions drive apparent non-universality in the SO HMF across redshifts and cosmologies.[^despali-2016]
-- **Emulator precision across $w$CDM:** Interpolating a scale-factor-evolving multiplicity function $G(\sigma)$ via a Gaussian Process over a 7-parameter flat $w$CDM space ($\Omega_b h^2, \Omega_c h^2, w, n_s, H_0, N_{\text{eff}}, \sigma_8$) avoids directly emulating the steep $n(M, z)$ curve.[^mcclintock-2019a]
-- **Consistent HMF and halo bias:** In peak-background split (PBS) frameworks, linear halo bias is derived directly from the calibrated HMF and refined with parametric $N$-body corrections across $\Lambda$CDM and $\Lambda(\nu)$CDM cosmologies with massive neutrinos.[^euclid-2024c]
-- **Baryon impact modeling:** Quasi-adiabatic intracluster gas models use two free parameters—minimum baryonic depletion in non-radiative runs and deviation from adiabatic behavior—to capture baryonic feedback shifts on virial masses and the HMF.[^euclid-2024b]
+
+- **Sensitivity to halo mass definition:** Apparent non-universality of $f(\nu)$ in $N$-body simulations is tied to conventional SO mass definitions; dynamical boundaries based on splashback or orbiting particle populations avoid SO pseudo-evolution and boundary artifacts.[^diemer-2020a][^diemer-2020b][^vladimir-2025]
+- **Numerical systematics in $N$-body calibrations:** Precision Stage-IV HMF calibrations must control numerical systematics from $N$-body gravity solvers, LPT initial conditions, box size, mass resolution, and round-off errors in initial particle positions.[^euclid-2023]
+- **Baryonic feedback impact:** Comparisons of paired full-hydrodynamical and dark-matter-only runs in [Magneticum](../entities/magneticum.md) ($M > 10^{13}\,M_\odot/h$, $0 \le z \le 2$) and quasi-adiabatic modeling for [Euclid](../entities/euclid.md) demonstrate that baryonic feedback modifies virial halo masses, the HMF, and cluster cosmology inference if unmodeled.[^castro-2021][^euclid-2024b]
+- **Extensions beyond vanilla $\Lambda$CDM:** Emulators and analytic calibrations incorporate dynamical dark energy ($w_0, w_a$), massive neutrinos ($\Omega_\nu h^2$), interacting dark-sector physics (ETHOS), and modified gravity models such as Hu & Sawicki $f(R)$ and normal-branch DGP braneworld gravity.[^bocquet-2020][^euclid-2023][^mazoun-2025][^vogt-2025][^vogt-2026]
+- **Coupling to clustering and covariance:** The HMF directly anchors peak-background split predictions for cluster linear bias and governs the balance between shot noise and sample variance in cluster number-count covariance matrices.[^fumagalli-2021][^euclid-2024c]
 
 ## Measurement & Model Evolution
-- **2024 (Baryonic & $\Lambda(\nu)$CDM calibrations for Euclid):** **Euclid** (`entities/euclid`, candidate) modeled baryonic feedback effects on the HMF via a two-parameter quasi-adiabatic prescription ([euclid-2024b](../sources/euclid-2024b.md)) and calibrated linear halo bias via peak-background split built upon its $\Lambda(\nu)$CDM HMF ([euclid-2024c](../sources/euclid-2024c.md)).[^euclid-2024b][^euclid-2024c]
-- **2023 (Euclid Bayesian $N$-body HMF calibration):** Calibrated an analytic HMF for $\Lambda(\nu)$CDM cosmologies explicitly accounting for $N$-body gravity solvers, LPT initial condition orders, box sizes, mass resolutions, and round-off errors ([euclid-2023](../sources/euclid-2023.md)).[^euclid-2023]
-- **2021 (Magneticum hydrodynamical HMF & bias):** Measured halo abundances and power spectra ($P_{hh}$, $P_{hm}$, $P_{mm}$) for $M > 10^{13}\,M_\odot/h$ across $0 \le z \le 2$ in paired Hydro and DMO **Magneticum** (`entities/magneticum`, candidate) runs, updating earlier Hydro/DMO HMF comparisons ([bocquet-2016](../sources/bocquet-2016.md)) with joint bias and cosmological inference analyses ([castro-2021](../sources/castro-2021.md)).[^castro-2021][^bocquet-2016]
-- **2019 (Aemulus Gaussian Process HMF emulator):** Constructed a 7-parameter flat $w$CDM Gaussian Process emulator for $M_{\rm 200b}$ halos by extending the Tinker et al. (2008) multiplicity function $G(\sigma)$ with linear scale-factor evolution ([mcclintock-2019a](../sources/mcclintock-2019a.md)).[^mcclintock-2019a]
-- **2016 (Magneticum & Le SBARBINE foundations):** Calibrated Hydro vs. DMO HMFs in **Magneticum** (`entities/magneticum`, candidate) across boxes from $68.1~\mathrm{Mpc}$ to $(3818~\mathrm{Mpc})^3$ ([bocquet-2016](../sources/bocquet-2016.md)) and tested SO halo-definition universality in **Le SBARBINE simulations** (`entities/le-sbarbine`, candidate) ([despali-2016](../sources/despali-2016.md)), both serving as baselines subsequently extended by the 2021–2024 calibrations (*superseded by* [castro-2021](../sources/castro-2021.md) and [euclid-2023](../sources/euclid-2023.md) for joint bias and $\Lambda(\nu)$CDM modeling).[^bocquet-2016][^despali-2016][^castro-2021][^euclid-2023]
-- **2008–2010 (Tinker et al. & Sheth & Tormen baselines):** Analytic/simulation-fit HMF prescriptions (Sheth & Tormen 1999; Tinker et al. 2008, 2010) widely adopted for mock cluster catalogs and cosmological forecasts ([grandis-2019](../sources/grandis-2019.md), [campa-2017](../sources/campa-2017.md)), *superseded by* Aemulus emulation ([mcclintock-2019a](../sources/mcclintock-2019a.md)) and Euclid $\Lambda(\nu)$CDM Bayesian calibrations ([euclid-2023](../sources/euclid-2023.md)) for precision Stage IV analyses.[^grandis-2019][^campa-2017][^mcclintock-2019a][^euclid-2023]
+
+- **2026:** Cluster abundance cosmology extended to normal-branch DGP braneworld gravity using 1,005 [SPT-SZ](../entities/spt-sz.md) and [SPTpol](../entities/sptpol.md) clusters calibrated with [DES](../entities/des.md) and [HST](../entities/hst.md) weak lensing alongside [Planck](../entities/planck.md) PR4 CMB anisotropies, while Stage-IV [Euclid](../entities/euclid.md) modeling incorporates redshift-space distortions into joint cluster counts, clustering, and weak-lensing mass calibration.[^fumagalli-2026][^vogt-2026]
+- **2025:** [DES Year 3](../entities/des-y3.md) cluster cosmology measures abundances of $16,491$ [redMaPPer](../entities/redmapper.md) clusters ($\lambda \ge 20$, $0.20 \le z_\lambda \le 0.65$) over $4,143\,\mathrm{deg}^2$ alongside weak lensing and galaxy clustering (*superseding* earlier [DES Year 1](../entities/des-y1.md) counts[^abbott-2020][^costanzi-2021][^to-2021b]), while [To et al. (2025)](../sources/to-2025.md) updates `CL+3x2pt` modeling for [DES Year 6](../entities/des-y6.md) (*superseding* the earlier DES-Y1 framework[^to-2021a]).[^abbott-2025][^to-2025] Separately, SPT cluster abundances are combined with DES-Y3 $3\times 2\mathrm{pt}$ and used to constrain ETHOS dark sector interactions and $f(R)$ gravity, simulation-based forward modeling is applied to $24,616$ [DES Year 1](../entities/des-y1.md) clusters, and machine learning is introduced to classify orbiting vs. infalling halo particles beyond trajectory-based SO replacements.[^bocquet-2025][^mazoun-2025][^salcedo-2025][^vladimir-2025][^vogt-2025]
+- **2024:** [Euclid](../entities/euclid.md) extends its HMF framework with a two-parameter quasi-adiabatic model of baryonic effects on cluster virial masses and a simulation-calibrated PBS halo linear bias model in $\Lambda(\nu)$CDM.[^euclid-2024b][^euclid-2024c] Observationally, **eRASS1** (`entities/erass1`, candidate) yields cosmological constraints from 5,259 X-ray clusters ($0.2\text{--}2.3\ \mathrm{keV}$, $\approx 94\%$ purity, *superseding* the smaller **eFEDS** (`entities/efeds`, candidate) precursor[^chiu-2023]), while SPT delivers abundance constraints from 1,005 SZ-selected clusters ($0.25 < z < 1.78$, later joined with DES-Y3 $3\times 2\mathrm{pt}$[^bocquet-2025]), [SDSS](../entities/sdss.md) DR8 counts are combined with clustering and [HSC-Y3](../entities/hsc-y3.md) weak lensing, and simulation-based forward modeling probes the [DES Year 1](../entities/des-y1.md) vs. [Planck](../entities/planck.md) tension (extended in 2025[^salcedo-2025]).[^bocquet-2024b][^fumagalli-2024][^ghirardini-2024][^salcedo-2024][^sunayama-2024]
+- **2023:** [Euclid](../entities/euclid.md) publishes a Bayesian analytic HMF calibration in $\Lambda(\nu)$CDM accounting for $N$-body solver, LPT, resolution, and box-size systematics; **eFEDS** (`entities/efeds`, candidate) delivers initial [eROSITA](../entities/erosita.md) X-ray cluster/group abundance constraints (*superseded by* eRASS1[^ghirardini-2024]); and large-volume suites [FLAMINGO](../entities/flamingo.md) and MillenniumTNG are introduced for cluster cosmology and halo statistics.[^chiu-2023][^euclid-2023][^hernandez-aguayo-2023][^schaye-2023]
+- **2022:** [AMICO](../entities/amico.md) [KiDS-DR3](../entities/kids-dr3.md) extracts cosmological constraints from cluster counts and stacked weak lensing across $377\,\mathrm{deg}^2$.[^lesci-2022a]
+- **2021:** Paired hydro/DMO [Magneticum](../entities/magneticum.md) runs quantify baryonic modifications to the HMF and halo bias ($M > 10^{13}\,M_\odot/h$, $0 \le z \le 2$), `HMCODE-2020` adopts cold-matter variance for neutrino peak height, **PINOCCHIO** (`entities/pinocchio`, candidate) lightcones validate [Euclid](../entities/euclid.md) number-count sample covariance, and [DES Year 1](../entities/des-y1.md) abundances are reanalyzed with [SPT-SZ](../entities/spt-sz.md) multiwavelength data and combined with large-scale correlations (*superseded by* DES-Y3[^abbott-2025]).[^castro-2021][^costanzi-2021][^fumagalli-2021][^mead-2021][^to-2021a][^to-2021b]
+- **2020:** `MiraTitanHMFemulator` provides HMF emulation across an 8D parameter space with dynamical dark energy and massive neutrinos; **Erebos** (`entities/erebos`, candidate) simulations test splashback-mass universality across [WMAP](../entities/wmap.md), [Planck](../entities/planck.md), and scale-free cosmologies; and [DES Year 1](../entities/des-y1.md) reports cluster abundance cosmology from 6,464 [redMaPPer](../entities/redmapper.md) clusters (*superseded by* DES-Y3[^abbott-2025]).[^abbott-2020][^bocquet-2020][^diemer-2020a][^diemer-2020b]
 
 ## Applications
-- **Optical cluster abundance and multi-probe cosmology:** Used to forward-model **redMaPPer cluster finder** (`entities/redmapper`, candidate) and **AMICO** (`entities/amico`, candidate) cluster counts jointly with weak lensing and clustering in **DES Year 1** (`entities/des-y1`, candidate), **DES Year 3** (`entities/des-y3`, candidate), **Sloan Digital Sky Survey (SDSS)** (`entities/sdss`, candidate), and **KiDS-DR3** (`entities/kids-dr3`, candidate).[^abbott-2020][^abbott-2025][^costanzi-2019a][^fumagalli-2024][^lesci-2022a]
-- **Sunyaev–Zel'dovich and X-ray cluster cosmology:** Connects cluster number counts to halo mass in **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate), **SPTpol** (`entities/sptpol`, candidate), **Planck Collaboration / CMB** (`entities/planck`, candidate), and **SRG/eROSITA (eRASS1)** (`entities/erosita`, candidate) (eFEDS and eRASS1) analyses, as well as tests of $f(R)$ gravity, nDGP braneworld gravity, and ETHOS interacting dark sectors.[^de-haan-2016][^bocquet-2024b][^bocquet-2025][^ghirardini-2024][^chiu-2023][^vogt-2025][^vogt-2026][^mazoun-2025]
-- **Mock catalog generation and Stage IV forecasting:** Generates synthetic cluster populations and forecasts dark energy and cosmological constraints for **Euclid** (`entities/euclid`, candidate), **Vera C. Rubin Observatory / LSST** (`entities/rubin-lsst`, candidate), and **SRG/eROSITA (eRASS1)** (`entities/erosita`, candidate).[^grandis-2019][^sartoris-2016][^the-2018][^amendola-2018]
-- **Cosmological software infrastructure:** Implemented as a core predictive module in **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) and cluster-cosmology likelihood packages.[^chisari-2019][^aguena-2023]
+
+- **Optical, X-ray, and SZ cluster abundance cosmology:** Theoretical HMF predictions underpin cosmological inference on $\Omega_\mathrm{m}$, $\sigma_8$, $S_8$, dark energy, massive neutrinos, and modified gravity across [DES](../entities/des.md), [SDSS](../entities/sdss.md), [KiDS-DR3](../entities/kids-dr3.md), [SPT-SZ](../entities/spt-sz.md)/[SPTpol](../entities/sptpol.md), [eROSITA](../entities/erosita.md), and [Euclid](../entities/euclid.md).[^abbott-2020][^lesci-2022a][^bocquet-2024b][^ghirardini-2024][^abbott-2025][^euclid-2023]
+- **Joint multi-probe and clustering pipelines:** In combined analyses (`CL+3x2pt` and cluster counts + 2PCF clustering + weak lensing), the HMF simultaneously predicts cluster number densities and feeds peak-background split models of halo linear bias.[^to-2021a][^euclid-2024c][^fumagalli-2024][^to-2025][^fumagalli-2026]
+- **Halo model power spectra and covariance:** Augmented halo models (`HMCODE-2020`) and analytical count-covariance frameworks combine the HMF with halo density profiles and bias to predict non-linear matter power spectra and sample variance.[^fumagalli-2021][^mead-2021]
 
 ## Related Concepts
-- **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate) — relies on the HMF to convert cluster abundances into constraints on $\Omega_{\rm m}$, $\sigma_8$, dark energy, and modified gravity.[^abbott-2020][^vogt-2025][^vogt-2026]
-- **Mass-Richness Relation** (`concepts/mass-richness-relation`, candidate) — maps theoretical halo masses from the HMF to observed optical richness $\lambda$ via $P(\lambda \mid M, z)$.[^murata-2018]
-- **Halo Model** (`concepts/halo-model`, candidate) — combines the HMF with halo bias and density profiles to predict matter power spectra and cluster correlation functions.[^campa-2017][^philcox-2020][^chisari-2019]
-- [multiwavelength-calibration-calibrates-cluster-cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — joint optical, SZ, and X-ray mass calibration anchoring HMF-based cosmological inference.[^bocquet-2024a][^costanzi-2021]
+
+- [Cluster Cosmology](../concepts/cluster-cosmology.md) — Uses the HMF alongside mass calibration to constrain cosmological parameters from cluster counts.
+- [Mass-Richness Relation](../concepts/mass-richness-relation.md) — Maps theoretical halo masses in the HMF to observed optical richness $\lambda$.
+- [Halo Model](../concepts/halo-model.md) — Integrates the HMF with halo profiles and bias to compute matter and kSZ power spectra.
+- [Splashback Radius](../concepts/splashback-radius.md) — Physical halo boundary proposed to remove SO non-universality and pseudo-evolution in the HMF.
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) — Shifts halo masses and gas fractions, perturbing the HMF at group and cluster scales.
+- [Dark Energy Equation of State](../concepts/dark-energy-equation-of-state.md) — Parameters $(w_0, w_a)$ explicitly included in modern HMF emulators and cluster-abundance fits.
+- [S8 Tension](../concepts/s8-tension.md) — Discrepancy motivated re-examination of optical cluster abundance analyses and mass-calibration systematics.
+- [Halo Occupation Distribution](../concepts/halo-occupation-distribution.md) — Populates halos drawn from the HMF with galaxies for mock catalogs and $2\times 2\mathrm{pt}$/cluster pipelines.
+- [Assembly Bias](../concepts/assembly-bias.md) — Secondary halo clustering dependence beyond halo mass, sensitive to halo boundary definitions.
+- [Multiwavelength Calibration Calibrates Cluster Cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — Multiwavelength mass calibration needed to convert HMF predictions into unbiased cosmological constraints.
+- [DES Y1 Tensions With Planck](../relationships/des-y1-tensions-with-planck.md) — Tension emerging from early optical cluster abundance and weak-lensing fits.
 
 ## Source History
-- [euclid-2024b](../sources/euclid-2024b.md) — developed a two-parameter quasi-adiabatic model of baryonic feedback effects on cluster virial masses and the HMF for Euclid.[^euclid-2024b]
-- [euclid-2024c](../sources/euclid-2024c.md) — calibrated halo linear bias from the peak-background split prescription built on the Euclid $\Lambda(\nu)$CDM HMF.[^euclid-2024c]
-- [euclid-2023](../sources/euclid-2023.md) — performed a Bayesian calibration of the analytic HMF in $\Lambda(\nu)$CDM cosmologies incorporating $N$-body numerical systematics.[^euclid-2023]
-- [aguena-2023](../sources/aguena-2023.md) — built fast cluster cosmology software integrating HMF evaluations with scaling relations and systematics for MCMC sampling.[^aguena-2023]
-- [castro-2021](../sources/castro-2021.md) — quantified baryonic effects on the HMF, linear halo bias, and cluster cosmology using paired Magneticum Hydro and DMO simulations.[^castro-2021]
-- [chisari-2019](../sources/chisari-2019.md) — implemented validated HMF predictions within the Core Cosmology Library (CCL v1.0.0) for LSST.[^chisari-2019]
-- [mcclintock-2019a](../sources/mcclintock-2019a.md) — built the Aemulus Gaussian Process emulator for the $M_{\rm 200b}$ HMF across a 7-parameter flat $w$CDM space.[^mcclintock-2019a]
-- [grandis-2019](../sources/grandis-2019.md) — used the Tinker et al. (2008) HMF to generate mock eROSITA cluster catalogs and forecast weak-lensing mass-calibrated cosmology.[^grandis-2019]
-- [murata-2018](../sources/murata-2018.md) — convolved theoretical HMFs with $P(\ln \lambda \mid M)$ in a forward-modeling analysis of SDSS redMaPPer clusters.[^murata-2018]
-- [campa-2017](../sources/campa-2017.md) — tested Sheth & Tormen (1999) and Tinker et al. (2008, 2010) HMF and bias prescriptions in HOD cluster-clustering models.[^campa-2017]
-- [bocquet-2016](../sources/bocquet-2016.md) — calibrated Hydro and DMO HMFs from Magneticum simulations and assessed baryonic impacts on cluster cosmology.[^bocquet-2016]
-- [despali-2016](../sources/despali-2016.md) — examined universality of the virial HMF and halo-definition-driven non-universality using Le SBARBINE simulations.[^despali-2016]
 
-[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. T. M. C. Abbott et al. 2020.
-[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. T. M. C. Abbott et al. 2025.
-[^aguena-2023]: Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing. M. Aguena et al. 2023.
-[^amendola-2018]: Cosmology and fundamental physics with the Euclid satellite. Luca Amendola et al. 2018.
-[^bocquet-2016]: Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology. Sebastian Bocquet et al. 2016.
-[^bocquet-2024a]: SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets. S. Bocquet et al. 2024.
-[^bocquet-2024b]: SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos. S. Bocquet et al. 2024.
-[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. S. Bocquet et al. 2025.
-[^campa-2017]: Measuring the Scatter of the Mass-Richness Relation in Galaxy Clusters in Photometric Imaging Surveys by Means of Their Correlation Function. Julia Campa et al. 2017.
-[^castro-2021]: On the impact of baryons on the halo mass function, bias, and cluster cosmology. Tiago Castro et al. 2021.
-[^chisari-2019]: Core Cosmology Library: Precision Cosmological Predictions for LSST. Nora Elisa Chisari et al. 2019.
-[^chiu-2023]: Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey. I-Non Chiu et al. 2023.
-[^costanzi-2019a]: Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release. M. Costanzi et al. 2019.
-[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. M. Costanzi et al. 2021.
-[^de-haan-2016]: Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey. T. de Haan et al. 2016.
-[^despali-2016]: The universality of the virial halo mass function and models for non-universality of other halo definitions. Giulia Despali et al. 2016.
-[^euclid-2023]: Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies. Euclid Collaboration. 2023.
-[^euclid-2024b]: Euclid preparation. XXXIX. The effect of baryons on the halo mass function. Euclid Collaboration. 2024.
-[^euclid-2024c]: Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies. Euclid Collaboration. 2024.
-[^fumagalli-2024]: Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS. A. Fumagalli et al. 2024.
-[^ghirardini-2024]: The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere. V. Ghirardini et al. 2024.
-[^grandis-2019]: Impact of weak lensing mass calibration on eROSITA galaxy cluster cosmological studies - a forecast. S. Grandis et al. 2019.
-[^lesci-2022a]: AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing. G. F. Lesci et al. 2022.
-[^mazoun-2025]: Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data. A. Mazoun et al. 2025.
-[^mcclintock-2019a]: The Aemulus Project. II. Emulating the Halo Mass Function. Thomas McClintock et al. 2019.
-[^murata-2018]: Constraints on the Mass-Richness Relation from the Abundance and Weak Lensing of SDSS Clusters. Ryoma Murata et al. 2018.
-[^philcox-2020]: Effective halo model: Creating a physical and accurate model of the matter power spectrum and cluster counts. Oliver H. E. Philcox et al. 2020.
-[^sartoris-2016]: Next generation cosmology: constraints from the Euclid galaxy cluster survey. B. Sartoris et al. 2016.
-[^the-2018]: The LSST Dark Energy Science Collaboration (DESC) Science Requirements Document. The LSST Dark Energy Science Collaboration. 2018.
-[^vogt-2025]: Constraints on f(R) gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST. S. M. L. Vogt et al. 2025.
-[^vogt-2026]: Constraints on the normal branch of DGP gravity from SPT galaxy clusters with DES and HST weak-lensing mass calibration and from Planck PR4 CMB anisotropies. S. M. L. Vogt et al. 2026.
+- [vogt-2026](../sources/vogt-2026.md) — Constrains nDGP braneworld gravity from SPT cluster abundances calibrated by DES and HST weak lensing.
+- [fumagalli-2026](../sources/fumagalli-2026.md) — Models Euclid cluster number counts, clustering with RSDs, and weak-lensing mass calibration.
+- [abbott-2025](../sources/abbott-2025.md) — Reports DES Year 3 cosmological constraints from 16,491 redMaPPer cluster abundances, weak lensing, and clustering.
+- [bocquet-2025](../sources/bocquet-2025.md) — Combines SPT SZ cluster abundances with DES Year 3 $3\times 2\mathrm{pt}$ correlations.
+- [mazoun-2025](../sources/mazoun-2025.md) — Constraints on ETHOS interacting dark sector models from SPT cluster abundance with DES and HST weak lensing.
+- [salcedo-2025](../sources/salcedo-2025.md) — Simulation-based forward modeling of DES Year 1 redMaPPer cluster abundances and weak lensing.
+- [to-2025](../sources/to-2025.md) — Updates `CL+3x2pt` modeling and validation for the DES Year 6 dataset.
+- [vladimir-2025](../sources/vladimir-2025.md) — Applies machine learning to classify orbiting vs. infalling particles beyond SO halo definitions.
+- [vogt-2025](../sources/vogt-2025.md) — Constrains Hu & Sawicki $f(R)$ gravity using 1,005 SPT clusters with DES and HST weak lensing.
+- [bocquet-2024b](../sources/bocquet-2024b.md) — Cosmological constraints from the abundance of 1,005 SPT-SZ/SPTpol clusters calibrated with DES and HST weak lensing.
+- [euclid-2024b](../sources/euclid-2024b.md) — Parameterizes baryonic feedback effects on cluster virial masses and the Euclid HMF.
+- [euclid-2024c](../sources/euclid-2024c.md) — Calibrates halo linear bias via peak-background split built upon the Euclid HMF calibration.
+- [fumagalli-2024](../sources/fumagalli-2024.md) — Combines SDSS DR8 cluster counts, weak-lensing mean masses, and 2-point clustering.
+- [ghirardini-2024](../sources/ghirardini-2024.md) — Cosmological constraints from 5,259 eRASS1 X-ray-selected galaxy clusters.
+- [salcedo-2024](../sources/salcedo-2024.md) — Tests DES Year 1 cluster abundance tension with Planck using simulation-based forward modeling.
+- [sunayama-2024](../sources/sunayama-2024.md) — Blind joint analysis of SDSS redMaPPer cluster abundance, clustering, and HSC-Y3 weak lensing.
+- [aguena-2023](../sources/aguena-2023.md) — Designs fast cluster-cosmology forward-modeling software incorporating the HMF for DES and Rubin/LSST.
+- [chiu-2023](../sources/chiu-2023.md) — First cosmological constraints from eFEDS X-ray cluster and group abundances.
+- [euclid-2023](../sources/euclid-2023.md) — Bayesian calibration of the analytic HMF in $\Lambda(\nu)$CDM cosmologies accounting for $N$-body numerical systematics.
+- [hernandez-aguayo-2023](../sources/hernandez-aguayo-2023.md) — Introduces MillenniumTNG predictions for matter clustering and halo statistics.
+- [schaye-2023](../sources/schaye-2023.md) — Presents the FLAMINGO hydrodynamical simulation suite for large-scale structure and cluster cosmology.
+- [lesci-2022a](../sources/lesci-2022a.md) — Joint cosmological constraints from AMICO KiDS-DR3 cluster counts and stacked weak lensing.
+- [castro-2021](../sources/castro-2021.md) — Quantifies baryonic impacts on the HMF, halo bias, and cluster cosmology using Magneticum.
+- [costanzi-2021](../sources/costanzi-2021.md) — Reanalyzes DES Year 1 cluster abundances jointly with SPT-SZ multiwavelength data.
+- [diemer-2021](../sources/diemer-2021.md) — Evaluates SO halo boundaries and subhalo stripping near $2\,R_{\rm vir}$.
+- [fumagalli-2021](../sources/fumagalli-2021.md) — Quantifies shot-noise and sample-variance contributions to Euclid cluster number-count covariance.
+- [mead-2021](../sources/mead-2021.md) — Updates `HMCODE-2020` using cold-matter variance for peak height in massive-neutrino cosmologies.
+- [to-2021a](../sources/to-2021a.md) — Validates combined cluster counts and two-point correlations on mock DES data.
+- [to-2021b](../sources/to-2021b.md) — Joint DES Year 1 cosmological constraints from cluster abundances, weak lensing, and correlations.
+- [abbott-2020](../sources/abbott-2020.md) — Primary DES Year 1 cosmological constraints from 6,464 redMaPPer cluster abundances and weak lensing.
+- [bocquet-2020](../sources/bocquet-2020.md) — Introduces `MiraTitanHMFemulator` across an 8D cosmological parameter space with dynamical dark energy and massive neutrinos.
+- [diemer-2020a](../sources/diemer-2020a.md) — Tests universality of the splashback halo mass function $f(\nu)$ across 14 Erebos $N$-body simulations.
+- [diemer-2020b](../sources/diemer-2020b.md) — Analyzes how SO vs. splashback halo boundaries affect halo mass functions and host–subhalo classifications.
+
+[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. human:abbott-t-m-c. 2020.
+[^abbott-2025]: Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering. human:abbott-t-m-c. 2025.
+[^aguena-2023]: Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing. human:aguena-m. 2023.
+[^bocquet-2020]: The Mira-Titan Universe. III. Emulation of the Halo Mass Function. human:bocquet-sebastian. 2020.
+[^bocquet-2024b]: SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos. human:bocquet-s. 2024.
+[^bocquet-2025]: Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing. human:bocquet-s. 2025.
+[^castro-2021]: On the impact of baryons on the halo mass function, bias, and cluster cosmology. human:castro-tiago. 2021.
+[^chiu-2023]: Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey. human:chiu-i-non. 2023.
+[^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. human:costanzi-m. 2021.
+[^diemer-2020a]: Universal at Last? The Splashback Mass Function of Dark Matter Halos. human:diemer-benedikt. 2020.
+[^diemer-2020b]: The Splashback Radius of Halos from Particle Dynamics. III. Halo Catalogs, Merger Trees, and Host-Subhalo Relations. human:diemer-benedikt. 2020.
+[^diemer-2021]: Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary. human:diemer-benedikt. 2021.
+[^euclid-2023]: Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies. human:euclid-collaboration. 2023.
+[^euclid-2024b]: Euclid preparation. XXXIX. The effect of baryons on the halo mass function. human:euclid-collaboration. 2024.
+[^euclid-2024c]: Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies. human:euclid-collaboration. 2024.
+[^fumagalli-2021]: Euclid : Effects of sample covariance on the number counts of galaxy clusters. human:fumagalli-a. 2021.
+[^fumagalli-2024]: Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS. human:fumagalli-a. 2024.
+[^fumagalli-2026]: Euclid: Modelling observational effects in cluster counts and cluster clustering. human:fumagalli-a. 2026.
+[^ghirardini-2024]: The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere. human:ghirardini-v. 2024.
+[^hernandez-aguayo-2023]: The MillenniumTNG Project: high-precision predictions for matter clustering and halo statistics. human:hernandez-aguayo-cesar. 2023.
+[^lesci-2022a]: AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing. human:lesci-g-f. 2022.
+[^mazoun-2025]: Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data. human:mazoun-a. 2025.
+[^mead-2021]: HMCODE-2020: improved modelling of non-linear cosmological power spectra with baryonic feedback. human:mead-a-j. 2021.
+[^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. human:salcedo-andres-n. 2024.
+[^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. human:salcedo-andres-n. 2025.
+[^schaye-2023]: The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys. human:schaye-joop. 2023.
+[^sunayama-2024]: Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements. human:sunayama-tomomi. 2024.
+[^to-2021a]: Combination of cluster number counts and two-point correlations: validation on mock Dark Energy Survey. human:to-chun-hao. 2021.
+[^to-2021b]: Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations. human:to-c. 2021.
+[^to-2025]: Dark energy survey: Modeling strategy for multiprobe cluster cosmology and validation for the full six-year dataset. human:to-chun-hao. 2025.
+[^vladimir-2025]: Distinguishing Orbiting and Infalling Dark Matter Particles with Machine Learning. human:vladimir-ze-ev. 2025.
+[^vogt-2025]: Constraints on <inline-formula><mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST. human:vogt-s-m-l. 2025.
+[^vogt-2026]: Constraints on the normal branch of DGP gravity from SPT galaxy clusters with DES and HST weak-lensing mass calibration and from <inline-formula><mml:math><mml:mi>P</mml:mi><mml:mi>l</mml:mi><mml:mi>a</mml:mi><mml:mi>n</mml:mi><mml:mi>c</mml:mi><mml:mi>k</mml:mi></mml:math></inline-formula> PR4 CMB anisotropies. human:vogt-s-m-l. 2026.

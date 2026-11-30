@@ -68,7 +68,7 @@ The detections are characterised using richness estimates, colour-magnitude diag
 - [AMICO](../entities/amico.md) — Optical cluster detection algorithm run jointly with PZWav on Q1 galaxy catalogues.[^raw]
 - [PZWav](../entities/pzwav.md) — Optical cluster detection algorithm whose coordinates and $z_{\mathrm{DET}}$ anchor the spectroscopic validation cylinders.[^raw]
 - **Flagship** (`entities/flagship`, candidate) — Mock galaxy catalogues used to extensively test the Euclid cluster workflow prior to Q1.[^raw]
-- **HEALPix** (`entities/healpix`, candidate) — Sky pixelisation software package used in the workflow.[^raw]
+- [HEALPix](../entities/healpix.md) — Sky pixelisation software package used in the workflow.[^raw]
 
 ## Entities Mentioned
 - [Euclid](../entities/euclid.md) — Primary space mission and Q1 dataset analysed.
@@ -76,7 +76,7 @@ The detections are characterised using richness estimates, colour-magnitude diag
 - [PZWav](../entities/pzwav.md) — Cluster finder used for the joint Q1 catalogue.
 - **Flagship** (`entities/flagship`, candidate) — Simulation/mock catalogue used for pre-Q1 workflow validation.
 - [SRG/eROSITA (eRASS1)](../entities/erosita.md) — External X-ray cluster catalogue used for counterpart distance and mass-proxy comparisons (`distance_from_erosita_edfs_kpc_v5.pdf`).
-- **HEALPix** (`entities/healpix`, candidate) — Software tool acknowledged for sky mapping.
+- [HEALPix](../entities/healpix.md) — Software tool acknowledged for sky mapping.
 
 ## Concepts Covered
 - [Cosmology from galaxy cluster counts and mass calibration](../concepts/cluster-cosmology.md) — Motivates high-redshift ($1 \leq z \leq 2$) cluster detection for Euclid cosmological constraints.

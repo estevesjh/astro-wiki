@@ -69,7 +69,7 @@ A central takeaway of the DECADE project is that established Stage-III cosmic sh
 - [Metacalibration](../entities/metacalibration.md) — Shear measurement algorithm applied to the DECADE source galaxy sample.[^raw]
 - **SOMPZ** (`entities/sompz`, candidate) — Self-organizing map photometric redshift calibration method.[^raw]
 - **NOIRLab Astro Data Lab** (`entities/noirlab-data-lab`, candidate) — Public distribution portal for DECADE catalogs and derived data vectors.[^raw]
-- **GetDist** (`entities/getdist`, candidate) — Software package used for posterior chain analysis and visualization.[^raw]
+- [GetDist](../entities/getdist.md) — Software package used for posterior chain analysis and visualization.[^raw]
 
 ## Entities Mentioned
 

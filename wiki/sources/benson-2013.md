@@ -73,7 +73,7 @@ Beyond flat $\Lambda$CDM, the authors combine the SPT cluster sample with extern
 - [Chandra X-ray Observatory](../entities/chandra.md) — ACIS X-ray observations providing $Y_X$ measurements for a subset of the 14 X-ray-observed SPT clusters and the external $Y_X$–$M$ calibration.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — EPIC X-ray observations providing $Y_X$ measurements for the remaining X-ray-observed SPT clusters.[^raw]
 - [WMAP (7-year)](../entities/wmap.md) — Seven-year CMB power spectrum data combined with SPT CMB measurements.[^raw]
-- **Blanco 4m Telescope (MOSAIC)** (`entities/blanco-mosaic`, candidate), **Magellan Telescopes (Baade/Clay)** (`entities/magellan`, candidate), **Gemini South (GMOS)** (`entities/gemini-south`, candidate), **Very Large Telescope (VLT)** (`entities/vlt`, candidate), and [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) — Optical and infrared imaging/spectroscopy for cluster confirmation and photometric/spectroscopic redshifts.[^raw]
+- **Blanco 4m Telescope (MOSAIC)** (`entities/blanco-mosaic`, candidate), [Magellan Telescopes (Baade/Clay)](../entities/magellan.md), **Gemini South (GMOS)** (`entities/gemini-south`, candidate), **Very Large Telescope (VLT)** (`entities/vlt`, candidate), and [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) — Optical and infrared imaging/spectroscopy for cluster confirmation and photometric/spectroscopic redshifts.[^raw]
 
 ## Entities Mentioned
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Primary SZ cluster survey ($178\text{ deg}^2$ initial catalog and $2500\text{ deg}^2$ full survey) and CMB power spectrum.[^raw]
@@ -90,7 +90,7 @@ Beyond flat $\Lambda$CDM, the authors combine the SPT cluster sample with extern
 - [Mass-Observable Scaling Relation](../concepts/mass-richness-relation.md) — Calibration and systematic uncertainties ($A_X$, $C_X$) of the SZ $\xi$–$M_{500}$ and X-ray $Y_X$–$M_{500}$ relations.[^raw]
 - [Halo Mass Function](../concepts/halo-mass-function.md) — Theoretical cluster abundance sensitivity to $\sigma_8$, $\Omega_m$, $w$, $\sum m_\nu$, and $f_{\mathrm{NL}}$.[^raw]
 - [Weak Lensing Mass Calibration](../concepts/weak-lensing-deltasigma.md) — Discussed as a future path to reduce $Y_X$–$M$ mass-calibration systematics by a factor of two.[^raw]
-- **Sunyaev-Zel'dovich (SZ) Effect** (`concepts/sunyaev-zeldovich-effect`, candidate) — Redshift-independent inverse Compton scattering signal used for cluster selection.[^raw]
+- [Sunyaev-Zel'dovich (SZ) Effect](../concepts/sunyaev-zeldovich-effect.md) — Redshift-independent inverse Compton scattering signal used for cluster selection.[^raw]
 - [Dark Energy Equation of State ($w$)](../concepts/dark-energy-equation-of-state.md) — Constrained via cluster growth of structure combined with geometric probes.[^raw]
 - **Neutrino Mass Sum ($\sum m_\nu$)** (`concepts/neutrino-mass`, candidate) — Upper limits from cluster abundance combined with CMB, $H_0$, and BAO.[^raw]
 

@@ -45,9 +45,12 @@ def _templates() -> str:
     return util.read_text(p) if os.path.exists(p) else ""
 
 
-def _existing_pages_summary(wiki: str) -> str:
+def _existing_pages_summary(wiki: str, include_sources: bool = True) -> str:
+    kinds = ("entities", "concepts", "relationships", "overviews")
+    if include_sources:
+        kinds = ("entities", "concepts", "relationships", "sources", "overviews")
     items = []
-    for kind in ("entities", "concepts", "relationships", "sources", "overviews"):
+    for kind in kinds:
         for cid in util.list_pages(wiki, kind):
             items.append(cid)
     return "\n".join(items) if items else "(none yet)"
@@ -92,8 +95,8 @@ def _evidence_bundle(
     sids: list[str],
     max_per_source: int = 4500,
     max_total_chars: int = 65000,
-) -> str:
-    """Gather source evidence within a strict prompt char budget, prioritizing newest papers."""
+) -> tuple[str, list[str]]:
+    """Gather source evidence within a prompt char budget, returning (text, bundled_sids)."""
     records = []
     for sid in sids:
         p = os.path.join(wiki, f"sources/{sid}.md")
@@ -110,24 +113,115 @@ def _evidence_bundle(
     records.sort(key=lambda x: (-x[0], x[1]))
 
     compact = len(records) > 15
-    per_cap = min(max_per_source, max(700, max_total_chars // max(len(records), 1))) if compact else max_per_source
+    per_cap = min(max_per_source, max(650, max_total_chars // max(len(records), 1))) if compact else max_per_source
 
     blocks = []
+    bundled_sids: list[str] = []
     total = 0
     for yr, sid, txt in records:
+        title = util.frontmatter_field(txt, "title")
+        summ = util.section_text(txt, "Summary")
+        claims = util.section_text(txt, "Key Claims & Measurements")
+        tools = util.section_text(txt, "Data, Mocks & Tools Used")
+        ents = util.section_text(txt, "Entities Mentioned")
         if compact:
-            title = util.frontmatter_field(txt, "title")
-            summ = util.section_text(txt, "Summary")
-            claims = util.section_text(txt, "Key Claims & Measurements")
-            snippet = f"Title: {title} ({yr})\nSummary: {summ}\nKey Claims:\n{claims}"[:per_cap]
+            tail = f"\nTools & Entities:\n{tools}\n{ents}" if (tools or ents) else ""
+            head_cap = max(350, per_cap - min(len(tail), per_cap // 2))
+            snippet = f"Title: {title} ({yr})\nSummary: {summ}\nKey Claims:\n{claims}"[:head_cap] + tail
+            snippet = snippet[:per_cap]
         else:
-            snippet = txt[:per_cap]
+            if len(txt) <= per_cap:
+                snippet = txt
+            else:
+                tail = "\n## Data, Mocks & Tools Used\n" + tools + "\n## Entities Mentioned\n" + ents
+                head_cap = max(800, per_cap - min(len(tail), per_cap // 2))
+                snippet = txt[:head_cap] + tail[: per_cap - head_cap]
         chunk = f"=== SOURCE {sid} ===\n{snippet}"
         if total + len(chunk) > max_total_chars and blocks:
             break
         blocks.append(chunk)
+        bundled_sids.append(sid)
         total += len(chunk)
-    return "\n\n".join(blocks)
+    return ("\n\n".join(blocks), bundled_sids)
+
+
+def _finalize_synthesized_page(
+    raw_md: str,
+    *,
+    page_type: str,
+    default_title: str,
+    default_tags: list[str],
+    generated: str,
+    all_sid_set: set[str],
+    fallback_sids: list[str],
+    wiki: str,
+    extra_fm_lines: list[str] | None = None,
+) -> str:
+    """Strip fences/echoed YAML sources/footnotes and inject deterministic OKF frontmatter + footnotes."""
+    s = _strip_math_backticks(raw_md.strip())
+    if s.startswith("```"):
+        s = re.sub(r"^```[a-zA-Z0-9_-]*\n?", "", s)
+        s = re.sub(r"\n?```\s*$", "", s).strip()
+
+    title = default_title
+    desc = f"{page_type} synthesis for {default_title}."
+    tags_line = json.dumps(default_tags)
+
+    body = s
+    if s.startswith("---"):
+        end_fm = s.find("\n---", 3)
+        if end_fm != -1:
+            fm_raw = s[3:end_fm]
+            body = s[end_fm + 4 :].strip()
+            t_m = re.search(r'^title:\s*(.+)$', fm_raw, re.MULTILINE)
+            if t_m:
+                cand = t_m.group(1).strip().strip('"').strip("'")
+                if cand:
+                    title = cand
+            d_m = re.search(r'^description:\s*(.+)$', fm_raw, re.MULTILINE)
+            if d_m:
+                cand = d_m.group(1).strip().strip('"').strip("'")
+                if cand:
+                    desc = cand
+            g_m = re.search(r'^tags:\s*(\[[^\n]*\])', fm_raw, re.MULTILINE)
+            if g_m:
+                tags_line = g_m.group(1).strip()
+
+    # Strip trailing LLM footnote definitions; Python rebuilds deterministic definitions
+    body = re.sub(r"(?m)^\[\^[a-z0-9][a-z0-9-]*\]:.*$", "", body).strip()
+
+    # Keep only footnote citations that resolve to valid wiki/sources/<sid>.md
+    valid_fallback = [sid for sid in fallback_sids if sid in all_sid_set]
+    used_sids = sorted(set(util._FOOTNOTE_USE_RE.findall(body)) & all_sid_set)
+    # Remove any invalid [^bad] footnote references that aren't in all_sid_set
+    for bad in set(util._FOOTNOTE_USE_RE.findall(body)) - all_sid_set:
+        body = body.replace(f"[^{bad}]", "")
+    if not used_sids and valid_fallback:
+        used_sids = sorted(valid_fallback[:15])
+
+    recs = [_source_record(wiki, sid) for sid in used_sids]
+    safe_title = title.replace('"', "'")
+    safe_desc = desc.replace('"', "'")
+    fm_lines = [
+        "---",
+        f"type: {page_type}",
+        f'title: "{safe_title}"',
+        f'description: "{safe_desc}"',
+        f"tags: {tags_line}",
+    ]
+    if extra_fm_lines:
+        fm_lines.extend(extra_fm_lines)
+    fm_lines += [
+        f"generated: {generated}",
+        "sources:",
+        _sources_yaml_block(recs) if recs else "  []",
+        "---",
+    ]
+    fn_defs = "\n".join(
+        f"[^{r['sid']}]: {r['title']}. {r['author']}. {r['last_modified'][:4]}."
+        for r in recs
+    )
+    return "\n".join(fm_lines) + "\n\n" + body + ("\n\n" + fn_defs if fn_defs else "") + "\n"
 
 
 def _ensure_frontmatter_type_first(md: str) -> str:
@@ -173,7 +267,7 @@ def cmd_manifest(args: argparse.Namespace) -> None:
 _THEME_SPECS = [
     (
         "optical_selection_projection",
-        45,
+        75,
         [
             "projection effect", "projection effects", "selection bias", "redmapper",
             "erompper", "wazp", "amico", "pzwav", "copacabana", "richness",
@@ -184,50 +278,94 @@ _THEME_SPECS = [
     ),
     (
         "weak_lensing_mass_calib",
-        35,
+        70,
         [
             "weak lensing", "weak gravitational lensing", "deltasigma", "excess surface",
             "mass calibration", "tangential shear", "magnification", "stacked lensing",
             "cluster lensing", "lensing profile", "metacalibration", "lensing mass",
+            "shape measurement", "boost factor",
         ],
     ),
     (
         "cluster_cosmology_abundance",
-        35,
+        70,
         [
             "cluster cosmology", "cluster abundance", "cluster counts", "number counts",
             "cosmological constraints", "dark energy", "mass-richness", "richness-mass",
             "scaling relation", "scaling relations", "multiproperty", "s_8", "sigma_8",
-            "s8 tension", "detf",
+            "s8 tension", "detf", "supernovae", "accelerating universe",
         ],
     ),
     (
         "multiwavelength_xray_sz",
-        30,
+        65,
         [
             "spt", "spt-sz", "sptpol", "sunyaev", "sz", "erosita", "erass", "erass1",
-            "act", "planck", "chandra", "xmm", "xmm-newton", "x-ray", "hydrostatic",
+            "act", "planck", "chandra", "xmm", "xmm-newton", "rosat", "x-ray", "hydrostatic",
             "intracluster", "icm", "y_x", "t_x", "l_x", "multiwavelength",
         ],
     ),
     (
         "halo_model_sims_mocks",
-        30,
+        60,
         [
             "halo mass function", "halo model", "halo bias", "assembly bias",
-            "splashback", "buzzard", "cardinal", "flagship", "flagship2", "magneticum",
-            "flamingo", "illustristng", "tng", "dark emulator", "baryonic", "baryon",
+            "splashback", "buzzard", "cardinal", "flagship", "flagship2", "dark emulator",
             "hod", "halo occupation", "mock catalog", "mock catalogue", "nfw",
-            "n-body", "spherical overdensity",
+            "n-body", "spherical overdensity", "subhalo", "subhalos", "concentration",
+            "self-interacting", "sidm", "dynamical mass", "velocity dispersion",
+        ],
+    ),
+    (
+        "galaxy_evolution_bcg_icl",
+        65,
+        [
+            "bcg", "brightest cluster", "intracluster light", "icl", "quenching",
+            "red sequence", "red-sequence", "star formation", "stellar mass",
+            "luminosity function", "satellite", "galaxy evolution", "ram pressure",
+            "ram-pressure", "color-magnitude", "colour-magnitude", "morphology-density",
+            "early-type", "passive", "quiescent", "merger", "mergers", "fossil",
+            "stellar population", "initial mass function", "imf", "harassment",
+        ],
+    ),
+    (
+        "lss_bao_cosmic_shear_3x2pt",
+        65,
+        [
+            "3x2pt", "cosmic shear", "baryon acoustic", "bao", "desi", "boss", "eboss",
+            "2df", "redshift-space", "rsd", "galaxy clustering", "two-point",
+            "angular power", "intrinsic alignment", "magnification bias", "lrg", "elg",
+            "void", "voids", "filament", "filaments", "cosmic web", "large-scale structure",
+        ],
+    ),
+    (
+        "baryons_cmb_hydro_feedback",
+        45,
+        [
+            "cmb lensing", "ksz", "kinetic sunyaev", "tsz", "thermal sunyaev",
+            "baryonic", "baryon", "agn feedback", "feedback", "gas fraction", "f_gas",
+            "entropy", "cool-core", "cool core", "hydrodynamic", "flamingo", "bahamas",
+            "illustristng", "illustris", "tng", "eagle", "simba", "magneticum",
+            "millennium", "camb",
+        ],
+    ),
+    (
+        "methods_photoz_stats_ml",
+        45,
+        [
+            "photo-z", "photometric redshift", "machine learning", "neural network",
+            "deep learning", "simulation-based", "sbi", "likelihood-free", "emulator",
+            "gaussian process", "bayesian", "hierarchical", "mcmc", "emcee", "multinest",
+            "fisher", "covariance", "hartlap", "jackknife", "deblending", "voronoi", "gmbcg",
         ],
     ),
     (
         "lsst_euclid_instrumentation",
-        25,
+        40,
         [
             "lsst", "rubin", "euclid", "roman", "ccl", "core cosmology library",
             "desc", "lsstcam", "psf", "point-spread function", "brighter-fatter",
-            "tree ring", "tree-ring", "ccd", "sensor", "photo-z", "photometric redshift",
+            "tree ring", "tree-ring", "ccd", "sensor", "focal plane", "technical summary",
         ],
     ),
 ]
@@ -331,7 +469,8 @@ def cmd_select(args: argparse.Namespace) -> None:
     for tname, quota, _ in themes:
         if len(chosen) >= target_n:
             break
-        need = max(0, quota - theme_counts.get(tname, 0))
+        scaled_quota = int(round(quota * (target_n / 600.0)))
+        need = max(0, scaled_quota - theme_counts.get(tname, 0))
         if need == 0:
             continue
         cands = [p for p in remaining if p["bibcode"] not in chosen and p["primary_theme"] == tname]
@@ -590,7 +729,7 @@ def cmd_ingest(args: argparse.Namespace) -> None:
             manifest = [p for p in manifest if p["key"] in pilot_set]
 
     sys_prompt = prompts.system_prompt(_schema(root), _templates())
-    existing_pages = _existing_pages_summary(wiki)
+    existing_pages = _existing_pages_summary(wiki, include_sources=False)
 
     failures = []
     done = 0
@@ -630,6 +769,7 @@ def _build_topic_page(
     root: str,
     sys_prompt: str,
     existing_pages: str,
+    all_sid_set: set[str],
     model: str,
     force: bool,
 ) -> str:
@@ -637,19 +777,29 @@ def _build_topic_page(
     out_path = os.path.join(wiki, f"{cid}.md")
     if os.path.exists(out_path) and not force:
         return f"skipped {cid}"
-    kind = cid.split("/", 1)[0]
-    recs = [_source_record(wiki, s) for s in sorted(sids)]
+    kind, slug = cid.split("/", 1)
     generated = f'{{ by: "llm-wiki-agy/{model}", at: {util.now_iso()} }}'
     template = prompts.ENTITY_PROMPT if kind == "entities" else prompts.CONCEPT_PROMPT
+    evidence_txt, bundled_sids = _evidence_bundle(wiki, sorted(sids), max_per_source=3500, max_total_chars=60000)
     user_prompt = template.format(
         cid=cid,
-        generated=generated,
-        sources_block=_sources_yaml_block(recs),
-        source_ids=", ".join(r["sid"] for r in recs),
+        source_ids=", ".join(bundled_sids),
         existing_pages=existing_pages,
-        evidence=_evidence_bundle(wiki, [r["sid"] for r in recs], max_per_source=4000),
+        evidence=evidence_txt,
     )
-    md = _strip_math_backticks(llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240))
+    raw = llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240)
+    page_type = "Entity" if kind == "entities" else "Concept"
+    default_tags = ["catalog" if kind == "entities" else "physical-effect", "astrophysics"]
+    md = _finalize_synthesized_page(
+        raw,
+        page_type=page_type,
+        default_title=slug.replace("-", " ").title(),
+        default_tags=default_tags,
+        generated=generated,
+        all_sid_set=all_sid_set,
+        fallback_sids=bundled_sids,
+        wiki=wiki,
+    )
     util.write_text(out_path, md)
     return f"wrote {cid}"
 
@@ -659,6 +809,7 @@ def _build_relationship_page(
     root: str,
     sys_prompt: str,
     existing_pages: str,
+    all_sid_set: set[str],
     model: str,
     force: bool,
 ) -> str:
@@ -671,21 +822,33 @@ def _build_relationship_page(
     sids = [s for s in rel_spec.get("supporting_sources", []) if util.page_exists(wiki, f"sources/{s}")]
     if not sids:
         sids = [c.split("/", 1)[1] for c in util.list_pages(wiki, "sources")[:4]]
-    recs = [_source_record(wiki, s) for s in sorted(set(sids))]
     generated = f'{{ by: "llm-wiki-agy/{model}", at: {util.now_iso()} }}'
+    evidence_txt, bundled_sids = _evidence_bundle(wiki, sorted(set(sids)), max_per_source=3500, max_total_chars=60000)
     user_prompt = prompts.RELATIONSHIP_PROMPT.format(
         cid=cid,
         a=rel_spec["a"],
         b=rel_spec["b"],
         relation=rel_spec["relation"],
         title=rel_spec["title"].replace('"', "'"),
-        generated=generated,
-        sources_block=_sources_yaml_block(recs),
-        source_ids=", ".join(r["sid"] for r in recs),
+        source_ids=", ".join(bundled_sids),
         existing_pages=existing_pages,
-        evidence=_evidence_bundle(wiki, [r["sid"] for r in recs], max_per_source=4000),
+        evidence=evidence_txt,
     )
-    md = _strip_math_backticks(llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240))
+    raw = llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240)
+    md = _finalize_synthesized_page(
+        raw,
+        page_type="Relationship",
+        default_title=rel_spec["title"],
+        default_tags=["relationship", rel_spec["relation"]],
+        generated=generated,
+        all_sid_set=all_sid_set,
+        fallback_sids=bundled_sids,
+        wiki=wiki,
+        extra_fm_lines=[
+            f'relation: "{rel_spec["relation"]}"',
+            f'between: ["{rel_spec["a"]}", "{rel_spec["b"]}"]',
+        ],
+    )
     util.write_text(out_path, md)
     return f"wrote {cid}"
 
@@ -695,6 +858,7 @@ def _build_overview_page(
     root: str,
     sys_prompt: str,
     existing_pages: str,
+    all_sid_set: set[str],
     model: str,
     force: bool,
 ) -> str:
@@ -704,20 +868,28 @@ def _build_overview_page(
     if os.path.exists(out_path) and not force:
         return f"skipped {cid}"
     sids = spec["sources"]
-    recs = [_source_record(wiki, s) for s in sids]
     generated = f'{{ by: "llm-wiki-agy/{model}", at: {util.now_iso()} }}'
+    evidence_txt, bundled_sids = _evidence_bundle(wiki, sids, max_per_source=2500, max_total_chars=60000)
     user_prompt = prompts.OVERVIEW_PROMPT.format(
         cid=cid,
         title=spec["title"],
         scope=spec["scope"],
         domain_tag=spec["domain_tag"],
-        generated=generated,
-        sources_block=_sources_yaml_block(recs),
-        source_ids=", ".join(r["sid"] for r in recs),
+        source_ids=", ".join(bundled_sids),
         existing_pages=existing_pages,
-        evidence=_evidence_bundle(wiki, [r["sid"] for r in recs], max_per_source=2500),
+        evidence=evidence_txt,
     )
-    md = _strip_math_backticks(llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240))
+    raw = llm.complete(sys_prompt, user_prompt, model=model, timeout_s=240)
+    md = _finalize_synthesized_page(
+        raw,
+        page_type="Overview",
+        default_title=spec["title"],
+        default_tags=["overview", spec["domain_tag"]],
+        generated=generated,
+        all_sid_set=all_sid_set,
+        fallback_sids=bundled_sids,
+        wiki=wiki,
+    )
     util.write_text(out_path, md)
     return f"wrote {cid}"
 
@@ -727,96 +899,158 @@ def cmd_synthesize(args: argparse.Namespace) -> None:
     wiki = os.path.join(root, util.WIKI_DIR)
     sys_prompt = prompts.system_prompt(_schema(root), _templates())
     counts = util.scan_mentions(wiki)
+    all_sids = [c.split("/", 1)[1] for c in util.list_pages(wiki, "sources")]
+    all_sid_set = set(all_sids)
 
     promoted_entities = [
-        (cid, sorted(rec["sources"]))
+        (cid, sorted(rec["sources"]), rec["count"])
         for cid, rec in sorted(counts.items())
         if cid.startswith("entities/") and rec["count"] >= args.min_entity_mentions
     ]
     promoted_concepts = [
-        (cid, sorted(rec["sources"]))
+        (cid, sorted(rec["sources"]), rec["count"])
         for cid, rec in sorted(counts.items())
         if cid.startswith("concepts/") and rec["count"] >= args.min_concept_mentions
     ]
-    print(f"Promoted: {len(promoted_entities)} entities (>= {args.min_entity_mentions}), {len(promoted_concepts)} concepts (>= {args.min_concept_mentions})")
+    print(
+        f"Promoted: {len(promoted_entities)} entities (>= {args.min_entity_mentions}), "
+        f"{len(promoted_concepts)} concepts (>= {args.min_concept_mentions})"
+    )
+
+    # Optionally refresh the top N highest-mention existing Entity/Concept hubs
+    topics = promoted_entities + promoted_concepts
+    refresh_cids: set[str] = set()
+    if getattr(args, "refresh_hubs", 0) > 0:
+        by_cnt = sorted(topics, key=lambda x: (-x[2], x[0]))
+        refresh_cids = {cid for cid, _, _ in by_cnt[: args.refresh_hubs]}
+        print(f"Refreshing top {len(refresh_cids)} hubs with 600-paper evidence.")
 
     # Pass 1: Parallel Entity + Concept creation
-    topics = promoted_entities + promoted_concepts
-    existing_pages = _existing_pages_summary(wiki)
+    existing_pages = _existing_pages_summary(wiki, include_sources=False)
+    syn_failures: list[tuple[str, str]] = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futs = [
-            pool.submit(_build_topic_page, cid, sids, root, sys_prompt, existing_pages, args.model, args.force)
-            for cid, sids in topics
-        ]
+        futs = {
+            pool.submit(
+                _build_topic_page,
+                cid,
+                sids,
+                root,
+                sys_prompt,
+                existing_pages,
+                all_sid_set,
+                args.model,
+                args.force or (cid in refresh_cids),
+            ): cid
+            for cid, sids, _ in topics
+        }
         for fut in as_completed(futs):
-            print(" ", fut.result(), flush=True)
+            cid = futs[fut]
+            try:
+                print(" ", fut.result(), flush=True)
+            except Exception as exc:
+                syn_failures.append((cid, str(exc)))
+                print(f"  [ERR] {cid}: {exc}", file=sys.stderr, flush=True)
 
     # Relink source pages so newly promoted links are live before relationship/overview passes
     relinked = util.relink_candidates(wiki)
     print(f"Relinked {relinked} source pages.")
 
-    # Pass 2: Plan & build Relationships
-    all_sids = [c.split("/", 1)[1] for c in util.list_pages(wiki, "sources")]
-    digests = []
-    for sid in all_sids:
-        txt = util.read_text(os.path.join(wiki, f"sources/{sid}.md"))
-        title = util.frontmatter_field(txt, "title")
-        desc = util.frontmatter_field(txt, "description")
-        digests.append(f"- `{sid}`: {title} — {desc}")
-
-    promoted_ids = [cid for cid, _ in topics]
-    rel_plan = llm.complete_json(
-        "You plan cross-paper relationship pages for an astrophysics OKF wiki.",
-        prompts.REL_PLAN_PROMPT.format(
-            promoted_ids="\n".join(promoted_ids),
-            source_ids=", ".join(all_sids),
-            digests="\n".join(digests),
-        ),
-        model=args.model,
-        timeout_s=240,
-    )
-    rel_limit = 20 if len(all_sids) >= 50 else 12
-    valid_rels = [
-        r for r in (rel_plan if isinstance(rel_plan, list) else [])
-        if isinstance(r, dict) and r.get("a") in promoted_ids and r.get("b") in promoted_ids and r.get("slug")
-    ][:rel_limit]
-    existing_pages = _existing_pages_summary(wiki)
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        futs = [
-            pool.submit(_build_relationship_page, r, root, sys_prompt, existing_pages, args.model, args.force)
-            for r in valid_rels
-        ]
-        for fut in as_completed(futs):
-            print(" ", fut.result(), flush=True)
-
-    # Pass 3: Overviews + Master Table of Notations
-    existing_pages = _existing_pages_summary(wiki)
+    # Load theme_map early for stratified digests and overviews
     theme_map: dict[str, list[str]] = {}
-    for mfile in (".build_cache/manifest_200.json", ".build_cache/manifest.json"):
-        mp = os.path.join(root, mfile)
+    cand_manifests = [args.manifest] if getattr(args, "manifest", None) else []
+    cand_manifests += [".build_cache/manifest_600.json", ".build_cache/manifest_200.json", ".build_cache/manifest.json"]
+    for mfile in cand_manifests:
+        mp = mfile if os.path.isabs(mfile) else os.path.join(root, mfile)
         if os.path.exists(mp):
             with open(mp, encoding="utf-8") as fh:
                 for p in json.load(fh):
                     sid = p.get("source_id")
                     th = p.get("primary_theme")
-                    if sid and th and sid in all_sids:
+                    if sid and th and sid in all_sid_set:
                         theme_map.setdefault(th, []).append(sid)
             if theme_map:
                 break
 
+    # Pass 2: Plan & build Relationships (stratified capped digest <= 42k chars)
+    digest_sids: list[str] = []
+    if theme_map:
+        for tname, _, _ in _THEME_SPECS:
+            for sid in reversed(theme_map.get(tname, [])[-20:]):
+                if sid not in digest_sids:
+                    digest_sids.append(sid)
+    for sid in reversed(all_sids):
+        if len(digest_sids) >= 220:
+            break
+        if sid not in digest_sids:
+            digest_sids.append(sid)
+
+    digests = []
+    digest_chars = 0
+    for sid in digest_sids:
+        txt = util.read_text(os.path.join(wiki, f"sources/{sid}.md"))
+        title = util.frontmatter_field(txt, "title")
+        desc = util.frontmatter_field(txt, "description")
+        line = f"- `{sid}`: {title} — {desc}"
+        if digest_chars + len(line) > 42000:
+            break
+        digests.append(line)
+        digest_chars += len(line) + 1
+
+    promoted_ids = [cid for cid, _, _ in topics]
+    rel_plan = llm.complete_json(
+        "You plan cross-paper relationship pages for an astrophysics OKF wiki.",
+        prompts.REL_PLAN_PROMPT.format(
+            promoted_ids="\n".join(promoted_ids),
+            source_ids=", ".join(digest_sids[:220]),
+            digests="\n".join(digests),
+        ),
+        model=args.model,
+        timeout_s=240,
+    )
+    rel_limit = 40 if len(all_sids) >= 400 else (20 if len(all_sids) >= 50 else 12)
+    valid_rels = [
+        r for r in (rel_plan if isinstance(rel_plan, list) else [])
+        if isinstance(r, dict) and r.get("a") in promoted_ids and r.get("b") in promoted_ids and r.get("slug")
+    ][:rel_limit]
+    existing_pages = _existing_pages_summary(wiki, include_sources=False)
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        futs = {
+            pool.submit(
+                _build_relationship_page,
+                r,
+                root,
+                sys_prompt,
+                existing_pages,
+                all_sid_set,
+                args.model,
+                args.force,
+            ): r["slug"]
+            for r in valid_rels
+        }
+        for fut in as_completed(futs):
+            slug = futs[fut]
+            try:
+                print(" ", fut.result(), flush=True)
+            except Exception as exc:
+                syn_failures.append((f"relationships/{slug}", str(exc)))
+                print(f"  [ERR] relationships/{slug}: {exc}", file=sys.stderr, flush=True)
+
+    # Pass 3: 11 Thematic + Library Overviews + Master Table of Notations (12 total)
+    existing_pages = _existing_pages_summary(wiki, include_sources=False)
+
     def _theme_sources(theme_key: str, keywords: tuple[str, ...]) -> list[str]:
         if theme_map.get(theme_key):
-            return theme_map[theme_key][-18:]
+            return theme_map[theme_key][-24:]
         hits = [s for s in all_sids if any(k in s for k in keywords)]
-        return hits[-15:] if hits else all_sids[:10]
+        return hits[-18:] if hits else all_sids[:12]
 
     overview_specs = [
         {
             "cid": "overviews/library-overview",
             "title": "Astro LLM Wiki Overview",
-            "scope": "High-level synthesis across optical cluster cosmology, weak lensing calibration, selection bias, multiwavelength surveys, halo models, and Rubin/LSST & Euclid instrumentation.",
+            "scope": "High-level synthesis across all 10 corpus themes: optical cluster selection, weak-lensing mass calibration, cluster abundances, multiwavelength X-ray/SZ, halo models, galaxy evolution & BCG/ICL, LSS/BAO & cosmic shear, baryons & CMB lensing, statistical/ML/photo-z methods, and Rubin/LSST & Euclid instrumentation.",
             "domain_tag": "cluster-cosmology",
-            "sources": all_sids,
+            "sources": digest_sids[:45] if len(all_sids) > 60 else all_sids,
         },
         {
             "cid": "overviews/optical-selection-and-projection",
@@ -842,16 +1076,44 @@ def cmd_synthesize(args: argparse.Namespace) -> None:
         {
             "cid": "overviews/multiwavelength-xray-sz",
             "title": "Multiwavelength X-Ray & SZ Cluster Studies",
-            "scope": "SPT-SZ, SPTpol, ACT, Planck, eROSITA/eRASS1, Chandra, and XMM-Newton ICM scaling relations, hydrostatic mass bias, and joint optical-SZ-X-ray calibration.",
+            "scope": "SPT-SZ, SPTpol, ACT, Planck, ROSAT, eROSITA/eRASS1, Chandra, and XMM-Newton ICM scaling relations, hydrostatic mass bias, and joint optical-SZ-X-ray calibration.",
             "domain_tag": "multiwavelength-calibration",
             "sources": _theme_sources("multiwavelength_xray_sz", ("bocquet", "ghirardini", "kluge", "kleinebreil", "bulbul", "grandis")),
         },
         {
             "cid": "overviews/halo-model-and-simulations",
             "title": "Halo Model, Splashback & Mock Simulations",
-            "scope": "Halo mass function, 1h/2h halo model, splashback radius, assembly bias, baryonic feedback, and mock suites (Buzzard, Cardinal, Flagship2, Magneticum, Dark Emulator).",
+            "scope": "Halo mass function, NFW profiles, 1h/2h halo model, splashback radius, assembly bias, SIDM, and mock suites (Buzzard, Cardinal, Flagship2, Dark Emulator).",
             "domain_tag": "halo-model",
-            "sources": _theme_sources("halo_model_sims_mocks", ("tinker", "more", "diemer", "derose", "wechsler")),
+            "sources": _theme_sources("halo_model_sims_mocks", ("tinker", "more", "diemer", "derose", "wechsler", "navarro")),
+        },
+        {
+            "cid": "overviews/galaxy-evolution-and-cluster-galaxies",
+            "title": "Galaxy Evolution, BCGs & Intracluster Light",
+            "scope": "Environmental quenching, ram-pressure stripping, morphology-density relation, red sequence formation, stellar mass functions, brightest cluster galaxies (BCGs), and intracluster light (ICL).",
+            "domain_tag": "galaxy-evolution",
+            "sources": _theme_sources("galaxy_evolution_bcg_icl", ("dressler", "balogh", "kauffmann", "wetzel", "abadi", "bruzual")),
+        },
+        {
+            "cid": "overviews/lss-bao-and-cosmic-shear",
+            "title": "Large-Scale Structure, BAO & Cosmic Shear",
+            "scope": "Baryon Acoustic Oscillations (BAO), redshift-space distortions (RSD), 3x2pt galaxy clustering and cosmic shear, intrinsic alignments, DESI/BOSS/2dF, and magnification bias.",
+            "domain_tag": "lss-bao",
+            "sources": _theme_sources("lss_bao_cosmic_shear_3x2pt", ("eisenstein", "alam", "adame", "abbott", "hirata", "dawson")),
+        },
+        {
+            "cid": "overviews/baryons-cmb-and-hydro-simulations",
+            "title": "Baryonic Feedback, CMB Lensing & Hydro Simulations",
+            "scope": "AGN feedback impacts on matter power and halo profiles, ICM gas fractions, kSZ/tSZ cross-correlations, CMB cluster lensing, and hydrodynamical suites (BAHAMAS, FLAMINGO, IllustrisTNG, EAGLE, Magneticum).",
+            "domain_tag": "baryonic-feedback",
+            "sources": _theme_sources("baryons_cmb_hydro_feedback", ("schaye", "bigwood", "schneider", "raghunathan", "akino")),
+        },
+        {
+            "cid": "overviews/inference-photoz-and-ml-methods",
+            "title": "Statistical Inference, Photo-z & Machine Learning",
+            "scope": "Bayesian hierarchical modeling, MCMC/nested sampling (emcee, MultiNest), simulation-based inference, covariance estimation and Hartlap correction, photometric redshifts, and ML/deblending pipelines.",
+            "domain_tag": "bayesian-inference",
+            "sources": _theme_sources("methods_photoz_stats_ml", ("hartlap", "feroz", "foreman", "benitez", "sanchez")),
         },
         {
             "cid": "overviews/lsst-euclid-and-instrumentation",
@@ -862,23 +1124,45 @@ def cmd_synthesize(args: argparse.Namespace) -> None:
         },
     ]
 
-    with ThreadPoolExecutor(max_workers=min(args.workers, 7)) as pool:
-        futs = [
-            pool.submit(_build_overview_page, spec, root, sys_prompt, existing_pages, args.model, args.force)
+    refresh_ov = args.force or getattr(args, "refresh_overviews", False)
+    with ThreadPoolExecutor(max_workers=min(args.workers, 8)) as pool:
+        futs = {
+            pool.submit(
+                _build_overview_page,
+                spec,
+                root,
+                sys_prompt,
+                existing_pages,
+                all_sid_set,
+                args.model,
+                refresh_ov,
+            ): spec["cid"]
             for spec in overview_specs
-        ]
+        }
         for fut in as_completed(futs):
-            print(" ", fut.result(), flush=True)
+            cid = futs[fut]
+            try:
+                print(" ", fut.result(), flush=True)
+            except Exception as exc:
+                syn_failures.append((cid, str(exc)))
+                print(f"  [ERR] {cid}: {exc}", file=sys.stderr, flush=True)
 
-    _build_notation_table(root, args.model)
+    try:
+        _build_notation_table(root, args.model)
+    except Exception as exc:
+        syn_failures.append(("overviews/notation-table", str(exc)))
+        print(f"  [ERR] overviews/notation-table: {exc}", file=sys.stderr, flush=True)
 
     util.write_index(root, args.min_entity_mentions, args.min_concept_mentions)
     util.append_log(
         root,
         [
-            f"**Synthesize**: promoted {len(promoted_entities)} entities, {len(promoted_concepts)} concepts, {len(valid_rels)} relationships, {len(overview_specs) + 1} overviews (including `overviews/notation-table`)."
+            f"**Synthesize**: promoted {len(promoted_entities)} entities, {len(promoted_concepts)} concepts, {len(valid_rels)} planned relationships, {len(overview_specs) + 1} overviews (failures: {len(syn_failures)})."
         ],
     )
+    if syn_failures:
+        print(f"Synthesize completed with {len(syn_failures)} failure(s): {[x[0] for x in syn_failures]}", file=sys.stderr)
+        sys.exit(1)
 
 
 def _build_notation_table(root: str, model: str) -> None:
@@ -1050,10 +1334,13 @@ def main() -> None:
     p_ing.add_argument("--root", default=_default_root())
 
     p_syn = sub.add_parser("synthesize")
+    p_syn.add_argument("--manifest", default=None)
     p_syn.add_argument("--workers", type=int, default=10)
     p_syn.add_argument("--model", default="gemini-4-hydrogen-high")
     p_syn.add_argument("--min-entity-mentions", type=int, default=5)
     p_syn.add_argument("--min-concept-mentions", type=int, default=8)
+    p_syn.add_argument("--refresh-overviews", action="store_true")
+    p_syn.add_argument("--refresh-hubs", type=int, default=0)
     p_syn.add_argument("--force", action="store_true")
     p_syn.add_argument("--root", default=_default_root())
 

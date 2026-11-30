@@ -71,14 +71,14 @@ To evaluate $\mu_\star$ as a cluster mass proxy, the authors match the wide-fiel
 
 ## Data, Mocks & Tools Used
 - [Dark Energy Survey (DES)](../entities/des.md) / [DES Year 1](../entities/des-y1.md) — Y1A1 gold galaxy catalog (`MODEST_CLASS=1`, $1,839\,\mathrm{deg}^2$) and Y1 redMaPPer v6.4.14 cosmology catalog ($87,297$ clusters, $\lambda > 5$).[^raw]
-- [DES Year 3](../entities/des-y3.md) — Deeper Y3 Multi-Object Fitting (MOF) photometry ($grizY$) via **ngmix** (`entities/ngmix`, candidate).[^raw]
+- [DES Year 3](../entities/des-y3.md) — Deeper Y3 Multi-Object Fitting (MOF) photometry ($grizY$) via [ngmix](../entities/ngmix.md).[^raw]
 - [redMaPPer](../entities/redmapper.md) — Provided cluster central galaxy positions ($p_{\rm cen}$) and cluster redshifts.[^raw]
 - [Chandra X-ray Observatory](../entities/chandra.md) — Archival X-ray observations processed with the `MATCha` pipeline for $T_X$ within $r_{2500c}$ and $r_{500c}$.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — Archival X-ray observations from XCS processed with `XAPA` and `XCS3P` ($58$ clusters with $C_v < 0.25$) and [XSPEC](../entities/xspec.md).[^raw]
 - [BPZ](../entities/bpz.md) — Template-based photometric redshifts calibrated with PRIMUS and COSMOS+UltraVISTA for membership probabilities.[^raw]
 - **kcorrect** (`entities/kcorrect`, candidate) — v4.2 templates used to compute $K$-corrections from observed $i$-band to rest-frame $r$-band for $M_r < -19.8$.[^raw]
 - [SExtractor](../entities/sextractor.md) & **TOPCAT** (`entities/topcat`, candidate) — Source detection on $riz$ coadds and catalog manipulation.[^raw]
-- **Weighing the Giants** (`entities/weighing-the-giants`, candidate) & **LoCuSS** (`entities/locuss`, candidate) — External $T_X$–$M$ weak-lensing scaling relations and $L_K$–$T_X$ correlation coefficient $r_{\mu_\star T}$.[^raw]
+- **Weighing the Giants** (`entities/weighing-the-giants`, candidate) & [LoCuSS](../entities/locuss.md) — External $T_X$–$M$ weak-lensing scaling relations and $L_K$–$T_X$ correlation coefficient $r_{\mu_\star T}$.[^raw]
 - [BAHAMAS / MACSIS](../entities/bahamas.md) — Hydrodynamical simulations used for stellar-mass-conditioned halo mass scatter comparison.[^raw]
 
 ## Entities Mentioned

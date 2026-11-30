@@ -72,7 +72,7 @@ The authors demonstrate that baryonic physics affects the HMF and linear halo bi
 
 ## Data, Mocks & Tools Used
 - [Magneticum](../entities/magneticum.md) — Paired Hydro and DMO simulation boxes (`4/uhr`, `2/hr`, `2b/hr`, `0/mr`) used to measure HMF, linear bias, and matched halo mass shifts.[^raw]
-- **P-Gadget3** (`entities/p-gadget3`, candidate) — TreePM+SPH hydrodynamical code used to run the Magneticum simulations.[^raw]
+- [P-Gadget3](../entities/p-gadget3.md) — TreePM+SPH hydrodynamical code used to run the Magneticum simulations.[^raw]
 - [SUBFIND](../entities/subfind.md) — Friends-of-Friends ($b=0.16$) and Spherical Overdensity halo finder used to construct cluster catalogs.[^raw]
 - **PYLIANS** (`entities/pylians`, candidate) — Python library used to construct $256^3$ density grids and compute $P_{hh}$, $P_{hm}$, and $P_{mm}$.[^raw]
 - **CLOUDY** (`entities/cloudy`, candidate) — Photo-ionization code providing metallicity-dependent cooling tables for the simulations.[^raw]
@@ -81,7 +81,7 @@ The authors demonstrate that baryonic physics affects the HMF and linear halo bi
 - [Magneticum](../entities/magneticum.md) — Primary cosmological hydrodynamical simulation suite analyzed.
 - [Euclid](../entities/euclid.md) — Next-generation cluster survey specifications used for Fisher forecasts ($3\sigma$ and $5\sigma$ S/N thresholds).
 - **WMAP7** (`entities/wmap7`, candidate) — Reference cosmological parameter set adopted for the analyzed Magneticum subset.
-- **P-Gadget3** (`entities/p-gadget3`, candidate) — Simulation code powering Magneticum.
+- [P-Gadget3](../entities/p-gadget3.md) — Simulation code powering Magneticum.
 - [SUBFIND](../entities/subfind.md) — Halo identification algorithm.
 - **PYLIANS** (`entities/pylians`, candidate) — Power spectrum analysis library.
 - **CLOUDY** (`entities/cloudy`, candidate) — Cooling-table code.

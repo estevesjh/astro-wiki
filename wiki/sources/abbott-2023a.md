@@ -87,8 +87,8 @@ In the provided source excerpt (conclusions and Appendices A–C; the middle sec
 ## Concepts Covered
 - [S_8 / sigma_8 cosmological tension](../concepts/s8-tension.md) — motivating cosmological tension addressed by combining DES Y3 with CMB lensing and future cross-correlations.[^raw]
 - **Multi-Probe Cross-Correlation (3x2pt / 5x2pt / 6x2pt)** (`concepts/multi-probe-cross-correlation`, candidate) — joint analysis of galaxy clustering, cosmic shear, galaxy-galaxy lensing, and CMB lensing cross-correlations.[^raw]
-- **CMB Lensing** (`concepts/cmb-lensing`, candidate) — gravitational lensing of the CMB from SPT and Planck combined with DES Y3 probes.[^raw]
-- **Linear and Nonlinear Galaxy Bias** (`concepts/galaxy-bias`, candidate) — galaxy-matter bias modeling ($b^i$ vs. $b_1^i, b_2^i$) and its impact on angular scale cuts and $S_8, \Omega_{\rm m}$ precision.[^raw]
+- [CMB Lensing](../concepts/cmb-lensing.md) — gravitational lensing of the CMB from SPT and Planck combined with DES Y3 probes.[^raw]
+- [Linear and Nonlinear Galaxy Bias](../concepts/galaxy-bias.md) — galaxy-matter bias modeling ($b^i$ vs. $b_1^i, b_2^i$) and its impact on angular scale cuts and $S_8, \Omega_{\rm m}$ precision.[^raw]
 - [Intrinsic Alignments (TATT / NLA)](../concepts/intrinsic-alignments.md) — astrophysical shear contamination modeled with TATT and tested against the NLA limit.[^raw]
 - **Photometric Redshift Calibration** (`concepts/photo-z-calibration`, candidate) — parameterization of $n(z)$ uncertainties via shift/stretch ($\Delta_z, \sigma_z$) vs. **Hyperrank** (`entities/hyperrank`, candidate) posterior sampling.[^raw]
 

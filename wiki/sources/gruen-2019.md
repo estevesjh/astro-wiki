@@ -103,7 +103,7 @@ Combining the ICL surface brightness model with an empirical photo-$z$ bias pres
 - [Cluster Richness](../concepts/cluster-richness.md) — redMaPPer richness $\lambda$ used to parameterize cluster member surface brightness.[^raw]
 - [Mass-Richness Relation](../concepts/mass-richness-relation.md) — $\langle \ln \lambda | M_{500c} \rangle$ relation (normalized to $\langle \lambda | M_{200m} = 3\times 10^{14} M_\odot, z=0.25 \rangle = 30$) used to convert $f_{\rm members}(\lambda, z_d, r)$ to $M_{200m}$.[^raw]
 - [PSF and Sensor Effects](../concepts/psf-and-sensor-effects.md) — DECam PSF wings examined as a subdominant ($<5\%$) contaminant to pure ICL measurements.[^raw]
-- **Intracluster Light (ICL)** (`concepts/intracluster-light`, candidate) — diffuse stellar light from unbound stars and unresolved cluster members modeled across mass, redshift, and radius.[^raw]
+- [Intracluster Light (ICL)](../concepts/intracluster-light.md) — diffuse stellar light from unbound stars and unresolved cluster members modeled across mass, redshift, and radius.[^raw]
 - **Photometric Redshift Bias** (`concepts/photometric-redshift-bias`, candidate) — systematic shift in $\hat{\beta}$ induced by ICL flux and D4000-break contamination in source galaxy photometry.[^raw]
 
 ## Limitations & Caveats

@@ -69,7 +69,7 @@ Across its converged mass and scale ranges, the fiducial FLAMINGO simulations re
 
 ## Data, Mocks & Tools Used
 - [FLAMINGO](../entities/flamingo.md) — Virgo Consortium cosmological hydrodynamical simulation suite (`L2p8_m9`, `L1_m8`, `L1_m9` variations, and matched DMO runs).[^raw]
-- **SWIFT** (`entities/swift`, candidate) — Open-source coupled cosmology, gravity, hydrodynamics, and galaxy formation code used to run all simulations.[^raw]
+- [SWIFT](../entities/swift.md) — Open-source coupled cosmology, gravity, hydrodynamics, and galaxy formation code used to run all simulations.[^raw]
 - **swift-emulator** (`entities/swift-emulator`, candidate) — Gaussian process emulation framework used to calibrate subgrid feedback models to observational targets.[^raw]
 - **SwiftSimIO** (`entities/swiftsimio`, candidate) — Open-source Python tools used for simulation data analysis.[^raw]
 - [DES Year 3](../entities/des-y3.md) — Source of the fiducial spatially flat $\Lambda$CDM cosmological parameters (3x2pt plus external constraints).[^raw]
@@ -77,13 +77,13 @@ Across its converged mass and scale ranges, the fiducial FLAMINGO simulations re
 
 ## Entities Mentioned
 - [FLAMINGO](../entities/flamingo.md) — Primary simulation suite introduced in this paper.
-- **SWIFT** (`entities/swift`, candidate) — Gravity and hydrodynamics solver.
+- [SWIFT](../entities/swift.md) — Gravity and hydrodynamics solver.
 - [DES Year 3](../entities/des-y3.md) — Fiducial cosmological parameter set.
 - [Planck Collaboration / CMB](../entities/planck.md) — Alternative cosmology variations and CMB lensing/tSZ cross-correlation baseline.
 - [BAHAMAS](../entities/bahamas.md) — Predecessor calibrated hydrodynamical simulation suite benchmarked against FLAMINGO.
-- **EAGLE** (`entities/eagle`, candidate) — Predecessor galaxy formation simulation suite.
+- [EAGLE](../entities/eagle.md) — Predecessor galaxy formation simulation suite.
 - [IllustrisTNG](../entities/illustristng.md) — Comparison cosmological hydrodynamical simulation suite.
-- **MillenniumTNG** (`entities/millenniumtng`, candidate) — Comparison large-volume hydrodynamical simulation.
+- [MillenniumTNG](../entities/millenniumtng.md) — Comparison large-volume hydrodynamical simulation.
 - [Magneticum](../entities/magneticum.md) — Comparison uncalibrated large-volume hydrodynamical simulation suite.
 - **cosmo-OWLS** (`entities/cosmo-owls`, candidate) — Comparison large-volume hydrodynamical simulation suite.
 - **ANTILLES** (`entities/antilles`, candidate) — Comparison subgrid-variation simulation suite.
@@ -94,8 +94,8 @@ Across its converged mass and scale ranges, the fiducial FLAMINGO simulations re
 - [Cluster Cosmology](../concepts/cluster-cosmology.md) — Role of cluster abundance, scaling relations, and baryonic feedback uncertainties in cosmological inference.
 - **Baryonic Effects on Matter Power Spectrum** (`concepts/baryonic-effects`, candidate) — Scale-dependent suppression ($1 \lesssim k \lesssim 10~h~\mathrm{Mpc}^{-1}$) and stellar boost ($k \gtrsim 10^2~h~\mathrm{Mpc}^{-1}$).
 - **Cluster Gas Fraction** (`concepts/cluster-gas-fraction`, candidate) — Primary calibration target and main driver of HMF and power-spectrum suppression.
-- **Galaxy Stellar Mass Function** (`concepts/stellar-mass-function`, candidate) — Primary $z=0$ galaxy-halo connection calibration target.
-- **Sunyaev-Zel'dovich Effect** (`concepts/sunyaev-zeldovich-effect`, candidate) — Cluster $Y$–$M$ scaling relation, lightcone HEALPix maps, and tSZ $\times$ CMB lensing cross-correlation.
+- [Galaxy Stellar Mass Function](../concepts/stellar-mass-function.md) — Primary $z=0$ galaxy-halo connection calibration target.
+- [Sunyaev-Zel'dovich Effect](../concepts/sunyaev-zeldovich-effect.md) — Cluster $Y$–$M$ scaling relation, lightcone HEALPix maps, and tSZ $\times$ CMB lensing cross-correlation.
 - **Massive Neutrinos in Cosmological Simulations** (`concepts/massive-neutrinos`, candidate) — 3-fluid initial conditions and $\delta f$ particle method.
 
 ## Limitations & Caveats

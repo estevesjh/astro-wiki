@@ -93,7 +93,7 @@ The source redshift distribution is updated using 29-band photometric redshift c
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — wide-angle SZ cluster survey context.[^raw]
 - **Canadian Cluster Comparison Project (CCCP)** (`entities/cccp`, candidate) — 50-cluster weak lensing sample.[^raw]
 - **Weighing the Giants (WtG)** (`entities/wtg`, candidate) — overlapping weak lensing mass and shear catalog.[^raw]
-- **Local Cluster Substructure Survey (LoCuSS)** (`entities/locuss`, candidate) — Subaru weak lensing cluster survey context.[^raw]
+- [Local Cluster Substructure Survey (LoCuSS)](../entities/locuss.md) — Subaru weak lensing cluster survey context.[^raw]
 - **STEP (Shear TEsting Programme)** (`entities/step`, candidate) — STEP1/STEP2 blind shear benchmarks compared against the new simulations.[^raw]
 - **GREAT (Gravitational Lensing Accuracy Testing)** (`entities/great`, candidate) — GREAT08, GREAT10, and GREAT3 shape-measurement benchmarks.[^raw]
 

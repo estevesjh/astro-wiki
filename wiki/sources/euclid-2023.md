@@ -66,7 +66,7 @@ Calibrated against nine $\Lambda$CDM cosmologies and four different halo finders
 - [Subfind](../entities/subfind.md) — subhalo/halo finder used for auxiliary HMF calibration and forecast comparison[^raw]
 - **VELOCIraptor** (`entities/velociraptor`, candidate) — phase-space halo finder used for auxiliary HMF calibration and forecast comparison[^raw]
 - **RAMSES** (`entities/ramses`, candidate) — adaptive mesh refinement $N$-body code tested in gravity-solver convergence checks[^raw]
-- **PKDGRAV3** (`entities/pkdgrav3`, candidate), **MONOFONIC** (`entities/monofonic`, candidate), and **MUSIC** (`entities/music`, candidate) — $N$-body and initial-condition codes acknowledged for simulation setup[^raw]
+- **PKDGRAV3** (`entities/pkdgrav3`, candidate), [MONOFONIC](../entities/monofonic.md), and **MUSIC** (`entities/music`, candidate) — $N$-body and initial-condition codes acknowledged for simulation setup[^raw]
 
 ## Entities Mentioned
 - [Euclid](../entities/euclid.md) — photometric galaxy cluster survey for which the HMF calibration and cosmological forecasts are performed[^raw]

@@ -58,16 +58,16 @@ The splashback radius $r_{\rm sp}$ inferred from weak lensing agrees well with t
 ## Data, Mocks & Tools Used
 - [DES Year 1](../entities/des-y1.md) — First-year [Dark Energy Survey (DES)](../entities/des.md) imaging, galaxy catalog, and weak lensing shear data used for stacked galaxy density and mass profile measurements around 3,684 clusters.[^raw]
 - [redMaPPer cluster finder](../entities/redmapper.md) — Optical cluster catalog providing the fiducial $0.2 < z < 0.55$, $20 < \lambda < 100$ cluster sample and testing sensitivity to the member-cutoff scale $R_0$.[^raw]
-- **MultiDark simulations** (`entities/multidark`, candidate) — N-body dark matter simulation suite from the CosmoSim database used for comparing subhalo and dark matter splashback profiles with DES Y1 observations.[^raw]
-- **Bolshoi simulations** (`entities/bolshoi`, candidate) — N-body dark matter simulation used alongside MultiDark for theoretical splashback comparisons.[^raw]
+- [MultiDark simulations](../entities/multidark.md) — N-body dark matter simulation suite from the CosmoSim database used for comparing subhalo and dark matter splashback profiles with DES Y1 observations.[^raw]
+- [Bolshoi simulations](../entities/bolshoi.md) — N-body dark matter simulation used alongside MultiDark for theoretical splashback comparisons.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Primary survey collaboration and dataset.[^raw]
 - [DES Year 1](../entities/des-y1.md) — First-year DES data release analyzed in this work.[^raw]
 - [redMaPPer cluster finder](../entities/redmapper.md) — Optical cluster finding algorithm used to select clusters and tested for $R_0$ and $\langle R_{\rm mem} \rangle$ selection biases.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Earlier DR8 redMaPPer splashback measurements ([More et al. (2016)](../sources/more-2016.md); Baxter et al. 2017) compared against DES Y1.[^raw]
-- **MultiDark simulations** (`entities/multidark`, candidate) — Dark matter N-body simulation suite acknowledged via CosmoSim.[^raw]
-- **Bolshoi simulations** (`entities/bolshoi`, candidate) — Dark matter N-body simulation acknowledged for comparison.[^raw]
+- [MultiDark simulations](../entities/multidark.md) — Dark matter N-body simulation suite acknowledged via CosmoSim.[^raw]
+- [Bolshoi simulations](../entities/bolshoi.md) — Dark matter N-body simulation acknowledged for comparison.[^raw]
 
 ## Concepts Covered
 - [Splashback Radius](../concepts/splashback-radius.md) — Core physical halo boundary measured via both galaxy density and weak lensing profiles.[^raw]

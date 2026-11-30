@@ -74,9 +74,9 @@ For each stacked bin, the $\Delta\Sigma(R)$ profile is fitted over $0.2 \le R \l
 ## Data, Mocks & Tools Used
 - [KiDS-DR3](../entities/kids-dr3.md) — $440\ \mathrm{deg}^2$ four-band ($ugri$) optical imaging survey ($360.3\ \mathrm{deg}^2$ effective shear area) providing both the cluster catalog and weak-lensing source shapes.[^raw]
 - [AMICO](../entities/amico.md) — Optimal matched-filtering cluster finder used to detect 8092 clusters and compute $A$ and $P(i \in j)$.[^raw]
-- **lensfit** (`entities/lensfit`, candidate) — Likelihood-based $r$-band shape measurement pipeline producing galaxy ellipticities and weights.[^raw]
+- [lensfit](../entities/lensfit.md) — Likelihood-based $r$-band shape measurement pipeline producing galaxy ellipticities and weights.[^raw]
 - [BPZ](../entities/bpz.md) — Bayesian template-fitting photometric redshift code calibrated against GAMA spectroscopy ($\sigma_z \sim 0.04(1+z)$).[^raw]
-- **MultiNest** (`entities/multinest`, candidate) — Bayesian nested sampling algorithm used to fit the stacked $\Delta\Sigma(R)$ profiles.[^raw]
+- [MultiNest](../entities/multinest.md) — Bayesian nested sampling algorithm used to fit the stacked $\Delta\Sigma(R)$ profiles.[^raw]
 
 ## Entities Mentioned
 - [KiDS-DR3](../entities/kids-dr3.md) — Primary optical imaging and weak-lensing dataset.[^raw]

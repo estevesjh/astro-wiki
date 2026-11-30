@@ -94,7 +94,7 @@ Applying `CosmoPostProcess` to high-resolution dark matter simulations from the 
 - [Magneticum](../entities/magneticum.md) — Hydrodynamical calibration suite.[^raw]
 - **PICCOLO** (`entities/piccolo`, candidate) — Large-volume $N$-body simulation suite.[^raw]
 - **OpenGadget3** (`entities/opengadget3`, candidate) — TreePM gravity solver used to run `PICCOLO`.[^raw]
-- **monofonIC** (`entities/monofonic`, candidate) — Initial conditions generator (3LPT at $z_{\rm init}=24$) for `PICCOLO`.[^raw]
+- [monofonIC](../entities/monofonic.md) — Initial conditions generator (3LPT at $z_{\rm init}=24$) for `PICCOLO`.[^raw]
 - [PZWav](../entities/pzwav.md) — Euclid wavelet cluster finder.[^raw]
 - [AMICO](../entities/amico.md) — Euclid matched-filter cluster finder.[^raw]
 

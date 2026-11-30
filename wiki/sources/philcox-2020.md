@@ -79,8 +79,8 @@ Because the formalism is derived from a minimal set of physical assumptions, it 
 - **Quijote** (`entities/quijote`, candidate) — Primary $N$-body simulation benchmark across cosmologies and subbox/separate-universe volumes.[^raw]
 - **Abacus** (`entities/abacus`, candidate) — Secondary $N$-body simulation suite for power spectrum validation.[^raw]
 - **EffectiveHalos** (`entities/effectivehalos`, candidate) — Open-source Python software package released with this work.[^raw]
-- **HMCode** (`entities/hmcode`, candidate) — Fitted halo-model emulator compared against EHM in the summary discussion.[^raw]
-- **HaloFit** (`entities/halofit`, candidate) — Semi-analytic non-linear power spectrum fitting formula compared against EHM.[^raw]
+- [HMCode](../entities/hmcode.md) — Fitted halo-model emulator compared against EHM in the summary discussion.[^raw]
+- [HaloFit](../entities/halofit.md) — Semi-analytic non-linear power spectrum fitting formula compared against EHM.[^raw]
 - **CosmicEmu** (`entities/cosmicemu`, candidate) — Simulation-based power spectrum emulator compared against EHM.[^raw]
 
 ## Concepts Covered

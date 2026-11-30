@@ -72,7 +72,7 @@ From the cluster-based data vector (`CL+GC`), the authors obtain $S_8 = 0.864 \p
 - [DES Year 3](../entities/des-y3.md) — Source of the `Gold` SOF photometric catalog, `MagLim` lens galaxies ($5.46$M galaxies in bins 1–3), and `Metacalibration` source galaxies ($>100$M galaxies in 4 tomographic bins).[^raw]
 - [redMaPPer](../entities/redmapper.md) — Cluster finder (v6.4.22+2) used to detect $16,491$ clusters ($\lambda \ge 20$, $0.20 \le z_\lambda \le 0.65$) and generate $1,000$ spatial random realizations.[^raw]
 - [Cardinal](../entities/cardinal.md) — Mock galaxy catalogs used to validate the updated analytic selection-bias and scale-cut modeling framework.[^raw]
-- **TreeCorr** (`entities/treecorr`, candidate) — Used to measure the two-point angular correlation functions across clusters, lens galaxies, and source shears.[^raw]
+- [TreeCorr](../entities/treecorr.md) — Used to measure the two-point angular correlation functions across clusters, lens galaxies, and source shears.[^raw]
 - **LINNA** (`entities/linna`, candidate) — Machine-learning-based likelihood inference tool providing a $10\times$ speedup for cosmological MCMC sampling.[^raw]
 
 ## Entities Mentioned

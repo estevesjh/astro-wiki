@@ -36,7 +36,7 @@ The authors find that high-probability members ($p_{\mathrm{mem}} > 0.5$) trace 
 - **Cluster sample and splits:** From $26\,111$ [redMaPPer](../entities/redmapper.md) v6.3 clusters, $2\,275$ systems within $20 \le \lambda < 150$, $0.1 \le z_c < 0.4$, and $> 2\,\mathrm{Mpc}$ from the [SDSS](../entities/sdss.md) footprint border overlap the weak-lensing surveys, with sample medians $z = 0.313$ and $\lambda = 27.982$.[^raw]
 - **Inner projected ellipticity:** Fitting the quadrupole lensing profile in the inner region ($r \le 700\,h_{70}^{-1}\,\mathrm{kpc}$) for the total sample yields $\epsilon = 0.21 \pm 0.04$, which rises to $\epsilon = 0.28 \pm 0.04$ after correcting for Poisson sampling noise in the finite satellite orientation estimate.[^raw]
 - **Optimal orientation proxies by scale:** Satellites with membership probability $p_{\mathrm{mem}} > 0.5$ ($\phi^*_1, \phi^*_L, \phi^*_d$) maximize the inner quadrupole signal, while including all classified members ($\phi_1$) yields larger $\epsilon$ in the outer region ($700\,h_{70}^{-1}\,\mathrm{kpc}$ to $5\,\mathrm{Mpc}$).[^raw] Across all six proxies, orientation angle differences have a standard deviation of $\sim 45\text{--}55\,\mathrm{deg}$.[^raw]
-- **Redshift and richness trends (inner region):** Higher-redshift clusters ($\langle z \rangle = 0.35$) show larger inner $\epsilon$ than lower-redshift clusters, in agreement with $\Lambda$CDM and **Horizon-AGN** (`entities/horizon-agn`, candidate) expectations.[^raw] High-richness clusters show a mild, low-significance ($\lesssim 1\sigma$) tendency toward lower $\epsilon$ than low-richness clusters; tightening the background cut to $\mathrm{Z\_BEST} > z_c + 0.3$ gives $\epsilon = 0.11 \pm 0.06$ (high-mass) and $\epsilon = 0.31 \pm 0.08$ (low-mass), ruling out cluster-member dilution as the primary driver.[^raw]
+- **Redshift and richness trends (inner region):** Higher-redshift clusters ($\langle z \rangle = 0.35$) show larger inner $\epsilon$ than lower-redshift clusters, in agreement with $\Lambda$CDM and [Horizon-AGN](../entities/horizon-agn.md) expectations.[^raw] High-richness clusters show a mild, low-significance ($\lesssim 1\sigma$) tendency toward lower $\epsilon$ than low-richness clusters; tightening the background cut to $\mathrm{Z\_BEST} > z_c + 0.3$ gives $\epsilon = 0.11 \pm 0.06$ (high-mass) and $\epsilon = 0.31 \pm 0.08$ (low-mass), ruling out cluster-member dilution as the primary driver.[^raw]
 - **Outer region ($r > 700\,h_{70}^{-1}\,\mathrm{kpc}$) ellipticity with $\phi_1$:** Low- and high-mass subsamples yield $\epsilon = 0.28_{-0.09}^{+0.10}$ and $\epsilon = 0.20_{-0.06}^{+0.04}$ (consistent within errors), while low-redshift clusters exhibit significantly higher outer ellipticity ($\epsilon = 0.28_{-0.05}^{+0.06}$) than high-redshift clusters ($\epsilon = 0.13 \pm 0.08$).[^raw]
 
 ## Key Equations & Formalism
@@ -79,7 +79,7 @@ The authors find that high-probability members ($p_{\mathrm{mem}} > 0.5$) trace 
 - **CS82** (`entities/cs82`, candidate) — $129.2\,\mathrm{deg}^2$ ($i' \sim 24$, $0.6''$ PSF, $\sim 12.3\,\mathrm{arcmin}^{-2}$) MegaCam shear catalogue over Stripe 82.[^raw]
 - **RCSLenS** (`entities/rcslens`, candidate) — $\sim 785\,\mathrm{deg}^2$ ($r \sim 24.3$, $\sim 5.5\,\mathrm{arcmin}^{-2}$) MegaCam shear catalogue from RCS-2.[^raw]
 - **KiDS-450** (`entities/kids-450`, candidate) — $447\,\mathrm{deg}^2$ ($r \sim 25.0$, $0.68''$ PSF, $\sim 8.53\,\mathrm{arcmin}^{-2}$) OmegaCAM shear catalogue.[^raw]
-- **THELI** (`entities/theli`, candidate), **lensfit** (`entities/lensfit`, candidate), [BPZ](../entities/bpz.md), and **GriSPy** (`entities/grispy`, candidate) — Data reduction, galaxy shape measurement, photometric redshift estimation, and background-cluster spatial matching tools.[^raw]
+- [THELI](../entities/theli.md), [lensfit](../entities/lensfit.md), [BPZ](../entities/bpz.md), and **GriSPy** (`entities/grispy`, candidate) — Data reduction, galaxy shape measurement, photometric redshift estimation, and background-cluster spatial matching tools.[^raw]
 
 ## Entities Mentioned
 
@@ -93,7 +93,7 @@ The authors find that high-probability members ($p_{\mathrm{mem}} > 0.5$) trace 
 - **RCSLenS** (`entities/rcslens`, candidate) — Weak-lensing shear survey.
 - **KiDS-450** (`entities/kids-450`, candidate) — Weak-lensing shear survey.
 - [Euclid](../entities/euclid.md) — Cited as an upcoming space-based weak-lensing mission.
-- **Horizon-AGN** (`entities/horizon-agn`, candidate) — Hydrodynamical simulation compared against the high-redshift ellipticity measurement.
+- [Horizon-AGN](../entities/horizon-agn.md) — Hydrodynamical simulation compared against the high-redshift ellipticity measurement.
 
 ## Concepts Covered
 

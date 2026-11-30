@@ -87,7 +87,7 @@ The authors validate the joint fit on simulated mock populations with triaxial h
 - [Planck Collaboration / CMB](../entities/planck.md) — Planck 2018 flat $\Lambda$CDM cosmology ($h=0.6766$, $\Omega_{\rm m}=0.310$, $\sigma_8=0.802$) adopted throughout.[^raw]
 - **xlensing** (`entities/xlensing`, candidate) — Public lensing measurement and modelling package (`github.com/andrevitorelli/xlensing`).[^raw]
 - **destacking** (`entities/destacking`, candidate) — Joint and forward-modelled stacked fitting code (`github.com/andrevitorelli/destacking`).[^raw]
-- **Astropy** (`entities/astropy`, candidate) — Cosmology implementation used for distance and density calculations.[^raw]
+- [Astropy](../entities/astropy.md) — Cosmology implementation used for distance and density calculations.[^raw]
 
 ## Entities Mentioned
 

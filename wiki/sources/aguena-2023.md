@@ -34,7 +34,7 @@ The authors validate the package on mock observations (recovering all 12 input p
 ## Key Claims & Measurements
 
 - **Mock parameter recovery:** On synthetic mock observations, the pipeline recovers all 12 input cosmological and richness-mass relation parameters within the $1\sigma$ level.[^raw]
-- **DES Y1 reanalysis consistency:** Sampling 14 cosmological and richness-mass parameters on the [DES Year 1](../entities/des-y1.md) data vector (excluding projection effects in the richness-mass relation) yields $\Omega_{\mathrm{m}} = 0.210 \pm 0.046$ and $\sigma_8 = 0.813 \pm 0.057$ (noted as $S_8$ in the figure caption), consistent within $0.5\sigma$ of the fiducial **PolyChord** (`entities/polychord`, candidate) reanalysis ($\Omega_{\mathrm{m}} = 0.191 \pm 0.043$, $\sigma_8 = 0.834 \pm 0.059$); alternative prior choices reduce the difference to within $0.3\sigma$.[^raw]
+- **DES Y1 reanalysis consistency:** Sampling 14 cosmological and richness-mass parameters on the [DES Year 1](../entities/des-y1.md) data vector (excluding projection effects in the richness-mass relation) yields $\Omega_{\mathrm{m}} = 0.210 \pm 0.046$ and $\sigma_8 = 0.813 \pm 0.057$ (noted as $S_8$ in the figure caption), consistent within $0.5\sigma$ of the fiducial [PolyChord](../entities/polychord.md) reanalysis ($\Omega_{\mathrm{m}} = 0.191 \pm 0.043$, $\sigma_8 = 0.834 \pm 0.059$); alternative prior choices reduce the difference to within $0.3\sigma$.[^raw]
 - **Computational speed:** On a single 2 GHz Intel Core i5 processor (MacBook Pro), evaluating cluster counts and average masses across all 12 [DES Year 1](../entities/des-y1.md) richness-redshift bins takes $< 0.1\text{ s}$ per parameter set without projection effects and $\sim 1.9\text{ s}$ with the projection-effect model, faster than the [CAMB](../entities/camb.md) module in [CosmoSIS](../entities/cosmosis.md) ($\sim 4\text{ s}$).[^raw]
 - **High-dimensional integration:** Forward modeling cluster counts and miscentered weak-lensing radial profiles requires numerical integrals of up to eight dimensions, handled via the **CUBA** (`entities/cuba`, candidate) library rather than 1D/2D Python or GSL routines.[^raw]
 
@@ -79,7 +79,7 @@ The authors validate the package on mock observations (recovering all 12 input p
 - [CosmoSIS](../entities/cosmosis.md) — Modular cosmological parameter estimation framework hosting the C++ cluster modules and MCMC samplers.[^raw]
 - **CUBA** (`entities/cuba`, candidate) — Multidimensional numerical integration library used to evaluate up to 8-dimensional cluster count and lensing integrals.[^raw]
 - [CAMB](../entities/camb.md) — Cosmological Boltzmann module called within [CosmoSIS](../entities/cosmosis.md) to compute the matter power spectrum for the halo mass function.[^raw]
-- **PolyChord** (`entities/polychord`, candidate) — Nested sampler used in the fiducial [DES Year 1](../entities/des-y1.md) reanalysis comparison.[^raw]
+- [PolyChord](../entities/polychord.md) — Nested sampler used in the fiducial [DES Year 1](../entities/des-y1.md) reanalysis comparison.[^raw]
 
 ## Entities Mentioned
 
@@ -90,7 +90,7 @@ The authors validate the package on mock observations (recovering all 12 input p
 - [CAMB](../entities/camb.md) — Matter power spectrum module benchmarked alongside the new cluster module.
 - [CosmoSIS](../entities/cosmosis.md) — Host cosmological inference pipeline framework.
 - **CUBA** (`entities/cuba`, candidate) — Multidimensional integration library.
-- **PolyChord** (`entities/polychord`, candidate) — Sampler used in the reference DES Y1 comparison run.
+- [PolyChord](../entities/polychord.md) — Sampler used in the reference DES Y1 comparison run.
 
 ## Concepts Covered
 

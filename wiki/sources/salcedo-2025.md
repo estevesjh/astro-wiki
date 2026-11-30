@@ -24,7 +24,7 @@ sources:
 # Salcedo (2025): Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling
 
 ## Summary
-This paper presents a simulation-based forward-modeling framework for cosmological inference from optically selected galaxy-cluster samples and applies it to the abundance and weak-lensing profiles of 24,616 [redMaPPer](../entities/redmapper.md) clusters in [DES Year 1](../entities/des-y1.md) ($1321 + 116 \, \mathrm{deg}^2$).[^raw] Rather than parameterizing [optical selection bias](../concepts/optical-selection-bias.md) and [projection effects](../concepts/projection-effects.md) analytically, the framework populates dark matter halos in 53 **AbacusSummit simulations** (`entities/abacussummit`, candidate) ($L_{\mathrm{box}} = 2.0 \, h^{-1} \, \mathrm{Gpc}$, $N_{\mathrm{part}} = 6192^3$, $M_{\mathrm{part}} \sim 2 \times 10^9 \, h^{-1} \, M_\odot$) with red-sequence galaxies using a Halo Occupation Distribution (HOD) model and identifies synthetic clusters via a cosmology-dependent counts-in-cylinders percolation algorithm.[^raw]
+This paper presents a simulation-based forward-modeling framework for cosmological inference from optically selected galaxy-cluster samples and applies it to the abundance and weak-lensing profiles of 24,616 [redMaPPer](../entities/redmapper.md) clusters in [DES Year 1](../entities/des-y1.md) ($1321 + 116 \, \mathrm{deg}^2$).[^raw] Rather than parameterizing [optical selection bias](../concepts/optical-selection-bias.md) and [projection effects](../concepts/projection-effects.md) analytically, the framework populates dark matter halos in 53 [AbacusSummit simulations](../entities/abacussummit.md) ($L_{\mathrm{box}} = 2.0 \, h^{-1} \, \mathrm{Gpc}$, $N_{\mathrm{part}} = 6192^3$, $M_{\mathrm{part}} \sim 2 \times 10^9 \, h^{-1} \, M_\odot$) with red-sequence galaxies using a Halo Occupation Distribution (HOD) model and identifies synthetic clusters via a cosmology-dependent counts-in-cylinders percolation algorithm.[^raw]
 
 Because non-cluster contaminants and projection effects are self-consistently included in the forward model, the analysis lowers the richness threshold to $\lambda \geq 10$—half the $\lambda > 20$ threshold of standard redMaPPer cosmology analyses—across three redshift bins ($z \in [0.2, 0.35, 0.50, 0.65]$) and six richness bins ($\lambda \in [10, 14, 20, 30, 45, 60, \infty]$), while also modeling [cluster miscentering](../concepts/miscentering.md) and baryonic feedback down to small scales ($0.2 \, h^{-1} \, \mathrm{Mpc}$).[^raw] Assuming a flat $\Lambda\mathrm{CDM}$ cosmology, the resulting DES-Y1 cluster constraints achieve a goodness-of-fit of $\chi^2/\mathrm{dof} = 190.51/188$ and alleviate the strong tension with [Planck](../entities/planck.md) reported in the original DES-Y1 cluster analysis.[^raw]
 
@@ -70,7 +70,7 @@ Because non-cluster contaminants and projection effects are self-consistently in
 ## Data, Mocks & Tools Used
 - [DES Year 1](../entities/des-y1.md) — Source of the 24,616 redMaPPer clusters, {\sc{Metacalibration}} shape catalog, and BPZ photometric redshifts over $1321 + 116 \, \mathrm{deg}^2$.[^raw]
 - [redMaPPer cluster finder](../entities/redmapper.md) — Optical cluster catalog analyzed down to $\lambda \geq 10$.[^raw]
-- **AbacusSummit simulations** (`entities/abacussummit`, candidate) — Suite of 53 GPU-accelerated $N$-body simulations ($L_{\mathrm{box}} = 2.0 \, h^{-1} \, \mathrm{Gpc}$, $N_{\mathrm{part}} = 6192^3$) run with {\sc{abacus}} for forward modeling and emulation.[^raw]
+- [AbacusSummit simulations](../entities/abacussummit.md) — Suite of 53 GPU-accelerated $N$-body simulations ($L_{\mathrm{box}} = 2.0 \, h^{-1} \, \mathrm{Gpc}$, $N_{\mathrm{part}} = 6192^3$) run with {\sc{abacus}} for forward modeling and emulation.[^raw]
 - **CompaSO halo finder** (`entities/compaso`, candidate) — Cleaned halo catalogs at $z = 0.3, 0.4, 0.5$ centered on the most massive embedded subhalo.[^raw]
 
 ## Entities Mentioned
@@ -84,7 +84,7 @@ Because non-cluster contaminants and projection effects are self-consistently in
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Comparison SZ cluster abundance and SPT+Planck+ACT CMB lensing constraints.
 - [SRG/eROSITA (eRASS1)](../entities/erosita.md) — Comparison X-ray cluster constraints ($4.1\sigma$ tension with eRASS1; agreement with eFEDS).
 - [Dark Energy Task Force (DETF)](../entities/detf.md) — Historical motivation for characterizing cluster selection for dark energy constraints.
-- **AbacusSummit simulations** (`entities/abacussummit`, candidate) — Primary $N$-body simulation suite used to build synthetic catalogs.
+- [AbacusSummit simulations](../entities/abacussummit.md) — Primary $N$-body simulation suite used to build synthetic catalogs.
 - **CompaSO halo finder** (`entities/compaso`, candidate) — Halo catalog used to populate HOD galaxies.
 - [Dark Emulator](../entities/dark-emulator.md) — Comparison emulator-based BOSS full-shape clustering analysis.
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Future Stage-IV survey target for improved forward-modeling cluster cosmology.

@@ -77,7 +77,7 @@ The stacked lensing profiles peak more strongly on small scales around bright or
 - [Chandra X-ray Observatory](../entities/chandra.md) — Combined with XMM-Newton X-ray imaging for extended group detection and centroiding in COSMOS.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — ACS F814W imaging over $1.64~{\rm deg^2}$ used for RRG galaxy shape measurements and weak-lensing shear catalog construction.[^raw]
 - [COSMOS](../entities/cosmos.md) — Multi-wavelength survey field ($>30$ UV, optical, and IR bands) providing the 129 X-ray groups and photometric-redshift member catalog.[^raw]
-- **zCOSMOS** (`entities/zcosmos`, candidate) — Spectroscopic redshift survey providing lens redshifts and calibration for group membership.[^raw]
+- [zCOSMOS](../entities/zcosmos.md) — Spectroscopic redshift survey providing lens redshifts and calibration for group membership.[^raw]
 
 ## Entities Mentioned
 
@@ -88,7 +88,7 @@ The stacked lensing profiles peak more strongly on small scales around bright or
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — SZ cluster survey noted for future larger group/cluster samples.[^raw]
 - [SRG/eROSITA](../entities/erosita.md) — Upcoming X-ray survey noted for constructing larger group and cluster catalogs.[^raw]
 - [COSMOS](../entities/cosmos.md) — Primary survey field for the 129 X-ray groups and multi-band photometry.[^raw]
-- **zCOSMOS** (`entities/zcosmos`, candidate) — Spectroscopic survey supplying group redshifts.[^raw]
+- [zCOSMOS](../entities/zcosmos.md) — Spectroscopic survey supplying group redshifts.[^raw]
 - [maxBCG](../entities/maxbcg.md) — Optical cluster catalog from SDSS compared for miscentering offset distributions.[^raw]
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — SZ cluster survey noted alongside SPT and DES for future applications.[^raw]
 
