@@ -2,7 +2,8 @@
 type: Source
 title: "AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering"
 description: "Cosmological constraints on Omega_m, sigma_8, S_8, and the mass-richness relation normalisation alpha from the redshift-space two-point correlation function of 4934 AMICO galaxy clusters in KiDS-DR3."
-tags: ["cluster-cosmology", "cluster-clustering", "kids-dr3"]
+tags: ["cluster-cosmology", "cluster-clustering", "kids-dr3", "author-selection"]
+author_selection: true
 aliases: ["2022A&A...665A.100L", "2203.07398"]
 bibcode: "2022A&A...665A.100L"
 arxiv: "2203.07398"

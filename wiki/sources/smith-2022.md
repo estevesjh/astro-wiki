@@ -2,7 +2,8 @@
 type: Source
 title: "Brightest cluster galaxies trace weak lensing mass bias and halo triaxiality in the three hundred project"
 description: "Metadata corresponds to a 2022 MNRAS paper (2022MNRAS.513.2178H), but the extracted full-tex source text is the MNRAS LaTeX author guide (mnras_guide.tex) detailing mnras.cls usage."
-tags: ["documentation", "latex", "mnras-guide"]
+tags: ["documentation", "latex", "mnras-guide", "author-selection"]
+author_selection: true
 aliases: ["2022MNRAS.513.2178H", "2109.01673"]
 bibcode: "2022MNRAS.513.2178H"
 arxiv: "2109.01673"

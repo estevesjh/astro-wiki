@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid Definition Study Report"
 description: "Phase A Definition Study Report (Red Book) for ESA's Euclid mission, defining the 1.2 m Korsch telescope, VIS and NISP payload, 15,000 deg^2 wide and 40 deg^2 deep surveys, and cosmological requirements for weak lensing and BAO."
-tags: ["cosmology", "euclid", "weak-lensing", "baryon-acoustic-oscillations"]
+tags: ["cosmology", "euclid", "weak-lensing", "baryon-acoustic-oscillations", "author-selection"]
+author_selection: true
 aliases: ["2011arXiv1110.3193L", "1110.3193"]
 bibcode: "2011arXiv1110.3193L"
 arxiv: "1110.3193"

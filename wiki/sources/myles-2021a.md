@@ -2,7 +2,8 @@
 type: Source
 title: "Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue"
 description: "Empirical measurement of line-of-sight projection effects in the low-redshift SDSS DR8 redMaPPer cluster catalogue using spectroscopic redshifts of candidate members."
-tags: ["cluster-cosmology", "projection-effects", "sdss-redmapper"]
+tags: ["cluster-cosmology", "projection-effects", "sdss-redmapper", "author-selection"]
+author_selection: true
 aliases: ["2021MNRAS.505...33M", "2011.07070"]
 bibcode: "2021MNRAS.505...33M"
 arxiv: "2011.07070"

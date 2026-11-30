@@ -1207,8 +1207,9 @@ def write_paper_tables_csv(root: str, rows: list[dict]) -> str:
 
 
 def load_author_selection_config(path: str) -> dict:
-    """Parse author_selection.yaml (authors, include_dev_notes, include_pilot, papers, exclude) without PyYAML."""
+    """Parse author_selection.yaml (selection_files, authors, include_dev_notes, include_pilot, papers, exclude) without PyYAML."""
     cfg: dict = {
+        "selection_files": [],
         "authors": [],
         "include_dev_notes": False,
         "include_pilot": False,
@@ -1234,7 +1235,7 @@ def load_author_selection_config(path: str) -> dict:
             key = key.strip()
             val = val.strip()
             current_list = None
-            if key in ("authors", "papers", "exclude"):
+            if key in ("selection_files", "authors", "papers", "exclude"):
                 if val.startswith("[") and val.endswith("]"):
                     items = [x.strip().strip('"').strip("'") for x in val[1:-1].split(",")]
                     cfg[key] = [x for x in items if x]
@@ -1245,6 +1246,20 @@ def load_author_selection_config(path: str) -> dict:
             elif key in ("include_dev_notes", "include_pilot"):
                 cfg[key] = val.lower() in ("true", "yes", "1")
     return cfg
+
+
+_SELECTION_TABLE_SID_RE = re.compile(r"^\|\s*`([a-z0-9][a-z0-9-]*)`\s*\|", re.MULTILINE)
+
+
+def load_selection_file_sids(path: str) -> set[str]:
+    """Extract source_ids from a selection Markdown report (e.g. selection_200.md) or JSON manifest."""
+    if not os.path.exists(path):
+        return set()
+    if path.endswith(".json"):
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return {str(item["source_id"]) for item in data if isinstance(item, dict) and item.get("source_id")}
+    return set(_SELECTION_TABLE_SID_RE.findall(read_text(path)))
 
 
 def set_author_selection_flag(md_path: str, enabled: bool) -> bool:

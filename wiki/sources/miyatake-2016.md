@@ -2,7 +2,8 @@
 type: Source
 title: "Evidence of Halo Assembly Bias in Massive Clusters"
 description: "First significant observational detection of halo assembly bias in massive galaxy clusters using SDSS redMaPPer weak lensing and projected clustering."
-tags: ["cluster-cosmology", "assembly-bias", "weak-lensing"]
+tags: ["cluster-cosmology", "assembly-bias", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2016PhRvL.116d1301M", "1506.06135"]
 bibcode: "2016PhRvL.116d1301M"
 arxiv: "1506.06135"

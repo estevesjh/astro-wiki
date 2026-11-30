@@ -2,7 +2,8 @@
 type: Source
 title: "The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles"
 description: "Measures the splashback feature around DES Y1 redMaPPer galaxy clusters in both galaxy number density and weak lensing mass profiles, demonstrating splashback-like steepening in the matter profile for the first time."
-tags: ["cluster-cosmology", "splashback-radius", "weak-lensing"]
+tags: ["cluster-cosmology", "splashback-radius", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2018ApJ...864...83C", "1710.06808"]
 bibcode: "2018ApJ...864...83C"
 arxiv: "1710.06808"

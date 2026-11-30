@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid Quick Data Release (Q1): XXXIV. First detections from the Euclid galaxy cluster workflow"
 description: "First validation of the Euclid galaxy cluster detection workflow on real Q1 data, yielding a joint AMICO and PZWav catalogue of 426 high-S/N clusters at 0.2 <= z_p <= 1.5 plus 15 high-redshift candidates at z >= 1.5."
-tags: ["cluster-cosmology", "euclid", "cluster-finding"]
+tags: ["cluster-cosmology", "euclid", "cluster-finding", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...711A..34E", "2503.19196"]
 bibcode: "2026A&A...711A..34E"
 arxiv: "2503.19196"

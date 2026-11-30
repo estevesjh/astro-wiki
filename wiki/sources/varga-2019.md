@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition"
 description: "Validates the photometric redshift P(z) decomposition method for estimating cluster member contamination (boost factors) in DES Y1 redMaPPer weak lensing mass calibration, achieving ~2% global systematic uncertainty."
-tags: ["weak-lensing", "cluster-cosmology", "boost-factor"]
+tags: ["weak-lensing", "cluster-cosmology", "boost-factor", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.489.2511V", "1812.05116"]
 bibcode: "2019MNRAS.489.2511V"
 arxiv: "1812.05116"

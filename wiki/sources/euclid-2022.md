@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. I. The Euclid Wide Survey"
 description: "Defines and optimizes the six-year Euclid Reference Survey (RSD_2021A), detailing the step-and-stare Wide Survey footprint (~14,514 deg^2), calibration schedule, sky-background Region-of-Interest, and expected photometric and spectroscopic depths."
-tags: ["survey-design", "cosmology", "euclid"]
+tags: ["survey-design", "cosmology", "euclid", "author-selection"]
+author_selection: true
 aliases: ["2022A&A...662A.112E", "2108.01201"]
 bibcode: "2022A&A...662A.112E"
 arxiv: "2108.01201"

@@ -2,7 +2,8 @@
 type: Source
 title: "The WiggleZ Dark Energy Survey: improved distance measurements to z = 1 with reconstruction of the baryonic acoustic feature"
 description: "Applies density-field reconstruction to the WiggleZ Dark Energy Survey ($0.2 < z < 1$) to sharpen the baryon acoustic feature and obtain model-independent distance constraints with $3.4\text{--}4.8\%$ precision."
-tags: ["cosmology", "baryon-acoustic-oscillations", "large-scale-structure"]
+tags: ["cosmology", "baryon-acoustic-oscillations", "large-scale-structure", "author-selection"]
+author_selection: true
 aliases: ["2014MNRAS.441.3524K", "1401.0358"]
 bibcode: "2014MNRAS.441.3524K"
 arxiv: "1401.0358"

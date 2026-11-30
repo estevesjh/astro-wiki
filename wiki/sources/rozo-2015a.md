@@ -2,7 +2,8 @@
 type: Source
 title: "redMaPPer - III. A detailed comparison of the Planck 2013 and SDSS DR8 redMaPPer cluster catalogues"
 description: "Compares the Planck 2013 Sunyaev-Zeldovich cluster catalog (PSZ) with the SDSS DR8 redMaPPer catalog, establishing a tight richness-SZ mass scaling relation and quantifying catalog failure rates and projection effects."
-tags: ["cluster-cosmology", "multiwavelength-calibration", "optical-richness"]
+tags: ["cluster-cosmology", "multiwavelength-calibration", "optical-richness", "author-selection"]
+author_selection: true
 aliases: ["2015MNRAS.450..592R", "1401.7716"]
 bibcode: "2015MNRAS.450..592R"
 arxiv: "1401.7716"

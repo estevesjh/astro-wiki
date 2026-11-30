@@ -2,7 +2,8 @@
 type: Source
 title: "Weak lensing measurement of the mass-richness relation of SDSS redMaPPer clusters"
 description: "Weak lensing mass calibration of 5,570 SDSS DR8 redMaPPer galaxy clusters at 0.1 <= z <= 0.33, yielding a 7% normalization uncertainty and detailed systematics budget."
-tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation", "author-selection"]
+author_selection: true
 aliases: ["2017MNRAS.466.3103S", "1603.06953"]
 bibcode: "2017MNRAS.466.3103S"
 arxiv: "1603.06953"

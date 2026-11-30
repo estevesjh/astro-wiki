@@ -2,7 +2,8 @@
 type: Source
 title: "On the impact of baryons on the halo mass function, bias, and cluster cosmology"
 description: "Quantifies baryonic effects on the halo mass function, linear halo bias, and Euclid-like cluster cosmology forecasts using the Magneticum hydrodynamical and dark-matter-only simulation suite."
-tags: ["cluster-cosmology", "baryonic-effects", "halo-mass-function"]
+tags: ["cluster-cosmology", "baryonic-effects", "halo-mass-function", "author-selection"]
+author_selection: true
 aliases: ["2021MNRAS.500.2316C", "2009.01775"]
 bibcode: "2021MNRAS.500.2316C"
 arxiv: "2009.01775"

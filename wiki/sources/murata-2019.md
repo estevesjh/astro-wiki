@@ -2,7 +2,8 @@
 type: Source
 title: "The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data"
 description: "Joint analysis of cluster abundance and stacked weak lensing profiles for 1747 Subaru HSC S16A CAMIRA clusters ($0.1 \le z_{\rm cl} \le 1.0$, $N \ge 15$) constraining the richness-mass relation $P(\ln N|M,z)$ under Planck and WMAP cosmologies."
-tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation", "author-selection"]
+author_selection: true
 aliases: ["2019PASJ...71..107M", "1904.07524"]
 bibcode: "2019PASJ...71..107M"
 arxiv: "1904.07524"

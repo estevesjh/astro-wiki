@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations"
 description: "Joint cosmological and hydrostatic mass bias constraints from the Planck PSZ2 cluster number counts calibrated simultaneously with Chandra X-ray hydrostatic masses and DES Y3 weak-lensing shear profiles."
-tags: ["cluster-cosmology", "weak-lensing", "sz-clusters"]
+tags: ["cluster-cosmology", "weak-lensing", "sz-clusters", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...714A.127A", "2509.02068"]
 bibcode: "2026A&A...714A.127A"
 arxiv: "2509.02068"

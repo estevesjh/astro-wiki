@@ -2,7 +2,8 @@
 type: Source
 title: "S-PLUS DR1 galaxy clusters and groups catalogue using PzWav"
 description: "Presents a catalogue of 4499 galaxy groups and clusters over 273 deg^2 in Stripe 82 from S-PLUS DR1 using the PzWav geometrical peak-finding algorithm, validated against a Millennium-based mock lightcone and X-ray/SZ/optical catalogues."
-tags: ["cluster-catalogues", "galaxy-clusters", "photometric-redshifts", "s-plus", "pzwav"]
+tags: ["cluster-catalogues", "galaxy-clusters", "photometric-redshifts", "s-plus", "pzwav", "author-selection"]
+author_selection: true
 aliases: ["2023MNRAS.519.2630W", "2211.04243"]
 bibcode: "2023MNRAS.519.2630W"
 arxiv: "2211.04243"

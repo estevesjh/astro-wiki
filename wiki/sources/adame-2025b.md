@@ -2,7 +2,8 @@
 type: Source
 title: "DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations"
 description: "DESI Data Release 1 baryon acoustic oscillation measurements across over 6 million extragalactic redshifts (0.1 < z < 4.2) yield tight constraints on flat LCDM, H0, spatial curvature, neutrino mass, and tantalizing hints of dynamical dark energy (w0 > -1, wa < 0) when combined with CMB and Type Ia supernovae."
-tags: ["cosmology", "baryon-acoustic-oscillations", "dark-energy"]
+tags: ["cosmology", "baryon-acoustic-oscillations", "dark-energy", "author-selection"]
+author_selection: true
 aliases: ["2025JCAP...02..021A", "2404.03002"]
 bibcode: "2025JCAP...02..021A"
 arxiv: "2404.03002"

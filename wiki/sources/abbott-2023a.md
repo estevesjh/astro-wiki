@@ -2,7 +2,8 @@
 type: Source
 title: "Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints"
 description: "Combined cosmological analysis of Dark Energy Survey Year 3 galaxy clustering and weak lensing with CMB lensing from SPT and Planck, including prior specifications and systematic robustness tests."
-tags: ["cosmology", "cmb-lensing", "des-y3"]
+tags: ["cosmology", "cmb-lensing", "des-y3", "author-selection"]
+author_selection: true
 aliases: ["2023PhRvD.107b3531A", "2206.10824"]
 bibcode: "2023PhRvD.107b3531A"
 arxiv: "2206.10824"

@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS"
 description: "Blinded 2x2pt cosmological analysis combining HSC-Y1 galaxy-galaxy weak lensing and SDSS projected galaxy clustering down to nonlinear scales using Dark Emulator and a halo occupation distribution model."
-tags: ["cosmology", "weak-lensing", "galaxy-clustering"]
+tags: ["cosmology", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2022PhRvD.106h3520M", "2111.02419"]
 bibcode: "2022PhRvD.106h3520M"
 arxiv: "2111.02419"

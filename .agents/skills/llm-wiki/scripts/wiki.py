@@ -1335,6 +1335,7 @@ def cmd_flag(args: argparse.Namespace) -> None:
 
     cfg_path = args.config if os.path.isabs(args.config) else os.path.join(root, args.config)
     cfg = util.load_author_selection_config(cfg_path) if args.sync else {
+        "selection_files": [],
         "authors": [],
         "include_dev_notes": False,
         "include_pilot": False,
@@ -1346,6 +1347,9 @@ def cmd_flag(args: argparse.Namespace) -> None:
     use_dev_notes = bool(cfg["include_dev_notes"] or args.dev_notes)
     use_pilot = bool(cfg["include_pilot"] or args.pilot)
     explicit_add = {x.split("/", 1)[-1].removesuffix(".md") for x in (list(cfg["papers"]) + list(args.add or [])) if x.strip()}
+    for sfile in list(cfg.get("selection_files") or []) + list(args.from_selection or []):
+        spath = sfile if os.path.isabs(sfile) else os.path.join(root, sfile)
+        explicit_add |= util.load_selection_file_sids(spath)
     explicit_remove = {x.split("/", 1)[-1].removesuffix(".md") for x in (list(cfg["exclude"]) + list(args.remove or [])) if x.strip()}
 
     meta_map = _load_source_meta_map(root, wiki)
@@ -1481,6 +1485,7 @@ def main() -> None:
     p_flg = sub.add_parser("flag", help="Mark/unmark preferred author-selection papers for Obsidian Graph View")
     p_flg.add_argument("--config", default="author_selection.yaml")
     p_flg.add_argument("--sync", action="store_true", help="Sync flags from author_selection.yaml")
+    p_flg.add_argument("--from-selection", nargs="*", default=[], help="Include papers listed in selection_*.md or manifest_*.json files")
     p_flg.add_argument("--authors", nargs="*", default=[], help="Match author substrings across first + co-authors")
     p_flg.add_argument("--dev-notes", action="store_true", help="Include papers matched in Dev/Notes/papers")
     p_flg.add_argument("--pilot", action="store_true", help="Include pilot showcase papers")

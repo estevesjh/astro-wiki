@@ -2,7 +2,8 @@
 type: Source
 title: "The final WaZP galaxy cluster catalog of the Dark Energy Survey and comparison with SZE data"
 description: "Presents the final DES-Y6 WaZP optical galaxy cluster catalog (>417k clusters up to z=1.32) and characterizes its completeness, redshift accuracy, multiplicity, and centering against SPT and ACT SZE cluster samples."
-tags: ["cluster-cosmology", "optical-clusters", "sze"]
+tags: ["cluster-cosmology", "optical-clusters", "sze", "author-selection"]
+author_selection: true
 aliases: ["2025arXiv250705360B", "2507.05360"]
 bibcode: "2025arXiv250705360B"
 arxiv: "2507.05360"

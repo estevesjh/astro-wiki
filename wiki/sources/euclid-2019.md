@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection"
 description: "Benchmarking of six blind optical/NIR galaxy cluster detection algorithms on Euclid-like mock catalogs, resulting in the selection of AMICO and PZWav for the Euclid pipeline."
-tags: ["cluster-cosmology", "cluster-detection", "euclid"]
+tags: ["cluster-cosmology", "cluster-detection", "euclid", "author-selection"]
+author_selection: true
 aliases: ["2019A&A...627A..23E", "1906.04707"]
 bibcode: "2019A&A...627A..23E"
 arxiv: "1906.04707"

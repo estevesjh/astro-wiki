@@ -2,7 +2,8 @@
 type: Source
 title: "Weak lensing analysis of SZ-selected clusters of galaxies from the SPT and Planck surveys"
 description: "Weak lensing mass calibration of 12 SZ-selected galaxy clusters from SPT and Planck using WFI and CFHTLS imaging, finding consistency with X-ray hydrostatic masses and SPT scaling but significant tension with the Planck 2013 mass-observable relation."
-tags: ["cluster-cosmology", "weak-lensing", "sunyaev-zeldovich"]
+tags: ["cluster-cosmology", "weak-lensing", "sunyaev-zeldovich", "author-selection"]
+author_selection: true
 aliases: ["2014MNRAS.442.1507G", "1310.6744"]
 bibcode: "2014MNRAS.442.1507G"
 arxiv: "1310.6744"

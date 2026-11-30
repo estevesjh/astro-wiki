@@ -2,7 +2,8 @@
 type: Source
 title: "The Canadian Cluster Comparison Project: detailed study of systematics and updated weak lensing masses"
 description: "Revisits the weak lensing mass calibration of 50 massive galaxy clusters in the Canadian Cluster Comparison Project with image-simulation shape calibration and 29-band COSMOS/UltraVISTA source redshifts, finding a Planck hydrostatic mass bias of 1 - b = 0.76 +/- 0.05 (stat) +/- 0.06 (syst)."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2015MNRAS.449..685H", "1502.01883"]
 bibcode: "2015MNRAS.449..685H"
 arxiv: "1502.01883"

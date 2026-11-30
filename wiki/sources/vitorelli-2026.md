@@ -2,7 +2,8 @@
 type: Source
 title: "Joint Fit of Galaxy Cluster Scaling Relations from Individual Weak Lensing Data: Comparison with Stacked Analysis and a Real Data Test"
 description: "Tests a joint per-cluster weak-lensing profile fit of mass-richness and mass-concentration scaling relations (including magnitude gap) against forward-modelled and two-step stacked analyses on mocks and DES Y3 WaZP data."
-tags: ["cluster-lensing", "scaling-relations", "weak-lensing"]
+tags: ["cluster-lensing", "scaling-relations", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2026arXiv261026492V", "2610.26492"]
 bibcode: "2026arXiv261026492V"
 arxiv: "2610.26492"

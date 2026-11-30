@@ -2,7 +2,8 @@
 type: Source
 title: "Measuring the Scatter of the Mass-Richness Relation in Galaxy Clusters in Photometric Imaging Surveys by Means of Their Correlation Function"
 description: "Demonstrates and forecasts how the large-scale linear bias of the galaxy cluster correlation function can constrain the intrinsic scatter $\\sigma_{\\ln M}$ of the mass-richness relation in DES-like ($5,000\\ \\mathrm{deg}^2$) and LSST/Euclid-like ($20,000\\ \\mathrm{deg}^2$) photometric surveys."
-tags: ["cluster-cosmology", "mass-richness-relation", "halo-bias"]
+tags: ["cluster-cosmology", "mass-richness-relation", "halo-bias", "author-selection"]
+author_selection: true
 aliases: ["2017ApJ...836....9C", "1512.01468"]
 bibcode: "2017ApJ...836....9C"
 arxiv: "1512.01468"

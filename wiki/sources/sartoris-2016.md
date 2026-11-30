@@ -2,7 +2,8 @@
 type: Source
 title: "Next generation cosmology: constraints from the Euclid galaxy cluster survey"
 description: "Forecasts cosmological parameter constraints on dark energy, primordial non-Gaussianity, modified gravity, and neutrino masses from the Euclid photometric galaxy cluster survey using an analytical selection function and Fisher Matrix formalism."
-tags: ["cluster-cosmology", "euclid", "cosmological-forecasts"]
+tags: ["cluster-cosmology", "euclid", "cosmological-forecasts", "author-selection"]
+author_selection: true
 aliases: ["2016MNRAS.459.1764S", "1505.02165"]
 bibcode: "2016MNRAS.459.1764S"
 arxiv: "1505.02165"

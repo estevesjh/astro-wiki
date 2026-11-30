@@ -2,7 +2,8 @@
 type: Source
 title: "Validation of selection function, sample contamination and mass calibration in galaxy cluster samples"
 description: "Constructs and validates the joint X-ray and optical selection function of the MARD-Y3 cluster sample via SPT-SZ cross-calibration, multi-observable number counts, and binomial match-probability modeling."
-tags: ["cluster-cosmology", "selection-function", "multiwavelength-calibration"]
+tags: ["cluster-cosmology", "selection-function", "multiwavelength-calibration", "author-selection"]
+author_selection: true
 aliases: ["2020MNRAS.498..771G", "2002.10834"]
 bibcode: "2020MNRAS.498..771G"
 arxiv: "2002.10834"

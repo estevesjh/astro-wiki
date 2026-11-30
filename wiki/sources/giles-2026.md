@@ -2,7 +2,8 @@
 type: Source
 title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
 description: "Cross-matches 57 high-richness (lambda_RM > 50, 0.2 < z < 0.65) DES Y3 redMaPPer clusters with eRASS1 in a ~180 deg^2 high-exposure region, finding 45 catalogued X-ray matches and 12 unmatched systems analysed via forced photometry and external X-ray/SZ data."
-tags: ["cluster-cosmology", "multiwavelength-calibration", "erosita"]
+tags: ["cluster-cosmology", "multiwavelength-calibration", "erosita", "author-selection"]
+author_selection: true
 aliases: ["2026arXiv261016742G", "2610.16742"]
 bibcode: "2026arXiv261016742G"
 arxiv: "2610.16742"

@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing"
 description: "DES Year 3 3x2pt analysis combining galaxy clustering, galaxy-galaxy lensing, and cosmic shear to constrain LambdaCDM and wCDM cosmological parameters and test consistency with Planck CMB."
-tags: ["cosmology", "weak-lensing", "galaxy-clustering"]
+tags: ["cosmology", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2022PhRvD.105b3520A", "2105.13549"]
 bibcode: "2022PhRvD.105b3520A"
 arxiv: "2105.13549"

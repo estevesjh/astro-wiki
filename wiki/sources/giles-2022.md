@@ -2,7 +2,8 @@
 type: Source
 title: "The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations"
 description: "X-ray analysis of 1,189 SDSS DR8 redMaPPer clusters in the XMM-Newton footprint yielding 456 luminosity and 381 temperature measurements to constrain scaling-relation scatter, selection biases, and sky isotropy."
-tags: ["cluster-cosmology", "x-ray-scaling-relations", "selection-bias"]
+tags: ["cluster-cosmology", "x-ray-scaling-relations", "selection-bias", "author-selection"]
+author_selection: true
 aliases: ["2022MNRAS.516.3878G", "2202.11107"]
 bibcode: "2022MNRAS.516.3878G"
 arxiv: "2202.11107"

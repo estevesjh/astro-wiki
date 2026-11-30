@@ -2,7 +2,8 @@
 type: Source
 title: "Impact of weak lensing mass calibration on eROSITA galaxy cluster cosmological studies - a forecast"
 description: "Forecasts cosmological parameter constraints from eROSITA X-ray cluster number counts calibrated with weak lensing shear profiles from DES+HSC, Euclid, and LSST, identifying the distance-amplitude degeneracy and synergies with BAO and CMB priors."
-tags: ["cluster-cosmology", "weak-lensing", "xray-clusters"]
+tags: ["cluster-cosmology", "weak-lensing", "xray-clusters", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.488.2041G", "1810.10553"]
 bibcode: "2019MNRAS.488.2041G"
 arxiv: "1810.10553"

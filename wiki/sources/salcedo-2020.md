@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmology with stacked cluster weak lensing and cluster-galaxy cross-correlations"
 description: "Forecasts showing that combining stacked cluster weak lensing with projected cluster-galaxy cross-correlations and galaxy auto-correlations breaks the sigma_8–scatter degeneracy to achieve percent-level sigma_8 constraints."
-tags: ["cluster-cosmology", "weak-lensing", "galaxy-clustering"]
+tags: ["cluster-cosmology", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2020MNRAS.491.3061S", "1906.06499"]
 bibcode: "2020MNRAS.491.3061S"
 arxiv: "1906.06499"

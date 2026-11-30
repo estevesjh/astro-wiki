@@ -2,7 +2,8 @@
 type: Source
 title: "The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs"
 description: "Presents a suite of 18 synthetic sky catalogs (Buzzard) for DES Y1 built with ADDGALS and calclens ray-tracing, validated against weak lensing, redMaGiC, and redMaPPer observables."
-tags: ["simulations", "mock-catalogs", "weak-lensing", "cluster-cosmology"]
+tags: ["simulations", "mock-catalogs", "weak-lensing", "cluster-cosmology", "author-selection"]
+author_selection: true
 aliases: ["2019arXiv190102401D", "1901.02401"]
 bibcode: "2019arXiv190102401D"
 arxiv: "1901.02401"

@@ -2,7 +2,8 @@
 type: Source
 title: "Weak-lensing calibration of a stellar mass-based mass proxy for redMaPPer and Voronoi Tessellation clusters in SDSS Stripe 82"
 description: "First stacked weak-lensing mass calibration of the stellar-mass-based cluster mass proxy mu_star for redMaPPer and Voronoi Tessellation clusters in SDSS Stripe 82 using CS82 shear data."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2018MNRAS.474.1361P", "1708.03329"]
 bibcode: "2018MNRAS.474.1361P"
 arxiv: "1708.03329"

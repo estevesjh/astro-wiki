@@ -2,7 +2,8 @@
 type: Source
 title: "Weak-lensing Mass Calibration of ACTPol Sunyaev-Zel’dovich Clusters with the Hyper Suprime-Cam Survey"
 description: "Weak-lensing mass calibration of eight ACTPol SZ-selected clusters using Subaru HSC first-year data yields a hydrostatic mass bias of 1 - b = 0.74^{+0.13}_{-0.12}."
-tags: ["cluster-cosmology", "weak-lensing", "sz-effect"]
+tags: ["cluster-cosmology", "weak-lensing", "sz-effect", "author-selection"]
+author_selection: true
 aliases: ["2019ApJ...875...63M", "1804.05873"]
 bibcode: "2019ApJ...875...63M"
 arxiv: "1804.05873"

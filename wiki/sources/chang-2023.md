@@ -2,7 +2,8 @@
 type: Source
 title: "Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints"
 description: "Joint cross-correlation analysis of DES Year 3 galaxy clustering and cosmic shear with SPT and Planck CMB lensing, including systematics validation across MagLim and redMaGiC lens samples."
-tags: ["cosmology", "cmb-lensing", "weak-lensing"]
+tags: ["cosmology", "cmb-lensing", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2023PhRvD.107b3530C", "2203.12440"]
 bibcode: "2023PhRvD.107b3530C"
 arxiv: "2203.12440"

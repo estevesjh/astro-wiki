@@ -2,7 +2,8 @@
 type: Source
 title: "Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters"
 description: "Introduces the stellar-mass-based cluster mass proxy mu_star for DES Year 1 redMaPPer clusters and calibrates its X-ray temperature scaling relation and inferred total-mass scatter against archival Chandra and XMM-Newton observations."
-tags: ["cluster-cosmology", "mass-proxy", "stellar-mass"]
+tags: ["cluster-cosmology", "mass-proxy", "stellar-mass", "author-selection"]
+author_selection: true
 aliases: ["2020MNRAS.493.4591P", "1903.08813"]
 bibcode: "2020MNRAS.493.4591P"
 arxiv: "1903.08813"

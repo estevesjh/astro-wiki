@@ -2,7 +2,8 @@
 type: Source
 title: "Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties"
 description: "Develops a Fourier-space joint framework combining cluster number counts, cluster clustering, and stacked weak lensing from a single background source galaxy population to self-calibrate source redshift uncertainties and cluster mass-observable relations for dark energy and primordial non-Gaussianity constraints."
-tags: ["cluster-cosmology", "weak-lensing", "self-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "self-calibration", "author-selection"]
+author_selection: true
 aliases: ["2011PhRvD..83b3008O", "1010.0744"]
 bibcode: "2011PhRvD..83b3008O"
 arxiv: "1010.0744"

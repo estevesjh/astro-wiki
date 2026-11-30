@@ -2,7 +2,8 @@
 type: Source
 title: "Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements"
 description: "Joint mass calibration and cosmological analysis of 100 SPT-SZ galaxy clusters using 63 velocity dispersion and 16 X-ray Y_X measurements."
-tags: ["cluster-cosmology", "sz-clusters", "mass-calibration"]
+tags: ["cluster-cosmology", "sz-clusters", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2015ApJ...799..214B", "1407.2942"]
 bibcode: "2015ApJ...799..214B"
 arxiv: "1407.2942"

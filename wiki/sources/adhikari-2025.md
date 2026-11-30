@@ -2,7 +2,8 @@
 type: Source
 title: "Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey"
 description: "Constrains elastic (sigma/m < 1.05 cm^2/g at 95% CL) and dissipative self-interacting dark matter models using DES Y3 weak lensing around 908 ACT DR5 SZ-selected galaxy clusters."
-tags: ["dark-matter", "weak-lensing", "galaxy-clusters"]
+tags: ["dark-matter", "weak-lensing", "galaxy-clusters", "author-selection"]
+author_selection: true
 aliases: ["2025ApJ...983...50A", "2401.05788"]
 bibcode: "2025ApJ...983...50A"
 arxiv: "2401.05788"

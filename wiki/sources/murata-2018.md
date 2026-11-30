@@ -2,7 +2,8 @@
 type: Source
 title: "Constraints on the Mass-Richness Relation from the Abundance and Weak Lensing of SDSS Clusters"
 description: "Forward-models the optical mass-richness distribution P(ln lambda | M) for 8,312 SDSS redMaPPer clusters using an N-body halo emulator and joint abundance plus stacked weak-lensing measurements under a Planck cosmology."
-tags: ["cluster-cosmology", "mass-richness-relation", "weak-lensing"]
+tags: ["cluster-cosmology", "mass-richness-relation", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2018ApJ...854..120M", "1707.01907"]
 bibcode: "2018ApJ...854..120M"
 arxiv: "1707.01907"

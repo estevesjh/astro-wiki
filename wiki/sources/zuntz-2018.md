@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 results: weak lensing shape catalogues"
 description: "Presents and validates two independent Dark Energy Survey Year 1 weak lensing shape catalogues (METACALIBRATION with 34.8 million galaxies and IM3SHAPE with 21.9 million galaxies) over 1500 deg^2."
-tags: ["weak-lensing", "shape-catalogues", "shear-calibration"]
+tags: ["weak-lensing", "shape-catalogues", "shear-calibration", "author-selection"]
+author_selection: true
 aliases: ["2018MNRAS.481.1149Z", "1708.01533"]
 bibcode: "2018MNRAS.481.1149Z"
 arxiv: "1708.01533"

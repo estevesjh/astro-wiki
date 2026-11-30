@@ -2,7 +2,8 @@
 type: Source
 title: "The universality of the virial halo mass function and models for non-universality of other halo definitions"
 description: "Uses the Le SBARBINE N-body simulation suite to show that the spherical-overdensity halo mass function is nearly universal across redshift and cosmology when haloes are defined at the virial overdensity and parametrized by $\\nu$, while other overdensity definitions exhibit non-universality that can be modeled via halo density profiles."
-tags: ["cosmology", "halo-mass-function", "n-body-simulations"]
+tags: ["cosmology", "halo-mass-function", "n-body-simulations", "author-selection"]
+author_selection: true
 aliases: ["2016MNRAS.456.2486D", "1507.05627"]
 bibcode: "2016MNRAS.456.2486D"
 arxiv: "1507.05627"

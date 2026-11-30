@@ -2,7 +2,8 @@
 type: Source
 title: "Cluster mass calibration at high redshift: HST weak lensing analysis of 13 distant galaxy clusters from the South Pole Telescope Sunyaev-Zel'dovich Survey"
 description: "HST/ACS weak gravitational lensing mass calibration of 13 high-redshift (z_median = 0.88) SPT-SZ galaxy clusters using CANDELS/HUDF source redshift distributions and Chandra X-ray temperatures."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2018MNRAS.474.2635S", "1611.03866"]
 bibcode: "2018MNRAS.474.2635S"
 arxiv: "1611.03866"

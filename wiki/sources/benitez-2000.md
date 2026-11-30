@@ -2,7 +2,8 @@
 type: Source
 title: "Bayesian Photometric Redshift Estimation"
 description: "Introduces the Bayesian Photometric Redshift (BPZ) method, combining template SED likelihoods with calibrated magnitude-type-redshift priors and Bayesian marginalization to resolve color-redshift degeneracies and quantify redshift reliability."
-tags: ["astrophysics", "photometric-redshifts", "bayesian-inference"]
+tags: ["astrophysics", "photometric-redshifts", "bayesian-inference", "author-selection"]
+author_selection: true
 aliases: ["2000ApJ...536..571B", "astro-ph/9811189"]
 bibcode: "2000ApJ...536..571B"
 arxiv: "astro-ph/9811189"

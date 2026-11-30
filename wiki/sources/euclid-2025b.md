@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation: LXVI. Impact of line-of-sight projections on the covariance between galaxy cluster multi-wavelength observable properties: insights from hydrodynamic simulations"
 description: "Quantifies how line-of-sight projections and NFW profile deviations affect the scatter, skewness, and multi-wavelength observable covariance of Euclid-like galaxy clusters in Magneticum hydrodynamic simulations."
-tags: ["cluster-cosmology", "projection-effects", "hydrodynamic-simulations"]
+tags: ["cluster-cosmology", "projection-effects", "hydrodynamic-simulations", "author-selection"]
+author_selection: true
 aliases: ["2025A&A...695A.282E", "2412.00191"]
 bibcode: "2025A&A...695A.282E"
 arxiv: "2412.00191"

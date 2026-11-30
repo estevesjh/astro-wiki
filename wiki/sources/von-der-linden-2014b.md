@@ -2,7 +2,8 @@
 type: Source
 title: "Robust weak-lensing mass calibration of Planck galaxy clusters"
 description: "Compares Planck Sunyaev-Zel'dovich cluster masses against Weighing the Giants weak-lensing masses for up to 38 clusters, finding a lower mass ratio (1-b ≈ 0.69-0.70) that alleviates the Planck CMB-cluster tension."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2014MNRAS.443.1973V", "1402.2670"]
 bibcode: "2014MNRAS.443.1973V"
 arxiv: "1402.2670"

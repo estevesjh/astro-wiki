@@ -2,7 +2,8 @@
 type: Source
 title: "Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck"
 description: "Forward-modeling optical cluster selection in Planck-cosmology AbacusSummit simulations using an HOD and weighted counts-in-cylinders richness proxy resolves the 5.6-sigma DES-Y1 cluster tension with Planck."
-tags: ["cluster-cosmology", "weak-lensing", "projection-effects"]
+tags: ["cluster-cosmology", "weak-lensing", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["2024PhRvL.133v1002S", "2310.03944"]
 bibcode: "2024PhRvL.133v1002S"
 arxiv: "2310.03944"

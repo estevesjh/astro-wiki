@@ -2,7 +2,8 @@
 type: Source
 title: "AMICO galaxy clusters in KiDS-DR3: weak lensing mass calibration"
 description: "First weak-lensing mass calibration of AMICO-detected galaxy clusters in KiDS-DR3 data across 0.1 <= z < 0.6, establishing scaling relations for both AMICO amplitude A and richness lambda*."
-tags: ["weak-lensing", "cluster-cosmology", "mass-calibration"]
+tags: ["weak-lensing", "cluster-cosmology", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.484.1598B", "1810.02827"]
 bibcode: "2019MNRAS.484.1598B"
 arxiv: "1810.02827"

@@ -2,7 +2,8 @@
 type: Source
 title: "Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters"
 description: "Weak gravitational lensing mass calibration of 32 SPT-SZ clusters using Magellan/Megacam and HST observations to constrain SZE, M_gas, and Y_X mass-observable scaling relations with 5.4%-5.6% systematic mass uncertainty."
-tags: ["cluster-cosmology", "weak-lensing", "scaling-relations"]
+tags: ["cluster-cosmology", "weak-lensing", "scaling-relations", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.483.2871D", "1711.05344"]
 bibcode: "2019MNRAS.483.2871D"
 arxiv: "1711.05344"

@@ -2,7 +2,8 @@
 type: Source
 title: "Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data"
 description: "Constrains interacting dark matter–dark radiation (ETHOS n=0) models using 1,005 SPT tSZE-selected galaxy clusters with DES Y3 and HST weak-lensing mass calibration, tightening upper limits on the dark radiation temperature ratio."
-tags: ["cluster-cosmology", "interacting-dark-matter", "weak-lensing"]
+tags: ["cluster-cosmology", "interacting-dark-matter", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2025PhRvD.111h3543M", "2411.19911"]
 bibcode: "2025PhRvD.111h3543M"
 arxiv: "2411.19911"

@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies"
 description: "Calibration of a semi-analytical halo linear bias model based on peak-background split and fixed-and-paired N-body simulations for Euclid galaxy cluster counts and clustering in Λ(ν)CDM cosmologies."
-tags: ["cluster-cosmology", "halo-bias", "n-body-simulations"]
+tags: ["cluster-cosmology", "halo-bias", "n-body-simulations", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...691A..62E", "2409.01877"]
 bibcode: "2024A&A...691A..62E"
 arxiv: "2409.01877"

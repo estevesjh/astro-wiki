@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid: Modelling observational effects in cluster counts and cluster clustering"
 description: "Quantifies the impact of redshift-space distortions, photometric redshift uncertainties, and mass-richness scatter on Euclid-like galaxy cluster number counts, clustering, and their joint cosmological constraints."
-tags: ["cluster-cosmology", "euclid", "cluster-clustering", "number-counts"]
+tags: ["cluster-cosmology", "euclid", "cluster-clustering", "number-counts", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...709A.102F", "2510.13509"]
 bibcode: "2026A&A...709A.102F"
 arxiv: "2510.13509"

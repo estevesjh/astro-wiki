@@ -2,7 +2,8 @@
 type: Source
 title: "Substructure in redMaPPer clusters and its impact on X-ray morphology and scaling relations"
 description: "Quantifies optical substructure in DESI Legacy Survey redMaPPer clusters using HDBSCAN and demonstrates its correlation with eRASS1 X-ray morphological disturbance and redshift-dependent L_X-lambda scaling relation scatter."
-tags: ["cluster-cosmology", "substructure", "x-ray-morphology"]
+tags: ["cluster-cosmology", "substructure", "x-ray-morphology", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...710A..57T", "2604.25770"]
 bibcode: "2026A&A...710A..57T"
 arxiv: "2604.25770"

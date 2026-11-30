@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 6 Results: Point-Spread Function Modeling"
 description: "Presents the DES Year 6 point-spread function modeling using Piff with Gaia/IR star selection, linear color-dependent interpolation, and fourth-order moment diagnostics."
-tags: ["weak-lensing", "psf-modeling", "des-y6"]
+tags: ["weak-lensing", "psf-modeling", "des-y6", "author-selection"]
+author_selection: true
 aliases: ["2025OJAp....8E..26S", "2501.05781"]
 bibcode: "2025OJAp....8E..26S"
 arxiv: "2501.05781"

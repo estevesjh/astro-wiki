@@ -3,9 +3,10 @@
 #   python3 .agents/skills/llm-wiki/scripts/wiki.py flag --sync
 # You can also toggle `author_selection: true` / `#author-selection` directly in Obsidian.
 
-authors:
-  - Esteves
-include_dev_notes: true
-include_pilot: true
+selection_files:
+  - selection_200.md
+authors: []
+include_dev_notes: false
+include_pilot: false
 papers: []
 exclude: []

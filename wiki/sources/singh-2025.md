@@ -2,7 +2,8 @@
 type: Source
 title: "Galaxy cluster matter profiles: I. Self-similarity, mass calibration, and observable-mass relation validation employing cluster mass posteriors"
 description: "Demonstrates approximate self-similarity in simulated and observed galaxy cluster matter profiles and introduces a Bayesian weak-lensing mass calibration method using average rescaled profiles and cluster mass posteriors for 698 SPT×DES clusters."
-tags: ["cluster-cosmology", "weak-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2025A&A...695A..49S", "2407.10961"]
 bibcode: "2025A&A...695A..49S"
 arxiv: "2407.10961"

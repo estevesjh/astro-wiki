@@ -2,7 +2,8 @@
 type: Source
 title: "The RedMaPPer Galaxy Cluster Catalog From DES Science Verification Data"
 description: "Presents updates to the redMaPPer cluster finder (v6.3) and applies it to 150 deg^2 of DES Science Verification data and SDSS DR8, delivering locally volume-limited catalogs with validated photo-z, richness-mass scatter, and centering performance."
-tags: ["cluster-cosmology", "redmapper", "des-sv"]
+tags: ["cluster-cosmology", "redmapper", "des-sv", "author-selection"]
+author_selection: true
 aliases: ["2016ApJS..224....1R", "1601.00621"]
 bibcode: "2016ApJS..224....1R"
 arxiv: "1601.00621"

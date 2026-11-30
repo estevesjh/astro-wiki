@@ -2,7 +2,8 @@
 type: Source
 title: "The DECADE cosmic shear project II: photometric redshift calibration of the source galaxy sample"
 description: "Photometric redshift calibration of 107 million galaxies in the DECADE weak lensing catalog across four tomographic bins using SOMPZ, Balrog synthetic source injection, and clustering-redshift cross-validation."
-tags: ["weak-lensing", "photometric-redshifts", "cosmic-shear"]
+tags: ["weak-lensing", "photometric-redshifts", "cosmic-shear", "author-selection"]
+author_selection: true
 aliases: ["2025OJAp....846159A", "2502.17675"]
 bibcode: "2025OJAp....846159A"
 arxiv: "2502.17675"

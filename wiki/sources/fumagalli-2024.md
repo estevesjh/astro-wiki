@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS"
 description: "Joint cosmological and scaling-relation analysis of SDSS DR8 redMaPPer clusters combining number counts, weak lensing masses, and the real-space 2-point correlation function to break the Omega_m-sigma_8 degeneracy."
-tags: ["cluster-cosmology", "cluster-clustering", "weak-lensing"]
+tags: ["cluster-cosmology", "cluster-clustering", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...682A.148F", "2310.09146"]
 bibcode: "2024A&A...682A.148F"
 arxiv: "2310.09146"

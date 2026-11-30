@@ -2,7 +2,8 @@
 type: Source
 title: "redMaPPer - IV. Photometric membership identification of red cluster galaxies with 1 per cent precision"
 description: "Validates and calibrates redMaPPer photometric membership probabilities against SDSS and GAMA spectroscopy, correcting for blue galaxies, photometric noise bias in chi-squared, and line-of-sight projection effects."
-tags: ["cluster-cosmology", "redmapper", "projection-effects"]
+tags: ["cluster-cosmology", "redmapper", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["2015MNRAS.453...38R", "1410.1193"]
 bibcode: "2015MNRAS.453...38R"
 arxiv: "1410.1193"

@@ -2,7 +2,8 @@
 type: Source
 title: "Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts"
 description: "Cosmological constraints from 439 Planck full-mission Sunyaev-Zeldovich galaxy clusters using a 2D redshift–signal-to-noise likelihood and weak-lensing and CMB-lensing mass bias priors."
-tags: ["cluster-cosmology", "sunyaev-zeldovich", "mass-calibration"]
+tags: ["cluster-cosmology", "sunyaev-zeldovich", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2016A&A...594A..24P", "1502.01597"]
 bibcode: "2016A&A...594A..24P"
 arxiv: "1502.01597"

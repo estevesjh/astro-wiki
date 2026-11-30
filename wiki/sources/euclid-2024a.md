@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. XXXII. Evaluating the weak-lensing cluster mass biases using the Three Hundred Project hydrodynamical simulations"
 description: "Quantifies weak-lensing cluster mass biases, triaxiality-driven scatter, and redshift evolution for Euclid using projected truncated NFW fits to The Three Hundred hydrodynamical simulations."
-tags: ["weak-lensing", "cluster-cosmology", "hydrodynamical-simulations"]
+tags: ["weak-lensing", "cluster-cosmology", "hydrodynamical-simulations", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...681A..67E", "2302.00687"]
 bibcode: "2024A&A...681A..67E"
 arxiv: "2302.00687"

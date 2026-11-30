@@ -2,7 +2,8 @@
 type: Source
 title: "Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation"
 description: "Updates the baryonic correction (BC) model to displace N-body simulation particles using X-ray-calibrated gas, stellar, and collisionless matter profiles, predicting 10–25% baryonic suppression in the matter power spectrum and weak-lensing shear observables."
-tags: ["weak-lensing", "baryonic-effects", "halo-model"]
+tags: ["weak-lensing", "baryonic-effects", "halo-model", "author-selection"]
+author_selection: true
 aliases: ["2019JCAP...03..020S", "1810.08629"]
 bibcode: "2019JCAP...03..020S"
 arxiv: "1810.08629"

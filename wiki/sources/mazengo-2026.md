@@ -2,7 +2,8 @@
 type: Source
 title: "What's missing in AGN feedback: Lessons learnt from Magneticum, IllustrisTNG, and Simba"
 description: "Confronts Magneticum, IllustrisTNG100, and SIMBA against MaNGA galaxy demographics, multi-wavelength AGN activity, and eROSITA/kSZ hot gas fractions, revealing a persistent trade-off between matching halo gas depletion and avoiding galaxy over-quenching."
-tags: ["galaxy-evolution", "agn-feedback", "hydrodynamical-simulations"]
+tags: ["galaxy-evolution", "agn-feedback", "hydrodynamical-simulations", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...713A.292M", "2607.21140"]
 bibcode: "2026A&A...713A.292M"
 arxiv: "2607.21140"

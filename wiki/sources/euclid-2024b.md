@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. XXXIX. The effect of baryons on the halo mass function"
 description: "Presents a two-parameter quasi-adiabatic baryonic correction model for cluster virial masses that achieves 1% relative accuracy and forecasts its impact on Euclid cluster count constraints."
-tags: ["cluster-cosmology", "baryonic-feedback", "halo-mass-function"]
+tags: ["cluster-cosmology", "baryonic-feedback", "halo-mass-function", "author-selection"]
+author_selection: true
 aliases: ["2024A&A...685A.109E", "2311.01465"]
 bibcode: "2024A&A...685A.109E"
 arxiv: "2311.01465"

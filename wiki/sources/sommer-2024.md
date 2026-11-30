@@ -2,7 +2,8 @@
 type: Source
 title: "Weak lensing mass bias and the alignment of center proxies"
 description: "Tests weak lensing cluster mass bias from ICM-based (SZE and X-ray) center proxies against randomized miscentring distributions using 825 projected Magneticum halos at z = 0.67."
-tags: ["weak-lensing", "miscentering", "cluster-cosmology"]
+tags: ["weak-lensing", "miscentering", "cluster-cosmology", "author-selection"]
+author_selection: true
 aliases: ["2024MNRAS.532.3359S", "2306.13187"]
 bibcode: "2024MNRAS.532.3359S"
 arxiv: "2306.13187"

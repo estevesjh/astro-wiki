@@ -2,7 +2,8 @@
 type: Source
 title: "X-ray Properties of SPT Selected Galaxy Clusters at 0.2<z<1.5 Observed with XMM-Newton"
 description: "Measurements of X-ray ICM observables (L_X, M_ICM, T_X, Y_X) and their mass and redshift scaling relations for 59 SPT-SZ selected clusters at 0.20 < z < 1.5 observed with XMM-Newton."
-tags: ["cluster-cosmology", "x-ray-scaling-relations", "sz-clusters"]
+tags: ["cluster-cosmology", "x-ray-scaling-relations", "sz-clusters", "author-selection"]
+author_selection: true
 aliases: ["2019ApJ...871...50B", "1807.02556"]
 bibcode: "2019ApJ...871...50B"
 arxiv: "1807.02556"

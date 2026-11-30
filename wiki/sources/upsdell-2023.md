@@ -2,7 +2,8 @@
 type: Source
 title: "The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue"
 description: "Cross-matches DES Year 3 redMaPPer clusters against XMM Cluster Survey (XCS) detections over 57.4 deg^2 to test low-richness completeness and compare optical vs. X-ray scaling relations."
-tags: ["cluster-cosmology", "scaling-relations", "x-ray-optical-crossmatch"]
+tags: ["cluster-cosmology", "scaling-relations", "x-ray-optical-crossmatch", "author-selection"]
+author_selection: true
 aliases: ["2023MNRAS.522.5267U", "2304.13570"]
 bibcode: "2023MNRAS.522.5267U"
 arxiv: "2304.13570"

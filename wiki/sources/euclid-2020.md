@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. VII. Forecast validation for Euclid cosmological probes"
 description: "Presents validated Fisher matrix cosmological forecasts, code-comparison benchmarks, and reference matrices for Euclid galaxy clustering, weak lensing, and their cross-correlation."
-tags: ["cosmology", "forecasts", "weak-lensing", "galaxy-clustering"]
+tags: ["cosmology", "forecasts", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2020A&A...642A.191E", "1910.09273"]
 bibcode: "2020A&A...642A.191E"
 arxiv: "1910.09273"

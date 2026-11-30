@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey"
 description: "Derives cosmological constraints on LCDM, neutrino mass, relativistic species, and dark energy from tSZ-selected galaxy clusters in the 2500 deg^2 SPT-SZ survey calibrated with Chandra X-ray and weak-lensing mass priors."
-tags: ["cluster-cosmology", "sz-clusters", "mass-calibration"]
+tags: ["cluster-cosmology", "sz-clusters", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2016ApJ...832...95D", "1603.06522"]
 bibcode: "2016ApJ...832...95D"
 arxiv: "1603.06522"

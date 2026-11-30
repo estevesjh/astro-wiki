@@ -2,7 +2,8 @@
 type: Source
 title: "HSC-XXL: Baryon budget of the 136 XXL groups and clusters"
 description: "Joint Bayesian multivariate scaling-relation and baryon-budget analysis of 136 X-ray-selected XXL groups and clusters combining HSC-SSP weak-lensing masses, XMM-Newton gas masses, and HSC/SDSS stellar masses."
-tags: ["galaxy-clusters", "baryon-budget", "weak-lensing"]
+tags: ["galaxy-clusters", "baryon-budget", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2022PASJ...74..175A", "2111.10080"]
 bibcode: "2022PASJ...74..175A"
 arxiv: "2111.10080"

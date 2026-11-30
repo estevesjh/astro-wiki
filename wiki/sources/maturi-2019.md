@@ -2,7 +2,8 @@
 type: Source
 title: "AMICO galaxy clusters in KiDS-DR3: sample properties and selection function"
 description: "Presents the AMICO galaxy cluster catalog of 7988 candidates at 0.1 < z < 0.8 in KiDS-DR3 without color selection, along with data-driven mock catalogs for model-independent purity, completeness, and uncertainty characterization."
-tags: ["cluster-cosmology", "optical-cluster-finder", "selection-function"]
+tags: ["cluster-cosmology", "optical-cluster-finder", "selection-function", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.485..498M", "1810.02811"]
 bibcode: "2019MNRAS.485..498M"
 arxiv: "1810.02811"

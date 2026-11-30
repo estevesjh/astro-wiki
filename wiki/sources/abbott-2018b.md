@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing"
 description: "Joint analysis of galaxy clustering and weak gravitational lensing from Dark Energy Survey Year 1 data, yielding competitive and statistically consistent LCDM and wCDM constraints with Planck CMB, BAO, and supernovae."
-tags: ["cosmology", "weak-lensing", "galaxy-clustering"]
+tags: ["cosmology", "weak-lensing", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2018PhRvD..98d3526A", "1708.01530"]
 bibcode: "2018PhRvD..98d3526A"
 arxiv: "1708.01530"

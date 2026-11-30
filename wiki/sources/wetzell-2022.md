@@ -2,7 +2,8 @@
 type: Source
 title: "Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue"
 description: "Measures spectroscopic velocity dispersions for 126 DES Y3 redMaPPer clusters, revealing a bimodal velocity dispersion–richness relation driven by high-velocity-dispersion outliers from line-of-sight projection effects at low richness and high redshift."
-tags: ["cluster-cosmology", "velocity-dispersion", "projection-effects"]
+tags: ["cluster-cosmology", "velocity-dispersion", "projection-effects", "author-selection"]
+author_selection: true
 aliases: ["2022MNRAS.514.4696W", "2107.07631"]
 bibcode: "2022MNRAS.514.4696W"
 arxiv: "2107.07631"

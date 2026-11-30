@@ -2,7 +2,8 @@
 type: Source
 title: "Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback"
 description: "Joint analysis of DES Y3 cosmic shear and ACT DR5 + BOSS CMASS kinetic Sunyaev-Zel'dovich measurements using baryonification to constrain S8, matter power spectrum suppression, and halo baryon/gas fractions."
-tags: ["cosmology", "baryonic-feedback", "weak-lensing"]
+tags: ["cosmology", "baryonic-feedback", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2024MNRAS.534..655B", "2404.06098"]
 bibcode: "2024MNRAS.534..655B"
 arxiv: "2404.06098"

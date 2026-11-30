@@ -2,7 +2,8 @@
 type: Source
 title: "Weak-lensing mass calibration of redMaPPer galaxy clusters in Dark Energy Survey Science Verification data"
 description: "Blinded stacked weak-lensing mass calibration of over 8,000 redMaPPer galaxy clusters in Dark Energy Survey Science Verification data across 5 <= lambda <= 180 and 0.2 <= z <= 0.8."
-tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation"]
+tags: ["cluster-cosmology", "weak-lensing", "mass-richness-relation", "author-selection"]
+author_selection: true
 aliases: ["2017MNRAS.469.4899M", "1610.06890"]
 bibcode: "2017MNRAS.469.4899M"
 arxiv: "1610.06890"

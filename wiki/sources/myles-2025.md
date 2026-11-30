@@ -2,7 +2,8 @@
 type: Source
 title: "Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI"
 description: "Uses DESI DR2 and SDSS DR17 spectroscopy of SDSS DR8 redMaPPer clusters to measure richness-, redshift-, and luminosity-dependent projection effects and the richness–velocity dispersion scaling relation."
-tags: ["cluster-cosmology", "projection-effects", "spectroscopy"]
+tags: ["cluster-cosmology", "projection-effects", "spectroscopy", "author-selection"]
+author_selection: true
 aliases: ["2025MNRAS.544.2080M", "2506.06249"]
 bibcode: "2025MNRAS.544.2080M"
 arxiv: "2506.06249"

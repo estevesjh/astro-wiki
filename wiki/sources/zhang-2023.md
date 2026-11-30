@@ -2,7 +2,8 @@
 type: Source
 title: "Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses"
 description: "Quantifies redMaPPer triaxiality orientation selection bias, richness boosting, and stacked weak-lensing mass bias (1-5%) in Buzzard simulations, confirming triaxiality alone does not resolve the DES Y1 low-richness tension."
-tags: ["cluster-cosmology", "triaxiality", "weak-lensing"]
+tags: ["cluster-cosmology", "triaxiality", "weak-lensing", "author-selection"]
+author_selection: true
 aliases: ["2023MNRAS.523.1994Z", "2202.08211"]
 bibcode: "2023MNRAS.523.1994Z"
 arxiv: "2202.08211"

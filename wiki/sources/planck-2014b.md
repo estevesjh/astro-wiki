@@ -2,7 +2,8 @@
 type: Source
 title: "Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts"
 description: "Derives cosmological constraints on sigma_8, Omega_m, and neutrino mass from 189 S/N > 7 Planck Sunyaev-Zeldovich clusters and highlights tension with Planck primary CMB anisotropies."
-tags: ["cluster-cosmology", "sz-cluster-counts", "s8-tension"]
+tags: ["cluster-cosmology", "sz-cluster-counts", "s8-tension", "author-selection"]
+author_selection: true
 aliases: ["2014A&A...571A..20P", "1303.5080"]
 bibcode: "2014A&A...571A..20P"
 arxiv: "1303.5080"

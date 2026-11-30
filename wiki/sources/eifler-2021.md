@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmology with the Roman Space Telescope - multiprobe strategies"
 description: "Simulates the joint cosmological constraining power of the WFIRST (Roman) High Latitude Survey across weak lensing, galaxy clustering, galaxy clusters, BAO/RSD, and SNIa, finding a combined dark energy FoM > 300 without external datasets."
-tags: ["cosmology", "weak-lensing", "multi-probe"]
+tags: ["cosmology", "weak-lensing", "multi-probe", "author-selection"]
+author_selection: true
 aliases: ["2021MNRAS.507.1746E", "2004.05271"]
 bibcode: "2021MNRAS.507.1746E"
 arxiv: "2004.05271"

@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid: I. Overview of the Euclid mission"
 description: "Overview of the ESA Euclid mission, its VIS and NISP instruments, survey architecture, commissioning results, and cosmological and legacy science objectives."
-tags: ["cosmology", "euclid", "weak-lensing", "galaxy-clustering", "space-mission"]
+tags: ["cosmology", "euclid", "weak-lensing", "galaxy-clustering", "space-mission", "author-selection"]
+author_selection: true
 aliases: ["2025A&A...697A...1E", "2405.13491"]
 bibcode: "2025A&A...697A...1E"
 arxiv: "2405.13491"

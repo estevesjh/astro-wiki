@@ -2,7 +2,8 @@
 type: Source
 title: "Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology"
 description: "Calibrates the halo mass function for spherical overdensity masses using the hydrodynamical and dark-matter-only Magneticum simulations, quantifying baryonic suppression and its impact on SPT, Planck, and eROSITA cluster cosmology."
-tags: ["cluster-cosmology", "halo-mass-function", "baryonic-physics"]
+tags: ["cluster-cosmology", "halo-mass-function", "baryonic-physics", "author-selection"]
+author_selection: true
 aliases: ["2016MNRAS.456.2361B", "1502.07357"]
 bibcode: "2016MNRAS.456.2361B"
 arxiv: "1502.07357"

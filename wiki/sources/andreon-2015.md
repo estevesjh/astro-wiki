@@ -2,7 +2,8 @@
 type: Source
 title: "Making the observational parsimonious richness a working mass proxy"
 description: "Calibrates the optical richness-mass scaling relation using 39 HECS clusters with caustic masses and introduces an iterative aperture estimation method achieving 0.16 dex total mass scatter."
-tags: ["cluster-cosmology", "mass-richness-relation", "cluster-richness"]
+tags: ["cluster-cosmology", "mass-richness-relation", "cluster-richness", "author-selection"]
+author_selection: true
 aliases: ["2015A&A...582A.100A", "1509.00589"]
 bibcode: "2015A&A...582A.100A"
 arxiv: "1509.00589"

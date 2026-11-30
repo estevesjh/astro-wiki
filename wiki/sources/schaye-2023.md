@@ -2,7 +2,8 @@
 type: Source
 title: "The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys"
 description: "Introduces the Virgo Consortium's FLAMINGO suite of large-volume cosmological hydrodynamical simulations calibrated via machine learning to the low-redshift galaxy stellar mass function and cluster gas fractions."
-tags: ["cosmology", "hydrodynamical-simulations", "galaxy-clusters"]
+tags: ["cosmology", "hydrodynamical-simulations", "galaxy-clusters", "author-selection"]
+author_selection: true
 aliases: ["2023MNRAS.526.4978S", "2306.04024"]
 bibcode: "2023MNRAS.526.4978S"
 arxiv: "2306.04024"

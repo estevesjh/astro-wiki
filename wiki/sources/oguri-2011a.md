@@ -2,7 +2,8 @@
 type: Source
 title: "Detailed cluster lensing profiles at large radii and the impact on cluster weak lensing studies"
 description: "Calibrates a smoothly truncated NFW (BMO) plus 2-halo analytic cluster lensing model against 1000 ray-tracing simulations and quantifies mass, concentration, and peak-SNR biases from assuming an untruncated NFW profile."
-tags: ["weak-lensing", "halo-model", "cluster-cosmology"]
+tags: ["weak-lensing", "halo-model", "cluster-cosmology", "author-selection"]
+author_selection: true
 aliases: ["2011MNRAS.414.1851O", "1101.0650"]
 bibcode: "2011MNRAS.414.1851O"
 arxiv: "1101.0650"

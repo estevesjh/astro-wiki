@@ -2,7 +2,8 @@
 type: Source
 title: "A new method to assign galaxy cluster membership using photometric redshifts"
 description: "Introduces a non-parametric Bayesian method using photometric redshifts, galaxy magnitudes, and cluster-centric distances to assign galaxy cluster membership probabilities and estimate richness across z = 0.05–2.58 and halo masses 10^{13.29–14.80} M_sun."
-tags: ["cluster-cosmology", "photometric-redshifts", "cluster-membership"]
+tags: ["cluster-cosmology", "photometric-redshifts", "cluster-membership", "author-selection"]
+author_selection: true
 aliases: ["2016A&A...595A.111C", "1606.08744"]
 bibcode: "2016A&A...595A.111C"
 arxiv: "1606.08744"

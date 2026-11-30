@@ -2,7 +2,8 @@
 type: Source
 title: "Detection of CMB-Cluster Lensing using Polarization Data from SPTpol"
 description: "Reports the first detection of CMB-cluster lensing in polarization data by stacking rotated SPTpol Stokes Q and U maps at the locations of DES redMaPPer galaxy clusters."
-tags: ["cluster-cosmology", "cmb-lensing", "polarization"]
+tags: ["cluster-cosmology", "cmb-lensing", "polarization", "author-selection"]
+author_selection: true
 aliases: ["2019PhRvL.123r1301R", "1907.08605"]
 bibcode: "2019PhRvL.123r1301R"
 arxiv: "1907.08605"

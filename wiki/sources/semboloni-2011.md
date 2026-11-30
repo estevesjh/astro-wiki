@@ -2,7 +2,8 @@
 type: Source
 title: "Quantifying the effect of baryon physics on weak lensing tomography"
 description: "Quantifies biases in cosmic shear cosmological constraints from baryonic feedback in OWLS hydrodynamic simulations and demonstrates a halo-model correction calibrated on gas and stellar fractions."
-tags: ["cosmology", "weak-lensing", "baryonic-feedback"]
+tags: ["cosmology", "weak-lensing", "baryonic-feedback", "author-selection"]
+author_selection: true
 aliases: ["2011MNRAS.417.2020S", "1105.1075"]
 bibcode: "2011MNRAS.417.2020S"
 arxiv: "1105.1075"

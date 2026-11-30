@@ -2,7 +2,8 @@
 type: Source
 title: "Galaxy Clusters Discovered via the Sunyaev-Zel'dovich Effect in the 2500-Square-Degree SPT-SZ Survey"
 description: "Presents the complete Sunyaev-Zel'dovich-selected galaxy cluster catalog from the 2500-square-degree SPT-SZ survey, including optical/NIR confirmations, redshifts, and mass estimates."
-tags: ["cluster-cosmology", "sunyaev-zeldovich", "spt-sz"]
+tags: ["cluster-cosmology", "sunyaev-zeldovich", "spt-sz", "author-selection"]
+author_selection: true
 aliases: ["2015ApJS..216...27B", "1409.0850"]
 bibcode: "2015ApJS..216...27B"
 arxiv: "1409.0850"

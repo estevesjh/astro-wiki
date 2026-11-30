@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation: LXV. Determining the weak lensing mass accuracy and precision for galaxy clusters"
 description: "Quantifies the intrinsic bias, scatter, and systematic error budget of Euclid weak lensing cluster mass measurements using the COMB-CL pipeline on 6155 simulated DEMNUni-Cov clusters."
-tags: ["cluster-cosmology", "weak-lensing", "euclid"]
+tags: ["cluster-cosmology", "weak-lensing", "euclid", "author-selection"]
+author_selection: true
 aliases: ["2025A&A...695A.280E", "2409.02783"]
 bibcode: "2025A&A...695A.280E"
 arxiv: "2409.02783"

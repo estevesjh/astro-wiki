@@ -2,7 +2,8 @@
 type: Source
 title: "Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline"
 description: "Introduces the parallelized MATCha pipeline for archival Chandra X-ray follow-up of 863 SDSS DR8 redMaPPer clusters, measuring T_X-lambda and L_X-lambda scaling relations and characterizing redMaPPer miscentering."
-tags: ["cluster-cosmology", "x-ray-follow-up", "scaling-relations"]
+tags: ["cluster-cosmology", "x-ray-follow-up", "scaling-relations", "author-selection"]
+author_selection: true
 aliases: ["2019ApJS..244...22H", "1808.06637"]
 bibcode: "2019ApJS..244...22H"
 arxiv: "1808.06637"

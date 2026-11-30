@@ -2,7 +2,8 @@
 type: Source
 title: "Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing"
 description: "Quantifies the bias in weak lensing cluster mass estimates caused by diffuse intracluster light contaminating the photometry and photometric redshifts of background source galaxies."
-tags: ["weak-lensing", "intracluster-light", "photometric-redshifts"]
+tags: ["weak-lensing", "intracluster-light", "photometric-redshifts", "author-selection"]
+author_selection: true
 aliases: ["2019MNRAS.488.4389G", "1809.04599"]
 bibcode: "2019MNRAS.488.4389G"
 arxiv: "1809.04599"

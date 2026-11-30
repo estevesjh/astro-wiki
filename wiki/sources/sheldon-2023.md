@@ -2,7 +2,8 @@
 type: Source
 title: "Metadetection Weak Lensing for the Vera C. Rubin Observatory"
 description: "Implementation and simulation-based validation of the metadetection weak lensing shear measurement algorithm using LSST Science Pipelines data structures and realistic image artifacts."
-tags: ["weak-lensing", "shear-measurement", "rubin-lsst"]
+tags: ["weak-lensing", "shear-measurement", "rubin-lsst", "author-selection"]
+author_selection: true
 aliases: ["2023OJAp....6E..17S", "2303.03947"]
 bibcode: "2023OJAp....6E..17S"
 arxiv: "2303.03947"

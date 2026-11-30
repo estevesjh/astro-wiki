@@ -2,7 +2,8 @@
 type: Source
 title: "First results from the IllustrisTNG simulations: matter and galaxy clustering"
 description: "Uses the IllustrisTNG cosmological hydrodynamical simulations (TNG300 and TNG100) to quantify non-linear matter and galaxy clustering, baryonic back-reaction on power spectra, galaxy/halo bias evolution, and scale-dependent bias impacts on baryon acoustic oscillations."
-tags: ["cosmology", "hydrodynamical-simulations", "galaxy-clustering"]
+tags: ["cosmology", "hydrodynamical-simulations", "galaxy-clustering", "author-selection"]
+author_selection: true
 aliases: ["2018MNRAS.475..676S", "1707.03397"]
 bibcode: "2018MNRAS.475..676S"
 arxiv: "1707.03397"

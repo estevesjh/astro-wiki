@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey"
 description: "Jointly constrains cosmological parameters and SZ/X-ray observable-mass scaling relations using 18 SPT-SZ clusters (z > 0.3) from 178 deg^2, 14 with Chandra or XMM-Newton X-ray follow-up."
-tags: ["cluster-cosmology", "sz-effect", "x-ray-calibration"]
+tags: ["cluster-cosmology", "sz-effect", "x-ray-calibration", "author-selection"]
+author_selection: true
 aliases: ["2013ApJ...763..147B", "1112.5435"]
 bibcode: "2013ApJ...763..147B"
 arxiv: "1112.5435"

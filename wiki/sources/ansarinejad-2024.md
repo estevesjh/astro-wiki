@@ -2,7 +2,8 @@
 type: Source
 title: "Mass calibration of DES Year-3 clusters via SPT-3G CMB cluster lensing"
 description: "Measures the mean mass of DES Year-3 redMaPPer galaxy clusters at 10.2–12.4σ significance using CMB cluster lensing in two years of SPT-3G temperature data."
-tags: ["cluster-cosmology", "cmb-cluster-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "cmb-cluster-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2024JCAP...07..024A", "2404.02153"]
 bibcode: "2024JCAP...07..024A"
 arxiv: "2404.02153"

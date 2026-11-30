@@ -2,7 +2,8 @@
 type: Source
 title: "Assembly bias and splashback in galaxy clusters"
 description: "Uses the Millennium Simulation and a simplified redMaPPer-like cluster finder to show that apparent assembly bias and anomalous splashback trends in SDSS clusters arise from line-of-sight projection effects and cluster-definition artifacts."
-tags: ["cluster-cosmology", "assembly-bias", "splashback-radius"]
+tags: ["cluster-cosmology", "assembly-bias", "splashback-radius", "author-selection"]
+author_selection: true
 aliases: ["2017MNRAS.470.4767B", "1702.01682"]
 bibcode: "2017MNRAS.470.4767B"
 arxiv: "1702.01682"

@@ -2,7 +2,8 @@
 type: Source
 title: "The 6dF Galaxy Survey: baryon acoustic oscillations and the local Hubble constant"
 description: "Detects the baryon acoustic oscillation peak at 2.4σ in the 6dF Galaxy Survey (z_eff = 0.106), constraining D_V(z_eff) = 456 ± 27 Mpc, H_0 = 67 ± 3.2 km/s/Mpc, and w = -0.97 ± 0.13."
-tags: ["cosmology", "bao", "hubble-constant"]
+tags: ["cosmology", "bao", "hubble-constant", "author-selection"]
+author_selection: true
 aliases: ["2011MNRAS.416.3017B", "1106.3366"]
 bibcode: "2011MNRAS.416.3017B"
 arxiv: "1106.3366"

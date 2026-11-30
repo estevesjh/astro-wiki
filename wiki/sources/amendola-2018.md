@@ -2,7 +2,8 @@
 type: Source
 title: "Cosmology and fundamental physics with the Euclid satellite"
 description: "Comprehensive review by the Euclid Theory Working Group outlining Euclid's mission capabilities and theoretical frameworks for testing dark energy, modified gravity, dark matter, initial conditions, cosmological assumptions, and statistical methodology."
-tags: ["cosmology", "dark-energy", "modified-gravity", "dark-matter"]
+tags: ["cosmology", "dark-energy", "modified-gravity", "dark-matter", "author-selection"]
+author_selection: true
 aliases: ["2018LRR....21....2A", "1606.00180"]
 bibcode: "2018LRR....21....2A"
 arxiv: "1606.00180"

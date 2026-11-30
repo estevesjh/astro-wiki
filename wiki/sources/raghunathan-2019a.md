@@ -2,7 +2,8 @@
 type: Source
 title: "Mass Calibration of Optically Selected DES Clusters Using a Measurement of CMB-cluster Lensing with SPTpol Data"
 description: "Measures the stacked CMB-cluster lensing signal of DES Year-3 redMaPPer clusters using a tSZ-free modified quadratic estimator on SPTpol 500 deg^2 data to calibrate the mass-richness relation."
-tags: ["cluster-cosmology", "cmb-lensing", "mass-calibration"]
+tags: ["cluster-cosmology", "cmb-lensing", "mass-calibration", "author-selection"]
+author_selection: true
 aliases: ["2019ApJ...872..170R", "1810.10998"]
 bibcode: "2019ApJ...872..170R"
 arxiv: "1810.10998"

@@ -2,7 +2,8 @@
 type: Source
 title: "Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model"
 description: "Blinded 3x2pt flat-LCDM cosmology analysis combining HSC-Y3 cosmic shear, galaxy-galaxy lensing, and SDSS DR11 projected clustering with Dark Emulator and an uninformative photo-z bias prior, yielding S_8 = 0.763^{+0.040}_{-0.036}."
-tags: ["weak-lensing", "galaxy-clustering", "halo-model"]
+tags: ["weak-lensing", "galaxy-clustering", "halo-model", "author-selection"]
+author_selection: true
 aliases: ["2023PhRvD.108l3517M", "2304.00704"]
 bibcode: "2023PhRvD.108l3517M"
 arxiv: "2304.00704"

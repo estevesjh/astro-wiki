@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies"
 description: "Calibrates an analytic halo mass function to sub-percent precision across nine ΛCDM and massive-neutrino N-body cosmologies for Euclid cluster counts, and quantifies systematic impacts from halo finders."
-tags: ["cluster-cosmology", "halo-mass-function", "neutrinos"]
+tags: ["cluster-cosmology", "halo-mass-function", "neutrinos", "author-selection"]
+author_selection: true
 aliases: ["2023A&A...671A.100E", "2208.02174"]
 bibcode: "2023A&A...671A.100E"
 arxiv: "2208.02174"

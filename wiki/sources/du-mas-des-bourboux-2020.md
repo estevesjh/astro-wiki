@@ -2,7 +2,8 @@
 type: Source
 title: "The Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey: Baryon Acoustic Oscillations with Lyα Forests"
 description: "Final SDSS-IV eBOSS DR16 measurement of baryon acoustic oscillations at z ≈ 2.4 using the Lyα forest auto-correlation and Lyα-quasar cross-correlation."
-tags: ["cosmology", "bao", "lyman-alpha-forest"]
+tags: ["cosmology", "bao", "lyman-alpha-forest", "author-selection"]
+author_selection: true
 aliases: ["2020ApJ...901..153D", "2007.08995"]
 bibcode: "2020ApJ...901..153D"
 arxiv: "2007.08995"

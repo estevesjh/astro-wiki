@@ -2,7 +2,8 @@
 type: Source
 title: "AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing"
 description: "Joint cosmological and mass-richness scaling analysis of 3652 AMICO galaxy clusters in KiDS-DR3 using cluster number counts and stacked weak-lensing masses."
-tags: ["cluster-cosmology", "weak-lensing", "kids-dr3"]
+tags: ["cluster-cosmology", "weak-lensing", "kids-dr3", "author-selection"]
+author_selection: true
 aliases: ["2022A&A...659A..88L", "2012.12273"]
 bibcode: "2022A&A...659A..88L"
 arxiv: "2012.12273"

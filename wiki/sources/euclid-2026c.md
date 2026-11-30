@@ -2,7 +2,8 @@
 type: Source
 title: "Euclid preparation: XCVI. Cosmology Likelihood for Observables in Euclid (CLOE). 3. Inference and forecasts"
 description: "Forecasts and Bayesian model-selection inference for Euclid's primary photometric (3x2pt) and spectroscopic galaxy clustering (GCsp) probes using the CLOE likelihood framework."
-tags: ["cosmology", "euclid", "forecasts"]
+tags: ["cosmology", "euclid", "forecasts", "author-selection"]
+author_selection: true
 aliases: ["2026A&A...713A.188E", "2510.09153"]
 bibcode: "2026A&A...713A.188E"
 arxiv: "2510.09153"
