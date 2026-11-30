@@ -255,14 +255,10 @@ Allowed footnote source IDs: {source_ids}. End with matching `[^<id>]: ...` defi
 </supporting_sources>"""
 
 
-NOTATION_OVERVIEW_PROMPT = """Compile the Master Table of Notations (`overviews/notation-table`) across the entire ingested wiki.
+NOTATION_OVERVIEW_PROMPT = """Compile the Master Table of Notations (`overviews/notation-table`) body across the ingested wiki.
 
-Copy these frontmatter keys verbatim:
-  generated: {generated}
-  sources:
-{sources_block}
-
-Set `type: Overview` first, `title: "Master Table of Notations"`, `description: "Unified reference table of mathematical symbols, physical conventions, and cross-paper notation differences across the Astro LLM Wiki."`, and `tags: ["overview", "notation", "cosmology"]`.
+Output ONLY the Markdown body starting with `# Master Table of Notations`.
+Do NOT output YAML frontmatter (`---`) and do NOT output bottom `[^id]: ...` footnote definition lines (Python injects both deterministically).
 
 Structure the body with:
 1. `# Master Table of Notations`
@@ -273,7 +269,7 @@ Structure the body with:
    - `## Weak Lensing & Halo Structure`
    - `## Multiwavelength (X-ray, SZ) & Scaling Relations`
    - `## Instrumentation, Surveys & PSF`
-4. Every claim and table row must cite valid `[^<source-id>]` keys from `{source_ids}`, with matching footnote definitions at the bottom.
+4. In `Key Papers`, link top papers as `[<sid>](../sources/<sid>.md)` and cite claims/rows with `[^<source-id>]` using ONLY valid IDs from `{source_ids}`.
 5. Write every mathematical symbol directly as `$...$` with NO backticks around `$...$` (e.g., `$\\lambda$`, `$b_{{\\rm sel}}$`, NEVER `` `$b_{{\\rm sel}}$` ``), so Obsidian renders KaTeX properly.
 
 <existing_pages>

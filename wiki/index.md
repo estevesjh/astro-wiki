@@ -1,0 +1,865 @@
+# Astro LLM Wiki Index
+
+_Catalog of compiled astrophysics papers, entities, concepts, relationships, and overviews. Promotion thresholds: entities >= 4, concepts >= 5._
+
+## Overviews
+- [`overviews/cluster-cosmology-and-abundance`](overviews/cluster-cosmology-and-abundance.md) — Synthesis of cosmological constraints from galaxy cluster counts, joint 3x2pt and multi-probe analyses, multiwavelength scaling relations, the S_8 tension, and dark energy forecasts.
+- [`overviews/halo-model-and-simulations`](overviews/halo-model-and-simulations.md) — Synthesis of halo mass function calibration, emulator-based 1h/2h halo modeling, splashback and assembly bias systematics, baryonic feedback, and cosmological simulation and mock suites.
+- [`overviews/library-overview`](overviews/library-overview.md) — High-level synthesis across optical cluster cosmology, weak-lensing mass calibration, selection bias and projection effects, multiwavelength surveys, halo models, and Rubin/LSST and Euclid instrumentation.
+- [`overviews/lsst-euclid-and-instrumentation`](overviews/lsst-euclid-and-instrumentation.md) — Synthesis of Stage-IV optical and space-based cosmological surveys, focal-plane PSF and shear instrumentation, Euclid cluster and likelihood pipelines, Core Cosmology Library (CCL) theory infrastructure, and photometric redshift requirements.
+- [`overviews/multiwavelength-xray-sz`](overviews/multiwavelength-xray-sz.md) — Synthesis of X-ray and Sunyaev-Zel'dovich galaxy cluster surveys, intracluster medium scaling relations, hydrostatic mass bias, and joint optical-weak-lensing mass calibration.
+- [`overviews/notation-table`](overviews/notation-table.md) — Unified reference table of mathematical symbols, physical conventions, and cross-paper notation differences across the Astro LLM Wiki.
+- [`overviews/optical-selection-and-projection`](overviews/optical-selection-and-projection.md) — Synthesis of line-of-sight projection effects, anisotropic lensing and clustering boosts, percolation, halo triaxiality, cluster miscentering, and analytical or simulation-based forward modeling across optical cluster finders.
+- [`overviews/weak-lensing-mass-calibration`](overviews/weak-lensing-mass-calibration.md) — Synthesis of cluster weak gravitational lensing mass calibration methodologies, systematic error budgets, CMB-cluster lensing, and multi-survey constraints across optical, SZ, and X-ray cluster samples.
+
+## Tables
+- [`tables/paper_tables.csv`](tables/paper_tables.csv) — Unified tidy CSV of extracted paper tables ([schema](tables/SCHEMA.md))
+
+## Entities
+- [`entities/2mass`](entities/2mass.md) — Homogeneous infrared JHK survey and bright-star catalog used in cluster cosmology studies for stellar-locus photometric calibration, geometric masking, and prior richness-mass studies.
+- [`entities/act`](entities/act.md) — A cosmic microwave background and Sunyaev–Zel'dovich survey providing DR5 cluster catalogs and DR6 component-separated CMB temperature maps used across cluster cosmology, baryon gas, and multi-probe analyses.
+- [`entities/amico`](entities/amico.md) — Linear optimal matched-filter galaxy cluster detection code for wide-field photometric surveys that operates without colour selection and performs iterative probabilistic membership cleaning.
+- [`entities/bahamas`](entities/bahamas.md) — Cosmological hydrodynamical simulation suite referenced as a benchmark for galaxy cluster stellar-mass scaling relations and baryonic feedback studies.
+- [`entities/balrog`](entities/balrog.md) — Synthetic source injection pipeline used to measure photometric transfer functions between deep-field and wide-field imaging for weak lensing redshift calibration.
+- [`entities/boss`](entities/boss.md) — Wide-field optical spectroscopic survey within SDSS-III that mapped 1.2 million massive galaxies and high-redshift quasar Lyman-alpha forests to measure baryon acoustic oscillations and redshift-space distortions.
+- [`entities/bpz`](entities/bpz.md) — Bayesian template-fitting photometric redshift method and code combining SED likelihoods with magnitude-type-redshift priors and marginalization.
+- [`entities/buzzard`](entities/buzzard.md) — A suite of 18 synthetic sky catalogs built with ADDGALS and calclens ray-tracing to support Dark Energy Survey weak-lensing, galaxy-clustering, and optical cluster cosmology analyses.
+- [`entities/camb`](entities/camb.md) — Cosmological software package and CosmoSIS module used to compute linear matter power spectra for mock covariance generation, galaxy clustering, and cluster weak-lensing halo models.
+- [`entities/cardinal`](entities/cardinal.md) — Quarter-sky cosmological mock galaxy lightcone catalogs updated from Buzzard to reproduce small-scale clustering, galaxy colors, and redMaPPer cluster abundances for DES, DESI, and Rubin/LSST.
+- [`entities/cfhtlens`](entities/cfhtlens.md) — Public weak-lensing survey providing galaxy shear catalogues used in cosmic shear cosmology comparisons and stacked galaxy cluster lensing analyses.
+- [`entities/cfhtls`](entities/cfhtls.md) — An optical imaging survey whose public and Deep photometry is used for weak lensing mass calibration of galaxy clusters and empirical calibration of photometric redshift biases from intracluster light.
+- [`entities/chandra`](entities/chandra.md) — Space-based X-ray observatory used across cluster cosmology and optical surveys for X-ray mass proxies (TX, LX, Mgas, YX), hydrostatic mass calibration, cluster centering benchmarks, and deep AGN identification.
+- [`entities/ciao`](entities/ciao.md) — X-ray data reduction and analysis software associated with archival Chandra and cluster X-ray studies in this wiki.
+- [`entities/cmb-s4`](entities/cmb-s4.md) — Next-generation cosmic microwave background (CMB) experiment enabling polarization-based CMB-cluster lensing mass calibration and multi-probe cross-correlations with Stage IV optical and near-infrared surveys.
+- [`entities/colossus`](entities/colossus.md) — Python cosmology, large-scale structure, and halo-profile toolkit used for cosmological calculations, halo bias and mass function evaluations, and NFW or Diemer & Kravtsov (2014) density profile modeling across cluster studies.
+- [`entities/cosmos`](entities/cosmos.md) — Deep multi-wavelength survey field providing high-resolution HST ACS weak-lensing imaging, 29- and 30+-band photometric redshifts, and X-ray group samples used to calibrate cluster centering, source redshift distributions, and stellar-mass proxies.
+- [`entities/cosmosis`](entities/cosmosis.md) — Modular cosmological parameter estimation and MCMC likelihood sampling framework used to integrate forward-modeling pipelines for galaxy cluster counts, weak lensing, and survey calibration products.
+- [`entities/dark-emulator`](entities/dark-emulator.md) — An N-body simulation-based halo emulator package that predicts nonlinear halo statistics, including the halo mass function and halo-matter correlations, for cluster and galaxy-halo cosmological analyses.
+- [`entities/decals`](entities/decals.md) — An optical imaging survey conducted with the Dark Energy Camera (DECam) that forms part of the DESI Legacy Surveys and provides major archival exposure contributions to DELVE DR2.
+- [`entities/decam`](entities/decam.md) — A 3 deg^2 wide-field optical/near-infrared imaging camera on the 4 m Blanco Telescope at CTIO powering DES, DELVE, and DECADE.
+- [`entities/delve`](entities/delve.md) — A 126-night Blanco/DECam optical imaging survey and archival co-add program mapping the southern sky, Magellanic Clouds, and Local Volume Magellanic analogs in griz.
+- [`entities/des`](entities/des.md) — A Stage-III wide-field optical imaging survey using DECam across ~5,000 deg^2 in the griz bands to constrain dark energy and structure growth via weak lensing, galaxy clustering, galaxy clusters, and Type Ia supernovae.
+- [`entities/des-y1`](entities/des-y1.md) — The first-year imaging dataset and cosmological analysis campaign of the Dark Energy Survey, covering roughly 1,450–1,500 deg² and catalyzing key advances in galaxy clustering, weak lensing, and optical cluster systematics.
+- [`entities/des-y3`](entities/des-y3.md) — The third-year imaging, weak-lensing shape, galaxy clustering, and redMaPPer cluster dataset of the Dark Energy Survey, covering roughly half of the full survey data across ~5,000 deg^2.
+- [`entities/des-y6`](entities/des-y6.md) — The final six-year observational dataset and multi-probe cosmological analysis of the Dark Energy Survey spanning ~5,000 deg^2 across griz imaging.
+- [`entities/desi`](entities/desi.md) — First Stage-IV spectroscopic galaxy survey measuring baryon acoustic oscillations, large-scale structure, and spectroscopic galaxy/cluster redshifts across 0.1 < z < 4.2.
+- [`entities/detf`](entities/detf.md) — An interagency panel commissioned by DOE, NASA, and NSF in 2006 that established the Stage I–IV experimental roadmap and standardized Figure of Merit for probing cosmic acceleration.
+- [`entities/dnf`](entities/dnf.md) — Machine learning photometric redshift algorithm used in Dark Energy Survey (DES) galaxy catalogs for cluster detection and weak-lensing measurements.
+- [`entities/emcee`](entities/emcee.md) — Parameter-space sampling code used in cluster cosmology and multi-probe large-scale structure likelihood analyses to infer cosmological, scaling-relation, and nuisance parameters.
+- [`entities/erosita`](entities/erosita.md) — X-ray all-sky survey and performance-verification program delivering intracluster-medium-selected galaxy cluster and group catalogs across the western Galactic hemisphere for cluster cosmology and baryonic feedback studies.
+- [`entities/esass`](entities/esass.md) — The X-ray data reduction, processing, and source-detection software pipeline used by the German eROSITA consortium to produce eFEDS and eRASS1 galaxy cluster catalogs.
+- [`entities/euclid`](entities/euclid.md) — European Space Agency space telescope and wide-field optical/near-infrared survey mission probing cosmic acceleration, dark energy, dark matter, and gravity through weak lensing, galaxy clustering, and galaxy clusters.
+- [`entities/flamingo`](entities/flamingo.md) — The Virgo Consortium's suite of large-volume cosmological hydrodynamical simulations calibrated to observed galaxy stellar mass functions and cluster gas fractions for large-scale structure and galaxy cluster surveys.
+- [`entities/gaia`](entities/gaia.md) — Optical space survey referenced in the Euclid mission overview as complementary to Euclid's near-infrared and visible characterization of Solar System objects.
+- [`entities/galsim`](entities/galsim.md) — Astronomical image simulation toolkit used to inject synthetic galaxies for cluster source-obscuration modeling and to generate calibrated exposures for weak-lensing shear pipeline validation.
+- [`entities/gama`](entities/gama.md) — Spectroscopic galaxy survey and group catalog (GAMA-I and GAMA DR2) used to validate cluster membership probabilities and calibrate photometric cluster redshift biases.
+- [`entities/hsc`](entities/hsc.md) — Wide-field optical imaging survey on the Subaru Telescope providing deep multi-band photometry and weak-lensing shape catalogs for galaxy cluster calibration and cosmology.
+- [`entities/hsc-y3`](entities/hsc-y3.md) — Three-year (S19A) weak-lensing galaxy shape catalog and Stage-III survey dataset from the Hyper Suprime-Cam Subaru Strategic Program.
+- [`entities/hst`](entities/hst.md) — Space-based optical and near-infrared observatory whose high-resolution imaging anchors high-redshift weak-lensing cluster mass calibration, halo centering measurements, and shear simulation morphologies.
+- [`entities/illustris`](entities/illustris.md) — Cosmological hydrodynamical simulation suite—including the original Illustris model (Illustris-1) and its successor IllustrisTNG—used to model baryonic feedback, gas fractions, and matter and galaxy clustering.
+- [`entities/illustristng`](entities/illustristng.md) — Suite of cosmological magnetohydrodynamical simulations run with AREPO featuring updated kinetic AGN feedback, galactic winds, and ideal MHD across multiple box sizes including TNG100 and TNG300.
+- [`entities/jwst`](entities/jwst.md) — Space-based observatory referenced across wide-field cosmology surveys as a spectroscopic and characterization follow-up facility for high-redshift quasars, galaxies, and galaxy clusters.
+- [`entities/kids`](entities/kids.md) — A Stage-III weak gravitational lensing galaxy survey used for cosmic shear $S_8$ constraints, multi-survey cosmology benchmarks, and cluster weak-lensing mass calibration.
+- [`entities/kids-dr3`](entities/kids-dr3.md) — The third data release of the Kilo-Degree Survey providing ugri optical imaging, BPZ photometric redshifts, and lensfit r-band weak-lensing shear measurements over ~440 deg^2 for cluster detection and cosmology.
+- [`entities/lsst-desc`](entities/lsst-desc.md) — International dark-energy science collaboration preparing cosmological forecasts, simulation benchmarks, systematics requirements, and open-source analysis software for the Vera C. Rubin Observatory Legacy Survey of Space and Time (LSST).
+- [`entities/magneticum`](entities/magneticum.md) — Suite of paired cosmological hydrodynamical and dark-matter-only simulations widely used to calibrate baryonic effects, weak-lensing mass biases, miscentering, and multi-wavelength projection systematics in galaxy cluster cosmology.
+- [`entities/maxbcg`](entities/maxbcg.md) — An optically selected SDSS galaxy group and cluster catalog and richness estimator widely used to calibrate the cluster mass-richness relation, halo miscentering, and stacked weak-lensing profiles.
+- [`entities/mcmf`](entities/mcmf.md) — An automated optical and near-infrared matched-filter follow-up algorithm that confirms X-ray and Sunyaev-Zel'dovich galaxy cluster candidates, estimates redshifts and richnesses, and quantifies line-of-sight contamination probability.
+- [`entities/mcxc`](entities/mcxc.md) — An X-ray galaxy cluster reference catalog used across optical and Sunyaev-Zel'dovich cluster surveys for sample cross-checking and selection-function validation.
+- [`entities/metacalibration`](entities/metacalibration.md) — Weak-lensing galaxy shape measurement and shear-calibration pipeline and catalog suite used across Dark Energy Survey (DES) and DECADE imaging for cosmic shear, joint CMB-lensing, and cluster mass calibration analyses.
+- [`entities/owls`](entities/owls.md) — A suite of cosmological hydrodynamical simulations with varied sub-grid baryon physics recipes used to quantify baryonic feedback effects on the non-linear matter power spectrum and weak gravitational lensing.
+- [`entities/pan-starrs`](entities/pan-starrs.md) — A wide-field ground-based optical photometric survey referenced across cluster-finding, richness-calibration, and Euclid photometric-redshift studies.
+- [`entities/planck`](entities/planck.md) — Space-based cosmic microwave background (CMB) mission and collaboration providing primary CMB anisotropy constraints, CMB lensing maps, and Sunyaev-Zel'dovich (SZ) galaxy cluster catalogs used as cosmological benchmarks and datasets across cluster and large-scale structure studies.
+- [`entities/pzwav`](entities/pzwav.md) — An adaptive, geometrical Difference-of-Gaussians wavelet galaxy cluster detection algorithm selected for the Euclid wide survey pipeline and applied to multi-band photometric surveys such as S-PLUS.
+- [`entities/rass`](entities/rass.md) — All-sky X-ray survey providing X-ray-selected galaxy cluster targets and stacked X-ray luminosity measurements for multiwavelength cluster mass calibration.
+- [`entities/redmagic`](entities/redmagic.md) — A red-sequence-selected galaxy catalog used as a photometric lens and clustering tracer sample in wide-field cosmological surveys such as the Dark Energy Survey.
+- [`entities/redmapper`](entities/redmapper.md) — Photometric red-sequence matched-filter probabilistic percolation algorithm for detecting galaxy clusters, estimating optical richness and redshifts, and identifying central galaxies in wide-field imaging surveys.
+- [`entities/rockstar`](entities/rockstar.md) — Dark matter halo finder used in cosmological N-body simulations to construct virial and spherical-overdensity halo catalogs for halo mass function calibration, halo bias studies, and optical cluster-halo matching.
+- [`entities/roman`](entities/roman.md) — Next-generation Stage-IV cosmological survey whose weak-lensing and cross-correlation measurements will probe the S_8 tension, test LambdaCDM, and require tight control of baryonic feedback systematics.
+- [`entities/rosat`](entities/rosat.md) — X-ray observatory and source of the ROSAT All Sky Survey (RASS) used as a low-redshift X-ray cluster benchmark in optical and multiwavelength cluster studies.
+- [`entities/rubin-lsst`](entities/rubin-lsst.md) — A Stage IV, wide-field, ground-based optical astronomical survey designed to image half of the Celestial Sphere for cosmology, weak gravitational lensing, galaxy clusters, and time-domain science.
+- [`entities/sdss`](entities/sdss.md) — A landmark wide-field optical imaging and spectroscopic survey providing benchmark photometric galaxy cluster catalogs, weak-lensing shear data, and galaxy/Lyman-alpha BAO samples for cosmology.
+- [`entities/sextractor`](entities/sextractor.md) — Source-extraction and photometry software providing automatic aperture (`MAG_AUTO`) and related catalog measurements used in DES and DELVE imaging pipelines.
+- [`entities/simons-observatory`](entities/simons-observatory.md) — Next-generation ground-based cosmic microwave background survey highlighted for future multi-probe cross-correlations with optical and infrared cosmological surveys.
+- [`entities/spitzer`](entities/spitzer.md) — Space-based infrared observatory whose IRAC instrument provides targeted follow-up imaging to confirm high-redshift and out-of-footprint galaxy clusters detected in Sunyaev-Zel'dovich surveys.
+- [`entities/spt-3g`](entities/spt-3g.md) — Third-generation South Pole Telescope cosmic microwave background survey providing millimeter-wave maps for CMB cluster lensing, primary CMB cosmology, and low-mass thermal Sunyaev-Zel'dovich galaxy cluster detection.
+- [`entities/spt-sz`](entities/spt-sz.md) — A 2500-square-degree millimeter-wave survey conducted with the South Pole Telescope from 2008 to 2011 that detects massive galaxy clusters via the thermal Sunyaev-Zel'dovich effect and maps CMB lensing.
+- [`entities/sptpol`](entities/sptpol.md) — A polarization-sensitive millimeter-wave survey on the South Pole Telescope covering the deep 500 deg^2 SPTpol 500d field and the 2800 deg^2 SPTpol Extended Cluster Survey (ECS) for CMB-cluster lensing and tSZ galaxy cluster cosmology.
+- [`entities/subaru`](entities/subaru.md) — Optical-infrared telescope supporting the Hyper Suprime-Cam (HSC) Subaru Strategic Program weak-lensing survey used for galaxy cluster mass calibration.
+- [`entities/subfind`](entities/subfind.md) — Halo finder used in cosmological N-body and hydrodynamical simulations to construct halo catalogs and extract spherical overdensity halo masses.
+- [`entities/wazp`](entities/wazp.md) — A non-parametric (2+1)D wavelet-based optical galaxy cluster finder that uses photometric redshifts without assuming a cluster red sequence, applied across Dark Energy Survey observations.
+- [`entities/wfirst`](entities/wfirst.md) — A Stage IV space-based wide-field near-infrared mission (also referred to as Roman) targeting weak gravitational lensing, galaxy cluster cosmology, supernovae, and baryon acoustic oscillations.
+- [`entities/wise`](entities/wise.md) — Space-based near- and mid-infrared survey used with the Multi-Component Matched Filter (MCMF) algorithm to confirm high-redshift galaxy clusters and measure mid-infrared richness.
+- [`entities/wmap`](entities/wmap.md) — Cosmic microwave background (CMB) survey whose multi-year cosmological parameter sets and CMB power-spectrum and polarization measurements serve as baseline cosmologies and external benchmarks for cluster and large-scale structure analyses.
+- [`entities/xcs`](entities/xcs.md) — A serendipitous X-ray galaxy cluster survey constructed from archival XMM-Newton observations and widely used to test optical cluster completeness, purity, and mass-observable scaling relations.
+- [`entities/xmm-newton`](entities/xmm-newton.md) — Space-based X-ray observatory extensively used for galaxy cluster mass-observable scaling calibration, miscentering and completeness validation, morphological classification, baryon-budget measurements, and multiwavelength AGN follow-up.
+- [`entities/xspec`](entities/xspec.md) — X-ray spectral fitting software package used to model thermal intracluster medium emission and measure galaxy cluster temperatures and luminosities.
+
+_Candidates (mentions):_
+- `entities/2df-qso` (1)
+- `entities/2dfgrs` (3)
+- `entities/2lpt` (1)
+- `entities/2lptic` (2)
+- `entities/2mass-xsc` (1)
+- `entities/2rxs` (2)
+- `entities/2slaq` (1)
+- `entities/3d-hst` (1)
+- `entities/3d-mf` (1)
+- `entities/3mm-sdss` (1)
+- `entities/400d` (1)
+- `entities/4most` (3)
+- `entities/6dfgs` (3)
+- `entities/aardvark` (3)
+- `entities/abacus` (2)
+- `entities/abacus-cosmos` (3)
+- `entities/abacussummit` (3)
+- `entities/accept` (1)
+- `entities/act-dr5` (2)
+- `entities/act-dr6` (1)
+- `entities/actpol` (3)
+- `entities/addgals` (3)
+- `entities/aemulus` (2)
+- `entities/aetiology` (1)
+- `entities/ahf` (1)
+- `entities/allwise` (1)
+- `entities/amf` (2)
+- `entities/antilles` (2)
+- `entities/apec` (1)
+- `entities/arepo` (2)
+- `entities/art` (1)
+- `entities/askap` (1)
+- `entities/astro-data-lab` (2)
+- `entities/astro-wise` (1)
+- `entities/astropy` (3)
+- `entities/atlas-refcat2` (1)
+- `entities/bacco` (1)
+- `entities/bao-bbn` (1)
+- `entities/bayesian-cluster-finder` (1)
+- `entities/bcemu` (2)
+- `entities/bigmdpl` (1)
+- `entities/blanco-mosaic` (1)
+- `entities/bolshoi` (1)
+- `entities/boss-cmass` (2)
+- `entities/boss-dr12` (1)
+- `entities/boss-dr12-mocks` (1)
+- `entities/boss-lowz` (1)
+- `entities/bridge` (1)
+- `entities/c3r2` (1)
+- `entities/calclens` (2)
+- `entities/camira` (3)
+- `entities/candels` (2)
+- `entities/cccp` (2)
+- `entities/ccl` (2)
+- `entities/cctoolkit` (1)
+- `entities/cfht` (2)
+- `entities/chainconsumer` (2)
+- `entities/chinchilla` (1)
+- `entities/chm` (1)
+- `entities/clash` (1)
+- `entities/class` (2)
+- `entities/clevar` (1)
+- `entities/clmm` (1)
+- `entities/cloe` (1)
+- `entities/cloudy` (2)
+- `entities/cluster-toolkit` (1)
+- `entities/cobaya` (1)
+- `entities/codex` (1)
+- `entities/comb-cl` (1)
+- `entities/compaso` (2)
+- `entities/copacabana` (1)
+- `entities/corrfunc` (2)
+- `entities/cosmicemu` (1)
+- `entities/cosmo-owls` (1)
+- `entities/cosmobolognalib` (2)
+- `entities/cosmocov` (1)
+- `entities/cosmodc2` (2)
+- `entities/cosmolike` (1)
+- `entities/cosmomc` (1)
+- `entities/cosmopostprocess` (1)
+- `entities/cosmos2020` (1)
+- `entities/cosmos30-ultravista` (1)
+- `entities/coyote-emulator` (1)
+- `entities/cs82` (2)
+- `entities/ctan` (1)
+- `entities/ctio-blanco` (1)
+- `entities/cuba` (1)
+- `entities/decade` (3)
+- `entities/demnuni-cov` (1)
+- `entities/des-sn5yr` (1)
+- `entities/des-v1-02` (1)
+- `entities/descwl` (1)
+- `entities/descwl-shear-sims` (1)
+- `entities/desi-dr2` (1)
+- `entities/desi-legacy` (1)
+- `entities/desi-legacy-imaging-surveys` (1)
+- `entities/desi-legacy-survey` (2)
+- `entities/desi-legacy-surveys` (2)
+- `entities/desi-ls-dr10` (1)
+- `entities/despypiff` (1)
+- `entities/destacking` (1)
+- `entities/e-elt` (1)
+- `entities/eagle` (2)
+- `entities/eboss` (3)
+- `entities/efeds` (1)
+- `entities/effectivehalos` (1)
+- `entities/einstein` (1)
+- `entities/erompper` (3)
+- `entities/esa-datalabs` (1)
+- `entities/euclid-deep-survey` (1)
+- `entities/euclid-mocks` (1)
+- `entities/euclid-rsd-2021a` (1)
+- `entities/euclid-wide-survey` (1)
+- `entities/fable` (1)
+- `entities/flagship` (2)
+- `entities/flagship2` (1)
+- `entities/forge` (1)
+- `entities/fsps` (1)
+- `entities/g3read` (2)
+- `entities/gadget` (2)
+- `entities/gadget-2` (2)
+- `entities/gadget-3` (1)
+- `entities/gadget2` (2)
+- `entities/gadget3` (1)
+- `entities/gaia-edr3` (3)
+- `entities/galfit` (1)
+- `entities/galform` (1)
+- `entities/gemini-south` (2)
+- `entities/george` (1)
+- `entities/getdist` (2)
+- `entities/gmbcg` (1)
+- `entities/great` (1)
+- `entities/greem` (1)
+- `entities/grispy` (1)
+- `entities/ground-followup-telescopes` (1)
+- `entities/halofit` (2)
+- `entities/hdbscan` (1)
+- `entities/hdf` (1)
+- `entities/healpix` (3)
+- `entities/hecs` (1)
+- `entities/hecs-red` (1)
+- `entities/herschel` (1)
+- `entities/het-virus` (1)
+- `entities/hmcode` (1)
+- `entities/hmcode2020` (2)
+- `entities/hmf` (1)
+- `entities/hmx` (1)
+- `entities/horizon-agn` (3)
+- `entities/hot` (1)
+- `entities/hsc-s16a` (1)
+- `entities/hsc-ssp` (2)
+- `entities/hsc-y1` (3)
+- `entities/hscpipe` (1)
+- `entities/hudf` (1)
+- `entities/hyperrank` (1)
+- `entities/illustris-tng` (1)
+- `entities/im3shape` (1)
+- `entities/iras-pscz` (1)
+- `entities/j-pas` (1)
+- `entities/jabref` (1)
+- `entities/jla-bao` (1)
+- `entities/jla-sne` (1)
+- `entities/kcorrect` (3)
+- `entities/keck-deimos` (1)
+- `entities/keck-lris` (1)
+- `entities/kids-1000` (3)
+- `entities/kids-450` (1)
+- `entities/kids-dr4` (1)
+- `entities/kids-legacy` (1)
+- `entities/ksb` (1)
+- `entities/l-gadget2` (1)
+- `entities/l-galaxies` (1)
+- `entities/lasdamas-carmen` (1)
+- `entities/le-sbarbine` (1)
+- `entities/legacy-surveys` (1)
+- `entities/lensfit` (3)
+- `entities/linmix` (1)
+- `entities/linna` (1)
+- `entities/locuss` (2)
+- `entities/lotss-dr2` (1)
+- `entities/lsst-science-pipelines` (2)
+- `entities/lsstcam` (3)
+- `entities/magellan` (2)
+- `entities/magellan-megacam` (1)
+- `entities/maglim` (1)
+- `entities/manga` (1)
+- `entities/mangle` (1)
+- `entities/mantz-sample` (1)
+- `entities/mard-y3` (2)
+- `entities/massiveblack-ii` (1)
+- `entities/matcha` (2)
+- `entities/mbproj2d` (1)
+- `entities/mdpl2` (1)
+- `entities/megacam` (1)
+- `entities/metacal` (1)
+- `entities/metadetection` (2)
+- `entities/millennium` (1)
+- `entities/millennium-ii` (1)
+- `entities/millennium-run` (1)
+- `entities/millennium-simulation` (3)
+- `entities/millenniumtng` (2)
+- `entities/mixcoatl` (1)
+- `entities/mnras` (1)
+- `entities/mnras-cls` (1)
+- `entities/mock-catalogs` (1)
+- `entities/mock-x` (1)
+- `entities/monofonic` (3)
+- `entities/multidark` (2)
+- `entities/multinest` (3)
+- `entities/music` (1)
+- `entities/n-genic` (1)
+- `entities/nasa-ads` (1)
+- `entities/natbib` (1)
+- `entities/nautilus` (3)
+- `entities/neowise` (1)
+- `entities/nersc` (1)
+- `entities/ngmix` (3)
+- `entities/nisp` (1)
+- `entities/noirlab-data-lab` (1)
+- `entities/nsc-dr2` (1)
+- `entities/nway` (1)
+- `entities/nyu-vagc` (1)
+- `entities/octavius` (1)
+- `entities/omegacam` (1)
+- `entities/opengadget3` (1)
+- `entities/ozdes` (2)
+- `entities/p-gadget3` (2)
+- `entities/pan-starrs1` (1)
+- `entities/panstarrs-gpc1` (1)
+- `entities/pantheon-plus` (1)
+- `entities/paus` (1)
+- `entities/pfs` (3)
+- `entities/photreal` (1)
+- `entities/piao` (1)
+- `entities/picca` (1)
+- `entities/piccolo` (2)
+- `entities/piff` (1)
+- `entities/pinocchio` (2)
+- `entities/pipe3d` (1)
+- `entities/pisco` (3)
+- `entities/pkdgrav` (1)
+- `entities/pkdgrav3` (1)
+- `entities/planck-esz` (1)
+- `entities/polychord` (1)
+- `entities/primus` (1)
+- `entities/ps1` (2)
+- `entities/psz1` (1)
+- `entities/pygtc` (2)
+- `entities/pylians` (1)
+- `entities/pymc` (1)
+- `entities/quickcv` (1)
+- `entities/quijote` (1)
+- `entities/ramses` (1)
+- `entities/raymond-smith` (1)
+- `entities/rc3` (1)
+- `entities/rcs2` (2)
+- `entities/rcslens` (2)
+- `entities/redgold` (2)
+- `entities/reflex` (1)
+- `entities/rexcess` (1)
+- `entities/rhapsody` (1)
+- `entities/rich-cl` (1)
+- `entities/roman-hls` (1)
+- `entities/roman-space-telescope` (1)
+- `entities/roman-wfirst` (1)
+- `entities/s-plus` (1)
+- `entities/saclay-mocks` (1)
+- `entities/sato09-ray-tracing` (1)
+- `entities/scamp` (1)
+- `entities/sehgal-sims` (1)
+- `entities/sherpa` (1)
+- `entities/shoes` (1)
+- `entities/simba` (3)
+- `entities/smash` (1)
+- `entities/somf` (1)
+- `entities/sompz` (2)
+- `entities/sparcs` (1)
+- `entities/spherex` (1)
+- `entities/spiders` (1)
+- `entities/spk` (1)
+- `entities/spt` (1)
+- `entities/step` (2)
+- `entities/swift` (3)
+- `entities/swift-emulator` (1)
+- `entities/swiftsimio` (1)
+- `entities/t80-south` (1)
+- `entities/taipan` (1)
+- `entities/takahashi-2017-sims` (1)
+- `entities/takahashi-fullsky-mocks` (1)
+- `entities/the-three-hundred` (3)
+- `entities/the-tractor` (1)
+- `entities/theli` (1)
+- `entities/tng300` (2)
+- `entities/topcat` (2)
+- `entities/treecorr` (2)
+- `entities/tycho-yale-ngc` (1)
+- `entities/uchuu` (2)
+- `entities/ukidss` (1)
+- `entities/ukst` (1)
+- `entities/ultranest` (1)
+- `entities/ultravista` (1)
+- `entities/union3` (1)
+- `entities/unwise-dr1` (1)
+- `entities/velociraptor` (1)
+- `entities/vhs-viking` (1)
+- `entities/vipers` (1)
+- `entities/vis` (1)
+- `entities/vista` (1)
+- `entities/vlt` (2)
+- `entities/vlt-fors2` (1)
+- `entities/voronoi-tessellation` (2)
+- `entities/vst` (1)
+- `entities/vst-omegacam` (1)
+- `entities/vt` (1)
+- `entities/vt-clustertools` (1)
+- `entities/wallaby` (1)
+- `entities/weave` (1)
+- `entities/weighing-the-giants` (2)
+- `entities/wfi` (1)
+- `entities/wfirst-etc` (1)
+- `entities/whl` (1)
+- `entities/wigglez` (3)
+- `entities/wiz-cola` (1)
+- `entities/wmap-7` (1)
+- `entities/wmap5` (1)
+- `entities/wmap7` (3)
+- `entities/wmap9` (2)
+- `entities/wtg` (3)
+- `entities/xlensing` (1)
+- `entities/xmm-sas` (1)
+- `entities/xxl` (2)
+- `entities/yang-2007-sdss-groups` (1)
+- `entities/yang-clf-mocks` (1)
+- `entities/yang-group-finder` (1)
+- `entities/zcosmos` (1)
+- `entities/zebra` (3)
+
+## Concepts
+- [`concepts/assembly-bias`](concepts/assembly-bias.md) — Dependence of the large-scale clustering bias of dark matter halos on secondary properties tied to halo formation history—such as concentration, accretion rate, or environment—at fixed halo mass.
+- [`concepts/baryon-acoustic-oscillations`](concepts/baryon-acoustic-oscillations.md) — A standard-ruler feature in the large-scale clustering of matter, galaxies, and intergalactic gas used to measure cosmic expansion history and constrain dark energy, spatial curvature, and the Hubble constant.
+- [`concepts/baryonic-feedback`](concepts/baryonic-feedback.md) — Astrophysical redistribution of matter by radiative cooling, star formation, supernova winds, and active galactic nuclei (AGN) that suppresses small-scale matter clustering and modifies galaxy cluster mass profiles and abundances relative to dark-matter-only predictions.
+- [`concepts/cluster-cosmology`](concepts/cluster-cosmology.md) — Cosmological parameter inference from galaxy cluster number counts, mass calibration, and spatial clustering across optical, X-ray, and millimeter-wave surveys.
+- [`concepts/cluster-richness`](concepts/cluster-richness.md) — An optical mass proxy quantifying the probabilistic number of member galaxies associated with a galaxy cluster, used to select cluster samples and calibrate halo mass scaling relations.
+- [`concepts/cosmic-shear`](concepts/cosmic-shear.md) — Weak gravitational lensing two-point correlations of coherent distortions in distant galaxy shapes used to probe the late-time matter distribution, cosmological parameters, and baryonic feedback.
+- [`concepts/dark-energy-equation-of-state`](concepts/dark-energy-equation-of-state.md) — Parameterization of dark energy through a constant $w$ or time-varying $w(a) = w_0 + (1-a)w_a$ used to test late-time cosmic expansion and structure growth beyond flat $\\Lambda$CDM.
+- [`concepts/halo-mass-function`](concepts/halo-mass-function.md) — Theoretical and simulation-calibrated comoving number density of dark matter halos as a function of mass, redshift, and cosmology.
+- [`concepts/halo-model`](concepts/halo-model.md) — Analytical and simulation-calibrated framework describing the matter distribution, galaxy clustering, and cluster weak-lensing profiles via one-halo structure, two-halo linear clustering, and halo-matter correlations.
+- [`concepts/halo-occupation-distribution`](concepts/halo-occupation-distribution.md) — An empirical statistical model that specifies how galaxies populate dark matter halos as a function of halo mass and optional secondary or spatial parameters for forward-modeling clustering, weak lensing, and optical cluster selection.
+- [`concepts/hydrostatic-mass-bias`](concepts/hydrostatic-mass-bias.md) — Systematic offset (1 - b) between cluster masses inferred from X-ray hydrostatic equilibrium or X-ray-anchored Sunyaev-Zel'dovich proxies and true total halo masses.
+- [`concepts/intrinsic-alignments`](concepts/intrinsic-alignments.md) — Astrophysical weak-lensing systematic arising from coherent galaxy shape alignments, modeled in multi-probe cosmological analyses using frameworks such as Tidal Alignment and Tidal Torquing (TATT) and Nonlinear Alignment (NLA).
+- [`concepts/mass-richness-relation`](concepts/mass-richness-relation.md) — Probabilistic scaling relation P(lambda | M) linking optically selected galaxy cluster richness to host dark matter halo mass and redshift.
+- [`concepts/miscentering`](concepts/miscentering.md) — Positional offset between an identified galaxy cluster center proxy (such as a brightest cluster galaxy or density peak) and the true dark matter halo gravitational potential minimum.
+- [`concepts/multiwavelength-calibration`](concepts/multiwavelength-calibration.md) — Jointly calibrating galaxy cluster mass-observable scaling relations, selection functions, miscentering, and systematic biases by combining complementary optical, weak-lensing, Sunyaev-Zel'dovich, X-ray, and spectroscopic observables.
+- [`concepts/optical-selection-bias`](concepts/optical-selection-bias.md) — The systematic inflation of stacked weak-lensing and clustering signals in optically selected galaxy cluster samples caused by correlated scatter between optical richness and line-of-sight mass structure or halo orientation.
+- [`concepts/percolation`](concepts/percolation.md) — The iterative cluster-detection, galaxy-membership masking, and candidate-deblending procedure used by optical cluster finders to prevent double-counting, splitting, or blending of nearby and line-of-sight galaxy clusters.
+- [`concepts/photometric-redshifts`](concepts/photometric-redshifts.md) — Redshift point estimates, probability distributions, and tomographic redshift calibrations derived from multi-band photometry rather than spectroscopy, enabling wide-field cluster finding, membership assignment, AGN selection, and cosmic shear cosmology.
+- [`concepts/projection-effects`](concepts/projection-effects.md) — Contamination of optically selected galaxy cluster richness and correlated weak-lensing and clustering observables by foreground and background structures along the line of sight.
+- [`concepts/psf-and-sensor-effects`](concepts/psf-and-sensor-effects.md) — Instrumental, atmospheric, and detector-level point-spread function and focal-plane anomalies that bias photometry, astrometry, and weak-lensing shape measurements.
+- [`concepts/redshift-space-distortions`](concepts/redshift-space-distortions.md) — Anisotropic clustering patterns induced along the line of sight when galaxy and cluster positions are mapped using observed redshifts rather than true comoving distances, encoding the cosmic growth rate of structure.
+- [`concepts/s8-tension`](concepts/s8-tension.md) — Discrepancy in the late-time matter clustering amplitude parameter S_8 = sigma_8 sqrt(Omega_m / 0.3) inferred from weak lensing and galaxy cluster abundance probes relative to early-Universe CMB predictions under Lambda-CDM.
+- [`concepts/splashback-radius`](concepts/splashback-radius.md) — The physical boundary of a dark matter halo defined by the first orbital apocenter of recently accreted matter, appearing as a sharp steepening in outer cluster density profiles.
+- [`concepts/weak-lensing-deltasigma`](concepts/weak-lensing-deltasigma.md) — Gravitational lensing observable quantifying the radial projected mass distribution around galaxy clusters via excess surface mass density or tangential shear profiles for mass calibration and cosmological inference.
+
+_Candidates (mentions):_
+- `concepts/3x2pt` (4)
+- `concepts/3x2pt-analysis` (1)
+- `concepts/adiabatic-relaxation` (1)
+- `concepts/agn-color-selection` (1)
+- `concepts/agn-feedback` (3)
+- `concepts/agn-variability-selection` (1)
+- `concepts/alcock-paczynski-effect` (1)
+- `concepts/bao-reconstruction` (2)
+- `concepts/baryon-feedback` (1)
+- `concepts/baryon-fraction` (2)
+- `concepts/baryonic-correction-model` (1)
+- `concepts/baryonic-effects` (3)
+- `concepts/baryonic-effects-matter-power` (1)
+- `concepts/baryonic-suppression` (1)
+- `concepts/baryonification` (1)
+- `concepts/bayesian-evidence` (1)
+- `concepts/bayesian-marginalization` (1)
+- `concepts/bayesian-model-averaging` (1)
+- `concepts/boost-factor` (1)
+- `concepts/catalogue-completeness-and-purity` (1)
+- `concepts/caustic-mass` (1)
+- `concepts/cell-based-coadds` (1)
+- `concepts/centroid-shift` (1)
+- `concepts/charge-transfer-inefficiency` (1)
+- `concepts/cluster-clustering` (2)
+- `concepts/cluster-gas-fraction` (1)
+- `concepts/cluster-member-contamination` (1)
+- `concepts/cluster-membership-probability` (1)
+- `concepts/cluster-orientation-proxies` (1)
+- `concepts/cluster-substructure` (1)
+- `concepts/cluster-triaxiality` (1)
+- `concepts/cluster-velocity-dispersion` (1)
+- `concepts/clustering-redshifts` (1)
+- `concepts/cmb-cluster-lensing` (4)
+- `concepts/cmb-lensing` (1)
+- `concepts/cmb-lensing-anomaly` (1)
+- `concepts/cola-simulations` (1)
+- `concepts/color-redshift-degeneracy` (1)
+- `concepts/concentration-mass-relation` (2)
+- `concepts/conditional-abundance-matching` (1)
+- `concepts/cool-core-bias` (1)
+- `concepts/cosmic-growth-index` (1)
+- `concepts/cosmic-infrared-background` (1)
+- `concepts/damped-lyman-alpha-systems` (1)
+- `concepts/dark-energy` (1)
+- `concepts/dark-energy-eos` (1)
+- `concepts/dark-energy-figure-of-merit` (1)
+- `concepts/dark-energy-fom` (2)
+- `concepts/differential-chromatic-refraction` (1)
+- `concepts/distortion-matrix` (1)
+- `concepts/dynamical-dark-energy` (2)
+- `concepts/eft-lss` (1)
+- `concepts/fisher-matrix-forecasts` (1)
+- `concepts/fkp-weighting` (1)
+- `concepts/fourth-order-psf-moments` (1)
+- `concepts/friends-of-friends` (2)
+- `concepts/galaxy-bias` (2)
+- `concepts/galaxy-blending` (1)
+- `concepts/galaxy-clustering` (3)
+- `concepts/galaxy-galaxy-lensing` (2)
+- `concepts/galaxy-halo-misalignment` (1)
+- `concepts/galaxy-quenching` (1)
+- `concepts/gas-fraction` (1)
+- `concepts/gaussian-process-emulator` (1)
+- `concepts/gravothermal-core-collapse` (1)
+- `concepts/halo-bias` (2)
+- `concepts/halo-ellipticity` (2)
+- `concepts/halo-exclusion` (1)
+- `concepts/halo-linear-bias` (1)
+- `concepts/halo-triaxiality` (3)
+- `concepts/hmf-non-universality` (1)
+- `concepts/hoffman-ribak-algorithm` (1)
+- `concepts/hot-gas-mass-fraction` (1)
+- `concepts/hubble-constant` (1)
+- `concepts/hubble-constant-tension` (1)
+- `concepts/hubble-tension` (1)
+- `concepts/interacting-dark-sector-ethos` (1)
+- `concepts/intracluster-light` (1)
+- `concepts/intrinsic-alignment` (1)
+- `concepts/intrinsic-covariance` (1)
+- `concepts/kinetic-sunyaev-zeldovich` (2)
+- `concepts/kinetic-sunyaev-zeldovich-effect` (1)
+- `concepts/ksz-effect` (1)
+- `concepts/lensing-boost-factor` (1)
+- `concepts/lensing-magnification` (1)
+- `concepts/log-normal-mocks` (1)
+- `concepts/lx-richness-relation` (1)
+- `concepts/lyman-alpha-forest` (1)
+- `concepts/magnification-bias` (1)
+- `concepts/massive-neutrinos` (2)
+- `concepts/matter-power-spectrum` (1)
+- `concepts/metacalibration` (2)
+- `concepts/metadetection` (1)
+- `concepts/modified-gravity` (1)
+- `concepts/multi-probe-cross-correlation` (1)
+- `concepts/multipole-power-ratios` (1)
+- `concepts/multiwavelength-agn-selection` (1)
+- `concepts/ndgp-gravity` (1)
+- `concepts/neutrino-mass` (4)
+- `concepts/neutrino-mass-constraints` (2)
+- `concepts/noise-and-model-bias` (1)
+- `concepts/nonlinear-galaxy-bias` (1)
+- `concepts/nonlinear-matter-power-spectrum` (1)
+- `concepts/orientation-bias` (1)
+- `concepts/peak-background-split` (1)
+- `concepts/photo-z-calibration` (3)
+- `concepts/photo-z-systematics` (1)
+- `concepts/photometric-calibration` (1)
+- `concepts/photometric-membership-assignment` (1)
+- `concepts/photometric-redshift` (2)
+- `concepts/photometric-redshift-bias` (1)
+- `concepts/photometric-redshift-calibration` (3)
+- `concepts/photometric-redshift-contamination` (1)
+- `concepts/photometric-redshift-errors` (1)
+- `concepts/photometric-redshift-self-calibration` (1)
+- `concepts/photometric-survey-depth` (1)
+- `concepts/power-ratios` (1)
+- `concepts/projected-galaxy-clustering` (2)
+- `concepts/proper-motion-screening` (1)
+- `concepts/quasar-luminosity-function` (1)
+- `concepts/red-sequence` (2)
+- `concepts/rho-statistics` (1)
+- `concepts/scale-cuts` (1)
+- `concepts/selection-function` (2)
+- `concepts/self-interacting-dark-matter` (2)
+- `concepts/shape-measurement-bias` (1)
+- `concepts/shear-selection-bias` (1)
+- `concepts/simulation-based-inference` (2)
+- `concepts/solar-system-objects` (1)
+- `concepts/sompz` (1)
+- `concepts/spectroscopic-galaxy-clustering` (1)
+- `concepts/spherical-overdensity` (3)
+- `concepts/star-forming-main-sequence` (1)
+- `concepts/star-galaxy-classification` (1)
+- `concepts/star-galaxy-separation` (3)
+- `concepts/stellar-mass-function` (1)
+- `concepts/stellar-mass-proxy` (2)
+- `concepts/stellar-to-halo-mass-relation` (2)
+- `concepts/strong-gravitational-lensing` (1)
+- `concepts/subhalo-abundance-matching` (1)
+- `concepts/subhalo-tidal-stripping` (1)
+- `concepts/sunyaev-zeldovich-effect` (3)
+- `concepts/super-sample-covariance` (1)
+- `concepts/supernovae-ia` (1)
+- `concepts/surface-brightness-concentration` (1)
+- `concepts/survey-inhomogeneity` (1)
+- `concepts/survey-strategy` (1)
+- `concepts/survey-transfer-function` (1)
+- `concepts/sz-scaling-relations` (1)
+- `concepts/thermal-sunyaev-zeldovich` (1)
+- `concepts/thermal-sunyaev-zeldovich-effect` (2)
+- `concepts/thermal-sz-effect` (1)
+- `concepts/three-by-two-point` (1)
+- `concepts/tomographic-binning` (1)
+- `concepts/tsz-effect` (1)
+- `concepts/two-point-correlation-function` (2)
+- `concepts/ultra-faint-dwarf-galaxies` (1)
+- `concepts/vainshtein-screening` (1)
+- `concepts/velocity-dispersion` (1)
+- `concepts/warm-dark-matter` (1)
+- `concepts/wavelet-cluster-detection` (1)
+- `concepts/weak-gravitational-lensing` (2)
+- `concepts/weak-lensing` (2)
+- `concepts/weak-lensing-magnification` (2)
+- `concepts/weak-lensing-mass-bias` (3)
+- `concepts/weak-lensing-mass-calibration` (1)
+- `concepts/weak-lensing-tomography` (1)
+- `concepts/wl-multipole-expansion` (1)
+- `concepts/x-ray-morphology` (1)
+- `concepts/xray-cluster-morphology` (1)
+- `concepts/xray-scaling-relations` (1)
+- `concepts/xray-yx-proxy` (1)
+- `concepts/zeldovich-approximation` (1)
+
+## Relationships
+- [`relationships/amico-vs-pzwav`](relationships/amico-vs-pzwav.md) — Comparison of the AMICO optimal matched-filter and PZWav adaptive wavelet galaxy cluster detection algorithms, both selected for the Euclid cluster workflow.
+- [`relationships/baryonic-feedback-biases-cosmic-shear`](relationships/baryonic-feedback-biases-cosmic-shear.md) — Baryonic feedback, primarily from AGN gas heating and ejection in galaxy groups and clusters, suppresses the small-scale nonlinear matter power spectrum and biases cosmological parameters inferred from cosmic shear unless excised or modeled.
+- [`relationships/cardinal-supersedes-buzzard`](relationships/cardinal-supersedes-buzzard.md) — Cardinal supersedes the Buzzard mock galaxy catalogs by resolving small-scale clustering and redMaPPer cluster abundance deficits through orphan-augmented subhalo abundance matching, improved color assignment, Poisson photometric noise, and DES-Y3 empirical calibration.
+- [`relationships/chandra-calibrates-miscentering`](relationships/chandra-calibrates-miscentering.md) — Archival Chandra X-ray emission peaks serve as fiducial halo centers to empirically calibrate the well-centered fraction and radial offset distribution of optical redMaPPer clusters.
+- [`relationships/des-y1-tensions-with-planck`](relationships/des-y1-tensions-with-planck.md) — DES Y1 redMaPPer cluster abundances calibrated with stacked weak lensing yield a low S_8 in >=4 sigma tension with Planck 2018 CMB measurements, a discrepancy resolved when recalibrating the richness-mass relation with SPT-SZ multiwavelength data and projection-effect modeling.
+- [`relationships/des-y1-vs-spt-sz`](relationships/des-y1-vs-spt-sz.md) — Compares optical redMaPPer cluster cosmology in DES Y1 with Sunyaev-Zel'dovich cluster cosmology in SPT-SZ, and shows how SPT-SZ multiwavelength mass calibration resolves the DES Y1 S_8 tension.
+- [`relationships/des-y3-calibrates-erosita`](relationships/des-y3-calibrates-erosita.md) — Dark Energy Survey Year 3 weak gravitational lensing provides the primary halo mass calibration for SRG/eROSITA (eRASS1) X-ray-selected galaxy clusters, anchoring the X-ray count rate–mass scaling relation for cosmological cluster abundance constraints.
+- [`relationships/des-y3-cross-correlates-act`](relationships/des-y3-cross-correlates-act.md) — Cross-correlating DES Year 3 weak-lensing shapes and galaxy catalogs with Atacama Cosmology Telescope thermal and kinetic Sunyaev-Zel'dovich observations across their ~4600 deg^2 overlap probes cluster mass calibration, baryonic feedback, dark matter self-interactions, splashback boundaries, and selection biases.
+- [`relationships/des-y3-vs-hsc-y3`](relationships/des-y3-vs-hsc-y3.md) — Compares DES Y3 and HSC-Y3 as Stage-III weak-lensing surveys used to calibrate eRASS1 cluster masses and cross-checked for consistency via overlaps with KiDS-1000.
+- [`relationships/miscentering-biases-cluster-richness`](relationships/miscentering-biases-cluster-richness.md) — Misidentifying the galaxy cluster center shifts the optical richness aperture off the halo peak, systematically biasing richness estimates, scaling-relation scatter, and cluster abundance cosmology.
+- [`relationships/miscentering-biases-weak-lensing-deltasigma`](relationships/miscentering-biases-weak-lensing-deltasigma.md) — Offsets between chosen cluster center proxies and true halo gravitational centers smooth and suppress inner stacked weak-lensing excess surface mass density profiles, biasing inferred cluster masses unless calibrated and modeled.
+- [`relationships/multiwavelength-calibration-calibrates-cluster-cosmology`](relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — Jointly combining Sunyaev-Zel'dovich, X-ray, optical, and weak-lensing observables breaks mass-calibration degeneracies and isolates optical selection and miscentering systematics in cluster cosmology.
+- [`relationships/multiwavelength-calibration-calibrates-erosita`](relationships/multiwavelength-calibration-calibrates-erosita.md) — Optical identification, spectroscopic follow-up, and Stage-III weak-lensing shear measurements calibrate the SRG/eROSITA eRASS1 cluster sample's purity, redshifts, and X-ray count rate-to-mass scaling relation for cosmological inference.
+- [`relationships/multiwavelength-calibration-calibrates-redmapper`](relationships/multiwavelength-calibration-calibrates-redmapper.md) — Multiwavelength X-ray and Sunyaev-Zel'dovich observations calibrate redMaPPer cluster centering, richness scatter, projection-effect models, and mass-richness scaling independent of stacked optical weak lensing.
+- [`relationships/optical-selection-bias-biases-mass-richness-relation`](relationships/optical-selection-bias-biases-mass-richness-relation.md) — Optical cluster selection bias correlates richness residuals with projected surface mass density along the line of sight, inflating stacked weak-lensing signals and biasing the inferred halo mass–richness scaling relation.
+- [`relationships/optical-selection-bias-biases-weak-lensing-deltasigma`](relationships/optical-selection-bias-biases-weak-lensing-deltasigma.md) — Optical cluster selection on observed richness preferentially picks halos aligned with line-of-sight structures, inflating stacked surface mass density and excess surface mass density profiles by 10–60% across 1-halo to 2-halo scales.
+- [`relationships/optical-selection-bias-validates-on-buzzard`](relationships/optical-selection-bias-validates-on-buzzard.md) — Synthetic redMaPPer cluster catalogs on Buzzard mock galaxy simulations expose and quantify optical cluster selection bias in stacked weak-lensing profiles and explain its origin in line-of-sight projection effects.
+- [`relationships/projection-effects-biases-assembly-bias`](relationships/projection-effects-biases-assembly-bias.md) — Line-of-sight projection effects contaminate projected cluster concentration estimators and bias apparent halo assembly bias signals high relative to intrinsic 3D LambdaCDM expectations, while also coupling to orientation and selection effects in multiwavelength cluster samples.
+- [`relationships/projection-effects-biases-cluster-richness`](relationships/projection-effects-biases-cluster-richness.md) — Line-of-sight projection effects from correlated and uncorrelated structures inflate and skew optical richness estimates relative to intrinsic halo richness, biasing cluster mass calibration and cosmological constraints.
+- [`relationships/projection-effects-biases-mass-richness-relation`](relationships/projection-effects-biases-mass-richness-relation.md) — Line-of-sight projection effects asymmetrically boost observed optical richness at low mass and high redshift, flattening the inferred mass-richness slope, increasing non-Gaussian scatter, and biasing cosmological constraints if modeled only with log-normal scatter.
+- [`relationships/projection-effects-biases-optical-selection-bias`](relationships/projection-effects-biases-optical-selection-bias.md) — Line-of-sight projection effects from correlated large-scale structure and spurious member galaxies drive optical cluster selection bias in richness-selected catalogs and their stacked weak-lensing signals.
+- [`relationships/projection-effects-biases-weak-lensing-deltasigma`](relationships/projection-effects-biases-weak-lensing-deltasigma.md) — Line-of-sight projection effects correlate optical richness with excess projected matter along the line of sight, biasing stacked cluster weak-lensing DeltaSigma profiles high across 1-halo and 2-halo scales.
+- [`relationships/splashback-radius-cross-correlates-assembly-bias`](relationships/splashback-radius-cross-correlates-assembly-bias.md) — The splashback radius tracks halo mass accretion rate and connects observational cluster member concentrations to halo assembly bias in large-scale clustering.
+- [`relationships/spt-sz-calibrates-redmapper`](relationships/spt-sz-calibrates-redmapper.md) — South Pole Telescope Sunyaev-Zel'dovich effect detections and maps provide a nearly mass-limited, projection-insensitive anchor that calibrates the redMaPPer richness-mass relation, centering distribution, projection contamination, and weak-lensing selection bias.
+- [`relationships/weak-lensing-deltasigma-calibrates-hydrostatic-mass-bias`](relationships/weak-lensing-deltasigma-calibrates-hydrostatic-mass-bias.md) — Weak gravitational lensing shear and excess surface mass density measurements provide an empirical absolute mass scale to calibrate the hydrostatic mass bias (1 - b) of X-ray and Sunyaev-Zel'dovich galaxy cluster mass estimates.
+- [`relationships/weak-lensing-deltasigma-calibrates-mass-richness-relation`](relationships/weak-lensing-deltasigma-calibrates-mass-richness-relation.md) — Stacked weak gravitational lensing excess surface mass density profiles provide the absolute halo mass anchor for the optical cluster mass-richness scaling relation, though unmodeled optical selection and projection biases can distort inferred masses and cosmological constraints.
+
+## Sources
+- [`sources/abbott-2018b`](sources/abbott-2018b.md) (2018, `2018PhRvD..98d3526A`) — Dark Energy Survey year 1 results: Cosmological constraints from galaxy clustering and weak lensing
+- [`sources/abbott-2020`](sources/abbott-2020.md) (2020, `2020PhRvD.102b3509A`) — Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing
+- [`sources/abbott-2022`](sources/abbott-2022.md) (2022, `2022PhRvD.105b3520A`) — Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing
+- [`sources/abbott-2023a`](sources/abbott-2023a.md) (2023, `2023PhRvD.107b3531A`) — Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints
+- [`sources/abbott-2025`](sources/abbott-2025.md) (2025, `2025PhRvD.112h3535A`) — Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering
+- [`sources/adame-2025b`](sources/adame-2025b.md) (2025, `2025JCAP...02..021A`) — DESI 2024 VI: cosmological constraints from the measurements of baryon acoustic oscillations
+- [`sources/adhikari-2025`](sources/adhikari-2025.md) (2025, `2025ApJ...983...50A`) — Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey
+- [`sources/aguena-2021`](sources/aguena-2021.md) (2021, `2021MNRAS.502.4435A`) — The WaZP galaxy cluster sample of the dark energy survey year 1
+- [`sources/aguena-2023`](sources/aguena-2023.md) (2023, `2023arXiv230906593A`) — Building an Efficient Cluster Cosmology Software Package for Modeling Cluster Counts and Lensing
+- [`sources/akino-2022`](sources/akino-2022.md) (2022, `2022PASJ...74..175A`) — HSC-XXL: Baryon budget of the 136 XXL groups and clusters
+- [`sources/alam-2017`](sources/alam-2017.md) (2017, `2017MNRAS.470.2617A`) — The clustering of galaxies in the completed SDSS-III Baryon Oscillation Spectroscopic Survey: cosmological analysis of the DR12 galaxy sample
+- [`sources/albrecht-2006`](sources/albrecht-2006.md) (2006, `2006astro.ph..9591A`) — Report of the Dark Energy Task Force
+- [`sources/amendola-2018`](sources/amendola-2018.md) (2018, `2018LRR....21....2A`) — Cosmology and fundamental physics with the Euclid satellite
+- [`sources/anbajagane-2025b`](sources/anbajagane-2025b.md) (2025, `2025OJAp....846159A`) — The DECADE cosmic shear project II: photometric redshift calibration of the source galaxy sample
+- [`sources/anbajagane-2025d`](sources/anbajagane-2025d.md) (2025, `2025OJAp....846161A`) — The DECADE cosmic shear project IV: cosmological constraints from 107 million galaxies across 5,400 deg 2 of the sky
+- [`sources/anbajagane-2026`](sources/anbajagane-2026.md) (2026, `2026PhRvD.114d3527A`) — Dark Energy Camera All Data Everywhere cosmic shear project. V. Constraints on cosmology and astrophysics from 270 million galaxies across <inline-formula><mml:math><mml:mn>13,000</mml:mn><mml:mtext> </mml:mtext><mml:mrow><mml:msup><mml:mrow><mml:mi>deg</mml:mi></mml:mrow><mml:mrow><mml:mn>2</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> of the sky
+- [`sources/andreon-2015`](sources/andreon-2015.md) (2015, `2015A&A...582A.100A`) — Making the observational parsimonious richness a working mass proxy
+- [`sources/ansarinejad-2024`](sources/ansarinejad-2024.md) (2024, `2024JCAP...07..024A`) — Mass calibration of DES Year-3 clusters via SPT-3G CMB cluster lensing
+- [`sources/aymerich-2026`](sources/aymerich-2026.md) (2026, `2026A&A...714A.127A`) — Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations
+- [`sources/bellagamba-2018`](sources/bellagamba-2018.md) (2018, `2018MNRAS.473.5221B`) — AMICO: optimized detection of galaxy clusters in photometric surveys
+- [`sources/bellagamba-2019`](sources/bellagamba-2019.md) (2019, `2019MNRAS.484.1598B`) — AMICO galaxy clusters in KiDS-DR3: weak lensing mass calibration
+- [`sources/benitez-2000`](sources/benitez-2000.md) (2000, `2000ApJ...536..571B`) — Bayesian Photometric Redshift Estimation
+- [`sources/benoist-2025`](sources/benoist-2025.md) (2025, `2025arXiv250705360B`) — The final WaZP galaxy cluster catalog of the Dark Energy Survey and comparison with SZE data
+- [`sources/benson-2013`](sources/benson-2013.md) (2013, `2013ApJ...763..147B`) — Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey
+- [`sources/beutler-2011`](sources/beutler-2011.md) (2011, `2011MNRAS.416.3017B`) — The 6dF Galaxy Survey: baryon acoustic oscillations and the local Hubble constant
+- [`sources/bigwood-2024`](sources/bigwood-2024.md) (2024, `2024MNRAS.534..655B`) — Weak lensing combined with the kinetic Sunyaev-Zel'dovich effect: a study of baryonic feedback
+- [`sources/bleem-2015`](sources/bleem-2015.md) (2015, `2015ApJS..216...27B`) — Galaxy Clusters Discovered via the Sunyaev-Zel'dovich Effect in the 2500-Square-Degree SPT-SZ Survey
+- [`sources/bocquet-2015`](sources/bocquet-2015.md) (2015, `2015ApJ...799..214B`) — Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements
+- [`sources/bocquet-2016`](sources/bocquet-2016.md) (2016, `2016MNRAS.456.2361B`) — Halo mass function: baryon impact, fitting formulae, and implications for cluster cosmology
+- [`sources/bocquet-2019`](sources/bocquet-2019.md) (2019, `2019ApJ...878...55B`) — Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope
+- [`sources/bocquet-2024a`](sources/bocquet-2024a.md) (2024, `2024PhRvD.110h3509B`) — SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets
+- [`sources/bocquet-2024b`](sources/bocquet-2024b.md) (2024, `2024PhRvD.110h3510B`) — SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos
+- [`sources/bocquet-2025`](sources/bocquet-2025.md) (2025, `2025PhRvD.111f3533B`) — Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing
+- [`sources/bulbul-2019`](sources/bulbul-2019.md) (2019, `2019ApJ...871...50B`) — X-ray Properties of SPT Selected Galaxy Clusters at 0.2<z<1.5 Observed with XMM-Newton
+- [`sources/busch-2017`](sources/busch-2017.md) (2017, `2017MNRAS.470.4767B`) — Assembly bias and splashback in galaxy clusters
+- [`sources/campa-2017`](sources/campa-2017.md) (2017, `2017ApJ...836....9C`) — Measuring the Scatter of the Mass-Richness Relation in Galaxy Clusters in Photometric Imaging Surveys by Means of Their Correlation Function
+- [`sources/cao-2025`](sources/cao-2025.md) (2025, `2025PhRvD.112d3517C`) — Association between optically identified galaxy clusters and the underlying dark matter halos
+- [`sources/castignani-2016`](sources/castignani-2016.md) (2016, `2016A&A...595A.111C`) — A new method to assign galaxy cluster membership using photometric redshifts
+- [`sources/castro-2021`](sources/castro-2021.md) (2021, `2021MNRAS.500.2316C`) — On the impact of baryons on the halo mass function, bias, and cluster cosmology
+- [`sources/chang-2018`](sources/chang-2018.md) (2018, `2018ApJ...864...83C`) — The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles
+- [`sources/chang-2023`](sources/chang-2023.md) (2023, `2023PhRvD.107b3530C`) — Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. II. Cross-correlation measurements and cosmological constraints
+- [`sources/chisari-2019`](sources/chisari-2019.md) (2019, `2019ApJS..242....2C`) — Core Cosmology Library: Precision Cosmological Predictions for LSST
+- [`sources/chiu-2020`](sources/chiu-2020.md) (2020, `2020MNRAS.495..428C`) — The richness-to-mass relation of CAMIRA galaxy clusters from weak-lensing magnification in the Subaru Hyper Suprime-Cam survey
+- [`sources/chiu-2022`](sources/chiu-2022.md) (2022, `2022A&A...661A..11C`) — The eROSITA Final Equatorial-Depth Survey (eFEDS). X-ray observable-to-mass-and-redshift relations of galaxy clusters and groups with weak-lensing mass calibration from the Hyper Suprime-Cam Subaru Strategic Program survey
+- [`sources/chiu-2023`](sources/chiu-2023.md) (2023, `2023MNRAS.522.1601C`) — Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey
+- [`sources/clampitt-2016`](sources/clampitt-2016.md) (2016, `2016MNRAS.457.4135C`) — Lensing measurements of the ellipticity of luminous red galaxies dark matter haloes
+- [`sources/costanzi-2019`](sources/costanzi-2019.md) (2019, `2019MNRAS.482..490C`) — Modelling projection effects in optically selected cluster catalogues
+- [`sources/costanzi-2019a`](sources/costanzi-2019a.md) (2019, `2019MNRAS.488.4779C`) — Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release
+- [`sources/costanzi-2021`](sources/costanzi-2021.md) (2021, `2021PhRvD.103d3522C`) — Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data
+- [`sources/costanzi-2026`](sources/costanzi-2026.md) (2026, `2026PhRvD.113j3508C`) — Forward analytical model for the optical selection bias on galaxy cluster lensing profiles
+- [`sources/cui-2014`](sources/cui-2014.md) (2014, `2014MNRAS.441.1769C`) — The effect of AGN feedback on the halo mass function
+- [`sources/de-haan-2016`](sources/de-haan-2016.md) (2016, `2016ApJ...832...95D`) — Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey
+- [`sources/derose-2019b`](sources/derose-2019b.md) (2019, `2019arXiv190102401D`) — The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs
+- [`sources/des-2026a`](sources/des-2026a.md) (2026, `2026arXiv260114559D`) — Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing
+- [`sources/des-2026c`](sources/des-2026c.md) (2026, `2026arXiv260527221D`) — Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey
+- [`sources/despali-2016`](sources/despali-2016.md) (2016, `2016MNRAS.456.2486D`) — The universality of the virial halo mass function and models for non-universality of other halo definitions
+- [`sources/dietrich-2014`](sources/dietrich-2014.md) (2014, `2014MNRAS.443.1713D`) — Orientation bias of optically selected galaxy clusters and its impact on stacked weak-lensing analyses
+- [`sources/dietrich-2019`](sources/dietrich-2019.md) (2019, `2019MNRAS.483.2871D`) — Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters
+- [`sources/drlica-wagner-2021`](sources/drlica-wagner-2021.md) (2021, `2021ApJS..256....2D`) — The DECam Local Volume Exploration Survey: Overview and First Data Release
+- [`sources/drlica-wagner-2022`](sources/drlica-wagner-2022.md) (2022, `2022ApJS..261...38D`) — The DECam Local Volume Exploration Survey Data Release 2
+- [`sources/du-mas-des-bourboux-2020`](sources/du-mas-des-bourboux-2020.md) (2020, `2020ApJ...901..153D`) — The Completed SDSS-IV Extended Baryon Oscillation Spectroscopic Survey: Baryon Acoustic Oscillations with Lyα Forests
+- [`sources/eifler-2021`](sources/eifler-2021.md) (2021, `2021MNRAS.507.1746E`) — Cosmology with the Roman Space Telescope - multiprobe strategies
+- [`sources/esteves-2023`](sources/esteves-2023.md) (2023, `2023PASP..135k5003E`) — Photometry, Centroid and Point-spread Function Measurements in the LSST Camera Focal Plane Using Artificial Stars
+- [`sources/esteves-2025`](sources/esteves-2025.md) (2025, `2025MNRAS.536..931E`) — Copacabana: a probabilistic membership assignment method for galaxy clusters
+- [`sources/euclid-2019`](sources/euclid-2019.md) (2019, `2019A&A...627A..23E`) — Euclid preparation. III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection
+- [`sources/euclid-2020`](sources/euclid-2020.md) (2020, `2020A&A...642A.191E`) — Euclid preparation. VII. Forecast validation for Euclid cosmological probes
+- [`sources/euclid-2022`](sources/euclid-2022.md) (2022, `2022A&A...662A.112E`) — Euclid preparation. I. The Euclid Wide Survey
+- [`sources/euclid-2023`](sources/euclid-2023.md) (2023, `2023A&A...671A.100E`) — Euclid preparation. XXIV. Calibration of the halo mass function in Λ(ν)CDM cosmologies
+- [`sources/euclid-2024a`](sources/euclid-2024a.md) (2024, `2024A&A...681A..67E`) — Euclid preparation. XXXII. Evaluating the weak-lensing cluster mass biases using the Three Hundred Project hydrodynamical simulations
+- [`sources/euclid-2024b`](sources/euclid-2024b.md) (2024, `2024A&A...685A.109E`) — Euclid preparation. XXXIX. The effect of baryons on the halo mass function
+- [`sources/euclid-2024c`](sources/euclid-2024c.md) (2024, `2024A&A...691A..62E`) — Euclid preparation: L. Calibration of the halo linear bias in Λ(v)CDM cosmologies
+- [`sources/euclid-2025a`](sources/euclid-2025a.md) (2025, `2025A&A...695A.280E`) — Euclid preparation: LXV. Determining the weak lensing mass accuracy and precision for galaxy clusters
+- [`sources/euclid-2025b`](sources/euclid-2025b.md) (2025, `2025A&A...695A.282E`) — Euclid preparation: LXVI. Impact of line-of-sight projections on the covariance between galaxy cluster multi-wavelength observable properties: insights from hydrodynamic simulations
+- [`sources/euclid-2025c`](sources/euclid-2025c.md) (2025, `2025A&A...697A...1E`) — Euclid: I. Overview of the Euclid mission
+- [`sources/euclid-2026`](sources/euclid-2026.md) (2026, `2026A&A...713A.256E`) — Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters
+- [`sources/euclid-2026b`](sources/euclid-2026b.md) (2026, `2026A&A...711A..34E`) — Euclid Quick Data Release (Q1): XXXIV. First detections from the Euclid galaxy cluster workflow
+- [`sources/euclid-2026c`](sources/euclid-2026c.md) (2026, `2026A&A...713A.188E`) — Euclid preparation: XCVI. Cosmology Likelihood for Observables in Euclid (CLOE). 3. Inference and forecasts
+- [`sources/evrard-2014`](sources/evrard-2014.md) (2014, `2014MNRAS.441.3562E`) — A model for multiproperty galaxy cluster statistics
+- [`sources/fu-2024`](sources/fu-2024.md) (2024, `2024MNRAS.530.2251F`) — Towards quantifying the impact of triaxiality on optical signatures of galaxy clusters: weak lensing and galaxy distributions
+- [`sources/fu-2026`](sources/fu-2026.md) (2026, `2026arXiv260506587F`) — Constraining Galaxy Cluster Triaxiality via Weak Lensing --- I. Preparation for the Rubin Data Beyond Leading Order
+- [`sources/fumagalli-2024`](sources/fumagalli-2024.md) (2024, `2024A&A...682A.148F`) — Cosmological constraints from the abundance, weak lensing, and clustering of galaxy clusters: Application to the SDSS
+- [`sources/fumagalli-2026`](sources/fumagalli-2026.md) (2026, `2026A&A...709A.102F`) — Euclid: Modelling observational effects in cluster counts and cluster clustering
+- [`sources/george-2012`](sources/george-2012.md) (2012, `2012ApJ...757....2G`) — Galaxies in X-ray Groups. II. A Weak Lensing Study of Halo Centering
+- [`sources/ghirardini-2024`](sources/ghirardini-2024.md) (2024, `2024A&A...689A.298G`) — The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere
+- [`sources/giles-2022`](sources/giles-2022.md) (2022, `2022MNRAS.516.3878G`) — The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations
+- [`sources/giles-2026`](sources/giles-2026.md) (2026, `2026arXiv261016742G`) — A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region
+- [`sources/gonzalez-2021`](sources/gonzalez-2021.md) (2021, `2021MNRAS.501.5239G`) — Measuring the surface mass density ellipticity of redMaPPer galaxy clusters using weak lensing
+- [`sources/grandis-2019`](sources/grandis-2019.md) (2019, `2019MNRAS.488.2041G`) — Impact of weak lensing mass calibration on eROSITA galaxy cluster cosmological studies - a forecast
+- [`sources/grandis-2020`](sources/grandis-2020.md) (2020, `2020MNRAS.498..771G`) — Validation of selection function, sample contamination and mass calibration in galaxy cluster samples
+- [`sources/grandis-2021a`](sources/grandis-2021a.md) (2021, `2021MNRAS.504.1253G`) — Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters
+- [`sources/grandis-2021b`](sources/grandis-2021b.md) (2021, `2021MNRAS.507.5671G`) — Calibration of bias and scatter involved in cluster mass measurements using optical weak gravitational lensing
+- [`sources/grandis-2024`](sources/grandis-2024.md) (2024, `2024A&A...687A.178G`) — The SRG/eROSITA All-Sky Survey: Dark Energy Survey year 3 weak gravitational lensing by eRASS1 selected galaxy clusters
+- [`sources/grandis-2025`](sources/grandis-2025.md) (2025, `2025A&A...700A..15G`) — Selection function of clusters in Dark Energy Survey year 3 data from cross-matching with South Pole Telescope detections
+- [`sources/gruen-2014`](sources/gruen-2014.md) (2014, `2014MNRAS.442.1507G`) — Weak lensing analysis of SZ-selected clusters of galaxies from the SPT and Planck surveys
+- [`sources/gruen-2019`](sources/gruen-2019.md) (2019, `2019MNRAS.488.4389G`) — Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing
+- [`sources/hoekstra-2015`](sources/hoekstra-2015.md) (2015, `2015MNRAS.449..685H`) — The Canadian Cluster Comparison Project: detailed study of systematics and updated weak lensing masses
+- [`sources/hollowood-2019`](sources/hollowood-2019.md) (2019, `2019ApJS..244...22H`) — Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline
+- [`sources/hopp-2026`](sources/hopp-2026.md) (2026, `2026OJAp....963212H`) — X-SORTER (X-ray Survey Of meRging clusTErs in Redmapper): X-ray and Spectroscopic Characterization of 12 Optically Selected Galaxy Cluster Merger Candidates
+- [`sources/ivezic-2019`](sources/ivezic-2019.md) (2019, `2019ApJ...873..111I`) — LSST: From Science Drivers to Reference Design and Anticipated Data Products
+- [`sources/jeltema-2005`](sources/jeltema-2005.md) (2005, `2005ApJ...624..606J`) — The Evolution of Structure in X-Ray Clusters of Galaxies
+- [`sources/johnston-2007`](sources/johnston-2007.md) (2007, `2007arXiv0709.1159J`) — Cross-correlation Weak Lensing of SDSS galaxy Clusters II: Cluster Density Profiles and the Mass--Richness Relation
+- [`sources/kazin-2014`](sources/kazin-2014.md) (2014, `2014MNRAS.441.3524K`) — The WiggleZ Dark Energy Survey: improved distance measurements to z = 1 with reconstruction of the baryonic acoustic feature
+- [`sources/kelly-2024`](sources/kelly-2024.md) (2024, `2024MNRAS.533..572K`) — Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters
+- [`sources/klein-2019`](sources/klein-2019.md) (2019, `2019MNRAS.488..739K`) — A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region
+- [`sources/kleinebreil-2025`](sources/kleinebreil-2025.md) (2025, `2025A&A...695A.216K`) — The SRG/eROSITA All-Sky Survey: Weak lensing of eRASS1 galaxy clusters in KiDS-1000 and consistency checks with DES Y3 and HSC-Y3
+- [`sources/kluge-2024`](sources/kluge-2024.md) (2024, `2024A&A...688A.210K`) — The SRG/eROSITA All-Sky Survey. Optical identification and properties of galaxy clusters and groups in the western galactic hemisphere
+- [`sources/laureijs-2011`](sources/laureijs-2011.md) (2011, `2011arXiv1110.3193L`) — Euclid Definition Study Report
+- [`sources/lee-2025`](sources/lee-2025.md) (2025, `2025PhRvD.111f3502L`) — Optical galaxy cluster mock catalogs with realistic projection effects: Validations with the SDSS clusters
+- [`sources/lesci-2022a`](sources/lesci-2022a.md) (2022, `2022A&A...659A..88L`) — AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing
+- [`sources/lesci-2022b`](sources/lesci-2022b.md) (2022, `2022A&A...665A.100L`) — AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering
+- [`sources/liu-2026b`](sources/liu-2026b.md) (2026, `2026arXiv260922466L`) — Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel'dovich Effect
+- [`sources/lovisari-2017`](sources/lovisari-2017.md) (2017, `2017ApJ...846...51L`) — X-Ray Morphological Analysis of the Planck ESZ Clusters
+- [`sources/lsst-2009`](sources/lsst-2009.md) (2009, `2009arXiv0912.0201L`) — LSST Science Book, Version 2.0
+- [`sources/maturi-2019`](sources/maturi-2019.md) (2019, `2019MNRAS.485..498M`) — AMICO galaxy clusters in KiDS-DR3: sample properties and selection function
+- [`sources/mazengo-2026`](sources/mazengo-2026.md) (2026, `2026A&A...713A.292M`) — What's missing in AGN feedback: Lessons learnt from Magneticum, IllustrisTNG, and Simba
+- [`sources/mazoun-2025`](sources/mazoun-2025.md) (2025, `2025PhRvD.111h3543M`) — Interacting dark sector within ETHOS: Cosmological constraints from SPT cluster abundance with DES and HST weak lensing data
+- [`sources/mcclintock-2019`](sources/mcclintock-2019.md) (2019, `2019MNRAS.482.1352M`) — Dark Energy Survey Year 1 results: weak lensing mass calibration of redMaPPer galaxy clusters
+- [`sources/mcclintock-2019a`](sources/mcclintock-2019a.md) (2019, `2019ApJ...872...53M`) — The Aemulus Project. II. Emulating the Halo Mass Function
+- [`sources/mead-2015`](sources/mead-2015.md) (2015, `2015MNRAS.454.1958M`) — An accurate halo model for fitting non-linear cosmological power spectra and baryonic feedback models
+- [`sources/melchior-2017`](sources/melchior-2017.md) (2017, `2017MNRAS.469.4899M`) — Weak-lensing mass calibration of redMaPPer galaxy clusters in Dark Energy Survey Science Verification data
+- [`sources/miyatake-2016`](sources/miyatake-2016.md) (2016, `2016PhRvL.116d1301M`) — Evidence of Halo Assembly Bias in Massive Clusters
+- [`sources/miyatake-2019`](sources/miyatake-2019.md) (2019, `2019ApJ...875...63M`) — Weak-lensing Mass Calibration of ACTPol Sunyaev-Zel’dovich Clusters with the Hyper Suprime-Cam Survey
+- [`sources/miyatake-2022`](sources/miyatake-2022.md) (2022, `2022PhRvD.106h3520M`) — Cosmological inference from an emulator based halo model. II. Joint analysis of galaxy-galaxy weak lensing and galaxy clustering from HSC-Y1 and SDSS
+- [`sources/miyatake-2023`](sources/miyatake-2023.md) (2023, `2023PhRvD.108l3517M`) — Hyper Suprime-Cam Year 3 results: Cosmology from galaxy clustering and weak lensing with HSC and SDSS using the emulator based halo model
+- [`sources/more-2015`](sources/more-2015.md) (2015, `2015ApJ...810...36M`) — The Splashback Radius as a Physical Halo Boundary and the Growth of Halo Mass
+- [`sources/more-2016`](sources/more-2016.md) (2016, `2016ApJ...825...39M`) — Detection of the Splashback Radius and Halo Assembly Bias of Massive Galaxy Clusters
+- [`sources/murata-2018`](sources/murata-2018.md) (2018, `2018ApJ...854..120M`) — Constraints on the Mass-Richness Relation from the Abundance and Weak Lensing of SDSS Clusters
+- [`sources/murata-2019`](sources/murata-2019.md) (2019, `2019PASJ...71..107M`) — The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data
+- [`sources/myles-2021a`](sources/myles-2021a.md) (2021, `2021MNRAS.505...33M`) — Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue
+- [`sources/myles-2025`](sources/myles-2025.md) (2025, `2025MNRAS.544.2080M`) — Spectroscopic Characterization of redMaPPer Galaxy Clusters with DESI
+- [`sources/oguri-2011a`](sources/oguri-2011a.md) (2011, `2011MNRAS.414.1851O`) — Detailed cluster lensing profiles at large radii and the impact on cluster weak lensing studies
+- [`sources/oguri-2011b`](sources/oguri-2011b.md) (2011, `2011PhRvD..83b3008O`) — Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties
+- [`sources/palmese-2020`](sources/palmese-2020.md) (2020, `2020MNRAS.493.4591P`) — Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters
+- [`sources/park-2023`](sources/park-2023.md) (2023, `2023MNRAS.518.5171P`) — Cluster cosmology with anisotropic boosts: validation of a novel forward modelling analysis and application on SDSS redMaPPer clusters
+- [`sources/pereira-2018`](sources/pereira-2018.md) (2018, `2018MNRAS.474.1361P`) — Weak-lensing calibration of a stellar mass-based mass proxy for redMaPPer and Voronoi Tessellation clusters in SDSS Stripe 82
+- [`sources/pereira-2020`](sources/pereira-2020.md) (2020, `2020MNRAS.498.5450P`) — μ<SUB>⋆</SUB> masses: weak-lensing calibration of the Dark Energy Survey Year 1 redMaPPer clusters using stellar masses
+- [`sources/philcox-2020`](sources/philcox-2020.md) (2020, `2020PhRvD.101l3520P`) — Effective halo model: Creating a physical and accurate model of the matter power spectrum and cluster counts
+- [`sources/planck-2014b`](sources/planck-2014b.md) (2014, `2014A&A...571A..20P`) — Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts
+- [`sources/planck-2016b`](sources/planck-2016b.md) (2016, `2016A&A...594A..24P`) — Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts
+- [`sources/pop-2022`](sources/pop-2022.md) (2022, `2205.11528`) — Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations
+- [`sources/raghunathan-2019a`](sources/raghunathan-2019a.md) (2019, `2019ApJ...872..170R`) — Mass Calibration of Optically Selected DES Clusters Using a Measurement of CMB-cluster Lensing with SPTpol Data
+- [`sources/raghunathan-2019b`](sources/raghunathan-2019b.md) (2019, `2019PhRvL.123r1301R`) — Detection of CMB-Cluster Lensing using Polarization Data from SPTpol
+- [`sources/rozo-2009`](sources/rozo-2009.md) (2009, `2009ApJ...699..768R`) — Constraining the Scatter in the Mass-richness Relation of maxBCG Clusters with Weak Lensing and X-ray Data
+- [`sources/rozo-2014`](sources/rozo-2014.md) (2014, `2014ApJ...783...80R`) — redMaPPer II: X-Ray and SZ Performance Benchmarks for the SDSS Catalog
+- [`sources/rozo-2015a`](sources/rozo-2015a.md) (2015, `2015MNRAS.450..592R`) — redMaPPer - III. A detailed comparison of the Planck 2013 and SDSS DR8 redMaPPer cluster catalogues
+- [`sources/rozo-2015b`](sources/rozo-2015b.md) (2015, `2015MNRAS.453...38R`) — redMaPPer - IV. Photometric membership identification of red cluster galaxies with 1 per cent precision
+- [`sources/rykoff-2014`](sources/rykoff-2014.md) (2014, `2014ApJ...785..104R`) — redMaPPer. I. Algorithm and SDSS DR8 Catalog
+- [`sources/rykoff-2016`](sources/rykoff-2016.md) (2016, `2016ApJS..224....1R`) — The RedMaPPer Galaxy Cluster Catalog From DES Science Verification Data
+- [`sources/salcedo-2020`](sources/salcedo-2020.md) (2020, `2020MNRAS.491.3061S`) — Cosmology with stacked cluster weak lensing and cluster-galaxy cross-correlations
+- [`sources/salcedo-2024`](sources/salcedo-2024.md) (2024, `2024PhRvL.133v1002S`) — Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck
+- [`sources/salcedo-2025`](sources/salcedo-2025.md) (2025, `2025arXiv251025706S`) — Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling
+- [`sources/saro-2015`](sources/saro-2015.md) (2015, `2015MNRAS.454.2305S`) — Constraints on the richness-mass relation and the optical-SZE positional offset distribution for SZE-selected clusters
+- [`sources/saro-2017`](sources/saro-2017.md) (2017, `2017MNRAS.468.3347S`) — Optical-SZE scaling relations for DES optically selected clusters within the SPT-SZ Survey
+- [`sources/sartoris-2016`](sources/sartoris-2016.md) (2016, `2016MNRAS.459.1764S`) — Next generation cosmology: constraints from the Euclid galaxy cluster survey
+- [`sources/schaye-2023`](sources/schaye-2023.md) (2023, `2023MNRAS.526.4978S`) — The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys
+- [`sources/schneider-2019`](sources/schneider-2019.md) (2019, `2019JCAP...03..020S`) — Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation
+- [`sources/schrabback-2018`](sources/schrabback-2018.md) (2018, `2018MNRAS.474.2635S`) — Cluster mass calibration at high redshift: HST weak lensing analysis of 13 distant galaxy clusters from the South Pole Telescope Sunyaev-Zel'dovich Survey
+- [`sources/schutt-2025`](sources/schutt-2025.md) (2025, `2025OJAp....8E..26S`) — Dark Energy Survey Year 6 Results: Point-Spread Function Modeling
+- [`sources/semboloni-2011`](sources/semboloni-2011.md) (2011, `2011MNRAS.417.2020S`) — Quantifying the effect of baryon physics on weak lensing tomography
+- [`sources/sheldon-2023`](sources/sheldon-2023.md) (2023, `2023OJAp....6E..17S`) — Metadetection Weak Lensing for the Vera C. Rubin Observatory
+- [`sources/shin-2018`](sources/shin-2018.md) (2018, `2018MNRAS.475.2421S`) — The ellipticity of galaxy cluster haloes from satellite galaxies and weak lensing
+- [`sources/shin-2019`](sources/shin-2019.md) (2019, `2019MNRAS.487.2900S`) — Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT
+- [`sources/shin-2026`](sources/shin-2026.md) (2026, `2026JCAP...08..075S`) — Weak Lensing Mass Calibration of the ACT DR5 Galaxy Clusters with the DES Year 3 Weak Lensing Data
+- [`sources/simet-2017`](sources/simet-2017.md) (2017, `2017MNRAS.466.3103S`) — Weak lensing measurement of the mass-richness relation of SDSS redMaPPer clusters
+- [`sources/singh-2025`](sources/singh-2025.md) (2025, `2025A&A...695A..49S`) — Galaxy cluster matter profiles: I. Self-similarity, mass calibration, and observable-mass relation validation employing cluster mass posteriors
+- [`sources/skibba-2011`](sources/skibba-2011.md) (2011, `2011MNRAS.410..417S`) — Are Brightest Halo Galaxies Central Galaxies?
+- [`sources/smith-2022`](sources/smith-2022.md) (2022, `2022MNRAS.513.2178H`) — Brightest cluster galaxies trace weak lensing mass bias and halo triaxiality in the three hundred project
+- [`sources/sommer-2024`](sources/sommer-2024.md) (2024, `2024MNRAS.532.3359S`) — Weak lensing mass bias and the alignment of center proxies
+- [`sources/springel-2018`](sources/springel-2018.md) (2018, `2018MNRAS.475..676S`) — First results from the IllustrisTNG simulations: matter and galaxy clustering
+- [`sources/srinivasan-2026`](sources/srinivasan-2026.md) (2026, `2026arXiv260323689S`) — Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters
+- [`sources/sunayama-2020`](sources/sunayama-2020.md) (2020, `2020MNRAS.496.4468S`) — The impact of projection effects on cluster observables: stacked lensing and projected clustering
+- [`sources/sunayama-2023`](sources/sunayama-2023.md) (2023, `2023MNRAS.521.5064S`) — Observational constraints of an anisotropic boost due to the projection effects using redMaPPer clusters
+- [`sources/sunayama-2024`](sources/sunayama-2024.md) (2024, `2024PhRvD.110h3511S`) — Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements
+- [`sources/the-2018`](sources/the-2018.md) (2018, `2018arXiv180901669T`) — The LSST Dark Energy Science Collaboration (DESC) Science Requirements Document
+- [`sources/tinker-2008`](sources/tinker-2008.md) (2008, `2008ApJ...688..709T`) — Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality
+- [`sources/to-2021a`](sources/to-2021a.md) (2021, `2021MNRAS.502.4093T`) — Combination of cluster number counts and two-point correlations: validation on mock Dark Energy Survey
+- [`sources/to-2021b`](sources/to-2021b.md) (2021, `2021PhRvL.126n1301T`) — Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations
+- [`sources/to-2024a`](sources/to-2024a.md) (2024, `2024ApJ...961...59T`) — Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys
+- [`sources/to-2024b`](sources/to-2024b.md) (2024, `2024JCAP...07..037T`) — Deciphering baryonic feedback with galaxy clusters
+- [`sources/tuomainen-2026`](sources/tuomainen-2026.md) (2026, `2026A&A...710A..57T`) — Substructure in redMaPPer clusters and its impact on X-ray morphology and scaling relations
+- [`sources/upsdell-2023`](sources/upsdell-2023.md) (2023, `2023MNRAS.522.5267U`) — The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue
+- [`sources/varga-2019`](sources/varga-2019.md) (2019, `2019MNRAS.489.2511V`) — Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition
+- [`sources/vitorelli-2026`](sources/vitorelli-2026.md) (2026, `2026arXiv261026492V`) — Joint Fit of Galaxy Cluster Scaling Relations from Individual Weak Lensing Data: Comparison with Stacked Analysis and a Real Data Test
+- [`sources/vogt-2025`](sources/vogt-2025.md) (2025, `2025PhRvD.111d3519V`) — Constraints on <inline-formula><mml:math><mml:mrow><mml:mi>f</mml:mi><mml:mo>(</mml:mo><mml:mi>R</mml:mi><mml:mo>)</mml:mo></mml:mrow></mml:math></inline-formula> gravity from thermal-Sunyaev-Zel'dovich-effect-selected SPT galaxy clusters and weak lensing mass calibration from DES and HST
+- [`sources/vogt-2026`](sources/vogt-2026.md) (2026, `2026PhRvD.113l3508V`) — Constraints on the normal branch of DGP gravity from SPT galaxy clusters with DES and HST weak-lensing mass calibration and from <inline-formula><mml:math><mml:mi>P</mml:mi><mml:mi>l</mml:mi><mml:mi>a</mml:mi><mml:mi>n</mml:mi><mml:mi>c</mml:mi><mml:mi>k</mml:mi></mml:math></inline-formula> PR4 CMB anisotropies
+- [`sources/von-der-linden-2014b`](sources/von-der-linden-2014b.md) (2014, `2014MNRAS.443.1973V`) — Robust weak-lensing mass calibration of Planck galaxy clusters
+- [`sources/weinberg-2013`](sources/weinberg-2013.md) (2013, `2013PhR...530...87W`) — Observational probes of cosmic acceleration
+- [`sources/werner-2023`](sources/werner-2023.md) (2023, `2023MNRAS.519.2630W`) — S-PLUS DR1 galaxy clusters and groups catalogue using PzWav
+- [`sources/wetzell-2022`](sources/wetzell-2022.md) (2022, `2022MNRAS.514.4696W`) — Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue
+- [`sources/wu-2021`](sources/wu-2021.md) (2021, `2021ApJ...910...28W`) — Cosmology with Galaxy Cluster Weak Lensing: Statistical Limits and Experimental Design
+- [`sources/wu-2022`](sources/wu-2022.md) (2022, `2022MNRAS.515.4471W`) — Optical selection bias and projection effects in stacked galaxy cluster weak lensing
+- [`sources/yang-2006`](sources/yang-2006.md) (2006, `2006MNRAS.373.1159Y`) — Weak Lensing by Galaxies in Groups and Clusters: I.--Theoretical Expectations
+- [`sources/yin-2025`](sources/yin-2025.md) (2025, `2025arXiv251023566Y`) — Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies
+- [`sources/zeng-2023`](sources/zeng-2023.md) (2023, `2023MNRAS.523.4270Z`) — Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations
+- [`sources/zhang-2019`](sources/zhang-2019.md) (2019, `2019MNRAS.487.2578Z`) — Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues
+- [`sources/zhang-2019a`](sources/zhang-2019a.md) (2019, `2019ApJ...874..165Z`) — Dark Energy Survey Year 1 Results: Detection of Intracluster Light at Redshift ∼ 0.25
+- [`sources/zhang-2023`](sources/zhang-2023.md) (2023, `2023MNRAS.523.1994Z`) — Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses
+- [`sources/zhou-2024`](sources/zhou-2024.md) (2024, `2024PhRvD.110j3508Z`) — Forecasting the constraints on optical selection bias and projection effects of galaxy cluster lensing with multiwavelength data
+- [`sources/zu-2017`](sources/zu-2017.md) (2017, `2017MNRAS.470..551Z`) — On the level of cluster assembly bias in SDSS
+- [`sources/zuntz-2018`](sources/zuntz-2018.md) (2018, `2018MNRAS.481.1149Z`) — Dark Energy Survey Year 1 results: weak lensing shape catalogues

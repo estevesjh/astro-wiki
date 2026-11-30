@@ -855,7 +855,23 @@ def cmd_synthesize(args: argparse.Namespace) -> None:
         for fut in as_completed(futs):
             print(" ", fut.result(), flush=True)
 
-    # Pre-group notations deterministically by normalized symbol so 200+ papers fit cleanly
+    _build_notation_table(root, args.model)
+
+    util.write_index(root, args.min_entity_mentions, args.min_concept_mentions)
+    util.append_log(
+        root,
+        [
+            f"**Synthesize**: promoted {len(promoted_entities)} entities, {len(promoted_concepts)} concepts, {len(valid_rels)} relationships, {len(overview_specs) + 1} overviews (including `overviews/notation-table`)."
+        ],
+    )
+
+
+def _build_notation_table(root: str, model: str) -> None:
+    wiki = os.path.join(root, util.WIKI_DIR)
+    all_sids = [c.split("/", 1)[1] for c in util.list_pages(wiki, "sources")]
+    all_sid_set = set(all_sids)
+    existing_pages = _existing_pages_summary(wiki)
+
     notations = util.parse_source_notations(wiki)
     grouped: dict[str, dict] = {}
     for r in notations:
@@ -886,32 +902,58 @@ def cmd_synthesize(args: argparse.Namespace) -> None:
         notation_lines.append(line)
         tot_chars += len(line) + 1
 
-    recs = [_source_record(wiki, s) for s in all_sids]
-    generated = f'{{ by: "llm-wiki-agy/{args.model}", at: {util.now_iso()} }}'
-    not_md = _strip_math_backticks(
+    body_sys = (
+        "You compile the Master Table of Notations Markdown body for an astrophysics OKF v0.2 wiki. "
+        "Output ONLY the Markdown body starting with '# Master Table of Notations'. "
+        "Do NOT output YAML frontmatter or bottom [^id]: footnote definitions."
+    )
+    body = _strip_math_backticks(
         llm.complete(
-            sys_prompt,
+            body_sys,
             prompts.NOTATION_OVERVIEW_PROMPT.format(
-                generated=generated,
-                sources_block=_sources_yaml_block(recs),
                 source_ids=", ".join(all_sids),
                 existing_pages=existing_pages,
                 notation_dump="\n".join(notation_lines),
             ),
-            model=args.model,
+            model=model,
             timeout_s=240,
         )
-    )
-    util.write_text(os.path.join(wiki, "overviews/notation-table.md"), not_md)
-    print("  wrote overviews/notation-table")
+    ).strip()
 
-    util.write_index(root, args.min_entity_mentions, args.min_concept_mentions)
-    util.append_log(
-        root,
+    # Strip accidental frontmatter or trailing footnote definitions if emitted
+    if body.startswith("---"):
+        end_fm = body.find("\n---", 3)
+        if end_fm != -1:
+            body = body[end_fm + 4 :].strip()
+    body = re.sub(r"(?m)^\[\^[a-z0-9-]+\]:.*$", "", body).strip()
+
+    used_sids = sorted(set(util._FOOTNOTE_USE_RE.findall(body)) & all_sid_set)
+    if not used_sids:
+        used_sids = all_sids[:10]
+    recs = [_source_record(wiki, s) for s in used_sids]
+    generated = f'{{ by: "llm-wiki-agy/{model}", at: {util.now_iso()} }}'
+    fm = "\n".join(
         [
-            f"**Synthesize**: promoted {len(promoted_entities)} entities, {len(promoted_concepts)} concepts, {len(valid_rels)} relationships, {len(overview_specs) + 1} overviews (including `overviews/notation-table`)."
-        ],
+            "---",
+            "type: Overview",
+            'title: "Master Table of Notations"',
+            'description: "Unified reference table of mathematical symbols, physical conventions, and cross-paper notation differences across the Astro LLM Wiki."',
+            'tags: ["overview", "notation", "cosmology"]',
+            f"generated: {generated}",
+            "sources:",
+            _sources_yaml_block(recs),
+            "---",
+        ]
     )
+    fn_defs = "\n".join(f'[^' + r["sid"] + f']: {r["title"]}. {r["author"]}. {r["last_modified"][:4]}.' for r in recs)
+    full_md = f"{fm}\n\n{body}\n\n{fn_defs}\n"
+    util.write_text(os.path.join(wiki, "overviews/notation-table.md"), full_md)
+    print(f"  wrote overviews/notation-table ({len(used_sids)} cited sources)")
+
+
+def cmd_notation(args: argparse.Namespace) -> None:
+    root = os.path.abspath(args.root)
+    _build_notation_table(root, args.model)
 
 
 def cmd_relink(args: argparse.Namespace) -> None:
@@ -994,6 +1036,10 @@ def main() -> None:
     p_syn.add_argument("--force", action="store_true")
     p_syn.add_argument("--root", default=_default_root())
 
+    p_not = sub.add_parser("notation")
+    p_not.add_argument("--model", default="gemini-4-hydrogen-high")
+    p_not.add_argument("--root", default=_default_root())
+
     p_rel = sub.add_parser("relink")
     p_rel.add_argument("--root", default=_default_root())
 
@@ -1017,6 +1063,7 @@ def main() -> None:
         "select": cmd_select,
         "ingest": cmd_ingest,
         "synthesize": cmd_synthesize,
+        "notation": cmd_notation,
         "relink": cmd_relink,
         "index": cmd_index,
         "lint": cmd_lint,
