@@ -68,20 +68,20 @@ Using dust-corrected UV-optical colours as stellar population clocks to measure 
 - [GALEX](../entities/galex.md) — Ultraviolet photometry matched via the Virtual Observatory for $71\%$ of the sample.[^raw]
 - **Galaxy Zoo** (`entities/galaxy-zoo`, candidate) — Galaxy Zoo 1 citizen-science visual morphological classifications using the `clean` ($\ge 80\%$ agreement) threshold.[^raw]
 - [2MASS](../entities/2mass.md) — Near-infrared magnitudes ($J$-band) obtained via NYU-VAGC for $ugJ$ colour-colour diagnostics.[^raw]
-- **NYU-VAGC** (`entities/nyu-vagc`, candidate) — Source of $z = 0.0$ K-corrections and matched 2MASS photometry.[^raw]
+- [NYU-VAGC](../entities/nyu-vagc.md) — Source of $z = 0.0$ K-corrections and matched 2MASS photometry.[^raw]
 - **MPA-JHU Catalog** (`entities/mpa-jhu`, candidate) — Aperture- and extinction-corrected star formation rates and stellar masses.[^raw]
 - **GANDALF** (`entities/gandalf`, candidate) — Spectral fitting code used for stellar continuum dust extinction $\mathrm{E}(B-V)$ and emission-line/AGN classifications.[^raw]
-- **TOPCAT** (`entities/topcat`, candidate) — Virtual Observatory cross-matching of multi-wavelength catalogs.[^raw]
+- [TOPCAT](../entities/topcat.md) — Virtual Observatory cross-matching of multi-wavelength catalogs.[^raw]
 
 ## Entities Mentioned
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Primary optical imaging and spectroscopic survey.[^raw]
 - [2MASS](../entities/2mass.md) — Near-infrared photometric survey.[^raw]
 - [GALEX](../entities/galex.md) — Ultraviolet space telescope survey.[^raw]
 - **Galaxy Zoo** (`entities/galaxy-zoo`, candidate) — Citizen-science morphological classification project.[^raw]
-- **NYU-VAGC** (`entities/nyu-vagc`, candidate) — Value-added galaxy catalog for K-corrections and multi-band matching.[^raw]
+- [NYU-VAGC](../entities/nyu-vagc.md) — Value-added galaxy catalog for K-corrections and multi-band matching.[^raw]
 - **MPA-JHU Catalog** (`entities/mpa-jhu`, candidate) — SDSS derived stellar mass and SFR catalog.[^raw]
 - **GANDALF** (`entities/gandalf`, candidate) — Gas and absorption line fitting code.[^raw]
-- **TOPCAT** (`entities/topcat`, candidate) — Catalog cross-matching tool.[^raw]
+- [TOPCAT](../entities/topcat.md) — Catalog cross-matching tool.[^raw]
 
 ## Concepts Covered
 - [Galaxy Quenching](../concepts/galaxy-quenching.md) — Central topic of the paper, demonstrating two distinct morphological quenching modes (slow gas exhaustion in disks vs. rapid gas-reservoir destruction in spheroids).[^raw]

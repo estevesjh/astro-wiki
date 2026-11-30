@@ -80,7 +80,7 @@ UNITY1.5 simultaneously models SN Ia standardization (light-curve shape $x_1$, c
 - [Euclid Mission](../entities/euclid.md) — Discussed as a near-term high-redshift IR SN observation source.[^raw]
 - [Dark Energy Task Force (DETF)](../entities/detf.md) — Figure of Merit (FoM) framework used to quantify $w_0$–$w_a$ constraining power.[^raw]
 - **SuperNova Legacy Survey (SNLS)** (`entities/snls`, candidate) — Discussed for spatial calibration consistency across its four fields and standard-star reporting.[^raw]
-- **Pantheon+** (`entities/pantheon-plus`, candidate) — Prior SN Ia compilation compared against Union3 in sample size, calibration paths, and light-curve fitting.[^raw]
+- [Pantheon+](../entities/pantheon-plus.md) — Prior SN Ia compilation compared against Union3 in sample size, calibration paths, and light-curve fitting.[^raw]
 
 ## Concepts Covered
 - [Dark Energy Equation of State](../concepts/dark-energy-equation-of-state.md) — Primary cosmological target ($w$, $w_0$, $w_a$) constrained by Union3+UNITY1.5 with BAO and CMB.[^raw]

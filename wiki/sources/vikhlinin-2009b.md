@@ -92,7 +92,7 @@ The cluster mass function encodes cosmological information through three quasi-i
 - [WMAP](../entities/wmap.md) — 5-year CMB dataset used to anchor perturbation normalization and curvature/BAO constraints.
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — BAO measurements used in joint dark energy and neutrino mass fits.
 - [Hubble Space Telescope (HST)](../entities/hst.md) — Source of the external prior on $h$.
-- **MACS Survey** (`entities/macs`, candidate) — Referenced for earlier distant-cluster $w$ constraints using X-ray luminosity.
+- [MACS Survey](../entities/macs.md) — Referenced for earlier distant-cluster $w$ constraints using X-ray luminosity.
 - **Einstein Medium Sensitivity Survey (EMSS)** (`entities/emss`, candidate) — Referenced for earlier temperature-function $w$ constraints.
 
 ## Concepts Covered

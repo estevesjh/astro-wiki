@@ -28,7 +28,7 @@ Galaxy clusters are the highest-density peaks of the cosmic matter distribution,
 
 This review synthesises theoretical predictions from N-body and hydrodynamic cosmological simulations alongside observational mass-estimation techniques—galaxy kinematics, X-ray and SZ ICM modelling, and gravitational lensing.[^raw] Simulations establish baseline dark matter halo profiles (NFW, Einasto, and non-parametric halo sparsity), triaxiality, baryonic adiabatic contraction, AGN feedback, and departures from hydrostatic equilibrium (HE) driven by non-thermal pressure support, bulk motions, and gas clumping.[^raw] Because survey samples cannot obtain individual masses for every cluster, cosmological inference relies on calibrating observable-mass scaling relations $P(\mathcal{O}|M,z)$ and accounting for sample selection functions.[^raw]
 
-Looking ahead, the review highlights how next-generation optical/weak-lensing surveys ([Euclid Mission](../entities/euclid.md), [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), [Dark Energy Survey (DES)](../entities/des.md), [Hyper Suprime-Cam (HSC)](../entities/hsc.md), [Kilo-Degree Survey (KiDS)](../entities/kids.md)), X-ray observatories ([SRG/eROSITA (eRASS1)](../entities/erosita.md), **XRISM** (`entities/xrism`, candidate), **Athena** (`entities/athena`, candidate)), and CMB/SZ experiments ([Atacama Cosmology Telescope (ACT)](../entities/act.md), [SPT-3G](../entities/spt-3g.md), [Simons Observatory](../entities/simons-observatory.md), [CMB-S4](../entities/cmb-s4.md)) will dramatically expand cluster sample sizes and enable direct measurements of ICM gas motions to tighten control over systematic mass biases.[^raw]
+Looking ahead, the review highlights how next-generation optical/weak-lensing surveys ([Euclid Mission](../entities/euclid.md), [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), [Dark Energy Survey (DES)](../entities/des.md), [Hyper Suprime-Cam (HSC)](../entities/hsc.md), [Kilo-Degree Survey (KiDS)](../entities/kids.md)), X-ray observatories ([SRG/eROSITA (eRASS1)](../entities/erosita.md), **XRISM** (`entities/xrism`, candidate), [Athena](../entities/athena.md)), and CMB/SZ experiments ([Atacama Cosmology Telescope (ACT)](../entities/act.md), [SPT-3G](../entities/spt-3g.md), [Simons Observatory](../entities/simons-observatory.md), [CMB-S4](../entities/cmb-s4.md)) will dramatically expand cluster sample sizes and enable direct measurements of ICM gas motions to tighten control over systematic mass biases.[^raw]
 
 ## Key Claims & Measurements
 - Cluster matter composition reflects the cosmic mean, comprising 85% dark matter, 12% ionised hot ICM gas, and $\sim 3\%$ stars.[^raw]
@@ -94,7 +94,7 @@ Looking ahead, the review highlights how next-generation optical/weak-lensing su
 - [CMB-S4](../entities/cmb-s4.md) — Next-generation Stage-4 ground-based CMB/SZ experiment.[^raw]
 - [SRG/eROSITA (eRASS1)](../entities/erosita.md) — Wide-field X-ray cluster survey.[^raw]
 - **XRISM** (`entities/xrism`, candidate) — X-ray micro-calorimeter mission (Resolve) for ICM velocity measurements.[^raw]
-- **Athena** (`entities/athena`, candidate) — ESA L-class X-ray observatory (X-IFU and WFI).[^raw]
+- [Athena](../entities/athena.md) — ESA L-class X-ray observatory (X-IFU and WFI).[^raw]
 - **Hitomi** (`entities/hitomi`, candidate) — Predecessor X-ray micro-calorimeter satellite.[^raw]
 - [GADGET-3](../entities/gadget-3.md) — Smoothed particle hydrodynamics simulation code.[^raw]
 

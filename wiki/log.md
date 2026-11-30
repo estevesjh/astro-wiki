@@ -1,6 +1,9 @@
 # Astro LLM Wiki Log
 
 ## 2026-11-30
+- **Synthesize**: promoted 169 entities, 41 concepts, 16 planned relationships, 12 overviews (failures: 0).
+- **Ingest**: compiled 875/875 sources with `gemini-4-hydrogen-medium` (6 workers); assembled `134897` rows in `tables/paper_tables.csv`.
+- **Ingest**: compiled 780/875 sources with `gemini-4-hydrogen-medium` (12 workers); assembled `115377` rows in `tables/paper_tables.csv`.
 - **Synthesize**: promoted 123 entities, 39 concepts, 16 planned relationships, 12 overviews (failures: 0).
 - **Ingest**: compiled 600/600 sources with `gemini-4-hydrogen-medium` (6 workers); assembled `94278` rows in `tables/paper_tables.csv`.
 - **Ingest**: compiled 599/600 sources with `gemini-4-hydrogen-medium` (12 workers); assembled `94234` rows in `tables/paper_tables.csv`.

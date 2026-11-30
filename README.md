@@ -1,7 +1,7 @@
 # Astro-Wiki — Astrophysics LLM Wiki (OKF v0.2)
 
 ![Astro-Wiki Obsidian demo](demos/demo.gif)
-_Live Obsidian vault in action — 5-group Graph View, Master Table of Notations (KaTeX), source paper equations, and concept synthesis (now scaled to **600 papers** across 10 astrophysics topics)._
+_Live Obsidian vault in action — 5-group Graph View, Master Table of Notations (KaTeX), source paper equations, and concept synthesis (full library: **875 papers** across 10 astrophysics topics)._
 
 An **Open Knowledge Format (OKF v0.2)** astrophysics knowledge base, Master Table of Notations, structured parameter database (`paper_tables.csv`), and Obsidian vault compiled from original LaTeX sources (`raw/`) using [`mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) and parallel Antigravity CLI (`agy`) workers.
 
@@ -21,7 +21,7 @@ cd astro-wiki
 ```
 
 What you get immediately with **zero API keys**:
-- **Browse the pre-compiled 600-paper, 10-topic wiki** right away in **Obsidian** (`./install.sh` registers the vault with Graph View, backlinks, and KaTeX enabled) — **814 pages** (`600` sources, `126` entities, `39` concepts, `37` relationships, `12` overviews including `wiki/overviews/notation-table.md`) and `wiki/tables/paper_tables.csv` (`94,278` rows).
+- **Browse the pre-compiled 875-paper, 10-topic wiki** right away in **Obsidian** (`./install.sh` registers the vault with Graph View, backlinks, and KaTeX enabled) — **1,145 curated pages** (`875` sources, `171` entities, `41` concepts, `46` relationships, `12` overviews including `wiki/overviews/notation-table.md`) and `wiki/tables/paper_tables.csv` (`134,897` rows).
 - **10 Covered Astrophysics Topics:** Optical Cluster Selection & Projection, Weak Lensing Mass Calibration, Cluster Cosmology & Abundances, Multiwavelength X-Ray & SZ, Halo Model & Simulations, Galaxy Evolution / BCGs / Intracluster Light, Large-Scale Structure / BAO / Cosmic Shear / 3x2pt, Baryonic Feedback / CMB Lensing / Hydro Simulations, Statistical Inference / Photo-z / ML Methods, and Rubin/LSST & Euclid Instrumentation.
 - **Fetch new arXiv papers with zero API keys:** Use either the built-in zero-dependency fetcher (`wiki.py fetch 1807.07072`) or [`mcp-ads-arxiv`](https://github.com/estevesjh/mcp-ads-arxiv) in arXiv-fallback mode. **`ADS_API_TOKEN` is completely optional** (only needed if you later want NASA ADS citation graphs).
 
@@ -63,7 +63,7 @@ This repository builds upon and connects two core projects:
 ├── .env.example               # Local DB/library/notes path configuration
 ├── start-agy.sh               # Launch Antigravity CLI (agy) inside this wiki
 ├── check-filenames.sh         # Windows/git-safe filename validator
-├── selection_600.md           # Stratified 600-paper, 10-topic corpus breakdown
+├── selection_875.md           # Full 875-paper, 10-topic corpus breakdown
 ├── .obsidian/                 # Obsidian Graph View & Markdown link settings
 ├── .agents/skills/llm-wiki/   # Skill definition, templates, and wiki.py CLI
 ├── raw -> ...                 # (gitignored) Read-only symlink to library/

@@ -92,8 +92,8 @@ Combining CFHTLenS tomographic weak lensing with cosmic microwave background dat
 - [BPZ](../entities/bpz.md) — Photometric redshift estimation code used on CFHTLenS.
 - [THELI](../entities/theli.md) — Image processing pipeline for CFHTLenS.
 - [lensfit](../entities/lensfit.md) — Weak lensing shear measurement algorithm.
-- **WiggleZ** (`entities/wigglez`, candidate) — Spectroscopic survey providing blue-galaxy intrinsic alignment constraints out to $z \sim 0.7$.
-- **COMBO-17** (`entities/combo-17`, candidate) — Earlier multi-band weak lensing survey.
+- [WiggleZ](../entities/wigglez.md) — Spectroscopic survey providing blue-galaxy intrinsic alignment constraints out to $z \sim 0.7$.
+- [COMBO-17](../entities/combo-17.md) — Earlier multi-band weak lensing survey.
 - **MegaZ-LRG** (`entities/megaz-lrg`, candidate) — Luminous Red Galaxy sample out to $z \sim 0.6$ used in prior intrinsic alignment measurements.
 
 ## Concepts Covered

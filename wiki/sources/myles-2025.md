@@ -80,7 +80,7 @@ By matching putative redMaPPer member galaxies to spectroscopic redshifts within
 - [SRG/eROSITA (eRASS1)](../entities/erosita.md) — X-ray cluster survey whose $\lambda > 3$ optical confirmation threshold is evaluated against the measured low-richness $f_{\mathrm{proj}}$.
 - [Planck Collaboration / CMB](../entities/planck.md) — CMB cosmology benchmark compared against cluster $S_8$ constraints.
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Future photometric survey for which spectroscopic calibration of redshift-dependent projection effects will be essential.
-- **Prime Focus Spectrograph (PFS)** (`entities/pfs`, candidate) — Upcoming Stage-IV spectrograph noted for future cluster calibration.
+- [Prime Focus Spectrograph (PFS)](../entities/pfs.md) — Upcoming Stage-IV spectrograph noted for future cluster calibration.
 - [4-meter Multi-Object Spectroscopic Telescope (4MOST)](../entities/4most.md) — Upcoming Stage-IV spectrograph noted for future cluster calibration.
 
 ## Concepts Covered

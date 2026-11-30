@@ -36,9 +36,9 @@ Using the flexible `BCEmu7` baryonification model, the authors then perform a jo
 - **WL-only power spectrum suppression:** Without informative simulation priors, all three tested feedback models (`HMCode2020`, `SP(k)`, `BCEmu`) yield a mean [DES Year 3](../entities/des-y3.md) WL suppression of the matter power spectrum that is more extreme than the hydrodynamical simulations considered.[^raw]
 - **Joint WL + kSZ cosmology (`BCEmu7`):** Combining [DES Year 3](../entities/des-y3.md) cosmic shear with **ACT DR5** (`entities/act-dr5`, candidate) kSZ yields $S_8 = 0.823^{+0.019}_{-0.020}$, higher than obtained from the WL-only analysis.[^raw]
 - **Joint WL + X-ray cosmology (`SP(k)`):** Combining [DES Year 3](../entities/des-y3.md) cosmic shear with X-ray baryon fraction constraints using `SP(k)` yields $S_8 = 0.806^{+0.015}_{-0.013}$.[^raw]
-- **WL + kSZ matter power spectrum suppression:** Including kSZ significantly tightens constraints and prefers a more extreme mean suppression than WL-only, exceeding predictions from fiducial [BAHAMAS](../entities/bahamas.md), [MillenniumTNG](../entities/millenniumtng.md), fiducial [FLAMINGO](../entities/flamingo.md), and **FABLE** (`entities/fable`, candidate); at $k \gtrsim 1\,h\,\mathrm{Mpc}^{-1}$, only [SIMBA](../entities/simba.md) falls within the $1\sigma$ bound.[^raw]
+- **WL + kSZ matter power spectrum suppression:** Including kSZ significantly tightens constraints and prefers a more extreme mean suppression than WL-only, exceeding predictions from fiducial [BAHAMAS](../entities/bahamas.md), [MillenniumTNG](../entities/millenniumtng.md), fiducial [FLAMINGO](../entities/flamingo.md), and [FABLE](../entities/fable.md); at $k \gtrsim 1\,h\,\mathrm{Mpc}^{-1}$, only [SIMBA](../entities/simba.md) falls within the $1\sigma$ bound.[^raw]
 - **Halo baryon and gas mass fractions:** WL + kSZ reduces the uncertainty on $M_{\mathrm{gas}}/M_{500}$ at $M_{500} \approx 10^{13}\,M_\odot$ by a factor of $\sim 2$ compared to WL-only. At $M_{500} \approx 10^{14}\,M_\odot$, constraints agree with Akino et al. (2022) X-ray data within 68% CL, whereas at $M_{500} \approx 10^{13}\,M_\odot$ the WL + kSZ baryon fraction is $\sim 1.4\sigma$ lower and the gas fraction is $\sim 1.6\sigma$ lower than X-ray data.[^raw]
-- **Comparison of $M_{\mathrm{gas},500}/M_{500}$ with simulations:** At $M_{500} \sim 4 \times 10^{13}\,M_\odot$, fiducial [BAHAMAS](../entities/bahamas.md) is in best agreement with WL + kSZ, while fiducial [FLAMINGO](../entities/flamingo.md) is $\sim 2.3\sigma$ higher, [MillenniumTNG](../entities/millenniumtng.md) is $\sim 7.2\sigma$ higher, and **FABLE** (`entities/fable`, candidate) is $\sim 2.1\sigma$ higher.[^raw]
+- **Comparison of $M_{\mathrm{gas},500}/M_{500}$ with simulations:** At $M_{500} \sim 4 \times 10^{13}\,M_\odot$, fiducial [BAHAMAS](../entities/bahamas.md) is in best agreement with WL + kSZ, while fiducial [FLAMINGO](../entities/flamingo.md) is $\sim 2.3\sigma$ higher, [MillenniumTNG](../entities/millenniumtng.md) is $\sim 7.2\sigma$ higher, and [FABLE](../entities/fable.md) is $\sim 2.1\sigma$ higher.[^raw]
 
 ## Key Equations & Formalism
 
@@ -96,13 +96,13 @@ Using the flexible `BCEmu7` baryonification model, the authors then perform a jo
 - [FLAMINGO](../entities/flamingo.md) — $(1\,\mathrm{Gpc})^3$ hydrodynamical simulation benchmark.[^raw]
 - [SIMBA](../entities/simba.md) — $(100\,\mathrm{Mpc}/h)^3$ hydrodynamical simulation benchmark.[^raw]
 - [MillenniumTNG](../entities/millenniumtng.md) — $740\,\mathrm{Mpc}^3$ hydrodynamical simulation benchmark.[^raw]
-- **FABLE** (`entities/fable`, candidate) — $(100\,\mathrm{Mpc}/h)^3$ hydrodynamical simulation benchmark.[^raw]
+- [FABLE](../entities/fable.md) — $(100\,\mathrm{Mpc}/h)^3$ hydrodynamical simulation benchmark.[^raw]
 - [OWLS / cosmo-OWLS](../entities/owls.md) — hydrodynamical simulations informing DES Y3 scale cuts and mock feedback scenarios.[^raw]
 - **ANTILLES** (`entities/antilles`, candidate) — 400-simulation suite calibrating `SP(k)`.[^raw]
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — next-generation weak lensing survey cited in conclusions.[^raw]
 - [Euclid](../entities/euclid.md) — next-generation weak lensing survey cited in conclusions.[^raw]
 - [Nancy Grace Roman Space Telescope](../entities/roman.md) — next-generation weak lensing survey cited in conclusions.[^raw]
-- [DESI](../entities/desi.md), **PFS** (`entities/pfs`, candidate), and [Simons Observatory](../entities/simons-observatory.md) — future spectroscopic and CMB facilities for kSZ measurements.[^raw]
+- [DESI](../entities/desi.md), [PFS](../entities/pfs.md), and [Simons Observatory](../entities/simons-observatory.md) — future spectroscopic and CMB facilities for kSZ measurements.[^raw]
 
 ## Concepts Covered
 

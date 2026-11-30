@@ -26,7 +26,7 @@ sources:
 ## Summary
 Hildebrandt et al. (2017) present a blinded tomographic cosmic shear analysis of $\sim 450\ \mathrm{deg}^2$ (454 tiles covering $449.7\ \mathrm{deg}^2$, with an effective unmasked area of $360.3\ \mathrm{deg}^2$) of four-band $ugri$ imaging from the Kilo-Degree Survey ([KiDS](../entities/kids.md)).[^raw] Using shear measurements for nearly 15 million galaxies ($14{,}640{,}774$ objects total) in four photometric redshift bins spanning $0.1 < z_{\rm B} \le 0.9$, the authors constrain cosmological parameters under a flat $\Lambda$CDM model with a prior on $H_0$ encompassing direct measurements.[^raw]
 
-The analysis introduces major pipeline upgrades over KiDS-DR1/2, including a patch-wide global astrometric solution in [THELI](../entities/theli.md), tile-by-tile stellar locus regression (SLR) photometric calibration in **Astro-WISE** (`entities/astro-wise`, candidate), a new 'self-calibrating' version of [lensfit](../entities/lensfit.md) validated on end-to-end image simulations, and direct photometric redshift calibration using deep spectroscopic surveys.[^raw] Covariance matrices are computed analytically—incorporating super-sample covariance (SSC) for the first time in an observational cosmic shear analysis—and cross-checked against $N$-body mock catalogues.[^raw]
+The analysis introduces major pipeline upgrades over KiDS-DR1/2, including a patch-wide global astrometric solution in [THELI](../entities/theli.md), tile-by-tile stellar locus regression (SLR) photometric calibration in [Astro-WISE](../entities/astro-wise.md), a new 'self-calibrating' version of [lensfit](../entities/lensfit.md) validated on end-to-end image simulations, and direct photometric redshift calibration using deep spectroscopic surveys.[^raw] Covariance matrices are computed analytically—incorporating super-sample covariance (SSC) for the first time in an observational cosmic shear analysis—and cross-checked against $N$-body mock catalogues.[^raw]
 
 For flat $\Lambda$CDM, the authors measure $S_8 \equiv \sigma_8 \sqrt{\Omega_{\rm m}/0.3} = 0.745 \pm 0.039$, which agrees well with other low-redshift large-scale structure probes and pre-Planck CMB results, while exhibiting a $2.3\sigma$ tension in $S_8$ and 'substantial discordance' in the full parameter space relative to [Planck](../entities/planck.md) 2015.[^raw] Extending the model to $w$CDM yields results fully consistent with a cosmological constant.[^raw]
 
@@ -74,7 +74,7 @@ For flat $\Lambda$CDM, the authors measure $S_8 \equiv \sigma_8 \sqrt{\Omega_{\r
 ## Data, Mocks & Tools Used
 - [KiDS](../entities/kids.md) — KiDS-450 four-band $ugri$ imaging dataset ($454$ tiles, $449.7\ \mathrm{deg}^2$ total, $360.3\ \mathrm{deg}^2$ effective)[^raw]
 - **OmegaCAM** (`entities/omegacam`, candidate) — CCD mosaic camera on the **VLT Survey Telescope (VST)** (`entities/vst`, candidate) used for KiDS observations[^raw]
-- **Astro-WISE** (`entities/astro-wise`, candidate) — Multi-colour $ugri$ data reduction, coaddition, and stellar locus regression photometric calibration[^raw]
+- [Astro-WISE](../entities/astro-wise.md) — Multi-colour $ugri$ data reduction, coaddition, and stellar locus regression photometric calibration[^raw]
 - [THELI](../entities/theli.md) — $r$-band weak-lensing reduction preserving individual exposures with patch-wide global astrometric calibration[^raw]
 - [SExtractor](../entities/sextractor.md) — Master $r$-band detection catalogue generation[^raw]
 - [lensfit](../entities/lensfit.md) — Self-calibrating Bayesian galaxy shape measurement code[^raw]
@@ -84,9 +84,9 @@ For flat $\Lambda$CDM, the authors measure $S_8 \equiv \sigma_8 \sqrt{\Omega_{\r
 - **VST ATLAS** (`entities/vst-atlas`, candidate) — Overlapping $r$-band exposures used in the global astrometric solution for G23 and GS[^raw]
 - [GAMA](../entities/gama.md) — Spectroscopic survey overlapping G9, G12, G15, and G23[^raw]
 - [zCOSMOS](../entities/zcosmos.md) and [DEEP2](../entities/deep2.md) — Deep spectroscopic catalogues used for photometric redshift calibration and tests[^raw]
-- **athena** (`entities/athena`, candidate) — Correlation function measurement software[^raw]
+- [athena](../entities/athena.md) — Correlation function measurement software[^raw]
 - **nicaea** (`entities/nicaea`, candidate) — Theoretical cosmic shear modelling software[^raw]
-- [CAMB](../entities/camb.md) and **CosmoMC** (`entities/cosmomc`, candidate) — Boltzmann solver and MCMC parameter inference[^raw]
+- [CAMB](../entities/camb.md) and [CosmoMC](../entities/cosmomc.md) — Boltzmann solver and MCMC parameter inference[^raw]
 
 ## Entities Mentioned
 - [KiDS](../entities/kids.md) — Primary weak-lensing survey analysed in this work[^raw]

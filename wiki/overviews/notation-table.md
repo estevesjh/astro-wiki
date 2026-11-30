@@ -3,7 +3,7 @@ type: Overview
 title: "Master Table of Notations"
 description: "Unified reference table of mathematical symbols, physical conventions, and cross-paper notation differences across the Astro LLM Wiki."
 tags: ["overview", "notation", "cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:39:32Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T19:44:26Z }
 sources:
   - id: "abbott-2018b"
     resource: "../sources/abbott-2018b.md"
@@ -55,6 +55,11 @@ sources:
     title: "Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey"
     author: "human:adhikari-susmita"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "aguena-2026"
+    resource: "../sources/aguena-2026.md"
+    title: "The Atacama Cosmology Telescope: DR6 Sunyaev-Zel'dovich Selected Galaxy Clusters Catalog"
+    author: "human:aguena-m"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "akino-2022"
     resource: "../sources/akino-2022.md"
     title: "HSC-XXL: Baryon budget of the 136 XXL groups and clusters"
@@ -225,6 +230,11 @@ sources:
     title: "The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles"
     author: "human:chang-c"
     last_modified: 2018-01-01T00:00:00Z
+  - id: "cheng-2026"
+    resource: "../sources/cheng-2026.md"
+    title: "H I Depletion Begins Well Beyond the Virial Radius: A FAST Stacking Study of 36 Galaxy Clusters to 5 × R<SUB>200</SUB>"
+    author: "human:cheng-cheng"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "chisari-2019"
     resource: "../sources/chisari-2019.md"
     title: "Core Cosmology Library: Precision Cosmological Predictions for LSST"
@@ -280,6 +290,11 @@ sources:
     title: "The universality of the virial halo mass function and models for non-universality of other halo definitions"
     author: "human:giulia-despali"
     last_modified: 2016-01-01T00:00:00Z
+  - id: "diemer-2025a"
+    resource: "../sources/diemer-2025a.md"
+    title: "A dynamics-based density profile for dark haloes - III. Parameter space"
+    author: "human:diemer-benedikt"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "dietrich-2019"
     resource: "../sources/dietrich-2019.md"
     title: "Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters"
@@ -470,11 +485,6 @@ sources:
     title: "Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline"
     author: "human:hollowood-devon-l"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "hopp-2026"
-    resource: "../sources/hopp-2026.md"
-    title: "X-SORTER (X-ray Survey Of meRging clusTErs in Redmapper): X-ray and Spectroscopic Characterization of 12 Optically Selected Galaxy Cluster Merger Candidates"
-    author: "human:hopp-christopher"
-    last_modified: 2026-01-01T00:00:00Z
   - id: "ishak-2025"
     resource: "../sources/ishak-2025.md"
     title: "Modified gravity constraints from the full shape modeling of clustering measurements from DESI 2024"
@@ -700,6 +710,11 @@ sources:
     title: "Mass Calibration of Optically Selected DES Clusters Using a Measurement of CMB-cluster Lensing with SPTpol Data"
     author: "human:raghunathan-s"
     last_modified: 2019-01-01T00:00:00Z
+  - id: "ramos-ceja-2026"
+    resource: "../sources/ramos-ceja-2026.md"
+    title: "The SRG/eROSITA all-sky survey: X-ray scaling relations of galaxy groups and clusters in the western Galactic hemisphere"
+    author: "human:ramos-ceja-m-e"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "rohr-2023"
     resource: "../sources/rohr-2023.md"
     title: "Jellyfish galaxies with the IllustrisTNG simulations - when, where, and for how long does ram pressure stripping of cold gas occur?"
@@ -770,6 +785,11 @@ sources:
     title: "Joint cosmological fits to DESI-DR1 full-shape clustering and weak gravitational lensing in configuration space"
     author: "human:semenaite-a"
     last_modified: 2026-01-01T00:00:00Z
+  - id: "shavelle-2026"
+    resource: "../sources/shavelle-2026.md"
+    title: "A two-component profile of baryonic feedback: hydrostatic and diffuse gas"
+    author: "human:shavelle-kaitlyn"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "sheldon-2023"
     resource: "../sources/sheldon-2023.md"
     title: "Metadetection Weak Lensing for the Vera C. Rubin Observatory"
@@ -810,11 +830,6 @@ sources:
     title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
     author: "human:sunayama-tomomi"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "sunseri-2026"
-    resource: "../sources/sunseri-2026.md"
-    title: "Disentangling the halo: joint model for measurements of the kinetic Sunyaev─Zeldovich effect and galaxy─galaxy lensing"
-    author: "human:sunseri-james"
-    last_modified: 2026-01-01T00:00:00Z
   - id: "tinker-2008"
     resource: "../sources/tinker-2008.md"
     title: "Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality"
@@ -835,6 +850,11 @@ sources:
     title: "Both starvation and outflows drive galaxy quenching"
     author: "human:trussler-james"
     last_modified: 2020-01-01T00:00:00Z
+  - id: "tuomainen-2026"
+    resource: "../sources/tuomainen-2026.md"
+    title: "Substructure in redMaPPer clusters and its impact on X-ray morphology and scaling relations"
+    author: "human:tuomainen-r"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "varga-2019"
     resource: "../sources/varga-2019.md"
     title: "Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition"
@@ -870,6 +890,11 @@ sources:
     title: "Optical selection bias and projection effects in stacked galaxy cluster weak lensing"
     author: "human:wu-hao-yi"
     last_modified: 2022-01-01T00:00:00Z
+  - id: "yamamoto-2025"
+    resource: "../sources/yamamoto-2025.md"
+    title: "Dark Energy Survey Year 6 results: cell-based coadds and METADETECTION weak lensing shape catalogue"
+    author: "human:yamamoto-m"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "yin-2025"
     resource: "../sources/yin-2025.md"
     title: "Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies"
@@ -901,14 +926,14 @@ sources:
 
 ## Conventions & Cross-Paper Discrepancies
 
-- **Optical richness symbols ($\lambda$, $\lambda^{\rm ob}$ / $\lambda_{\rm obs}$, $\lambda^{\rm tr}$, $\hat{\lambda}$, $\lambda^*$, $N_{200}$, $N_{\rm cyl}$, $\mu_\star$):** Operational [redMaPPer](../entities/redmapper.md) catalogs denote observed richness as $\lambda$, whereas forward-modeling projection studies distinguish intrinsic true richness $\lambda^{\rm tr}$ (or $\lambda_{\rm true}$) from observed richness $\lambda^{\rm ob}$ / $\lambda_{\rm obs} = \lambda^{\rm tr} + \Delta^{\rm bkg} + \Delta^{\rm prj}$ (see [Cluster Richness](../concepts/cluster-richness.md) and [Projection Effects](../concepts/projection-effects.md)).[^rykoff-2014][^costanzi-2019][^myles-2025][^costanzi-2026] Multiwavelength eROMaPPer and SPT cross-matching papers frequently write $\hat{\lambda}$ for observed richness, [AMICO](../entities/amico.md) defines $\lambda^*$ via membership probability sums within $R_{200}$ and $m < m_* + 1.5$, legacy [maxBCG](../entities/maxbcg.md) uses $N_{200}$, counts-in-cylinders mocks use $N_{\rm cyl}$, and all-galaxy Bayesian membership weights define total stellar mass $\mu_\star$.[^johnston-2007][^bellagamba-2019][^salcedo-2024][^esteves-2025][^grandis-2025]
-- **Halo mass and overdensity definitions ($M_{200\mathrm{m}}$ vs. $M_{500\mathrm{c}}$ vs. $M_{200\mathrm{c}}$ vs. $M_{\rm vir}$):** Optical [Cluster Cosmology](../concepts/cluster-cosmology.md), [Halo Mass Function](../concepts/halo-mass-function.md), and [DES](../entities/des.md) weak-lensing analyses predominantly adopt $M_{200\mathrm{m}}$ (or $M_{200m}$) relative to $200\bar{\rho}_{\mathrm{m}}(z)$, though [AMICO](../entities/amico.md) [KiDS-DR3](../entities/kids-dr3.md) and **Copacabana** adopt $M_{200\mathrm{c}}$.[^tinker-2008][^bellagamba-2019][^mcclintock-2019][^esteves-2025] Conversely, X-ray and SZ surveys ([SPT-SZ](../entities/spt-sz.md), [Planck](../entities/planck.md), [ACT](../entities/act.md), [eROSITA](../entities/erosita.md)) standardize on $M_{500\mathrm{c}}$ (often written $M_{500}$) relative to $500\rho_{\mathrm{crit}}(z)$, while $N$-body analyses also use virial masses $M_{\rm vir}$ (see [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md)).[^bleem-2015][^despali-2016][^bocquet-2024a][^ghirardini-2024] Mass units likewise split between $h^{-1}\,M_\odot$ and physical $M_\odot$ at fixed $h = 0.7$ (or $h_{70}^{-1}\,M_\odot$).[^bleem-2015][^mcclintock-2019][^chiu-2022]
+- **Optical richness symbols ($\lambda$, $\lambda^{\rm ob}$ / $\lambda_{\rm obs}$, $\lambda^{\rm tr}$, $\hat{\lambda}$, $\lambda^*$, $N_{200}$, $N_{\rm cyl}$, $\mu_\star$):** Operational [redMaPPer](../entities/redmapper.md) catalogs denote observed richness as $\lambda$, whereas forward-modeling projection studies distinguish intrinsic true richness $\lambda^{\rm tr}$ (or $\lambda_{\rm true}$) from observed richness $\lambda^{\rm ob}$ / $\lambda_{\rm obs} = \lambda^{\rm tr} + \Delta^{\rm bkg} + \Delta^{\rm prj}$ (see [Cluster Richness](../concepts/cluster-richness.md) and [Projection Effects](../concepts/projection-effects.md)).[^rykoff-2014][^costanzi-2019][^myles-2025][^costanzi-2026] Multiwavelength eROMaPPer and SPT cross-matching papers frequently write $\hat{\lambda}$ for observed richness, HDBSCAN substructure decompositions partition $\lambda$ into $\lambda_{\rm host}$ and $\lambda_{\rm infalling}$, [AMICO](../entities/amico.md) defines $\lambda^*$ via membership probability sums within $R_{200}$ and $m < m_* + 1.5$, legacy [maxBCG](../entities/maxbcg.md) uses $N_{200}$, counts-in-cylinders mocks use $N_{\rm cyl}$, and all-galaxy Bayesian membership weights define total stellar mass $\mu_\star$.[^johnston-2007][^bellagamba-2019][^salcedo-2024][^esteves-2025][^grandis-2025][^tuomainen-2026]
+- **Halo mass and overdensity definitions ($M_{200\mathrm{m}}$ vs. $M_{500\mathrm{c}}$ vs. $M_{200\mathrm{c}}$ vs. $M_{\rm vir}$):** Optical [Cluster Cosmology](../concepts/cluster-cosmology.md), [Halo Mass Function](../concepts/halo-mass-function.md), and [DES](../entities/des.md) weak-lensing analyses predominantly adopt $M_{200\mathrm{m}}$ (or $M_{200m}$) relative to $200\bar{\rho}_{\mathrm{m}}(z)$, though [AMICO](../entities/amico.md) [KiDS-DR3](../entities/kids-dr3.md) and **Copacabana** adopt $M_{200\mathrm{c}}$.[^tinker-2008][^bellagamba-2019][^mcclintock-2019][^esteves-2025] Conversely, X-ray and SZ surveys ([SPT-SZ](../entities/spt-sz.md), [Planck](../entities/planck.md), [ACT](../entities/act.md), [eROSITA](../entities/erosita.md)) standardize on $M_{500\mathrm{c}}$ (often written $M_{500}$) relative to $500\rho_{\mathrm{crit}}(z)$, while $N$-body analyses also use virial masses $M_{\rm vir}$ or dynamical [Splashback Radius](../concepts/splashback-radius.md) boundaries $R_{\rm sp,75\%}$ (see [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md)).[^bleem-2015][^despali-2016][^bocquet-2024a][^ghirardini-2024][^diemer-2025a] Mass units likewise split between $h^{-1}\,M_\odot$ and physical $M_\odot$ at fixed $h = 0.7$ (or $h_{70}^{-1}\,M_\odot$).[^bleem-2015][^mcclintock-2019][^chiu-2022]
 - **$h$-scaling and physical vs. comoving coordinates in $\Delta\Sigma(R)$ and $R_\lambda$:** [Weak Lensing DeltaSigma](../concepts/weak-lensing-deltasigma.md) profiles are reported either in physical coordinates ($M_\odot\,\mathrm{pc}^{-2}$ at fixed $h = 0.7$, or $h\,M_\odot\,\mathrm{pc}^{-2}$) or in comoving coordinates ($M_\odot\,\mathrm{pc}^{-2}$ or $h\,M_\odot\,\mathrm{pc}^{-2}$ comoving).[^johnston-2007][^mcclintock-2019][^costanzi-2019a][^wu-2022][^adhikari-2025] Crucially, the redMaPPer aperture $R_\lambda = 1.0(\lambda/100)^{0.2}\,h^{-1}\,\mathrm{Mpc}$ (also denoted $R_c(\lambda)$) is defined in **physical** $h^{-1}\,\mathrm{Mpc}$, whereas projected clustering separations ($R$, $r_p$, $\pi_{\max}$) in anisotropic-boost and LSS cross-correlation analyses use **comoving** $h^{-1}\,\mathrm{Mpc}$ (see [Optical Selection Bias](../concepts/optical-selection-bias.md)).[^rykoff-2014][^wu-2022][^sunayama-2023][^cao-2025]
 - **IMF, stellar-mass, and aperture conventions ($M_*$ vs. $M_{\rm star}$ vs. $M_{\rm out}$):** Most galaxy-evolution, abundance-matching, and hydrodynamical simulation studies adopt a Chabrier (2003) IMF, whereas Kroupa and Salpeter (1955) IMFs remain common in supernova/SED templates and BCG+ICL photometry, shifting inferred stellar masses by $\approx 0.25\,\mathrm{dex}$ ($\sim 1.5\times$ higher for Salpeter than Chabrier) and contributing a $\sigma_{\star,\mathrm{sys}} \approx 0.25\,\mathrm{dex}$ floor to [Stellar Mass Function](../concepts/stellar-mass-function.md) and baryon-feedback priors (see [Brightest Cluster Galaxy](../concepts/brightest-cluster-galaxy.md) and [Intracluster Light](../concepts/intracluster-light.md)).[^behroozi-2010][^peng-2012][^akino-2022][^golden-marx-2025][^khalil-2026] Aperture conventions also diverge: simulations measure galaxy stellar mass within $2 R_{\rm star,h}$ or $50\,\mathrm{kpc}$ 3D spheres, while observational BCG+ICL proxies separate fixed inner/transition apertures ($<30\,\mathrm{kpc}$, $[30, 80]\,\mathrm{kpc}$, or $[50, 100]\,\mathrm{kpc}$ for $M_{\rm out}$) from extended profiles out to $\gtrsim 100$–$300\,\mathrm{kpc}$.[^kravtsov-2018][^donnari-2019][^schaye-2023][^golden-marx-2025][^kwiecien-2025]
 - **BAO distance and dilation parameterizations ($\alpha_\parallel, \alpha_\perp$ vs. $\alpha_{\mathrm{iso}}, \alpha_{\mathrm{AP}}$):** Spectroscopic [Baryon Acoustic Oscillations](../concepts/baryon-acoustic-oscillations.md) analyses report either line-of-sight and transverse scale dilations relative to a fiducial cosmology ($\alpha_\parallel = (D_H/r_d)/(D_H/r_d)^{\rm fid}$ and $\alpha_\perp = (D_M/r_d)/(D_M/r_d)^{\rm fid}$) or their isotropic and Alcock–Paczynski combinations $\alpha_{\mathrm{iso}} = (\alpha_\perp^2 \alpha_\parallel)^{1/3}$ and $\alpha_{\mathrm{AP}} = \alpha_\parallel / \alpha_\perp$.[^alam-2021][^bautista-2021][^adame-2025a][^adame-2025c] While [DESI](../entities/desi.md) and [BOSS](../entities/boss.md) report $r_d$, $D_M$, $D_H$, and $D_V$ in $\mathrm{Mpc}$, some full-shape EFT pipelines quote $r_d$ and distances in $h^{-1}\,\mathrm{Mpc}$ (see [Redshift-Space Distortions](../concepts/redshift-space-distortions.md)).[^adame-2025b][^adame-2025e]
 - **Amplitude parameter $S_8$ exponent ($S_8$ vs. $S_8^{\mathrm{opt}}$ vs. $\Sigma_8$):** [DES](../entities/des.md), [HSC](../entities/hsc.md), and [eROSITA](../entities/erosita.md) standardize on $S_8 \equiv \sigma_8(\Omega_{\mathrm{m}}/0.3)^{0.5}$, whereas SPT cluster counts and ACT DR6 CMB lensing optimize the degeneracy exponent with $S_8^{\rm opt} = S_8^{\mathrm{CMBL}} = \sigma_8(\Omega_{\mathrm{m}}/0.3)^{0.25}$, and KiDS-Legacy reports $\Sigma_8 \equiv \sigma_8(\Omega_{\mathrm{m}}/0.3)^\alpha$ with $\alpha = 0.58$ (see [S8 Tension](../concepts/s8-tension.md), [Cosmic Shear](../concepts/cosmic-shear.md), and [CMB Lensing](../concepts/cmb-lensing.md)).[^abbott-2022][^bocquet-2024b][^ghirardini-2024][^qu-2024][^wright-2025]
-- **Hydrostatic bias ($1-b$) and miscentering parameterizations:** ICM calibrations define hydrostatic bias as $(1-b) = M_{\mathrm{HSE}}/M_{\mathrm{true}}$ (or $M_{\mathrm{SZ}}/M_{\mathrm{true}}$, $M_{\mathit{Planck}}/M_{\mathrm{WL}}$), while baryonification models sometimes write $b_{\mathrm{SZ}}$ or $b_{\mathrm{HSE}}$ directly (see [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md)).[^planck-2014b][^kugel-2023][^bucko-2026][^shin-2026][^aymerich-2026] [Miscentering](../concepts/miscentering.md) offsets $R_{\mathrm{mis}}$ are scaled either by a 2D Gaussian width $\tau$ in $R_\lambda$ units or by a Gamma/Rayleigh scale $\tau_{\mathrm{mis}}$ / $\sigma_{\mathrm{mis}}$ in $h^{-1}\,\mathrm{Mpc}$ or $\mathrm{kpc}$, with well-centered fraction $f_{\mathrm{cen}} = 1 - f_{\mathrm{mis}}$.[^george-2012][^mcclintock-2019][^zhang-2019][^kelly-2024][^roper-2026]
-- **Overloaded symbols ($\alpha, \beta, \gamma, \xi, \sigma, \mu, \nu, c, S$):** Several core letters carry distinct domain meanings: $\alpha$ denotes scaling-relation normalization, BAO dilation factors, linear PSF leakage, or anisotropic clustering boost; $\xi$ denotes raw SPT SZ detection S/N or two-point correlation functions ($\xi_\pm$, $\xi_\ell(s)$); $\gamma$ denotes lensing shear ($\gamma_1, \gamma_2, \gamma_t$), growth index ($\simeq 0.55$), or SMHM $\mathrm{M14}$ stretch; $S$ denotes richness completeness, ICM entropy ($T/n_e^{2/3}$), Bayesian Suspiciousness, or matter power suppression $S(k)$; and $c$ denotes NFW halo concentration, additive shear bias, or galaxy color (see [Mass-Richness Relation](../concepts/mass-richness-relation.md) and [PSF and Sensor Effects](../concepts/psf-and-sensor-effects.md)).[^zuntz-2018][^abbott-2023b][^sunayama-2023][^bahar-2024][^golden-marx-2025][^ebina-2026]
+- **Hydrostatic bias ($1-b$), baryonic feedback ($\Theta_{\rm AGN}$ vs. $M_{\rm c}$), and miscentering:** ICM calibrations define hydrostatic bias as $(1-b) = M_{\mathrm{HSE}}/M_{\mathrm{true}}$ (or $M_{\mathrm{SZ}}/M_{\mathrm{true}}$, $M_{\mathit{Planck}}/M_{\mathrm{WL}}$), while baryonification models sometimes write $b_{\mathrm{SZ}}$ or $b_{\mathrm{HSE}}$ directly (see [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md)).[^planck-2014b][^kugel-2023][^bucko-2026][^shin-2026][^aymerich-2026] Feedback strength is parameterized either via hydrodynamical AGN heating temperature $\Theta_{\mathrm{AGN}} = \log_{10}(\Delta T_{\mathrm{AGN}}/\mathrm{K})$ in `HMCode2020`/`BAHAMAS` or baryonification transition mass $M_{\rm c}$ (see [Baryonic Feedback](../concepts/baryonic-feedback.md)).[^kugel-2023][^bigwood-2024][^des-2026a][^shavelle-2026] [Miscentering](../concepts/miscentering.md) offsets $R_{\mathrm{mis}}$ are scaled either by a 2D Gaussian width $\tau$ in $R_\lambda$ units or by a Gamma/Rayleigh scale $\tau_{\mathrm{mis}}$ / $\sigma_{\mathrm{mis}}$ in $h^{-1}\,\mathrm{Mpc}$ or $\mathrm{kpc}$, with well-centered fraction $f_{\mathrm{cen}} = 1 - f_{\mathrm{mis}}$.[^george-2012][^mcclintock-2019][^zhang-2019][^kelly-2024][^roper-2026]
+- **Overloaded symbols ($\alpha, \beta, \gamma, \xi, \sigma, \mu, \nu, c, S, \eta$):** Core letters carry distinct domain meanings: $\alpha$ denotes scaling-relation normalization, BAO dilation factors, linear PSF leakage, lens magnification, or anisotropic clustering boost; $\xi$ denotes raw SPT SZ detection S/N or two-point correlation functions ($\xi_\pm$, $\xi_\ell(s)$); $\gamma$ denotes lensing shear ($\gamma_1, \gamma_2, \gamma_t$), growth index ($\simeq 0.55$), or SMHM $\mathrm{M14}$ stretch; $\eta$ denotes eROSITA count rate, transformed ellipticity $2\operatorname{arctanh}|\mathbf{e}|$, photo-$z$ catastrophic outlier fraction, or IA redshift slope; $S$ denotes richness completeness, ICM entropy ($T/n_e^{2/3}$), Bayesian Suspiciousness, or matter power suppression $S(k)$; and $c$ denotes NFW halo concentration, additive shear bias, or galaxy color (see [Mass-Richness Relation](../concepts/mass-richness-relation.md) and [PSF and Sensor Effects](../concepts/psf-and-sensor-effects.md)).[^zuntz-2018][^abbott-2023b][^sunayama-2023][^bahar-2024][^golden-marx-2025][^yamamoto-2025][^ebina-2026]
 
 ## Cosmology & Background
 
@@ -931,8 +956,8 @@ sources:
 | $S_8$ | Structure growth amplitude parameter, $\sigma_8(\Omega_{\mathrm{m}}/0.3)^{0.5}$ | dimensionless | [abbott-2022](../sources/abbott-2022.md)[^abbott-2022], [ghirardini-2024](../sources/ghirardini-2024.md)[^ghirardini-2024], [des-2026a](../sources/des-2026a.md)[^des-2026a] |
 | $S_8^{\mathrm{opt}}$, $S_8^{\mathrm{CMBL}}$, $\Sigma_8$ | Generalized lensing/cluster growth combinations, $\sigma_8(\Omega_{\mathrm{m}}/0.3)^\alpha$ | dimensionless ($\alpha = 0.25$ or $0.58$) | [bocquet-2024b](../sources/bocquet-2024b.md)[^bocquet-2024b], [qu-2024](../sources/qu-2024.md)[^qu-2024], [wright-2025](../sources/wright-2025.md)[^wright-2025] |
 | $w$ | Constant dark energy equation-of-state parameter in $w$CDM | dimensionless | [abbott-2022](../sources/abbott-2022.md)[^abbott-2022], [bocquet-2024b](../sources/bocquet-2024b.md)[^bocquet-2024b], [bocquet-2025](../sources/bocquet-2025.md)[^bocquet-2025] |
-| $w_0, w_a, w_p$ | CPL dark energy parameters in $w(a) = w_0 + (1-a)w_a$ and pivot $w_p$ | dimensionless | [albrecht-2006](../sources/albrecht-2006.md)[^albrecht-2006], [adame-2025b](../sources/adame-2025b.md)[^adame-2025b], [des-2026c](../sources/des-2026c.md)[^des-2026c] |
-| $\mathrm{FoM}$ | DETF Figure of Merit, $[\sigma(w_p)\,\sigma(w_a)]^{-1}$ (or $(\Omega_{\mathrm{m}}, \sigma_8)$ FoM) | dimensionless | [albrecht-2006](../sources/albrecht-2006.md)[^albrecht-2006], [euclid-2023](../sources/euclid-2023.md)[^euclid-2023], [des-2026c](../sources/des-2026c.md)[^des-2026c] |
+| $w_0, w_a, w_p$ | CPL dark energy parameters in $w(a) = w_0 + (1-a)w_a$ and pivot $w_p$ at $z_p$ | dimensionless | [albrecht-2006](../sources/albrecht-2006.md)[^albrecht-2006], [adame-2025b](../sources/adame-2025b.md)[^adame-2025b], [des-2026c](../sources/des-2026c.md)[^des-2026c] |
+| $\mathrm{FoM}$ | DETF Figure of Merit, $[\sigma(w_p)\,\sigma(w_a)]^{-1} = [\det\mathrm{Cov}(w_0,w_a)]^{-1/2}$ | dimensionless | [albrecht-2006](../sources/albrecht-2006.md)[^albrecht-2006], [euclid-2023](../sources/euclid-2023.md)[^euclid-2023], [des-2026c](../sources/des-2026c.md)[^des-2026c] |
 | $\sum m_\nu$, $\sum m_{\nu,\mathrm{eff}}$ | Sum of active neutrino masses (and effective prior-unbounded extension) | $\mathrm{eV}$ | [abbott-2025](../sources/abbott-2025.md)[^abbott-2025], [abdul-karim-2025](../sources/abdul-karim-2025.md)[^abdul-karim-2025], [elbers-2025](../sources/elbers-2025.md)[^elbers-2025] |
 | $N_{\mathrm{eff}}$ | Effective number of relativistic neutrino species | dimensionless | [alam-2017](../sources/alam-2017.md)[^alam-2017], [chisari-2019](../sources/chisari-2019.md)[^chisari-2019], [adame-2025b](../sources/adame-2025b.md)[^adame-2025b] |
 | $\mu_0, \Sigma_0, \eta_0$ | Modified-gravity growth, lensing, and gravitational slip parameters ($\Lambda$CDM $= 0$) | dimensionless | [abbott-2023b](../sources/abbott-2023b.md)[^abbott-2023b], [ishak-2025](../sources/ishak-2025.md)[^ishak-2025] |
@@ -947,6 +972,7 @@ sources:
 | $\lambda$ | **redMaPPer** optical cluster richness (sum of membership probabilities) | dimensionless ($\lambda \ge 20$ standard cut) | [rykoff-2014](../sources/rykoff-2014.md)[^rykoff-2014], [wu-2022](../sources/wu-2022.md)[^wu-2022], [abbott-2025](../sources/abbott-2025.md)[^abbott-2025] |
 | $\lambda^{\rm ob}$ ($\lambda_{\mathrm{obs}}$, $\hat{\lambda}$) | Observed optical cluster richness including projection and noise | dimensionless | [costanzi-2019](../sources/costanzi-2019.md)[^costanzi-2019], [grandis-2025](../sources/grandis-2025.md)[^grandis-2025], [costanzi-2026](../sources/costanzi-2026.md)[^costanzi-2026] |
 | $\lambda^{\rm tr}$ ($\lambda_{\mathrm{true}}$) | True intrinsic 3D cluster richness without projections or noise | dimensionless | [costanzi-2019](../sources/costanzi-2019.md)[^costanzi-2019], [myles-2025](../sources/myles-2025.md)[^myles-2025], [costanzi-2026](../sources/costanzi-2026.md)[^costanzi-2026] |
+| $\lambda_{\rm host}$, $\lambda_{\rm infalling}$ | HDBSCAN-partitioned host subcluster richness and infalling substructure richness | dimensionless | [tuomainen-2026](../sources/tuomainen-2026.md)[^tuomainen-2026] |
 | $\lambda^*$ | AMICO intrinsic richness (sum of probabilities within $R_{200}$, $m < m_*+1.5$) | dimensionless | [bellagamba-2019](../sources/bellagamba-2019.md)[^bellagamba-2019], [lesci-2022a](../sources/lesci-2022a.md)[^lesci-2022a], [lesci-2022b](../sources/lesci-2022b.md)[^lesci-2022b] |
 | $N_{200}$, $N_{\rm cyl}$ | Legacy maxBCG richness ($>0.4\,L_*$ in $r_{200}^{\rm gals}$) and mock counts-in-cylinders richness | dimensionless | [johnston-2007](../sources/johnston-2007.md)[^johnston-2007], [salcedo-2024](../sources/salcedo-2024.md)[^salcedo-2024], [lee-2025](../sources/lee-2025.md)[^lee-2025] |
 | $\mu_\star$ | Probability-weighted sum of cluster galaxy stellar masses (Copacabana) | $M_\odot$ | [pereira-2020](../sources/pereira-2020.md)[^pereira-2020], [palmese-2020](../sources/palmese-2020.md)[^palmese-2020], [esteves-2025](../sources/esteves-2025.md)[^esteves-2025] |
@@ -981,16 +1007,18 @@ sources:
 | $\gamma_t$, $\gamma_\times$ ($g_+$) | Tangential and cross gravitational shear (or reduced tangential shear $g_+$) | dimensionless | [mcclintock-2019](../sources/mcclintock-2019.md)[^mcclintock-2019], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [abbott-2025](../sources/abbott-2025.md)[^abbott-2025] |
 | $\kappa$ | Weak-lensing or CMB-lensing convergence ($\Sigma/\Sigma_{\mathrm{crit}}$) | dimensionless | [raghunathan-2019a](../sources/raghunathan-2019a.md)[^raghunathan-2019a], [fu-2024](../sources/fu-2024.md)[^fu-2024], [fu-2026](../sources/fu-2026.md)[^fu-2026] |
 | $B(R)$ | Lensing boost factor correcting for cluster member dilution ($\mathcal{B}^{-1} = 1 - f_{\mathrm{cl}}$) | dimensionless | [mcclintock-2019](../sources/mcclintock-2019.md)[^mcclintock-2019], [varga-2019](../sources/varga-2019.md)[^varga-2019] |
+| $M_{\rm PM}$ | Marginalized point-mass amplitude in $\Delta\Sigma_{\rm model}(R) + M_{\rm PM}/(\pi R^2)$ | $M_\odot$ or $h^{-1}\,M_\odot$ | [des-2026a](../sources/des-2026a.md)[^des-2026a] |
 | $M_{200\mathrm{m}}$ ($M_{\rm 200m}$) | Spherical overdensity halo mass within $200\bar{\rho}_{\mathrm{m}}(z)$ | $h^{-1}\,M_\odot$ or $M_\odot$ | [bocquet-2016](../sources/bocquet-2016.md)[^bocquet-2016], [mcclintock-2019](../sources/mcclintock-2019.md)[^mcclintock-2019], [ansarinejad-2024](../sources/ansarinejad-2024.md)[^ansarinejad-2024] |
 | $M_{200\mathrm{c}}$ ($M_{200}$), $R_{200}$ | Halo mass and radius enclosing $200\rho_{\mathrm{crit}}(z)$ | $h^{-1}\,M_\odot$ or $M_\odot$; $\mathrm{Mpc}$ or $h^{-1}\,\mathrm{Mpc}$ | [bellagamba-2019](../sources/bellagamba-2019.md)[^bellagamba-2019], [bocquet-2024a](../sources/bocquet-2024a.md)[^bocquet-2024a], [esteves-2025](../sources/esteves-2025.md)[^esteves-2025] |
 | $M_{\mathrm{vir}}$, $\Delta_{\rm vir}$ | Virial halo mass and Bryan & Norman (1998) virial overdensity threshold | $h^{-1}\,M_\odot$; dimensionless | [despali-2016](../sources/despali-2016.md)[^despali-2016], [wu-2022](../sources/wu-2022.md)[^wu-2022], [vogt-2026](../sources/vogt-2026.md)[^vogt-2026] |
 | $M_{\mathrm{WL}}$ | Weak-lensing inferred cluster mass | $M_\odot$ or $h^{-1}\,M_\odot$ | [bocquet-2019](../sources/bocquet-2019.md)[^bocquet-2019], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [euclid-2024a](../sources/euclid-2024a.md)[^euclid-2024a] |
 | $dn/dM$ ($n(M, z)$) | Comoving differential halo mass function | $\mathrm{Mpc}^{-3}\,M_\odot^{-1}$ or $h^3\,\mathrm{Mpc}^{-3}\,M_\odot^{-1}$ | [bocquet-2016](../sources/bocquet-2016.md)[^bocquet-2016], [euclid-2023](../sources/euclid-2023.md)[^euclid-2023], [ghirardini-2024](../sources/ghirardini-2024.md)[^ghirardini-2024] |
-| $f(\sigma, z)$, $\nu$ | Halo multiplicity function and peak-height parameter $\delta_c^2(z)/\sigma^2(M)$ | dimensionless | [tinker-2008](../sources/tinker-2008.md)[^tinker-2008], [despali-2016](../sources/despali-2016.md)[^despali-2016], [castro-2021](../sources/castro-2021.md)[^castro-2021] |
+| $f(\sigma, z)$, $\nu$ | Halo multiplicity function and peak-height parameter $\delta_c(z)/\sigma(M)$ | dimensionless | [tinker-2008](../sources/tinker-2008.md)[^tinker-2008], [despali-2016](../sources/despali-2016.md)[^despali-2016], [diemer-2025a](../sources/diemer-2025a.md)[^diemer-2025a] |
 | $b_h(M)$ ($b_c, b_g$) | Linear halo, cluster, or galaxy bias relative to matter density | dimensionless | [oguri-2011a](../sources/oguri-2011a.md)[^oguri-2011a], [sunayama-2023](../sources/sunayama-2023.md)[^sunayama-2023], [euclid-2024c](../sources/euclid-2024c.md)[^euclid-2024c] |
 | $c$ ($c_{200}$, $c_{\rm vir}$), $r_s$ | NFW halo concentration ($R_\Delta / r_s$) and profile scale radius | dimensionless; $\mathrm{Mpc}$ or $h^{-1}\,\mathrm{Mpc}$ | [zhang-2023](../sources/zhang-2023.md)[^zhang-2023], [euclid-2024a](../sources/euclid-2024a.md)[^euclid-2024a], [vitorelli-2026](../sources/vitorelli-2026.md)[^vitorelli-2026] |
+| $r_{\rm t}$, $\Gamma$ | Orbiting halo truncation radius and dynamical mass accretion rate $\Delta\ln M_{\rm 200m}/\Delta\ln a$ | $R_{\rm 200m}$ (or physical length); dimensionless | [diemer-2025a](../sources/diemer-2025a.md)[^diemer-2025a] |
 | $q$, $\epsilon$ | Projected halo/BCG axis ratio ($b/a$) and surface-density ellipticity $(1-q^2)/(1+q^2)$ | dimensionless | [clampitt-2016](../sources/clampitt-2016.md)[^clampitt-2016], [fu-2026](../sources/fu-2026.md)[^fu-2026], [srinivasan-2026](../sources/srinivasan-2026.md)[^srinivasan-2026] |
-| $r_{\rm sp}$ ($R_{\rm sp}$) | Splashback radius (first orbital apocenter / steepest profile slope) | $h^{-1}\,\mathrm{Mpc}$ or $R_{\rm 200m}$-normalized | [busch-2017](../sources/busch-2017.md)[^busch-2017], [chang-2018](../sources/chang-2018.md)[^chang-2018], [shin-2019](../sources/shin-2019.md)[^shin-2019] |
+| $r_{\rm sp}$ ($R_{\rm sp}$, $R_{\rm sp,75\%}$), $r_{\rm steep}$ | Splashback radius (first orbital apocenter / 75th percentile) and steepest-slope radius | $h^{-1}\,\mathrm{Mpc}$ or $R_{\rm 200m}$-normalized | [busch-2017](../sources/busch-2017.md)[^busch-2017], [chang-2018](../sources/chang-2018.md)[^chang-2018], [shin-2019](../sources/shin-2019.md)[^shin-2019], [diemer-2025a](../sources/diemer-2025a.md)[^diemer-2025a] |
 | $\Sigma_g(R)$ | Projected cluster galaxy surface number density profile | $(h^{-1}\,\mathrm{Mpc})^{-2}$ | [chang-2018](../sources/chang-2018.md)[^chang-2018], [shin-2019](../sources/shin-2019.md)[^shin-2019], [srinivasan-2026](../sources/srinivasan-2026.md)[^srinivasan-2026] |
 | $w_{cc}, w_{cg}, w_{gg}$ | Angular cluster-auto, cluster–galaxy, and galaxy-auto correlation functions | dimensionless | [to-2021a](../sources/to-2021a.md)[^to-2021a], [miyatake-2022](../sources/miyatake-2022.md)[^miyatake-2022], [abbott-2025](../sources/abbott-2025.md)[^abbott-2025] |
 
@@ -1002,14 +1030,16 @@ sources:
 | $R_{500}$ ($r_{500}, R_{500\mathrm{c}}$) | Overdensity radius enclosing mean density $500\,\rho_{\mathrm{crit}}(z)$ | $\mathrm{Mpc}$ or $h^{-1}\,\mathrm{Mpc}$ | [bulbul-2019](../sources/bulbul-2019.md)[^bulbul-2019], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [shin-2026](../sources/shin-2026.md)[^shin-2026] |
 | $\xi$ | Raw SPT matched-filter SZE detection signal-to-noise ratio | dimensionless | [bleem-2015](../sources/bleem-2015.md)[^bleem-2015], [bocquet-2019](../sources/bocquet-2019.md)[^bocquet-2019], [bocquet-2024a](../sources/bocquet-2024a.md)[^bocquet-2024a] |
 | $\zeta$ | Unbiased (de-noised) SPT SZE detection significance at true position and scale | dimensionless | [bocquet-2015](../sources/bocquet-2015.md)[^bocquet-2015], [bocquet-2024a](../sources/bocquet-2024a.md)[^bocquet-2024a], [grandis-2025](../sources/grandis-2025.md)[^grandis-2025] |
+| $\mathrm{SNR}_{2.4}$, $\tilde{y}_0$ | ACT matched-filter S/N and central Comptonization at the fixed $2.4'$ scale | dimensionless | [aguena-2026](../sources/aguena-2026.md)[^aguena-2026], [shin-2026](../sources/shin-2026.md)[^shin-2026] |
 | $A_{\mathrm{SZ}}, B_{\mathrm{SZ}}, C_{\mathrm{SZ}}$ | Amplitude, mass slope, and redshift evolution of $\zeta$–$M_{500\mathrm{c}}$ relation | dimensionless | [bocquet-2015](../sources/bocquet-2015.md)[^bocquet-2015], [bocquet-2019](../sources/bocquet-2019.md)[^bocquet-2019], [bocquet-2024b](../sources/bocquet-2024b.md)[^bocquet-2024b] |
 | $\sigma_{\ln\zeta}$ | Intrinsic log-normal scatter in $\zeta$ at fixed mass and redshift | dimensionless | [bocquet-2019](../sources/bocquet-2019.md)[^bocquet-2019], [bocquet-2024b](../sources/bocquet-2024b.md)[^bocquet-2024b] |
 | $y$, $Y_{\mathrm{SZ}}$ ($Y_{500}$) | Compton-$y$ parameter and integrated thermal SZ signal within $R_{500}$ | dimensionless; $\mathrm{arcmin}^2$ or $\mathrm{Mpc}^2$ | [rozo-2015a](../sources/rozo-2015a.md)[^rozo-2015a], [hoekstra-2015](../sources/hoekstra-2015.md)[^hoekstra-2015], [pop-2022](../sources/pop-2022.md)[^pop-2022] |
-| $\delta T_{\mathrm{kSZ}}$, $\mathcal{T}(\theta_{\mathrm{d}})$ | Kinetic SZ CMB temperature shift and CAP-filtered aperture temperature | $\mu\mathrm{K}$; $\mu\mathrm{K}\,\mathrm{arcmin}^2$ | [roper-2026](../sources/roper-2026.md)[^roper-2026], [bigwood-2026](../sources/bigwood-2026.md)[^bigwood-2026], [sunseri-2026](../sources/sunseri-2026.md)[^sunseri-2026] |
-| $L_X$ | Rest-frame X-ray luminosity (soft $0.5$–$2\,\mathrm{keV}$ or $0.1$–$2.4\,\mathrm{keV}$) | $\mathrm{erg\,s^{-1}}$ | [bulbul-2019](../sources/bulbul-2019.md)[^bulbul-2019], [giles-2022](../sources/giles-2022.md)[^giles-2022], [hopp-2026](../sources/hopp-2026.md)[^hopp-2026] |
-| $T_X$ | Emission-weighted (or core-excised $(0.15\text{--}1)r_{500}$) ICM X-ray temperature | $\mathrm{keV}$ | [bulbul-2019](../sources/bulbul-2019.md)[^bulbul-2019], [hollowood-2019](../sources/hollowood-2019.md)[^hollowood-2019], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022] |
+| $\delta T_{\mathrm{kSZ}}$, $\mathcal{T}(\theta_{\mathrm{d}})$, $T(\theta_{\rm ap})$ | Kinetic SZ CMB temperature shift and CAP-filtered aperture temperature | $\mu\mathrm{K}$; $\mu\mathrm{K}\,\mathrm{arcmin}^2$ | [roper-2026](../sources/roper-2026.md)[^roper-2026], [bigwood-2026](../sources/bigwood-2026.md)[^bigwood-2026], [shavelle-2026](../sources/shavelle-2026.md)[^shavelle-2026] |
+| $L_X$ | Rest-frame X-ray luminosity (soft $0.5$–$2\,\mathrm{keV}$ or $0.1$–$2.4\,\mathrm{keV}$) | $\mathrm{erg\,s^{-1}}$ | [bulbul-2019](../sources/bulbul-2019.md)[^bulbul-2019], [giles-2022](../sources/giles-2022.md)[^giles-2022], [ramos-ceja-2026](../sources/ramos-ceja-2026.md)[^ramos-ceja-2026] |
+| $T_X$ ($kT$) | Emission-weighted (or core-excised $(0.15\text{--}1)r_{500}$) ICM X-ray temperature | $\mathrm{keV}$ | [bulbul-2019](../sources/bulbul-2019.md)[^bulbul-2019], [hollowood-2019](../sources/hollowood-2019.md)[^hollowood-2019], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [ramos-ceja-2026](../sources/ramos-ceja-2026.md)[^ramos-ceja-2026] |
 | $Y_X$ ($Y_{\rm X}$) | X-ray pseudo-pressure mass proxy ($M_{\mathrm{gas}} T_X$) | $M_\odot\,\mathrm{keV}$ | [benson-2013](../sources/benson-2013.md)[^benson-2013], [planck-2014b](../sources/planck-2014b.md)[^planck-2014b], [chiu-2022](../sources/chiu-2022.md)[^chiu-2022] |
-| $\eta$ | Observed eROSITA X-ray count rate ($0.2$–$2.3\,\mathrm{keV}$) | $\mathrm{counts\,s^{-1}}$ | [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [chiu-2023](../sources/chiu-2023.md)[^chiu-2023] |
+| $\eta$, $\mathcal{L}_{\mathrm{ext}}$ | Observed eROSITA X-ray count rate ($0.2$–$2.3\,\mathrm{keV}$) and extent likelihood | $\mathrm{counts\,s^{-1}}$; dimensionless | [chiu-2022](../sources/chiu-2022.md)[^chiu-2022], [chiu-2023](../sources/chiu-2023.md)[^chiu-2023], [ramos-ceja-2026](../sources/ramos-ceja-2026.md)[^ramos-ceja-2026] |
+| $c_{80-800}$, $\omega$, $M_4$, $D_{\rm comb}$ | X-ray surface brightness concentration, centroid shift, 4th multipole, and disturbance score | dimensionless | [tuomainen-2026](../sources/tuomainen-2026.md)[^tuomainen-2026] |
 | $1 - b$ ($b_{\mathrm{HSE}}, b_{\mathrm{SZ}}$) | Hydrostatic mass bias factor ($M_{\mathrm{HSE}}/M_{\mathrm{true}}$ or $M_{\mathrm{SZ}}/M_{\mathrm{true}}$) | dimensionless | [planck-2016b](../sources/planck-2016b.md)[^planck-2016b], [bucko-2026](../sources/bucko-2026.md)[^bucko-2026], [shin-2026](../sources/shin-2026.md)[^shin-2026], [aymerich-2026](../sources/aymerich-2026.md)[^aymerich-2026] |
 | $M_0, F_\lambda, G_z$ | Normalization ($\lambda_0=40, z_0=0.35$), richness slope, and $(1+z)$ exponent of $M$–$\lambda$ | $10^{14}\,M_\odot$; dimensionless | [melchior-2017](../sources/melchior-2017.md)[^melchior-2017], [simet-2017](../sources/simet-2017.md)[^simet-2017], [mcclintock-2019](../sources/mcclintock-2019.md)[^mcclintock-2019] |
 | $\sigma_{\ln\lambda \mid M}$, $\sigma_{\ln M \mid \lambda}$ | Intrinsic log-normal scatter in richness at fixed mass and in mass at fixed richness | dimensionless | [saro-2015](../sources/saro-2015.md)[^saro-2015], [wu-2022](../sources/wu-2022.md)[^wu-2022], [kelly-2024](../sources/kelly-2024.md)[^kelly-2024] |
@@ -1024,6 +1054,7 @@ sources:
 | $M_*$ ($M_\star, M_{\rm star}$) | Galaxy stellar mass (within $2 R_{\rm star,h}$ or $50\,\mathrm{kpc}$ 3D aperture in sims) | $M_\odot$ (Chabrier IMF default; Salpeter $+0.25\,\mathrm{dex}$) | [behroozi-2010](../sources/behroozi-2010.md)[^behroozi-2010], [moster-2013](../sources/moster-2013.md)[^moster-2013], [donnari-2019](../sources/donnari-2019.md)[^donnari-2019], [schaye-2023](../sources/schaye-2023.md)[^schaye-2023] |
 | $M_{\ast,\rm BCG}$, $M_{\ast,\rm sat}$, $M_{\ast,\rm tot}$ | Stellar mass of the BCG, cluster satellites, and total cluster galaxy population | $M_\odot$ (Chabrier or Salpeter IMF) | [kravtsov-2018](../sources/kravtsov-2018.md)[^kravtsov-2018], [pillepich-2018b](../sources/pillepich-2018b.md)[^pillepich-2018b], [golden-marx-2022](../sources/golden-marx-2022.md)[^golden-marx-2022] |
 | $M_{\mathrm{out}}$ | BCG/central outskirt stellar mass within $[50, 100]\,\mathrm{kpc}$ projected envelope | $M_\odot$ ($H_0 = 70\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$) | [kwiecien-2025](../sources/kwiecien-2025.md)[^kwiecien-2025] |
+| $M_{\rm HI}$, $M_{\rm HI}/M_*$ | Neutral atomic hydrogen ($\mathrm{H\,I}$) mass and $\mathrm{H\,I}$-to-stellar mass ratio | $M_\odot$; dimensionless | [cheng-2026](../sources/cheng-2026.md)[^cheng-2026] |
 | $\mathrm{M14}$ | $r$-band magnitude gap between BCG ($<30\,\mathrm{kpc}$) and 4th brightest member within $0.5\,R_{200\mathrm{c}}$ | $\mathrm{mag}$ | [golden-marx-2022](../sources/golden-marx-2022.md)[^golden-marx-2022], [golden-marx-2025](../sources/golden-marx-2025.md)[^golden-marx-2025] |
 | $\mu$, $f_{\rm ICL}$ | Diffuse ICL surface brightness (or luptitudes $\mathrm{lup}$) and integrated flux | $\mathrm{mag\,arcsec^{-2}}$, $\mathrm{lup}$, or $\mathrm{nJy\,arcsec^{-2}}$ | [gruen-2019](../sources/gruen-2019.md)[^gruen-2019], [zhang-2019a](../sources/zhang-2019a.md)[^zhang-2019a], [sampaio-santos-2021](../sources/sampaio-santos-2021.md)[^sampaio-santos-2021] |
 | $\mathrm{SFR}$ ($\Psi$), $\mathrm{sSFR}$ | Star formation rate and specific star formation rate ($\mathrm{SFR}/M_*$) | $M_\odot\,\mathrm{yr}^{-1}$; $\mathrm{yr}^{-1}$ (or $\mathrm{Gyr}^{-1}$) | [peng-2012](../sources/peng-2012.md)[^peng-2012], [schaye-2015](../sources/schaye-2015.md)[^schaye-2015], [donnari-2019](../sources/donnari-2019.md)[^donnari-2019], [trussler-2020](../sources/trussler-2020.md)[^trussler-2020] |
@@ -1038,8 +1069,9 @@ sources:
 | $S$ ($K_0$) | ICM/IGrM gas entropy ($T/n_e^{2/3}$) and central entropy floor | $\mathrm{keV\,cm^2}$ | [calzadilla-2022](../sources/calzadilla-2022.md)[^calzadilla-2022], [bahar-2024](../sources/bahar-2024.md)[^bahar-2024] |
 | $t_{\rm cool}$, $t_{\rm ff}$, $\dot{M}$ | ICM radiative cooling time, free-fall time, and maximal ICM cooling rate | $\mathrm{Gyr}$; $M_\odot\,\mathrm{yr}^{-1}$ | [calzadilla-2022](../sources/calzadilla-2022.md)[^calzadilla-2022] |
 | $M_{\rm gas}$, $f_{\rm gas}$ ($f_{\rm b}, f_\star$) | Hot gas mass and halo gas/baryon/stellar mass fractions ($M_{\rm gas}/M_\Delta$) | $M_\odot$; dimensionless (vs. $\Omega_{\rm b}/\Omega_{\rm m}$) | [vikhlinin-2006](../sources/vikhlinin-2006.md)[^vikhlinin-2006], [akino-2022](../sources/akino-2022.md)[^akino-2022], [popesso-2026](../sources/popesso-2026.md)[^popesso-2026], [roper-2026](../sources/roper-2026.md)[^roper-2026] |
+| $f_{\rm comp}$, $M_{\rm c}$, $\theta_{\rm d}$ | HyDif hydrostatic gas fraction, diffuse-to-hydrostatic transition mass, and ejection radius ($r_{\rm d}/R_{200}$) | dimensionless; $M_\odot$; dimensionless | [shavelle-2026](../sources/shavelle-2026.md)[^shavelle-2026] |
 | $\dot{M}_{\rm BH}$, $\dot{M}_{\rm Edd}$ | Supermassive black hole accretion rate and Eddington accretion limit | $M_\odot\,\mathrm{yr}^{-1}$ | [marini-2025](../sources/marini-2025.md)[^marini-2025], [bigwood-2026](../sources/bigwood-2026.md)[^bigwood-2026] |
-| $\Delta T_{\mathrm{AGN}}$ ($\Theta_{\mathrm{AGN}}$) | Subgrid AGN heating temperature in BAHAMAS/FLAMINGO/HMCode2020 ($\log_{10}(T_{\rm AGN}/\mathrm{K})$) | $\mathrm{K}$ or $\mathrm{dex}$ | [kugel-2023](../sources/kugel-2023.md)[^kugel-2023], [bigwood-2024](../sources/bigwood-2024.md)[^bigwood-2024], [wright-2025](../sources/wright-2025.md)[^wright-2025] |
+| $\Delta T_{\mathrm{AGN}}$ ($\Theta_{\mathrm{AGN}}$) | Subgrid AGN heating temperature in BAHAMAS/FLAMINGO/HMCode2020 ($\log_{10}(T_{\rm AGN}/\mathrm{K})$) | $\mathrm{K}$ or $\mathrm{dex}$ | [kugel-2023](../sources/kugel-2023.md)[^kugel-2023], [bigwood-2024](../sources/bigwood-2024.md)[^bigwood-2024], [wright-2025](../sources/wright-2025.md)[^wright-2025], [des-2026a](../sources/des-2026a.md)[^des-2026a] |
 | $S(k)$ ($SP(k)$) | Baryonic suppression of the matter power spectrum, $P_{\rm full}(k)/P_{\rm dmo}(k)$ | dimensionless | [bigwood-2026](../sources/bigwood-2026.md)[^bigwood-2026], [ebina-2026](../sources/ebina-2026.md)[^ebina-2026], [siegel-2026b](../sources/siegel-2026b.md)[^siegel-2026b] |
 
 ## Large-Scale Structure, BAO, Cosmic Shear & Statistics
@@ -1073,13 +1105,13 @@ sources:
 |---|---|---|---|
 | $I_{ij}$ | Second moments of surface brightness ($I_{xx}, I_{xy}, I_{yy}$) from HSM | $\mathrm{px}^2$ | [esteves-2023](../sources/esteves-2023.md)[^esteves-2023] |
 | $T$ ($T_{\rm PSF}$) | PSF or object second-moment size ($I_{xx} + I_{yy}$) | $\mathrm{px}^2$ (dimensionless in $T/T_{\rm PSF}$) | [esteves-2023](../sources/esteves-2023.md)[^esteves-2023], [sheldon-2023](../sources/sheldon-2023.md)[^sheldon-2023] |
-| $e_1, e_2$ ($e_i^{\mathrm{PSF}}$) | Galaxy or PSF ellipticity components, $(I_{xx}-I_{yy})/T$ and $2I_{xy}/T$ | dimensionless ($\vert e\vert < 1$) | [zuntz-2018](../sources/zuntz-2018.md)[^zuntz-2018], [esteves-2023](../sources/esteves-2023.md)[^esteves-2023] |
+| $e_1, e_2$ ($e_i^{\mathrm{PSF}}$), $\boldsymbol{\eta}$ | Galaxy or PSF ellipticity components ($(I_{xx}-I_{yy})/T$, $2I_{xy}/T$) and $2\operatorname{arctanh}|\mathbf{e}|$ | dimensionless ($\vert e\vert < 1$) | [zuntz-2018](../sources/zuntz-2018.md)[^zuntz-2018], [esteves-2023](../sources/esteves-2023.md)[^esteves-2023], [yamamoto-2025](../sources/yamamoto-2025.md)[^yamamoto-2025] |
 | $\delta \vec{\ell}$, $\delta \vec{\ell}_{\mathrm{sensor}}$ | Total spot centroid residual and sensor-induced centroid residual | $\mathrm{px}$ | [esteves-2023](../sources/esteves-2023.md)[^esteves-2023] |
 | $dT/T$ ($\Delta T_{\rm PSF}/T$) | Fractional PSF size residual | dimensionless | [zuntz-2018](../sources/zuntz-2018.md)[^zuntz-2018], [esteves-2023](../sources/esteves-2023.md)[^esteves-2023] |
 | $d(r)$, $w(r)$ | Radial silicon "tree-ring" centroid distortion and flat-field signal | $\mathrm{px}$; dimensionless | [esteves-2023](../sources/esteves-2023.md)[^esteves-2023] |
 | $\langle \bm{q}_2\bm{q}_2 \rangle$, $\langle \bm{q}_4\bm{q}_4 \rangle$ | Two-point correlations of 2nd-order ($\rho_1$) and 4th-order PSF residuals | dimensionless | [schutt-2025](../sources/schutt-2025.md)[^schutt-2025] |
 | $A_{\mathrm{pix}}$ | Pixel area (WCS Jacobian determinant between detector $(x,y)$ and sky $(u,v)$) | $\mathrm{arcsec}^2\,\mathrm{px}^{-1}$ | [schutt-2025](../sources/schutt-2025.md)[^schutt-2025] |
-| $m_i$, $c_i$, $\alpha$ | Multiplicative shear bias, additive shear bias, and linear PSF leakage ($g_i = (1+m_i)g_i^{\rm tr} + \alpha e_i^{\rm PSF} + c_i$) | dimensionless | [zuntz-2018](../sources/zuntz-2018.md)[^zuntz-2018], [sheldon-2023](../sources/sheldon-2023.md)[^sheldon-2023], [yin-2025](../sources/yin-2025.md)[^yin-2025] |
+| $m_i$, $c_i$, $\alpha$ | Multiplicative shear bias, additive shear bias, and linear PSF leakage ($g_i = (1+m_i)g_i^{\rm tr} + \alpha e_i^{\rm PSF} + c_i$) | dimensionless | [zuntz-2018](../sources/zuntz-2018.md)[^zuntz-2018], [sheldon-2023](../sources/sheldon-2023.md)[^sheldon-2023], [yamamoto-2025](../sources/yamamoto-2025.md)[^yamamoto-2025], [yin-2025](../sources/yin-2025.md)[^yin-2025] |
 | $\mathsf{R}$ ($\mathsf{R}_\gamma, \mathsf{R}_{\mathrm{sel}}$) | Metacalibration / Metadetection shear and selection response matrix | dimensionless | [mcclintock-2019](../sources/mcclintock-2019.md)[^mcclintock-2019], [yin-2025](../sources/yin-2025.md)[^yin-2025], [shin-2026](../sources/shin-2026.md)[^shin-2026] |
 | $\sigma_e$, $n_{\mathrm{eff}}$ | Galaxy intrinsic shape noise per component and effective source number density | dimensionless; $\mathrm{arcmin}^{-2}$ | [li-2023](../sources/li-2023.md)[^li-2023], [yin-2025](../sources/yin-2025.md)[^yin-2025] |
 | $K(x, m, h)$ | Cumulative triweight star-mask apodization kernel with width $h = 1.5\,\mathrm{px}$ | dimensionless ($0 \le K \le 1$) | [sheldon-2023](../sources/sheldon-2023.md)[^sheldon-2023] |
@@ -1100,6 +1132,7 @@ sources:
 [^adame-2025c]: DESI 2024 III: baryon acoustic oscillations from galaxies and quasars. human:adame-a-g. 2025.
 [^adame-2025e]: DESI 2024 V: Full-Shape galaxy clustering from galaxies and quasars. human:adame-a-g. 2025.
 [^adhikari-2025]: Constraints on Dark Matter Self-interactions from Weak Lensing of Galaxies from the Dark Energy Survey around Clusters from the Atacama Cosmology Telescope Survey. human:adhikari-susmita. 2025.
+[^aguena-2026]: The Atacama Cosmology Telescope: DR6 Sunyaev-Zel'dovich Selected Galaxy Clusters Catalog. human:aguena-m. 2026.
 [^akino-2022]: HSC-XXL: Baryon budget of the 136 XXL groups and clusters. human:akino-daichi. 2022.
 [^alam-2017]: The clustering of galaxies in the completed SDSS-III Baryon Oscillation Spectroscopic Survey: cosmological analysis of the DR12 galaxy sample. human:alam-shadab. 2017.
 [^alam-2021]: Completed SDSS-IV extended Baryon Oscillation Spectroscopic Survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory. human:alam-shadab. 2021.
@@ -1134,6 +1167,7 @@ sources:
 [^cao-2025]: Association between optically identified galaxy clusters and the underlying dark matter halos. human:cao-shulei. 2025.
 [^castro-2021]: On the impact of baryons on the halo mass function, bias, and cluster cosmology. human:castro-tiago. 2021.
 [^chang-2018]: The Splashback Feature around DES Galaxy Clusters: Galaxy Density and Weak Lensing Profiles. human:chang-c. 2018.
+[^cheng-2026]: H I Depletion Begins Well Beyond the Virial Radius: A FAST Stacking Study of 36 Galaxy Clusters to 5 × R<SUB>200</SUB>. human:cheng-cheng. 2026.
 [^chisari-2019]: Core Cosmology Library: Precision Cosmological Predictions for LSST. human:chisari-nora-elisa. 2019.
 [^chiu-2022]: The eROSITA Final Equatorial-Depth Survey (eFEDS). X-ray observable-to-mass-and-redshift relations of galaxy clusters and groups with weak-lensing mass calibration from the Hyper Suprime-Cam Subaru Strategic Program survey. human:chiu-i-non. 2022.
 [^chiu-2023]: Cosmological constraints from galaxy clusters and groups in the eROSITA final equatorial depth survey. human:chiu-i-non. 2023.
@@ -1145,6 +1179,7 @@ sources:
 [^des-2026a]: Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing. human:des-collaboration. 2026.
 [^des-2026c]: Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey. human:des-collaboration. 2026.
 [^despali-2016]: The universality of the virial halo mass function and models for non-universality of other halo definitions. human:giulia-despali. 2016.
+[^diemer-2025a]: A dynamics-based density profile for dark haloes - III. Parameter space. human:diemer-benedikt. 2025.
 [^dietrich-2019]: Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters. human:dietrich-j-p. 2019.
 [^donnari-2019]: The star formation activity of IllustrisTNG galaxies: main sequence, UVJ diagram, quenched fractions, and systematics. human:donnari-martina. 2019.
 [^dou-2026]: The dual effect of group-scale environments on galaxy quenching during cluster infall: Pre-processing and protection. human:dou-haoran. 2026.
@@ -1183,7 +1218,6 @@ sources:
 [^hartlap-2007]: Why your model parameter confidences might be too optimistic. Unbiased estimation of the inverse covariance matrix. human:hartlap-j. 2007.
 [^hoekstra-2015]: The Canadian Cluster Comparison Project: detailed study of systematics and updated weak lensing masses. human:hoekstra-henk. 2015.
 [^hollowood-2019]: Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline. human:hollowood-devon-l. 2019.
-[^hopp-2026]: X-SORTER (X-ray Survey Of meRging clusTErs in Redmapper): X-ray and Spectroscopic Characterization of 12 Optically Selected Galaxy Cluster Merger Candidates. human:hopp-christopher. 2026.
 [^ishak-2025]: Modified gravity constraints from the full shape modeling of clustering measurements from DESI 2024. human:ishak-m. 2025.
 [^johnston-2007]: Cross-correlation Weak Lensing of SDSS galaxy Clusters II: Cluster Density Profiles and the Mass--Richness Relation. human:johnston-david-e. 2007.
 [^kelly-2024]: Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters. human:kelly-p-m. 2024.
@@ -1229,6 +1263,7 @@ sources:
 [^porredon-2026]: DESI-DR1 3 × 2 -pt analysis: consistent cosmology across weak lensing surveys. human:porredon-a. 2026.
 [^qu-2024]: The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth. human:qu-frank-j. 2024.
 [^raghunathan-2019a]: Mass Calibration of Optically Selected DES Clusters Using a Measurement of CMB-cluster Lensing with SPTpol Data. human:raghunathan-s. 2019.
+[^ramos-ceja-2026]: The SRG/eROSITA all-sky survey: X-ray scaling relations of galaxy groups and clusters in the western Galactic hemisphere. human:ramos-ceja-m-e. 2026.
 [^rohr-2023]: Jellyfish galaxies with the IllustrisTNG simulations - when, where, and for how long does ram pressure stripping of cold gas occur?. human:rohr-eric. 2023.
 [^roper-2026]: Mass dependence of halo baryon fractions from the kinetic Sunyaev-Zeldovich effect. human:roper-finn-a. 2026.
 [^rozo-2015a]: redMaPPer - III. A detailed comparison of the Planck 2013 and SDSS DR8 redMaPPer cluster catalogues. human:rozo-e. 2015.
@@ -1243,6 +1278,7 @@ sources:
 [^schutt-2025]: Dark Energy Survey Year 6 Results: Point-Spread Function Modeling. human:schutt-t. 2025.
 [^secco-2022]: Dark Energy Survey Year 3 results: Cosmology from cosmic shear and robustness to modeling uncertainty. human:secco-l-f. 2022.
 [^semenaite-2026]: Joint cosmological fits to DESI-DR1 full-shape clustering and weak gravitational lensing in configuration space. human:semenaite-a. 2026.
+[^shavelle-2026]: A two-component profile of baryonic feedback: hydrostatic and diffuse gas. human:shavelle-kaitlyn. 2026.
 [^sheldon-2023]: Metadetection Weak Lensing for the Vera C. Rubin Observatory. human:sheldon-erin-s. 2023.
 [^shin-2019]: Measurement of the splashback feature around SZ-selected Galaxy clusters with DES, SPT, and ACT. human:shin-t. 2019.
 [^shin-2026]: Weak Lensing Mass Calibration of the ACT DR5 Galaxy Clusters with the DES Year 3 Weak Lensing Data. human:shin-t. 2026.
@@ -1251,11 +1287,11 @@ sources:
 [^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. human:srinivasan-radhakrishnan. 2026.
 [^sunayama-2023]: Observational constraints of an anisotropic boost due to the projection effects using redMaPPer clusters. human:sunayama-tomomi. 2023.
 [^sunayama-2024]: Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements. human:sunayama-tomomi. 2024.
-[^sunseri-2026]: Disentangling the halo: joint model for measurements of the kinetic Sunyaev─Zeldovich effect and galaxy─galaxy lensing. human:sunseri-james. 2026.
 [^tinker-2008]: Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality. human:tinker-jeremy. 2008.
 [^to-2021a]: Combination of cluster number counts and two-point correlations: validation on mock Dark Energy Survey. human:to-chun-hao. 2021.
 [^to-2021b]: Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances, Weak Lensing, and Galaxy Correlations. human:to-c. 2021.
 [^trussler-2020]: Both starvation and outflows drive galaxy quenching. human:trussler-james. 2020.
+[^tuomainen-2026]: Substructure in redMaPPer clusters and its impact on X-ray morphology and scaling relations. human:tuomainen-r. 2026.
 [^varga-2019]: Dark Energy Survey Year 1 results: validation of weak lensing cluster member contamination estimates from P(z) decomposition. human:varga-t-n. 2019.
 [^vikhlinin-2006]: Chandra Sample of Nearby Relaxed Galaxy Clusters: Mass, Gas Fraction, and Mass-Temperature Relation. human:vikhlinin-a. 2006.
 [^vitorelli-2026]: Joint Fit of Galaxy Cluster Scaling Relations from Individual Weak Lensing Data: Comparison with Stacked Analysis and a Real Data Test. human:vitorelli-andre-z. 2026.
@@ -1263,6 +1299,7 @@ sources:
 [^wetzel-2013]: Galaxy evolution in groups and clusters: satellite star formation histories and quenching time-scales in a hierarchical Universe. human:wetzel-andrew-r. 2013.
 [^wright-2025]: KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey. human:wright-angus-h. 2025.
 [^wu-2022]: Optical selection bias and projection effects in stacked galaxy cluster weak lensing. human:wu-hao-yi. 2022.
+[^yamamoto-2025]: Dark Energy Survey Year 6 results: cell-based coadds and METADETECTION weak lensing shape catalogue. human:yamamoto-m. 2025.
 [^yin-2025]: Dark Energy Survey Year 6 Results: Redshift Calibration of the Weak Lensing Source Galaxies. human:yin-b. 2025.
 [^zhang-2019]: Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues. human:zhang-y. 2019.
 [^zhang-2019a]: Dark Energy Survey Year 1 Results: Detection of Intracluster Light at Redshift ∼ 0.25. human:zhang-y. 2019.

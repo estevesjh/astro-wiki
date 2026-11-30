@@ -75,7 +75,7 @@ To replicate the X-ray morphological selection of CLASH, the authors generate sy
 - **MUSIC-2** (`entities/music-2`, candidate) — Non-radiative N-body/SPH zoom-in simulation suite providing 1419 cluster halos across $0.250 \leq z \leq 0.667$.[^raw]
 - [MultiDark](../entities/multidark.md) — Parent $2048^3$-particle $(1\,h^{-1}\,\mathrm{Gpc})^3$ dark-matter-only cosmological simulation from which {\tt MUSIC-2} halos were drawn.[^raw]
 - **GADGET** (`entities/gadget`, candidate) — Parallel TREEPM+SPH code used to run the {\tt MUSIC-2} re-simulations.[^raw]
-- **ART** (`entities/art`, candidate) — Adaptive Refinement Tree code used to run the parent MultiDark simulation.[^raw]
+- [ART](../entities/art.md) — Adaptive Refinement Tree code used to run the parent MultiDark simulation.[^raw]
 - **X-MAS** (`entities/x-mas`, candidate) — X-ray image simulator used to generate synthetic {\em Chandra} observations of {\tt MUSIC-2} halos.[^raw]
 
 ## Entities Mentioned
@@ -86,7 +86,7 @@ To replicate the X-ray morphological selection of CLASH, the authors generate sy
 - [MultiDark](../entities/multidark.md) — Parent cosmological N-body simulation box.
 - **MareNostrum Universe** (`entities/marenostrum-universe`, candidate) — Cosmological simulation compared for strong-lensing cluster orientation bias.
 - **GADGET** (`entities/gadget`, candidate) — Simulation code for {\tt MUSIC-2} re-simulations.
-- **ART** (`entities/art`, candidate) — Simulation code for MultiDark.
+- [ART](../entities/art.md) — Simulation code for MultiDark.
 - **X-MAS** (`entities/x-mas`, candidate) — Synthetic X-ray observation simulator.
 
 ## Concepts Covered

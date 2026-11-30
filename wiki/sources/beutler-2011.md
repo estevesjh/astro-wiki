@@ -75,20 +75,20 @@ The analysis detects the Baryon Acoustic Oscillation (BAO) peak at $\approx 105h
 
 ## Data, Mocks & Tools Used
 
-- **6dF Galaxy Survey (6dFGS)** (`entities/6dfgs`, candidate) — $75\,117$ $K$-selected ($K \leq 12.9$) galaxies with spectroscopic redshifts used to measure $\xi(s)$ and the BAO peak.[^raw]
+- [6dF Galaxy Survey (6dFGS)](../entities/6dfgs.md) — $75\,117$ $K$-selected ($K \leq 12.9$) galaxies with spectroscopic redshifts used to measure $\xi(s)$ and the BAO peak.[^raw]
 - **2MASS Extended Source Catalog (2MASS XSC)** (`entities/2mass-xsc`, candidate) — Parent $K$-band photometric catalog from which 6dFGS targets were selected.[^raw]
 - **WMAP-7** (`entities/wmap-7`, candidate) — Provides calibration of $\Omega_b h^2 = 0.02227$ and $\Omega_m h^2$ for the sound horizon $r_s(z_d)$, and CMB likelihood combined with BAO to constrain $w$.[^raw]
 - [CAMB](../entities/camb.md) — Generates the linear real-space matter power spectrum $P_{\rm lin}(k)$ used as input to the $200$ log-normal mock realizations.[^raw]
 
 ## Entities Mentioned
 
-- **6dF Galaxy Survey (6dFGS)** (`entities/6dfgs`, candidate) — Primary low-redshift spectroscopic survey analyzed for BAO and $H_0$.
+- [6dF Galaxy Survey (6dFGS)](../entities/6dfgs.md) — Primary low-redshift spectroscopic survey analyzed for BAO and $H_0$.
 - **2MASS Extended Source Catalog (2MASS XSC)** (`entities/2mass-xsc`, candidate) — Target-selection catalog ($K \leq 12.9$).
 - **UK Schmidt Telescope (UKST)** (`entities/ukst`, candidate) — Telescope at Siding Spring Observatory used for 6dFGS and proposed for TAIPAN.
 - **WMAP-7** (`entities/wmap-7`, candidate) — CMB dataset calibrating $\Omega_b h^2$ and $\Omega_m h^2$.
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Higher-redshift BAO benchmark (SDSS-main and SDSS-LRG) combined in joint $w$ fits and compared for large-scale power.
 - **2dF Galaxy Redshift Survey (2dFGRS)** (`entities/2dfgrs`, candidate) — Earlier local-universe BAO survey combined in Percival et al. (2010) and used for selection-function methodology comparison.
-- **WiggleZ Dark Energy Survey** (`entities/wigglez`, candidate) — Referenced for its $z = 0.6$ BAO measurement.
+- [WiggleZ Dark Energy Survey](../entities/wigglez.md) — Referenced for its $z = 0.6$ BAO measurement.
 - [CAMB](../entities/camb.md) — Boltzmann code for $P_{\rm lin}(k)$.
 - **WALLABY** (`entities/wallaby`, candidate) — Planned all-sky blind H I survey with ASKAP forecasted for BAO and $H_0$.
 - **Australian SKA Pathfinder (ASKAP)** (`entities/askap`, candidate) — Radio interferometer hosting WALLABY.

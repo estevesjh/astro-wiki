@@ -83,7 +83,7 @@ Applying these halo models to galaxy disks via adiabatic contraction ($\Omega_b 
 
 ## Entities Mentioned
 
-- **COBE** (`entities/cobe`, candidate) — mentioned in context of microwave background temperature fluctuations placing standard CDM in disrepute, though CDM remains the prime example of hierarchical clustering.[^raw]
+- [COBE](../entities/cobe.md) — mentioned in context of microwave background temperature fluctuations placing standard CDM in disrepute, though CDM remains the prime example of hierarchical clustering.[^raw]
 - **Cosmological P3M N-body Simulations** (`entities/p3m-simulations`, candidate) — parent cosmological simulations from which the 19 halos were excised.[^raw]
 - **Navarro & White (1993) Binary-Tree N-body Code** (`entities/navarro-white-tree-code`, candidate) — N-body integrator used for the high-resolution zoom resimulations.[^raw]
 

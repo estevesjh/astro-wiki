@@ -81,7 +81,7 @@ To guard against confirmation bias, the lensing mass analysis was conducted blin
 - [Planck](../entities/planck.md) — CMB/SZ cluster survey motivating mass calibration.[^raw]
 - [DES](../entities/des.md) — upcoming optical cluster survey motivating mass calibration.[^raw]
 - [eROSITA](../entities/erosita.md) — upcoming X-ray cluster survey motivating mass calibration.[^raw]
-- **MACS / BCS / REFLEX** (`entities/macs`, candidate) — X-ray cluster catalogs supplying the 51-cluster sample.[^raw]
+- [MACS / BCS / REFLEX](../entities/macs.md) — X-ray cluster catalogs supplying the 51-cluster sample.[^raw]
 - [LoCuSS](../entities/locuss.md) — earlier wide-field weak-lensing cluster comparison project cited in the introduction.[^raw]
 
 ## Concepts Covered

@@ -72,7 +72,7 @@ The forecasts demonstrate that extending GGL and clustering analyses into the no
 ## Data, Mocks & Tools Used
 - **AbacusCosmos** (`entities/abacuscosmos`, candidate) — 40 $w\mathrm{CDM}$ N-body simulation boxes ($1100.0\, (h^{-1}\,\mathrm{Mpc})^3$, mass resolution $10^{10}\, M_\odot$) used to build the emulator.[^raw]
 - [ROCKSTAR](../entities/rockstar.md) — Halo finder (v0.99.9-RC3+) used to identify distinct halos using strict $M_{200b}$ spherical overdensity masses.[^raw]
-- **Corrfunc** (`entities/corrfunc`, candidate) — Used to compute real-space $\xi_{gg}(r_p, \pi)$ and $\xi_{gm}(r_p, \pi)$ correlation functions.[^raw]
+- [Corrfunc](../entities/corrfunc.md) — Used to compute real-space $\xi_{gg}(r_p, \pi)$ and $\xi_{gm}(r_p, \pi)$ correlation functions.[^raw]
 - [redMaGiC](../entities/redmagic.md) — Target colour-selected passive galaxy sample for the DES Year 6 forecast.[^raw]
 
 ## Entities Mentioned

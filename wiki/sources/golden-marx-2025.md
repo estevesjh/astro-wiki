@@ -64,7 +64,7 @@ By incorporating the magnitude gap ($\mathrm{M14}$)—the $r$-band brightness di
 - [DECam](../entities/decam.md) — 570-megapixel, $2.2\,\mathrm{deg}$ FOV imager on the Victor M. Blanco 4-m telescope providing the DES Y6 photometry.[^raw]
 - [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) (v6.5.22+2) — provides the parent cluster catalog ($\lambda > 20$), central galaxy candidates ($P_{\rm Cen}$), and cluster membership probabilities ($P_{\rm mem}$) and $r$-band model magnitudes for $\mathrm{M14}$.[^raw]
 - **EzGal** (`entities/ezgal`, candidate) — SED modeling software used to convert $i$-band aperture magnitudes to stellar masses assuming a Bruzual & Charlot (2003) SPS model, Salpeter (1955) IMF, $z_{\rm form} = 4.9$, and metallicity $Z = 0.008$ ($66\%\,Z_\odot$).[^raw]
-- [Source Extractor](../entities/sextractor.md) & **SWarp** (`entities/swarp`, candidate) — standard local background tools explicitly avoided in favor of single-exposure global FOV background subtraction to preserve diffuse ICL.[^raw]
+- [Source Extractor](../entities/sextractor.md) & [SWarp](../entities/swarp.md) — standard local background tools explicitly avoided in favor of single-exposure global FOV background subtraction to preserve diffuse ICL.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — wide-field $5,000\,\mathrm{deg}^2$ optical survey providing the cluster sample and deep imaging.[^raw]

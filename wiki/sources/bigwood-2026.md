@@ -25,7 +25,7 @@ sources:
 
 ## Summary
 
-This paper presents the first systematic study of the kinetic Sunyaev-Zel'dovich (kSZ) effect across a broad suite of cosmological hydrodynamical simulations—including [FLAMINGO](../entities/flamingo.md), **ANTILLES** (`entities/antilles`, candidate), [BAHAMAS](../entities/bahamas.md), [SIMBA](../entities/simba.md), and **FABLE** (`entities/fable`, candidate) (along with XFABLE and strong-feedback variants)—and confronts them directly with [DESI](../entities/desi.md) Year 1 + [ACT](../entities/act.md) stacked kSZ measurements.[^raw] Because hydrodynamical simulations are typically calibrated to the galaxy stellar mass function and X-ray cluster gas fractions, they diverge widely in their predictions for gas expulsion beyond the virial radius and the resulting suppression of the matter power spectrum; the kSZ effect provides a complementary benchmark directly proportional to the free electron number density at extended radii.[^raw]
+This paper presents the first systematic study of the kinetic Sunyaev-Zel'dovich (kSZ) effect across a broad suite of cosmological hydrodynamical simulations—including [FLAMINGO](../entities/flamingo.md), **ANTILLES** (`entities/antilles`, candidate), [BAHAMAS](../entities/bahamas.md), [SIMBA](../entities/simba.md), and [FABLE](../entities/fable.md) (along with XFABLE and strong-feedback variants)—and confronts them directly with [DESI](../entities/desi.md) Year 1 + [ACT](../entities/act.md) stacked kSZ measurements.[^raw] Because hydrodynamical simulations are typically calibrated to the galaxy stellar mass function and X-ray cluster gas fractions, they diverge widely in their predictions for gas expulsion beyond the virial radius and the resulting suppression of the matter power spectrum; the kSZ effect provides a complementary benchmark directly proportional to the free electron number density at extended radii.[^raw]
 
 To ensure a like-for-like comparison between simulations and observations, the authors establish a methodology that selects simulated galaxy samples by stellar mass to match the mean halo mass and satellite fraction of the observed [DESI](../entities/desi.md) samples via joint fits to galaxy-galaxy lensing measurements, while naturally incorporating miscentering and mitigating cosmic variance in smaller-volume boxes ($<200~h^{-1}\,\mathrm{Mpc}$) by rescaling radial velocity RMS to match the larger [FLAMINGO](../entities/flamingo.md) volume.[^raw] They find that fiducial feedback models are in $>3\sigma$ tension with DESI + ACT BGS and stellar-mass-binned LRG kSZ data (with the exception of SIMBA), whereas strong-feedback variants and SIMBA reproduce the observations within $<2\sigma$, and demonstrate using the 400-box ANTILLES hypercube that the kSZ amplitude $T_{\mathrm{ksz}}(\theta=3~\mathrm{arcmin})$ tightly predicts the baryonic suppression of the matter power spectrum.[^raw]
 
@@ -74,7 +74,7 @@ To ensure a like-for-like comparison between simulations and observations, the a
 - **ANTILLES** (`entities/antilles`, candidate) — 400-box $(100~h^{-1}\,\mathrm{Mpc})^3$ parameter hypercube varying subgrid feedback in a [WMAP](../entities/wmap.md) 9-year cosmology.[^raw]
 - [BAHAMAS](../entities/bahamas.md) — $(400~h^{-1}\,\mathrm{Mpc})^3$ fiducial and strong-feedback (BAHAMAS 8.0) simulations run with [OWLS](../entities/owls.md) / [GADGET-3](../entities/gadget-3.md) in a [WMAP](../entities/wmap.md) 9-year cosmology.[^raw]
 - [SIMBA](../entities/simba.md) — $(100~h^{-1}\,\mathrm{Mpc})^3$ simulation with bipolar kinetic AGN jets and X-ray feedback in a [Planck](../entities/planck.md) 2015 cosmology.[^raw]
-- **FABLE** (`entities/fable`, candidate) — $(100~h^{-1}\,\mathrm{Mpc})^3$ FABLE and XFABLE simulations combining thermal and kinetic AGN feedback in a [Planck](../entities/planck.md) 2018 cosmology.[^raw]
+- [FABLE](../entities/fable.md) — $(100~h^{-1}\,\mathrm{Mpc})^3$ FABLE and XFABLE simulations combining thermal and kinetic AGN feedback in a [Planck](../entities/planck.md) 2018 cosmology.[^raw]
 
 ## Entities Mentioned
 
@@ -84,7 +84,7 @@ To ensure a like-for-like comparison between simulations and observations, the a
 - [BAHAMAS](../entities/bahamas.md) — Hydrodynamical simulation suite (fiducial and BAHAMAS 8.0).[^raw]
 - **ANTILLES** (`entities/antilles`, candidate) — 400-simulation feedback hypercube used to map $T_{\mathrm{ksz}}$ to $SP(k)$.[^raw]
 - [SIMBA](../entities/simba.md) — Simulation suite with kinetic + X-ray AGN feedback.[^raw]
-- **FABLE** (`entities/fable`, candidate) — Simulation suite (FABLE and XFABLE) with thermal + kinetic AGN feedback.[^raw]
+- [FABLE](../entities/fable.md) — Simulation suite (FABLE and XFABLE) with thermal + kinetic AGN feedback.[^raw]
 - [OWLS](../entities/owls.md) — Hydrodynamical code version underlying BAHAMAS.[^raw]
 - [GADGET-3](../entities/gadget-3.md) — N-body/SPH code used for BAHAMAS.[^raw]
 - [eROSITA](../entities/erosita.md) — X-ray survey showing more gas-depleted galaxy groups than earlier X-ray calibrations.[^raw]

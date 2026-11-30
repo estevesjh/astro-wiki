@@ -71,14 +71,14 @@ They demonstrate that when halos are defined using a fixed FOF linking length ($
 
 - **Virgo Consortium N-body Simulations** (`entities/virgo-consortium`, candidate) — Suite of $\tau$CDM, $\Lambda$CDM, SCDM, and OCDM simulations (`-gif`, `-int`, `-virgo`, `-512`, and $10^9$-particle Hubble Volume `-hub` runs) used to measure halo mass functions.[^raw]
 - **Hubble Volume Simulations** (`entities/hubble-volume`, candidate) — $10^9$-particle N-body runs in $8\,h^{-3}{\rm Gpc}^3$ ($\tau$CDM) and $27\,h^{-3}{\rm Gpc}^3$ ($\Lambda$CDM) boxes probing massive clusters ($>10^{15}\,h^{-1}M_\odot$) with small Poisson errors.[^raw]
-- **CMBFAST** (`entities/cmbfast`, candidate) — Boltzmann code used to compute the linear transfer function for the $\Lambda$CDM-hub and $\Lambda$CDM-512 simulations assuming $h=0.7$ and $\Omega_{\rm baryon}h^2 = 0.0196$.[^raw]
+- [CMBFAST](../entities/cmbfast.md) — Boltzmann code used to compute the linear transfer function for the $\Lambda$CDM-hub and $\Lambda$CDM-512 simulations assuming $h=0.7$ and $\Omega_{\rm baryon}h^2 = 0.0196$.[^raw]
 - **Friends-of-Friends (FOF) & Spherical Overdensity (SO) halo finders** (`entities/fof-halo-finder`, candidate) — Group-finding algorithms used to identify dark matter halos at linking lengths $b=0.2, 0.164$ and overdensities $\kappa=180, 324$.[^raw]
 
 ## Entities Mentioned
 
 - **Virgo Consortium** (`entities/virgo-consortium`, candidate) — Collaboration that produced the primary $\tau$CDM, $\Lambda$CDM, SCDM, and OCDM N-body simulations analyzed.[^raw]
 - **Hubble Volume Simulations** (`entities/hubble-volume`, candidate) — Flagship $10^9$-particle cosmological simulations anchoring the high-mass cluster tail.[^raw]
-- **CMBFAST** (`entities/cmbfast`, candidate) — Code used to generate transfer functions for the $\Lambda$CDM-512 and $\Lambda$CDM-hub runs.[^raw]
+- [CMBFAST](../entities/cmbfast.md) — Code used to generate transfer functions for the $\Lambda$CDM-512 and $\Lambda$CDM-hub runs.[^raw]
 
 ## Concepts Covered
 

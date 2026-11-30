@@ -77,7 +77,7 @@ Finally, they evaluate the cosmological impact of their Hydro, DMonly, and previ
 - [Magneticum](../entities/magneticum.md) — Hydrodynamical and dark-matter-only cosmological simulation suite (`Box4/uhr` through `Box0/mr`) used to calibrate the HMF.[^raw]
 - [P-GADGET3](../entities/p-gadget3.md) — Parallel TreePM-SPH code used to run the Magneticum simulations.[^raw]
 - [SUBFIND](../entities/subfind.md) — Parallel halo/subhalo finder used to compute SO masses around the deepest gravitational potential point.[^raw]
-- **CLOUDY** (`entities/cloudy`, candidate) — Photo-ionization code used to pre-compute element-by-element radiative cooling rates.[^raw]
+- [CLOUDY](../entities/cloudy.md) — Photo-ionization code used to pre-compute element-by-element radiative cooling rates.[^raw]
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Idealized SZE-selected cluster sample used to test HMF cosmological sensitivity.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — Idealized SZE-selected cluster sample and CMB anisotropy reference ($\Omega_{\mathrm{m}}=0.316$, $\sigma_8=0.83$, $H_0=67.3~\mathrm{km\,s^{-1}\,Mpc^{-1}}$).[^raw]
 - [SRG/eROSITA](../entities/erosita.md) — Idealized X-ray flux-selected full-sky cluster sample used to test low-mass baryonic HMF sensitivity.[^raw]

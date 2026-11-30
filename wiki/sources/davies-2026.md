@@ -86,7 +86,7 @@ The resulting $f_{\rm gas}^{200}-M_{200}$ relation in COLIBRE is non-monotonic: 
 ## Concepts Covered
 - [Baryonic Feedback](../concepts/baryonic-feedback.md) — central topic: how SN and AGN feedback expel and redistribute halo gas.
 - **Halo Gas Mass Fraction** (`concepts/halo-gas-fraction`, candidate) — $f_{\rm gas}^{200}$ and $f_{\rm gas}^{500}$ as integrated probes of feedback history.
-- **AGN Feedback** (`concepts/agn-feedback`, candidate) — comparison of thermal ($\Delta T_{\rm AGN}$) and hybrid thermal/jet feedback modes.
+- [AGN Feedback](../concepts/agn-feedback.md) — comparison of thermal ($\Delta T_{\rm AGN}$) and hybrid thermal/jet feedback modes.
 - [Galaxy Quenching](../concepts/galaxy-quenching.md) — connection between halo baryon expulsion, cooling-time increase, and quenching.
 - [Stellar Mass Function](../concepts/stellar-mass-function.md) — calibration target that leaves $f_{\rm gas}-M_{\rm halo}$ degenerate across models.
 - **Kinetic Sunyaev-Zel'dovich (kSZ) Effect** (`concepts/kinetic-sunyaev-zeldovich`, candidate) and **Thermal Sunyaev-Zel'dovich (tSZ) Effect** (`concepts/thermal-sunyaev-zeldovich`, candidate) — SZ tracers of halo gas mass and thermal energy.

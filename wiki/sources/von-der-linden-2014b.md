@@ -74,7 +74,7 @@ Assuming the WtG weak-lensing masses are unbiased on average (to a systematic pr
 - [Planck Collaboration / CMB](../entities/planck.md) — Provided the SZ-selected cluster catalog (`Planck13_29`) and $M_{500}$ mass estimates used in the Planck cluster count cosmology analysis (`Planck13_20`).[^raw]
 - **Weighing the Giants (WtG)** (`entities/weighing-the-giants`, candidate) — Provided weak-lensing $M_{500}$ mass measurements for 51 RASS-selected clusters (27 with 5-filter photometric redshifts calibrating color-cut masses for the full sample), with 38 overlapping Planck.[^raw]
 - [Subaru Telescope](../entities/subaru.md) — Optical imaging used for WtG weak-lensing shear measurements.[^raw]
-- **Canada-France-Hawaii Telescope (CFHT)** (`entities/cfht`, candidate) — MegaPrime/MegaCam optical imaging used in the WtG survey.[^raw]
+- [Canada-France-Hawaii Telescope (CFHT)](../entities/cfht.md) — MegaPrime/MegaCam optical imaging used in the WtG survey.[^raw]
 - [Chandra X-ray Observatory](../entities/chandra.md) — X-ray imaging used to determine cluster centroids for NFW shear profile fitting and to benchmark X-ray temperature calibrations.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — Provided hydrostatic mass estimates for 20 relaxed clusters used to calibrate the Planck SZ mass proxy.[^raw]
 - **STEP 1 and 2** (`entities/step`, candidate) — Shear Testing Programme simulations used to calibrate Subaru weak-lensing shear measurements.[^raw]
@@ -86,7 +86,7 @@ Assuming the WtG weak-lensing masses are unbiased on average (to a systematic pr
 - [Chandra X-ray Observatory](../entities/chandra.md) — X-ray centroids for WtG NFW fits and high-$kT$ temperature comparison
 - [ROSAT All-Sky Survey (RASS)](../entities/rass.md) — Parent X-ray survey from which the 51 WtG clusters were selected
 - [Subaru Telescope](../entities/subaru.md) — Ground-based optical weak-lensing imaging
-- **Canada-France-Hawaii Telescope (CFHT)** (`entities/cfht`, candidate) — MegaPrime/MegaCam optical imaging
+- [Canada-France-Hawaii Telescope (CFHT)](../entities/cfht.md) — MegaPrime/MegaCam optical imaging
 - **STEP 1 and 2** (`entities/step`, candidate) — Shear calibration simulations
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Referenced for BAO constraints combined with Planck CMB
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Referenced for high-multipole CMB temperature anisotropy constraints

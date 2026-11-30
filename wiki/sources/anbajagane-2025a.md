@@ -24,7 +24,7 @@ sources:
 # Anbajagane (2025): The DECADE cosmic shear project I: A new weak lensing shape catalog of 107 million galaxies
 
 ## Summary
-This paper introduces the Dark Energy Camera All Data Everywhere (**DECADE** (`entities/decade`, candidate)) weak lensing shape catalog, comprising $107$ million galaxies across $5{,}412\,\mathrm{deg}^2$ of the northern Galactic cap completely outside the [Dark Energy Survey (DES)](../entities/des.md) footprint.[^raw] Assembled from public [Dark Energy Camera (DECam)](../entities/decam.md) survey and standard community observing programs on the 4-meter Blanco Telescope, the imaging is uniformly reduced with the **DES Data Management (DESDM)** (`entities/desdm`, candidate) pipeline and serves as the basis for [DELVE](../entities/delve.md) Early Data Release 3 (EDR3).[^raw]
+This paper introduces the Dark Energy Camera All Data Everywhere (**DECADE** (`entities/decade`, candidate)) weak lensing shape catalog, comprising $107$ million galaxies across $5{,}412\,\mathrm{deg}^2$ of the northern Galactic cap completely outside the [Dark Energy Survey (DES)](../entities/des.md) footprint.[^raw] Assembled from public [Dark Energy Camera (DECam)](../entities/decam.md) survey and standard community observing programs on the 4-meter Blanco Telescope, the imaging is uniformly reduced with the [DES Data Management (DESDM)](../entities/desdm.md) pipeline and serves as the basis for [DELVE](../entities/delve.md) Early Data Release 3 (EDR3).[^raw]
 
 Galaxy shapes are measured and calibrated using [Metacalibration](../entities/metacalibration.md), closely following the methodology and validation suite developed for [DES Year 1](../entities/des-y1.md) and [DES Year 3](../entities/des-y3.md).[^raw] The authors perform eight empirical null and systematic tests—spanning PSF focal-plane ellipticity, residual brighter-fatter effects, PSF color dependence, mean shear versus Metacalibration quantities, Rowe and Tau statistics, tangential shear around stars and field centers, spatial correlations with survey properties, and $B$-mode signals—and build a dedicated image simulation pipeline to quantify residual multiplicative ($m$) and additive ($c$) shear biases across the full sample and four tomographic redshift bins.[^raw]
 
@@ -63,7 +63,7 @@ Despite pronounced spatial inhomogeneity, variable image quality, and high-airma
 
 ## Data, Mocks & Tools Used
 - [Dark Energy Camera (DECam)](../entities/decam.md) — Instrument on the 4-meter Blanco Telescope providing public multi-band ($r, i, z$) imaging data in the northern Galactic cap.[^raw]
-- **DES Data Management (DESDM)** (`entities/desdm`, candidate) — Pipeline used at NCSA to consistently process and calibrate the public DECam exposures into coadded images and object catalogs.[^raw]
+- [DES Data Management (DESDM)](../entities/desdm.md) — Pipeline used at NCSA to consistently process and calibrate the public DECam exposures into coadded images and object catalogs.[^raw]
 - [DELVE](../entities/delve.md) — Survey framework for which the processed northern Galactic cap data serve as Early Data Release 3 (EDR3).[^raw]
 - [Metacalibration](../entities/metacalibration.md) — Shear measurement and response calibration algorithm applied to measure galaxy shapes.[^raw]
 - [HEALPix](../entities/healpix.md) — Sky pixelization (`NSIDE=4096` binary mask) used to compute the $5{,}412\,\mathrm{deg}^2$ survey footprint area.[^raw]

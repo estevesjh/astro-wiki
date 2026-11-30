@@ -90,7 +90,7 @@ Because the initial RASS Standard Analysis Software System (SASS) was designed f
 - **EMSS (Einstein Medium Sensitivity Survey)** (`entities/emss`, candidate) — Earlier X-ray cluster sample ($740\ \mathrm{deg}^2$, $z \lesssim 0.8$) contrasted with RASS wide-field coverage.[^raw]
 - **Abell / ACO Cluster Catalogue** (`entities/abell-catalogue`, candidate) — Provides 71 per cent of the final BCS clusters.[^raw]
 - **Zwicky Cluster Catalogue** (`entities/zwicky-catalogue`, candidate) — Provides 10 per cent of the final BCS clusters.[^raw]
-- **NED & HEASARC** (`entities/ned`, candidate) — Archival databases used for redshifts and X-ray data services.[^raw]
+- [NED & HEASARC](../entities/ned.md) — Archival databases used for redshifts and X-ray data services.[^raw]
 
 ## Concepts Covered
 

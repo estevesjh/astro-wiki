@@ -67,13 +67,13 @@ Across virial masses $10^{11} \le M \le 10^{15}\,h^{-1}\,\mathrm{M}_\odot$ at $z
 
 ## Data, Mocks & Tools Used
 - **HOT** (`entities/hot`, candidate) — Hashed Oct-Tree $N$-body code used for 7 simulations (H768, H384, H271, H192, H96 in WMAP1; H384W, H384$\Omega$ in WMAP3/low-$\Omega_m$).[^raw]
-- **ART** (`entities/art`, candidate) — Adaptive Refinement Technique $N$-body code used for 6 simulations (L250, L120, L80 in WMAP1; L1000W, L120W, L80W in WMAP3).[^raw]
+- [ART](../entities/art.md) — Adaptive Refinement Technique $N$-body code used for 6 simulations (L250, L120, L80 in WMAP1; L1000W, L120W, L80W in WMAP3).[^raw]
 - [GADGET2](../entities/gadget2.md) — TreePM $N$-body/SPH code used for 50 realizations of L1280 (2LPT initial conditions) and 4 MareNostrum dark-matter + non-cooling SPH boxes (L500, L500Wa, L500Wb, L500Wc).[^raw]
 - **Spherical Overdensity (SO) Halo Finder** (`concepts/spherical-overdensity`, candidate) — Modified peak-centered SO algorithm with iterative center-of-mass refinement from $R_\Delta/3$ to $R_\Delta/15$ (or 20 particles), jackknife error estimation in octants, and $\Delta \log M = 0.1$ binning.[^raw]
 
 ## Entities Mentioned
 - **HOT** (`entities/hot`, candidate) — Tree $N$-body simulation code.[^raw]
-- **ART** (`entities/art`, candidate) — Adaptive mesh refinement $N$-body code.[^raw]
+- [ART](../entities/art.md) — Adaptive mesh refinement $N$-body code.[^raw]
 - [GADGET2](../entities/gadget2.md) — Tree-grid $N$-body/SPH simulation code.[^raw]
 - **Millennium Simulation** (`entities/millennium-simulation`, candidate) — Reference simulation compared for FOF mass function redshift evolution.[^raw]
 - [WMAP](../entities/wmap.md) — WMAP1 and WMAP3 cosmological parameter sets defining the simulation suite.[^raw]

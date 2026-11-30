@@ -69,13 +69,13 @@ Comparing simulated halo clustering against observations from SDSS ($z \sim 0$),
 - [DEEP2](../entities/deep2.md) — $z \sim 1$ galaxy clustering measurements.[^raw]
 - **GOODS** (`entities/goods`, candidate) — High-redshift clustering data referenced in acknowledgments.[^raw]
 - **PSCz** (`entities/pscz`, candidate) — Local galaxy survey referenced in prior halo-clustering comparisons.[^raw]
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — $N$-body code used to run the L80 and L120 $\Lambda$CDM simulations.[^raw]
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — $N$-body code used to run the L80 and L120 $\Lambda$CDM simulations.[^raw]
 - **Bound Density Maxima (BDM)** (`entities/bdm`, candidate) — Halo and subhalo finder (paired with `smooth` SPH density estimation).[^raw]
 
 ## Entities Mentioned
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Low-redshift ($z \sim 0$) galaxy clustering benchmark.[^raw]
 - [DEEP2](../entities/deep2.md) — Intermediate-redshift ($z \sim 1$) galaxy clustering benchmark.[^raw]
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — Simulation code for L80 and L120.[^raw]
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — Simulation code for L80 and L120.[^raw]
 - **Bound Density Maxima (BDM)** (`entities/bdm`, candidate) — Halo/subhalo identification algorithm.[^raw]
 
 ## Concepts Covered

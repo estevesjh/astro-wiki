@@ -75,7 +75,7 @@ The authors demonstrate that baryonic physics affects the HMF and linear halo bi
 - [P-Gadget3](../entities/p-gadget3.md) — TreePM+SPH hydrodynamical code used to run the Magneticum simulations.[^raw]
 - [SUBFIND](../entities/subfind.md) — Friends-of-Friends ($b=0.16$) and Spherical Overdensity halo finder used to construct cluster catalogs.[^raw]
 - **PYLIANS** (`entities/pylians`, candidate) — Python library used to construct $256^3$ density grids and compute $P_{hh}$, $P_{hm}$, and $P_{mm}$.[^raw]
-- **CLOUDY** (`entities/cloudy`, candidate) — Photo-ionization code providing metallicity-dependent cooling tables for the simulations.[^raw]
+- [CLOUDY](../entities/cloudy.md) — Photo-ionization code providing metallicity-dependent cooling tables for the simulations.[^raw]
 
 ## Entities Mentioned
 - [Magneticum](../entities/magneticum.md) — Primary cosmological hydrodynamical simulation suite analyzed.
@@ -84,7 +84,7 @@ The authors demonstrate that baryonic physics affects the HMF and linear halo bi
 - [P-Gadget3](../entities/p-gadget3.md) — Simulation code powering Magneticum.
 - [SUBFIND](../entities/subfind.md) — Halo identification algorithm.
 - **PYLIANS** (`entities/pylians`, candidate) — Power spectrum analysis library.
-- **CLOUDY** (`entities/cloudy`, candidate) — Cooling-table code.
+- [CLOUDY](../entities/cloudy.md) — Cooling-table code.
 
 ## Concepts Covered
 - [Halo Mass Function](../concepts/halo-mass-function.md) — Calibrated and compared between Hydro and DMO simulations using the Tinker et al. (2008) form.

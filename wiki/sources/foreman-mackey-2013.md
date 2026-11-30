@@ -76,7 +76,7 @@ To enable effortless multi-core parallelization without violating detailed balan
 
 - [emcee](../entities/emcee.md) — The Python affine-invariant ensemble MCMC sampler introduced and documented in this paper.[^raw]
 - **acor** (`entities/acor`, candidate) — Optional Python wrapper around Goodman & Weare's C++ algorithm used by [emcee](../entities/emcee.md) to estimate integrated autocorrelation times.[^raw]
-- **NumPy** (`entities/numpy`, candidate) — Open-source Python numerical library used by [emcee](../entities/emcee.md).[^raw]
+- [NumPy](../entities/numpy.md) — Open-source Python numerical library used by [emcee](../entities/emcee.md).[^raw]
 
 ## Entities Mentioned
 

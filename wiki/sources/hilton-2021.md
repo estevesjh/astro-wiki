@@ -56,7 +56,7 @@ Optical follow-up and confirmation across the survey footprint rely on deep and 
 - [Kilo-Degree Survey (KiDS)](../entities/kids.md) — KiDS DR4 optical imaging for cluster confirmation.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — optical imaging and spectroscopy for cluster confirmation.[^raw]
 - [Pan-STARRS1](../entities/pan-starrs.md) — wide-field optical survey imaging referenced in acknowledgments.[^raw]
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — cosmology library used in the analysis pipeline.[^raw]
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — cosmology library used in the analysis pipeline.[^raw]
 - `nemo` — open-source cluster and source detection package developed for this catalog and future [Simons Observatory](../entities/simons-observatory.md) maps (`AstroPy` and `Pixell` also used).[^raw]
 
 ## Entities Mentioned
@@ -73,7 +73,7 @@ Optical follow-up and confirmation across the survey footprint rely on deep and 
 - [DESI](../entities/desi.md) — spectroscopic survey whose imaging footprint is supported by Legacy Surveys.
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — software stack acknowledged.
 - [Simons Observatory](../entities/simons-observatory.md) — next-generation mm-wave experiment targeted by `nemo`.
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — software dependency.
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — software dependency.
 
 ## Concepts Covered
 - [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) — X-ray-calibrated SZ-signal–mass relation and optical confirmation of SZ-selected clusters.

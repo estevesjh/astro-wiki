@@ -80,7 +80,7 @@ Across all four metrics, the X-ray flux-limited sample exhibits a significantly 
 - [XMM-Newton](../entities/xmm-newton.md) — Cited for earlier cooling-flow spectroscopy and REXCESS / Planck validation studies.[^raw]
 - [CIAO](../entities/ciao.md) — Data reduction and point-source detection (`wavdetect`).[^raw]
 - **HIFLUGCS** (`entities/hiflugcs`, candidate) — Reference X-ray flux-limited cluster catalog (47 clusters in common with the 100-cluster X-ray sample).[^raw]
-- **MACS** (`entities/macs`, candidate) — Massive Cluster Survey X-ray sample compared via Rossetti et al. (2016, 2017).[^raw]
+- [MACS](../entities/macs.md) — Massive Cluster Survey X-ray sample compared via Rossetti et al. (2016, 2017).[^raw]
 - [REXCESS](../entities/rexcess.md) — Representative XMM-Newton Cluster Structure Survey cited in literature comparisons.[^raw]
 - [Millennium-XXL](../entities/millennium.md) — Cosmological N-body simulation cited for wavelength-dependent cluster selection biases.[^raw]
 

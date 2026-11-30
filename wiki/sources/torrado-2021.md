@@ -80,14 +80,14 @@ Although domain-agnostic, Cobaya ships with choice-agnostic interfaces and autom
 - [CAMB](../entities/camb.md) — Supported cosmological Boltzmann solver; used in the delensed CMB demonstration (`CAMBdata` / `get_partially_lensed_cls`).[^raw]
 - [CLASS](../entities/class.md) — Supported cosmological Boltzmann solver interfaced out-of-the-box by Cobaya.[^raw]
 - [PolyChord](../entities/polychord.md) — Interfaced nested slice sampler capable of using Cobaya's automated parameter blocking and oversampling.[^raw]
-- **SciPy** (`entities/scipy`, candidate) — Provides 1D continuous prior distributions (`scipy.stats`) and posterior/likelihood minimizers.[^raw]
+- [SciPy](../entities/scipy.md) — Provides 1D continuous prior distributions (`scipy.stats`) and posterior/likelihood minimizers.[^raw]
 - **Py-BOBYQA** (`entities/py-bobyqa`, candidate) — Derivative-free optimizer interfaced for posterior and likelihood maximization.[^raw]
 
 ## Entities Mentioned
 - [Cobaya](../entities/cobaya.md) — Subject of the paper; modular Python Bayesian analysis framework.[^raw]
 - [CAMB](../entities/camb.md) — Cosmological Boltzmann code interfaced for theory calculations.[^raw]
 - [CLASS](../entities/class.md) — Cosmological Boltzmann code interfaced for theory calculations.[^raw]
-- **CosmoMC** (`entities/cosmomc`, candidate) — Predecessor cosmological MCMC code from which Cobaya's MCMC algorithms are adapted.[^raw]
+- [CosmoMC](../entities/cosmomc.md) — Predecessor cosmological MCMC code from which Cobaya's MCMC algorithms are adapted.[^raw]
 - **MontePython** (`entities/montepython`, candidate) — Comparable Python cosmological parameter estimation framework.[^raw]
 - [CosmoSIS](../entities/cosmosis.md) — Comparable modular cosmological inference framework.[^raw]
 - [PolyChord](../entities/polychord.md) — Nested sampling package interfaced with Cobaya.[^raw]

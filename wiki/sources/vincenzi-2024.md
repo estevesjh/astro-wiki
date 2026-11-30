@@ -81,7 +81,7 @@ The authors validate the full distance-inference and bias-correction pipeline an
 
 - [Dark Energy Survey (DES)](../entities/des.md) — Five-year DES-SN imaging program over ten $\sim 3\ \mathrm{deg}^2$ fields.[^raw]
 - [Dark Energy Camera (DECam)](../entities/decam.md) — Wide-field camera on the Victor M. Blanco telescope used for DES-SN $griz$ observations.[^raw]
-- **OzDES** (`entities/ozdes`, candidate) — Auxiliary spectroscopic survey using the [2dF](../entities/2df.md) fibre positioner and AAOmega spectrograph on the AAT to measure SN host-galaxy redshifts.[^raw]
+- [OzDES](../entities/ozdes.md) — Auxiliary spectroscopic survey using the [2dF](../entities/2df.md) fibre positioner and AAOmega spectrograph on the AAT to measure SN host-galaxy redshifts.[^raw]
 - **CfA3 / CfA4** (`entities/cfa`, candidate), **CSP DR3** (`entities/csp`, candidate), and **Foundation SN Survey** (`entities/foundation`, candidate) — External low-$z$ ($0.025 < z < 0.1$) spectroscopically-classified SN Ia anchor samples.[^raw]
 - [GALEX](../entities/galex.md) and [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — UV and $u$-band photometry used to measure consistent low-$z$ host-galaxy stellar masses and rest-frame $u-r$ colors.[^raw]
 - [Pan-STARRS (PS1)](../entities/pan-starrs.md), [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md), and **SNLS** (`entities/snls`, candidate) — External wide-field surveys cross-calibrated with DECam in Supercal-Fragilistic.[^raw]
@@ -99,8 +99,8 @@ The authors validate the full distance-inference and bias-correction pipeline an
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Used for Supercal-Fragilistic cross-calibration and low-$z$ host $u$-band photometry (SDSS SN sample excluded from Hubble diagram).[^raw]
 - [Pan-STARRS (PS1)](../entities/pan-starrs.md) — Cross-calibrated stellar catalog in Supercal-Fragilistic.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — CalSpec standard star C26202 reference.[^raw]
-- [2dF](../entities/2df.md) — Fibre positioner on the Anglo-Australian Telescope used by **OzDES** (`entities/ozdes`, candidate).[^raw]
-- **Pantheon+** (`entities/pantheon-plus`, candidate) — Prior SN Ia compilation sharing 146 overlapping DES SNe.[^raw]
+- [2dF](../entities/2df.md) — Fibre positioner on the Anglo-Australian Telescope used by [OzDES](../entities/ozdes.md).[^raw]
+- [Pantheon+](../entities/pantheon-plus.md) — Prior SN Ia compilation sharing 146 overlapping DES SNe.[^raw]
 
 ## Concepts Covered
 

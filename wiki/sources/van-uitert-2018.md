@@ -74,7 +74,7 @@ To compute band-power spectra rapidly and without sensitivity to survey masks, t
 - [Kilo-Degree Survey (KiDS)](../entities/kids.md) (KiDS-450) — $\sim 450\;\mathrm{deg}^2$ weak lensing shape catalogues for cosmic shear and background sources in galaxy-galaxy lensing.[^raw]
 - [GAMA](../entities/gama.md) — Foreground spectroscopic galaxy samples in three equatorial patches for galaxy-galaxy lensing and angular clustering.[^raw]
 - [lensfit](../entities/lensfit.md) — Weak lensing shape measurement method providing galaxy ellipticities and inverse-variance weights $w$.[^raw]
-- **CosmoMC** (`entities/cosmomc`, candidate) — Extended MCMC cosmological parameter estimation pipeline modelling cosmic shear, galaxy-galaxy lensing, and angular clustering simultaneously.[^raw]
+- [CosmoMC](../entities/cosmomc.md) — Extended MCMC cosmological parameter estimation pipeline modelling cosmic shear, galaxy-galaxy lensing, and angular clustering simultaneously.[^raw]
 - KiDS-tailored $N$-body simulations — Used to validate the band-power estimators, analytical covariance matrix, and full cosmological fitting pipeline.[^raw]
 
 ## Entities Mentioned

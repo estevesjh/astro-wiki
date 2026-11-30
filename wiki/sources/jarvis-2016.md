@@ -72,8 +72,8 @@ Two independent shear measurement pipelines are constructed and compared: `im3sh
 - [Source Extractor](../entities/sextractor.md) — Object detection, photometry, `SPREAD_MODEL` star–galaxy separation, and blending flags.[^raw]
 - **im3shape** (`entities/im3shape`, candidate) — Single-band ($r$-band) multi-epoch bulge+disc model-fitting shear pipeline calibrated on image simulations.[^raw]
 - [ngmix](../entities/ngmix.md) — Multi-band, multi-epoch Bayesian shear pipeline using an intrinsic ellipticity prior.[^raw]
-- **PSFEx** (`entities/psfex`, candidate) — Spatial PSF modeling on single-epoch exposures.[^raw]
-- **SCAMP** (`entities/scamp`, candidate) and **SWarp** (`entities/swarp`, candidate) — Astrometric registration and image coaddition for detection and photometry.[^raw]
+- [PSFEx](../entities/psfex.md) — Spatial PSF modeling on single-epoch exposures.[^raw]
+- [SCAMP](../entities/scamp.md) and [SWarp](../entities/swarp.md) — Astrometric registration and image coaddition for detection and photometry.[^raw]
 - **MEDS** (`entities/meds`, candidate) — Multi-Epoch Data Structure developed to store postage stamps for joint single-epoch fitting.[^raw]
 - [HEALPix](../entities/healpix.md) — Sky pixelization (`nside = 512`) used to represent the survey mask and galaxy density maps.[^raw]
 
@@ -88,7 +88,7 @@ Two independent shear measurement pipelines are constructed and compared: `im3sh
 - [MetaCalibration](../entities/metacalibration.md) — Future shear calibration algorithm under development for DES.[^raw]
 - **im3shape** (`entities/im3shape`, candidate) — Simulation-calibrated shear pipeline.[^raw]
 - [ngmix](../entities/ngmix.md) — Bayesian prior-based shear pipeline.[^raw]
-- **PSFEx** (`entities/psfex`, candidate) — PSF characterization tool.[^raw]
+- [PSFEx](../entities/psfex.md) — PSF characterization tool.[^raw]
 
 ## Concepts Covered
 

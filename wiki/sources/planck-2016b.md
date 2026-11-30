@@ -24,7 +24,7 @@ sources:
 # Planck Collaboration (2016): Planck 2015 results. XXIV. Cosmology from Sunyaev-Zeldovich cluster counts
 
 ## Summary
-This paper presents galaxy cluster counts and cosmological parameter constraints from the full-mission [Planck](../entities/planck.md) data set.[^raw] The cosmology sample comprises 439 galaxy clusters detected via their Sunyaev-Zeldovich (SZ) signal down to a signal-to-noise ratio of 6, more than doubling the size of the 2013 Planck cluster cosmology catalogue.[^raw] Extending the 2013 one-dimensional redshift analysis, the authors implement a two-dimensional likelihood over cluster counts in both redshift and signal-to-noise, which is implemented in **CosmoMC** (`entities/cosmomc`, candidate) and yields more robust constraints that are less sensitive to the scaling-relation mass slope $\alpha$.[^raw]
+This paper presents galaxy cluster counts and cosmological parameter constraints from the full-mission [Planck](../entities/planck.md) data set.[^raw] The cosmology sample comprises 439 galaxy clusters detected via their Sunyaev-Zeldovich (SZ) signal down to a signal-to-noise ratio of 6, more than doubling the size of the 2013 Planck cluster cosmology catalogue.[^raw] Extending the 2013 one-dimensional redshift analysis, the authors implement a two-dimensional likelihood over cluster counts in both redshift and signal-to-noise, which is implemented in [CosmoMC](../entities/cosmomc.md) and yields more robust constraints that are less sensitive to the scaling-relation mass slope $\alpha$.[^raw]
 
 To calibrate the hydrostatic mass bias parameter $(1-b)$, the analysis incorporates priors from two galaxy weak-lensing studies of Planck clusters—**Weighing the Giants (WtG)** (`entities/wtg`, candidate) and the **Canadian Cluster Comparison Project (CCCP)** (`entities/cccp`, candidate)—as well as a newer mass calibration from gravitational lensing of cosmic microwave background (CMB) temperature anisotropies behind Planck clusters.[^raw] Depending on the adopted $(1-b)$ prior, the resulting constraints on $(\Omega_{\rm m}, \sigma_8)$ show varying degrees of tension with primary CMB measurements from Planck, ranging from mild (just over $1\sigma$) for the lowest $(1-b)$ prior (WtG) to $3.7\sigma$ for the largest $(1-b)$ value.[^raw] Extensions to base flat $\Lambda$CDM such as variable neutrino mass ($\sum m_\nu$) or baryonic feedback are explored, showing that non-minimal neutrino masses do not cleanly resolve the discrepancy because they simultaneously lower $H_0$ and exacerbate tension with direct astrophysical estimates.[^raw]
 
@@ -68,7 +68,7 @@ To calibrate the hydrostatic mass bias parameter $(1-b)$, the analysis incorpora
 - **Canadian Cluster Comparison Project (CCCP)** (`entities/cccp`, candidate) — Galaxy weak-lensing mass calibration prior for Planck clusters[^raw]
 - [MCXC](../entities/mcxc.md) — External X-ray cluster catalogue used as a truth table to test the Planck SZ selection function[^raw]
 - [South Pole Telescope (SPT)](../entities/spt-sz.md) — External SZ cluster catalogue used as a truth table to test the Planck selection function and compare cosmological results[^raw]
-- **CosmoMC** (`entities/cosmomc`, candidate) — Markov Chain Monte Carlo cosmological parameter estimation package implementing the 2D Planck cluster likelihood[^raw]
+- [CosmoMC](../entities/cosmomc.md) — Markov Chain Monte Carlo cosmological parameter estimation package implementing the 2D Planck cluster likelihood[^raw]
 
 ## Entities Mentioned
 - [Planck](../entities/planck.md) — Primary SZ cluster survey and CMB experiment
@@ -83,7 +83,7 @@ To calibrate the hydrostatic mass bias parameter $(1-b)$, the analysis incorpora
 - [Euclid](../entities/euclid.md) — Future space lensing mission targeting 1% cluster mass calibration
 - [WFIRST](../entities/wfirst.md) — Future space lensing mission targeting 1% cluster mass calibration
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Future ground-based lensing survey targeting 1% cluster mass calibration
-- **CosmoMC** (`entities/cosmomc`, candidate) — Cosmological likelihood and MCMC software
+- [CosmoMC](../entities/cosmomc.md) — Cosmological likelihood and MCMC software
 
 ## Concepts Covered
 - [Cluster Cosmology](../concepts/cluster-cosmology.md) — 2D redshift and signal-to-noise likelihood analysis of 439 Planck SZ clusters

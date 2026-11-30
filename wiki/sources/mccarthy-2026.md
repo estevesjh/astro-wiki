@@ -74,7 +74,7 @@ The cross-spectrum $C_L^{v^{\mathrm{kSZ}}v^{\mathrm{cont}}}$ is detected at $\si
 - [IllustrisTNG](../entities/illustristng.md) — Hydrodynamical simulation used (with an HOD prescription) to calibrate the baseline kSZ velocity theory model.[^raw]
 - **Websky simulations** (`entities/websky`, candidate) — Reference kSZ power spectrum estimate shown against ACT temperature power spectra.[^raw]
 - [CAMB](../entities/camb.md) and [CLASS](../entities/class.md) — Boltzmann codes used for cosmological theory calculations.[^raw]
-- **pymaster / NaMaster** (`entities/pymaster`, candidate), [HEALPix / healpy](../entities/healpix.md), **pixell** (`entities/pixell`, candidate), [Cobaya](../entities/cobaya.md), and [GetDist](../entities/getdist.md) — Mask apodization (`C1`), CAR-to-HEALPix projection, pseudo-$C_\ell$ estimation, and parameter inference.[^raw]
+- **pymaster / NaMaster** (`entities/pymaster`, candidate), [HEALPix / healpy](../entities/healpix.md), [pixell](../entities/pixell.md), [Cobaya](../entities/cobaya.md), and [GetDist](../entities/getdist.md) — Mask apodization (`C1`), CAR-to-HEALPix projection, pseudo-$C_\ell$ estimation, and parameter inference.[^raw]
 
 ## Entities Mentioned
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — Primary high-resolution CMB temperature dataset (DR6) and cluster masks (DR5/DR6).

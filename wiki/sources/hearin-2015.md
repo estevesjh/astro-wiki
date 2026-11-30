@@ -66,7 +66,7 @@ In contrast, the age matching model naturally produces a strong 2-halo conformit
 | $t_{\mathrm{acc}}$ | Subhalo accretion time onto host halo | $\mathrm{Gyr}$ |
 
 ## Data, Mocks & Tools Used
-- [SDSS](../entities/sdss.md) — Observational galaxy and group catalogs (including **NYU-VAGC** (`entities/nyu-vagc`, candidate)) providing the 1-halo and 2-halo conformity measurements used as the empirical benchmark.[^raw]
+- [SDSS](../entities/sdss.md) — Observational galaxy and group catalogs (including [NYU-VAGC](../entities/nyu-vagc.md)) providing the 1-halo and 2-halo conformity measurements used as the empirical benchmark.[^raw]
 - [Bolshoi Simulation](../entities/bolshoi.md) — Collisionless $N$-body simulation ($2048^3$ particles, $250\ h^{-1}\mathrm{Mpc}$ box) underlying all mock galaxy catalogs.[^raw]
 - [ROCKSTAR](../entities/rockstar.md) — 6D phase-space plus time (sub)halo finder and merger trees used to identify host halos and subhalos in Bolshoi.[^raw]
 
@@ -74,7 +74,7 @@ In contrast, the age matching model naturally produces a strong 2-halo conformit
 - [SDSS](../entities/sdss.md) — Source of DR7/NYU-VAGC isolated-primary conformity and group-catalog measurements.
 - [Bolshoi Simulation](../entities/bolshoi.md) — Dark matter $N$-body simulation from the MultiDark database.
 - [ROCKSTAR](../entities/rockstar.md) — Halo and subhalo cataloger used on Bolshoi snapshots.
-- **NYU-VAGC** (`entities/nyu-vagc`, candidate) — Value-added SDSS galaxy catalog used for volume-limited isolated-primary selection.
+- [NYU-VAGC](../entities/nyu-vagc.md) — Value-added SDSS galaxy catalog used for volume-limited isolated-primary selection.
 
 ## Concepts Covered
 - [Halo Assembly Bias](../concepts/assembly-bias.md) — Central focus of the paper, distinguishing halo assembly bias from central and satellite galaxy assembly bias.

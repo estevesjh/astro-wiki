@@ -78,7 +78,7 @@ Alternative SZ selection effects—such as radio galaxies in cool cores, merger-
 - [Chandra X-ray Observatory](../entities/chandra.md) — Primary X-ray observatory for measuring $c$ in PSZ1-cosmo and ME-MACS.
 - [XMM-Newton](../entities/xmm-newton.md) — Secondary X-ray observatory used for 15 PSZ1-cosmo clusters.
 - [ROSAT](../entities/rosat.md) / [ROSAT All-Sky Survey (RASS)](../entities/rass.md) — Parent survey for ME-MACS, REFLEX, NORAS, HIFLUGCS, REXCESS, and MACS.
-- **MACS / ME-MACS** (`entities/macs`, candidate) — X-ray-selected comparison sample ($z > 0.15$, $L_{\mathrm{RASS}} > 5 \times 10^{44}\,\mathrm{erg\,s^{-1}}$).
+- [MACS / ME-MACS](../entities/macs.md) — X-ray-selected comparison sample ($z > 0.15$, $L_{\mathrm{RASS}} > 5 \times 10^{44}\,\mathrm{erg\,s^{-1}}$).
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Independent SZ cluster survey with consistent CC fraction ($29 \pm 7\%$).
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — Cited among large SZ cluster surveys.
 - [MCXC](../entities/mcxc.md) — X-ray cluster meta-catalogue used for $L_{500}$ comparisons.

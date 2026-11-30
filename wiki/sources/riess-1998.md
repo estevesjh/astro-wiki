@@ -74,12 +74,12 @@ Across both fitting methods, SN Ia subsamples, and prior choices, the high-redsh
 
 - [HST](../entities/hst.md) — Space-based photometry for high-redshift SNe Ia (including 3 objects from Garnavich et al. 1998 and SN 1997ck)[^raw]
 - **CTIO Blanco 4-m Telescope** (`entities/ctio-blanco-4m`, candidate) — Prime-focus TEK $2048\times2048$ CCD imaging for SN discovery ($0.43^{\prime\prime}\text{ pixel}^{-1}$, $0.06\text{ deg}^2$ field)[^raw]
-- **Keck Telescope** (`entities/keck`, candidate) — LRIS ($6\text{ \AA}$ FWHM) spectroscopy for SN classification and host-galaxy redshifts[^raw]
+- [Keck Telescope](../entities/keck.md) — LRIS ($6\text{ \AA}$ FWHM) spectroscopy for SN classification and host-galaxy redshifts[^raw]
 - **Multiple-Mirror Telescope (MMT)** (`entities/mmt`, candidate) — Blue Channel spectrograph ($3.5\text{ \AA}$ FWHM) follow-up[^raw]
 - **ESO 3.6-m Telescope** (`entities/eso-3-6m`, candidate) — EFOSC1 ($18\text{ \AA}$ FWHM) spectroscopy[^raw]
 - **Calán/Tololo Survey** (`entities/calan-tololo`, candidate) — Nearby SN Ia light-curve sample ($z < 0.15$)[^raw]
 - **CfA** (`entities/cfa`, candidate) — Low-redshift SN Ia photometry used in MLCS training and the nearby Hubble diagram[^raw]
-- **IRAF** (`entities/iraf`, candidate) — CCD and 1D spectral reduction (`IMEDIT`, `APSUM`, `ONEDSTDS`)[^raw]
+- [IRAF](../entities/iraf.md) — CCD and 1D spectral reduction (`IMEDIT`, `APSUM`, `ONEDSTDS`)[^raw]
 
 ## Entities Mentioned
 
@@ -87,12 +87,12 @@ Across both fitting methods, SN Ia subsamples, and prior choices, the high-redsh
 - **High-Z Supernova Search Team** (`entities/high-z-supernova-search-team`, candidate) — Discovery, follow-up, and cosmological analysis collaboration[^raw]
 - **Supernova Cosmology Project** (`entities/supernova-cosmology-project`, candidate) — Independent high-redshift SN Ia program (Perlmutter et al. 1995, 1997, 1998)[^raw]
 - **CTIO Blanco 4-m Telescope** (`entities/ctio-blanco-4m`, candidate) — Discovery imaging facility[^raw]
-- **Keck Telescope** (`entities/keck`, candidate) — Spectroscopic classification and redshift facility[^raw]
+- [Keck Telescope](../entities/keck.md) — Spectroscopic classification and redshift facility[^raw]
 - **Multiple-Mirror Telescope (MMT)** (`entities/mmt`, candidate) — Spectroscopic follow-up facility[^raw]
 - **ESO 3.6-m Telescope** (`entities/eso-3-6m`, candidate) — Spectroscopic follow-up facility[^raw]
 - **Calán/Tololo Survey** (`entities/calan-tololo`, candidate) — Low-redshift SN Ia survey[^raw]
 - **CfA** (`entities/cfa`, candidate) — Low-redshift SN Ia follow-up program[^raw]
-- **IRAF** (`entities/iraf`, candidate) — Image and spectral reduction software[^raw]
+- [IRAF](../entities/iraf.md) — Image and spectral reduction software[^raw]
 
 ## Concepts Covered
 

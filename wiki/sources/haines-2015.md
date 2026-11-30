@@ -90,7 +90,7 @@ By comparing the observed surface density profiles, star-forming fractions $f_{S
 - [Subaru Telescope](../entities/subaru.md) — Suprime-Cam optical imaging.
 - [WISE](../entities/wise.md) — Cited for literature $22\,\mu\mathrm{m}$ comparison in $z < 0.1$ clusters.
 - [SExtractor](../entities/sextractor.md) — Mid-infrared catalog generation.
-- **Herschel Space Observatory** (`entities/herschel`, candidate) — PACS+SPIRE $100\text{--}500\,\mu\mathrm{m}$ coverage of the LoCuSS sample.
+- [Herschel Space Observatory](../entities/herschel.md) — PACS+SPIRE $100\text{--}500\,\mu\mathrm{m}$ coverage of the LoCuSS sample.
 - [GALEX](../entities/galex.md) — FUV/NUV imaging for UV star-formation selection.
 - [Millennium Simulation](../entities/millennium.md) — Theoretical infall/caustic and pre-processing benchmark.
 

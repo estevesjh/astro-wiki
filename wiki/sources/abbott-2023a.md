@@ -24,7 +24,7 @@ sources:
 # Abbott (2023): Joint analysis of Dark Energy Survey Year 3 data and CMB lensing from SPT and Planck. III. Combined cosmological constraints
 
 ## Summary
-This paper presents the joint cosmological analysis combining [DES Year 3](../entities/des-y3.md) optical galaxy clustering and weak lensing data with cosmic microwave background (CMB) lensing measurements from the South Pole Telescope (SPT) and [Planck Collaboration / CMB](../entities/planck.md) in a combined 5x2pt (and 6x2pt) framework.[^raw] The fiducial lens galaxy sample consists of the first four redshift bins of the **MagLim** (`entities/maglim`, candidate) sample, paired with four source galaxy redshift bins calibrated using [MetaCalibration](../entities/metacalibration.md), while two higher-redshift **MagLim** (`entities/maglim`, candidate) bins and a five-bin [redMaGiC](../entities/redmagic.md) sample are excluded from the fiducial baseline.[^raw]
+This paper presents the joint cosmological analysis combining [DES Year 3](../entities/des-y3.md) optical galaxy clustering and weak lensing data with cosmic microwave background (CMB) lensing measurements from the South Pole Telescope (SPT) and [Planck Collaboration / CMB](../entities/planck.md) in a combined 5x2pt (and 6x2pt) framework.[^raw] The fiducial lens galaxy sample consists of the first four redshift bins of the [MagLim](../entities/maglim.md) sample, paired with four source galaxy redshift bins calibrated using [MetaCalibration](../entities/metacalibration.md), while two higher-redshift [MagLim](../entities/maglim.md) bins and a five-bin [redMaGiC](../entities/redmagic.md) sample are excluded from the fiducial baseline.[^raw]
 
 In the provided source excerpt (conclusions and Appendices A–C; the middle sections of the manuscript were truncated), the analysis establishes the parameter priors for $\Lambda$CDM cosmology, Tidal Alignment and Tidal Torquing (TATT) intrinsic alignments, galaxy bias, magnification, multiplicative shear bias, and photometric redshift uncertainties.[^raw] Systematic robustness tests in the appendices demonstrate that adopting a nonlinear galaxy bias model to include smaller angular scales tightens constraints on $S_8$ and $\Omega_{\rm m}$ by roughly 10%, while switching to **Hyperrank** (`entities/hyperrank`, candidate) redshift-distribution sampling or the simpler Nonlinear Alignment (NLA) intrinsic alignment model produces minimal shifts relative to the baseline results.[^raw] Looking ahead, cross-correlations among next-generation surveys such as [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), [Nancy Grace Roman Space Telescope](../entities/roman.md), [Euclid](../entities/euclid.md), [Simons Observatory](../entities/simons-observatory.md), and [CMB-S4](../entities/cmb-s4.md) are highlighted as key probes for resolving any potential [S_8 / sigma_8 cosmological tension](../concepts/s8-tension.md) and stress-testing $\Lambda$CDM.[^raw]
 
@@ -33,7 +33,7 @@ In the provided source excerpt (conclusions and Appendices A–C; the middle sec
 - **Alternative redshift calibration:** Replacing the baseline shift-and-stretch source redshift parameterization with **Hyperrank** (`entities/hyperrank`, candidate) posterior realizations yields only a small shift in $S_8$, well within the baseline uncertainties.[^raw]
 - **Intrinsic alignment model sensitivity:** Replacing the baseline TATT intrinsic alignment model with the more restrictive NLA model produces minimal changes to the 5x2pt parameter constraints.[^raw]
 - **Cosmological priors:** Flat uniform priors are adopted for $\Omega_{\rm m} \in [0.1, 0.9]$, $A_{\rm s}\times 10^9 \in [0.5, 5.0]$, $n_{\rm s} \in [0.87, 1.07]$, $\Omega_{\rm b} \in [0.03, 0.07]$, $h \in [0.55, 0.91]$, and $\Omega_{\nu} h^2 \times 10^4 \in [6.0, 64.4]$.[^raw]
-- **Fiducial vs. non-fiducial lens samples:** The fiducial lens sample uses the first 4 bins of **MagLim** (`entities/maglim`, candidate) with linear bias priors $b^{1\cdots 4} \sim \mathcal{U}[0.8, 3.0]$ (or $b_1^{1\cdots 4} \sim \mathcal{U}[0.67, 3.0]$, $b_2^{1\cdots 4} \sim \mathcal{U}[-4.2, 4.2]$ for nonlinear bias) and fixed magnification coefficients $C_{\rm l}^{1\cdots 4} = \{0.42, 0.3, 1.76, 1.94\}$; **MagLim** bins 5–6 and the 5-bin [redMaGiC](../entities/redmagic.md) sample are not part of the fiducial analysis.[^raw]
+- **Fiducial vs. non-fiducial lens samples:** The fiducial lens sample uses the first 4 bins of [MagLim](../entities/maglim.md) with linear bias priors $b^{1\cdots 4} \sim \mathcal{U}[0.8, 3.0]$ (or $b_1^{1\cdots 4} \sim \mathcal{U}[0.67, 3.0]$, $b_2^{1\cdots 4} \sim \mathcal{U}[-4.2, 4.2]$ for nonlinear bias) and fixed magnification coefficients $C_{\rm l}^{1\cdots 4} = \{0.42, 0.3, 1.76, 1.94\}$; **MagLim** bins 5–6 and the 5-bin [redMaGiC](../entities/redmagic.md) sample are not part of the fiducial analysis.[^raw]
 - **Source shear and photo-$z$ priors:** [MetaCalibration](../entities/metacalibration.md) multiplicative shear bias priors $m^{1\cdots 4} \times 10^3$ are Gaussian: $\mathcal{N}[-6.0, 9.1]$, $\mathcal{N}[-20.0, 7.8]$, $\mathcal{N}[-24.0, 7.6]$, and $\mathcal{N}[-37.0, 7.6]$, with source photo-$z$ shift priors $\Delta_z^{1\cdots 4} \times 10^2$ centered at zero with widths $1.8, 1.5, 1.1, 1.7$.[^raw]
 
 ## Key Equations & Formalism
@@ -64,7 +64,7 @@ In the provided source excerpt (conclusions and Appendices A–C; the middle sec
 | $m^i$ | Multiplicative shear calibration bias in source bin $i$ | dimensionless ($\times 10^3$ in prior table) |
 
 ## Data, Mocks & Tools Used
-- [Dark Energy Survey (DES)](../entities/des.md) / [DES Year 3](../entities/des-y3.md) — optical galaxy clustering and weak-lensing shear data using **MagLim** (`entities/maglim`, candidate) (fiducial 4 bins) and [MetaCalibration](../entities/metacalibration.md) (4 source bins), plus [redMaGiC](../entities/redmagic.md) as a non-fiducial lens sample.[^raw]
+- [Dark Energy Survey (DES)](../entities/des.md) / [DES Year 3](../entities/des-y3.md) — optical galaxy clustering and weak-lensing shear data using [MagLim](../entities/maglim.md) (fiducial 4 bins) and [MetaCalibration](../entities/metacalibration.md) (4 source bins), plus [redMaGiC](../entities/redmagic.md) as a non-fiducial lens sample.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — CMB lensing data combined with SPT in the joint 5x2pt/6x2pt analysis.[^raw]
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — SPT CMB lensing data combined with DES Y3 and Planck.[^raw]
 - **Hyperrank** (`entities/hyperrank`, candidate) — alternative photometric redshift posterior sampling method tested in Appendix C.[^raw]
@@ -79,7 +79,7 @@ In the provided source excerpt (conclusions and Appendices A–C; the middle sec
 - [Euclid](../entities/euclid.md) — ESA space mission noted for future cross-correlation studies.[^raw]
 - [Simons Observatory](../entities/simons-observatory.md) — future CMB observatory noted for cross-correlation studies.[^raw]
 - [CMB-S4](../entities/cmb-s4.md) — future Stage-4 CMB experiment noted for cross-correlation studies.[^raw]
-- **MagLim** (`entities/maglim`, candidate) — fiducial lens galaxy sample (first 4 of 6 tomographic bins).[^raw]
+- [MagLim](../entities/maglim.md) — fiducial lens galaxy sample (first 4 of 6 tomographic bins).[^raw]
 - [redMaGiC](../entities/redmagic.md) — alternative lens galaxy sample listed in Appendix A priors (not in fiducial analysis).[^raw]
 - [MetaCalibration](../entities/metacalibration.md) — weak-lensing source galaxy shear catalog and calibration method.[^raw]
 - **Hyperrank** (`entities/hyperrank`, candidate) — alternative source redshift uncertainty sampling method.[^raw]
@@ -94,7 +94,7 @@ In the provided source excerpt (conclusions and Appendices A–C; the middle sec
 
 ## Limitations & Caveats
 - **Linear galaxy bias breakdown:** Linear galaxy bias breaks down on small angular scales, requiring scale cuts in the baseline galaxy-CMB lensing (`nk`) correlation; extending to nonlinear galaxy bias introduces additional free parameters ($b_1, b_2$) that partially offset the gain from smaller scales.[^raw]
-- **Excluded high-redshift lens bins and alternative lens sample:** Bins 5 and 6 of **MagLim** (`entities/maglim`, candidate) and the [redMaGiC](../entities/redmagic.md) sample are excluded from the fiducial analysis.[^raw]
+- **Excluded high-redshift lens bins and alternative lens sample:** Bins 5 and 6 of [MagLim](../entities/maglim.md) and the [redMaGiC](../entities/redmagic.md) sample are excluded from the fiducial analysis.[^raw]
 - **Excerpt truncation:** Because the middle sections of the paper were truncated in the provided source text, full numerical cosmological parameter posteriors (e.g., central values and uncertainties on $S_8$ and $\Omega_{\rm m}$) and main-text likelihood equations are not directly observable in this excerpt.[^raw]
 
 ## Key Figures

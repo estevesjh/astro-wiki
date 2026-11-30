@@ -64,7 +64,7 @@ The authors find no redshift evolution in the ICL stellar content between $50$ a
 - [DES Year 6](../entities/des-y6.md) — DR2 deep coadd images and $riz$ detection catalogs ($5\sigma$ threshold) used to measure BCG+ICL surface brightness profiles.[^raw]
 - [IllustrisTNG simulations](../entities/illustristng.md) — TNG300-1 cosmological hydrodynamic simulation compared against observed SMHM slopes and intrinsic scatter.[^raw]
 - **EzGal** (`entities/ezgal`, candidate) — SED modeling software used with Bruzual & Charlot (2003) models and a Salpeter (1955) IMF to convert DES $i$-band magnitudes to stellar masses.[^raw]
-- [Source Extractor](../entities/sextractor.md) & **SWarp** (`entities/swarp`, candidate) — Referenced as local sky-subtraction tools intentionally avoided in single-epoch coadd background processing.[^raw]
+- [Source Extractor](../entities/sextractor.md) & [SWarp](../entities/swarp.md) — Referenced as local sky-subtraction tools intentionally avoided in single-epoch coadd background processing.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Wide-area optical imaging survey ($g, r, i, z, Y$) using [DECam](../entities/decam.md) on the Blanco 4-m telescope.

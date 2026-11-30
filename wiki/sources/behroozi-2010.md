@@ -78,14 +78,14 @@ At $z < 1$, the shape and evolution of the SM--HM relation are well constrained,
 - [WMAP](../entities/wmap.md) — WMAP5+SN+BAO cosmological parameter set adopted as the fiducial $\Lambda$CDM model[^raw].
 - **LasDamas** (`entities/lasdamas`, candidate) — N-body simulation halo catalogs used to estimate sample variance errors[^raw].
 - **ART (L80G)** (`entities/art-l80g`, candidate) — N-body simulation run by Anatoly Klypin used in the halo analysis[^raw].
-- **kcorrect** (`entities/kcorrect`, candidate) — Blanton & Roweis (2007) SED-fitting package used for baseline age/dust modeling and compared against Calzetti dust attenuation[^raw].
+- [kcorrect](../entities/kcorrect.md) — Blanton & Roweis (2007) SED-fitting package used for baseline age/dust modeling and compared against Calzetti dust attenuation[^raw].
 
 ## Entities Mentioned
 - [SDSS](../entities/sdss.md) — Sloan Digital Sky Survey; referenced for low-redshift volume and spectroscopic aperture bias[^raw].
 - [WMAP](../entities/wmap.md) — Wilkinson Microwave Anisotropy Probe; WMAP5+SN+BAO concordance cosmology[^raw].
 - **LasDamas** (`entities/lasdamas`, candidate) — Large Suite of Dark Matter Simulations; halo catalogs for sample variance[^raw].
 - **ART (L80G)** (`entities/art-l80g`, candidate) — Adaptive Refinement Tree N-body simulation[^raw].
-- **kcorrect** (`entities/kcorrect`, candidate) — photometric template-fitting code for stellar mass and dust estimation[^raw].
+- [kcorrect](../entities/kcorrect.md) — photometric template-fitting code for stellar mass and dust estimation[^raw].
 
 ## Concepts Covered
 - [Galaxy Stellar Mass Function](../concepts/stellar-mass-function.md) — primary observational input to abundance matching; analyzed for IMF, SPS, SFH, dust, Eddington bias, sample variance, and photo-$z$ errors[^raw].

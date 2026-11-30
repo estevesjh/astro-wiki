@@ -84,13 +84,13 @@ The authors demonstrate that ignoring [Intrinsic Alignments](../concepts/intrins
 
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Used via published II ($w_{++}$ for L3–L6) and GI ($w_{g+}$ for L4 and L6) measurements to validate the fiducial non-linear linear alignment model.[^raw]
 - **SuperCOSMOS** (`entities/supercosmos`, candidate) — Used via the literature normalization of the linear alignment constant $C_1$.[^raw]
-- **COMBO-17** (`entities/combo-17`, candidate) — Referenced via prior HRH* model constraints on intrinsic alignments.[^raw]
+- [COMBO-17](../entities/combo-17.md) — Referenced via prior HRH* model constraints on intrinsic alignments.[^raw]
 
 ## Entities Mentioned
 
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Source of spectroscopic galaxy-shape (GI) and shape-shape (II) correlation measurements used for model comparison.[^raw]
 - **SuperCOSMOS** (`entities/supercosmos`, candidate) — Imaging survey providing the baseline $C_1$ normalization for the linear alignment model.[^raw]
-- **COMBO-17** (`entities/combo-17`, candidate) — Multi-band survey with prior HRH* intrinsic alignment constraints.[^raw]
+- [COMBO-17](../entities/combo-17.md) — Multi-band survey with prior HRH* intrinsic alignment constraints.[^raw]
 
 ## Concepts Covered
 

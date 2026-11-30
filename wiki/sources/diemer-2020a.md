@@ -24,7 +24,7 @@ sources:
 # Diemer (2020): Universal at Last? The Splashback Mass Function of Dark Matter Halos
 
 ## Summary
-This paper investigates whether the persistent non-universality of the dark matter halo mass function $f(\nu)$ in cosmological simulations is an artifact of conventional spherical overdensity (SO) mass definitions rather than a failure of universal collapse models.[^raw] Using the **Erebos** (`entities/erebos`, candidate) suite of 14 $N$-body simulations spanning [WMAP](../entities/wmap.md) ($\Lambda$CDM), [Planck](../entities/planck.md) ($\Lambda$CDM), and four self-similar Einstein--de Sitter universes with power-law spectra ($n = -1.0, -1.5, -2.0, -2.5$), the author compares conventional SO masses ($M_{200\mathrm{c}}$, $M_{500\mathrm{c}}$, $M_{\rm vir}$, $M_{200\mathrm{m}}$) against splashback masses $M_{\rm sp}$ measured with [SPARTA](../entities/sparta.md).[^raw]
+This paper investigates whether the persistent non-universality of the dark matter halo mass function $f(\nu)$ in cosmological simulations is an artifact of conventional spherical overdensity (SO) mass definitions rather than a failure of universal collapse models.[^raw] Using the [Erebos](../entities/erebos.md) suite of 14 $N$-body simulations spanning [WMAP](../entities/wmap.md) ($\Lambda$CDM), [Planck](../entities/planck.md) ($\Lambda$CDM), and four self-similar Einstein--de Sitter universes with power-law spectra ($n = -1.0, -1.5, -2.0, -2.5$), the author compares conventional SO masses ($M_{200\mathrm{c}}$, $M_{500\mathrm{c}}$, $M_{\rm vir}$, $M_{200\mathrm{m}}$) against splashback masses $M_{\rm sp}$ measured with [SPARTA](../entities/sparta.md).[^raw]
 
 In $\Lambda$CDM cosmologies, all mass definitions exhibit non-universality that grows with peak height $\nu$, with $M_{\rm vir}$, $M_{200\mathrm{m}}$, and $M_{\rm sp}$ showing comparable overall deviations.[^raw] However, splashback mass functions—particularly those defined by high percentiles of the particle splashback distribution such as $R_{\rm sp,90\%}$—are universal to better than 10% at $z \lesssim 2$ (where SO definitions evolve due to dark energy) and remain universal to 40%–60% across extreme self-similar power spectra where SO definitions diverge by 180%–450%.[^raw] The author provides a simple four-parameter universal fitting function for the splashback multiplicity function $f(\nu)$.[^raw]
 
@@ -69,7 +69,7 @@ In $\Lambda$CDM cosmologies, all mass definitions exhibit non-universality that 
 | $k_{\rm min}$ | Fundamental finite-box wavenumber cutoff $2\pi/L$ | $h\,\mathrm{Mpc}^{-1}$ |
 
 ## Data, Mocks & Tools Used
-- **Erebos** (`entities/erebos`, candidate) — Suite of 14 $N$-body simulations ($1024^3$ particles each) covering WMAP7, Planck, and self-similar power-law ($n = -1.0, -1.5, -2.0, -2.5$) cosmologies.[^raw]
+- [Erebos](../entities/erebos.md) — Suite of 14 $N$-body simulations ($1024^3$ particles each) covering WMAP7, Planck, and self-similar power-law ($n = -1.0, -1.5, -2.0, -2.5$) cosmologies.[^raw]
 - [CAMB](../entities/camb.md) — Boltzmann solver used to compute linear matter power spectra $P(k)$ for the $\Lambda$CDM simulations.[^raw]
 - [2LPTic](../entities/2lptic.md) — Second-order Lagrangian perturbation theory code used to generate initial conditions for all simulations.[^raw]
 - [Gadget2](../entities/gadget2.md) — $N$-body simulation code used to evolve the Erebos boxes.[^raw]
@@ -80,7 +80,7 @@ In $\Lambda$CDM cosmologies, all mass definitions exhibit non-universality that 
 ## Entities Mentioned
 - [WMAP](../entities/wmap.md) — WMAP7 $\Lambda$CDM cosmology ($\Omega_{\rm m} = 0.27$, $\Omega_{\rm b} = 0.0469$, $h = 0.7$, $\sigma_8 = 0.82$, $n_{\rm s} = 0.95$) adopted in seven Erebos boxes.
 - [Planck](../entities/planck.md) — Planck-like $\Lambda$CDM cosmology ($\Omega_{\rm m} = 0.32$, $\Omega_{\rm b} = 0.0491$, $h = 0.67$, $\sigma_8 = 0.834$, $n_{\rm s} = 0.9624$) adopted in three Erebos boxes.
-- **Erebos** (`entities/erebos`, candidate) — Primary $N$-body simulation suite analyzed.
+- [Erebos](../entities/erebos.md) — Primary $N$-body simulation suite analyzed.
 - [Bolshoi](../entities/bolshoi.md) — Reference simulation whose WMAP7 cosmological parameters were adopted.
 - [CAMB](../entities/camb.md) — Linear power spectrum solver.
 - [2LPTic](../entities/2lptic.md) — Initial conditions generator.

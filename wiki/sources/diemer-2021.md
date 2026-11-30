@@ -63,7 +63,7 @@ Switching from $R_{\rm vir}$ to $R_{\rm 500c}$ reduces the subhalo abundance by 
 | $n$ | Spectral index of self-similar power-law initial power spectrum | dimensionless |
 
 ## Data, Mocks & Tools Used
-- **Erebos** (`entities/erebos`, candidate) — Suite of 15 dissipationless $N$-body simulations spanning WMAP7 $\Lambda$CDM ($31.25$–$2000\,h^{-1}\mathrm{Mpc}$), [Planck](../entities/planck.md)-like $\Lambda$CDM ($125$–$500\,h^{-1}\mathrm{Mpc}$), and four self-similar Einstein–de Sitter power-law cosmologies ($100\,h^{-1}\mathrm{Mpc}$).[^raw]
+- [Erebos](../entities/erebos.md) — Suite of 15 dissipationless $N$-body simulations spanning WMAP7 $\Lambda$CDM ($31.25$–$2000\,h^{-1}\mathrm{Mpc}$), [Planck](../entities/planck.md)-like $\Lambda$CDM ($125$–$500\,h^{-1}\mathrm{Mpc}$), and four self-similar Einstein–de Sitter power-law cosmologies ($100\,h^{-1}\mathrm{Mpc}$).[^raw]
 - [WMAP](../entities/wmap.md) — Reference $\Lambda$CDM cosmology ($\Omega_{\rm m}=0.27$, $h=0.7$, $\sigma_8=0.82$, $n_{\rm s}=0.95$) for the primary seven-box simulation suite and `TestSim100`.[^raw]
 - [Planck](../entities/planck.md) — Reference cosmology ($\Omega_{\rm m}=0.32$, $h=0.67$, $\sigma_8=0.834$, $n_{\rm s}=0.9624$) used to constrain the $f_{\rm sub}$ fitting function.[^raw]
 - [CAMB](../entities/camb.md) — Boltzmann solver used to compute initial linear matter power spectra for the $\Lambda$CDM simulations.[^raw]

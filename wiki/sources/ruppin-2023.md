@@ -76,7 +76,7 @@ To measure the X-ray luminosity within the cooling radius $L_{\mathrm{cool}}$ (d
 - [CIAO](../entities/ciao.md) — Chandra X-ray analysis software.
 - **Australia Telescope Compact Array (ATCA)** (`entities/atca`, candidate) — Radio interferometer used to measure BCG AGN fluxes at 2, 5, and 9 GHz.
 - **MIRIAD** (`entities/miriad`, candidate) — Radio data reduction package.
-- **Athena** (`entities/athena`, candidate) — Next-generation X-ray observatory noted for future high-$z$ AGN feedback studies.
+- [Athena](../entities/athena.md) — Next-generation X-ray observatory noted for future high-$z$ AGN feedback studies.
 
 ## Concepts Covered
 - [AGN / Baryonic Feedback](../concepts/baryonic-feedback.md) — Radio-mode mechanical AGN feedback balancing ICM radiative cooling in cluster cores.

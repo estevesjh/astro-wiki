@@ -74,7 +74,7 @@ Using Markov Chain Monte Carlo (MCMC) sampling, the emulators are fit simultaneo
 - [SWIFT](../entities/swift.md) — open-source N-body gravity and SPHENIX SPH code (v0.9.0) used to run all simulations.[^raw]
 - **swift-emulator** (`entities/swift-emulator`, candidate) — public Gaussian process emulation framework used to build and evaluate the emulators.[^raw]
 - [monofonIC](../entities/monofonic.md) — initial conditions generator modified for massive neutrinos.[^raw]
-- **CLOUDY** (`entities/cloudy`, candidate) — photo-ionization code used to compute the radiative cooling tables.[^raw]
+- [CLOUDY](../entities/cloudy.md) — photo-ionization code used to compute the radiative cooling tables.[^raw]
 
 ## Entities Mentioned
 - [FLAMINGO](../entities/flamingo.md) — target simulation suite calibrated across low, intermediate, and high resolutions.[^raw]

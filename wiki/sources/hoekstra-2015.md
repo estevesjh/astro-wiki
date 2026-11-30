@@ -77,7 +77,7 @@ The source redshift distribution is updated using 29-band photometric redshift c
 ## Data, Mocks & Tools Used
 
 - **Canadian Cluster Comparison Project (CCCP)** (`entities/cccp`, candidate) — primary sample of 50 clusters ($0.15 < z < 0.55$, 20 archival + 30 CFHT) analyzed for weak lensing masses.[^raw]
-- **Canada-France-Hawaii Telescope (CFHT)** (`entities/cfht`, candidate) — $r'$-band imaging (1-hour total integration) for the CCCP cluster sample.[^raw]
+- [Canada-France-Hawaii Telescope (CFHT)](../entities/cfht.md) — $r'$-band imaging (1-hour total integration) for the CCCP cluster sample.[^raw]
 - [Subaru Telescope](../entities/subaru.md) — archival SuprimeCam imaging of Abell 1758 and 6 clusters overlapping with Umetsu et al. (2014) used for cross-telescope pipeline validation.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — GEMS $F606W$ single-Sérsic galaxy catalog (`galfit`) providing joint size, magnitude, and Sérsic index distributions for the image simulations, plus COSMOS morphology reference.[^raw]
 - [COSMOS / UltraVISTA](../entities/cosmos.md) — 29-band photometric redshift catalog including 5 deep UltraVISTA NIR bands used to determine the source redshift distribution.[^raw]

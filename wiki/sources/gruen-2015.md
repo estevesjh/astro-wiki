@@ -79,7 +79,7 @@ Using Fisher forecasts and simulated weak lensing follow-up surveys, the author 
 ## Data, Mocks & Tools Used
 
 - **L1000W Simulation** (`entities/l1000w`, candidate) — $1\,h^{-1}\,\mathrm{Gpc}$, $1024^3$-particle dark matter simulation (30 $h^{-1}\,\mathrm{kpc}$ resolution) providing nearly 15,000 haloes at $z = 0.24533$ and Born-approximation convergence maps ($z_s = 1$, $\pm 200\,h^{-1}\,\mathrm{Mpc}$ LOS integration).[^raw]
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — $N$-body code used to run the L1000W simulation.[^raw]
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — $N$-body code used to run the L1000W simulation.[^raw]
 - [WMAP](../entities/wmap.md) — Flat WMAP 7-year cosmology $(\Omega_m, \Omega_b, \sigma_8, h, n) = (0.27, 0.044, 0.79, 0.7, 0.95)$ adopted to match the simulation.[^raw]
 - **AMPLE** (`entities/ample`, candidate) — Code referenced for analytical projected BMO profile integration.[^raw]
 - **NICAEA** (`entities/nicaea`, candidate) — Cosmological lensing software used in the analysis.[^raw]
@@ -88,7 +88,7 @@ Using Fisher forecasts and simulated weak lensing follow-up surveys, the author 
 
 - [WMAP](../entities/wmap.md) — Reference flat 7-year cosmological parameters.
 - **L1000W Simulation** (`entities/l1000w`, candidate) — Primary $N$-body simulation and ray-traced/Born convergence map dataset.
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — Simulation algorithm for L1000W.
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — Simulation algorithm for L1000W.
 - **AMPLE** (`entities/ample`, candidate) — Analytical BMO lensing profile code.
 - **NICAEA** (`entities/nicaea`, candidate) — Weak lensing numerical software.
 

@@ -70,7 +70,7 @@ The review highlights a fundamental paradigm shift in shear estimation: per-gala
 - [HSC](../entities/hsc.md) — Ongoing Stage-III weak lensing survey providing focal-plane PSF radial ellipticity residual diagnostics (`res_e+_focal.pdf`).[^raw]
 - [KiDS](../entities/kids.md) — Ongoing Stage-III weak lensing survey discussed alongside DES and HSC.[^raw]
 - [COSMOS](../entities/cosmos.md) / [HST](../entities/hst.md) — Space-based imaging survey used for physics-based forward PSF modeling via ray-tracing (`Tiny Tim`).[^raw]
-- **PSFEx** (`entities/psfex`, candidate) — Empirical PSF modeling and per-chip polynomial interpolation code used in DES and HSC.[^raw]
+- [PSFEx](../entities/psfex.md) — Empirical PSF modeling and per-chip polynomial interpolation code used in DES and HSC.[^raw]
 - **Tiny Tim** (`entities/tiny-tim`, candidate) — Physics-based optical ray-tracing PSF forward-modeling tool used for HST/COSMOS.[^raw]
 
 ## Entities Mentioned

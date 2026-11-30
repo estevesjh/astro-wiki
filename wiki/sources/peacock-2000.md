@@ -82,14 +82,14 @@ To connect dark-matter haloes to galaxies, the model specifies two ingredients: 
 
 - **CfA Redshift Survey** (`entities/cfa`, candidate) — Friends-of-friends group catalogue ($B < 15.5$, $8{,}000 < V < 11{,}000\,\mathrm{km\,s^{-1}}$, $M_B < -19.4$) and All Galaxy Systems (AGS) luminosity function used to constrain $L(M)$ and group richnesses $\rho(N)$.[^raw]
 - **ESO Slice Project** (`entities/eso-slice-project`, candidate) — Deeper group catalogue ($B_J < 19.4$, $20{,}000 < V < 40{,}000\,\mathrm{km\,s^{-1}}$, $M_B < -18.5$) used to measure $\rho(N) \propto N^{-2.7}$ and the isolated-galaxy fraction.[^raw]
-- **APM Survey** (`entities/apm`, candidate) — Observed galaxy power spectrum plotted for reference against $\Lambda\mathrm{CDM}$ and $\tau\mathrm{CDM}$ predictions.[^raw]
+- [APM Survey](../entities/apm.md) — Observed galaxy power spectrum plotted for reference against $\Lambda\mathrm{CDM}$ and $\tau\mathrm{CDM}$ predictions.[^raw]
 - Analytical halo-model calculations using the Sheth & Tormen (1999) mass function, Moore et al. (1999) halo density profiles, and the Peacock & Dodds (1996) nonlinear power spectrum approximation (compared against Jenkins et al. 1998 $N$-body results).[^raw]
 
 ## Entities Mentioned
 
 - **CfA Redshift Survey** (`entities/cfa`, candidate) — Source of the AGS group luminosity function and bright group richness distribution.[^raw]
 - **ESO Slice Project** (`entities/eso-slice-project`, candidate) — Deeper redshift survey providing group richness counts down to $M_B < -18.5$.[^raw]
-- **APM Survey** (`entities/apm`, candidate) — Reference galaxy power spectrum and $B_J$ magnitude system.[^raw]
+- [APM Survey](../entities/apm.md) — Reference galaxy power spectrum and $B_J$ magnitude system.[^raw]
 - **Abell Cluster Catalog** (`entities/abell`, candidate) — Rich cluster systems at the bright end of the AGS luminosity function.[^raw]
 
 ## Concepts Covered

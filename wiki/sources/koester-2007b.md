@@ -75,7 +75,7 @@ Catalog completeness, purity, redshift accuracy, projection contamination, and r
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Five-band ($u, g, r, i, z$) drift-scan photometric catalog ($2.3 \times 10^7$ galaxies, $r < 22.5$) and spectroscopic galaxy catalog ($567,486$ galaxies).[^raw]
 - [maxBCG](../entities/maxbcg.md) — Red-sequence + BCG likelihood cluster finder used to construct the 13,823-cluster catalog.[^raw]
 - **Realistic mock galaxy catalogs** (`entities/mock-catalogs`, candidate) — Used to quantify purity and completeness as a function of halo mass.[^raw]
-- **NORAS and REFLEX catalogs** (`entities/noras`, `entities/reflex`, candidate) — Combined ROSAT X-ray cluster catalogs ($99$ clusters in footprint/redshift range) used for cross-matching and centering validation.[^raw]
+- [NORAS and REFLEX catalogs](../entities/noras.md) — Combined ROSAT X-ray cluster catalogs ($99$ clusters in footprint/redshift range) used for cross-matching and centering validation.[^raw]
 
 ## Entities Mentioned
 

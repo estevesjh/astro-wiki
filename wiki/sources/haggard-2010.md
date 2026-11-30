@@ -77,7 +77,7 @@ Comparing against Chandra cluster studies over matched redshift and $R$-band mag
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR5/DR6 UberCal $u,g,r,i,z$ photometry ($14.5 < i_{\rm psf} < 21.0$), DR7 spectroscopic catalog, MPA/JHU value-added catalog, and photometric redshift catalogs.[^raw]
 - [CIAO](../entities/ciao.md) — Used via `wavdetect` (scales 1, 2, 4, 8, 16, 32 pixels, $P = 10^{-6}$) to compute local background threshold maps for `xskycover`.[^raw]
 - **USNO-B** (`entities/usno-b`, candidate) — Combined with SDSS in the Munn proper-motion catalog to reject stars ($>3\sigma$ in one coordinate and total proper motion $>11\text{ mas yr}^{-1}$).[^raw]
-- **NASA/IPAC Extragalactic Database (NED)** (`entities/ned`, candidate) — Cross-correlated for additional optical spectroscopy and redshifts.[^raw]
+- [NASA/IPAC Extragalactic Database (NED)](../entities/ned.md) — Cross-correlated for additional optical spectroscopy and redshifts.[^raw]
 
 ## Entities Mentioned
 
@@ -88,7 +88,7 @@ Comparing against Chandra cluster studies over matched redshift and $R$-band mag
 - **Chandra Deep Field South (CDF-S)** (`entities/cdfs`, candidate) — Deep X-ray field used to verify `xskycover` 50\% and 90\% completeness limits.[^raw]
 - [zCOSMOS](../entities/zcosmos.md) — 10k spectroscopic redshift survey used for field AGN fraction and $(U-V)_0$ color comparisons.[^raw]
 - **USNO-B** (`entities/usno-b`, candidate) — Astrometric catalog used for star rejection via proper motions.[^raw]
-- **NASA/IPAC Extragalactic Database (NED)** (`entities/ned`, candidate) — External spectroscopic redshift source.[^raw]
+- [NASA/IPAC Extragalactic Database (NED)](../entities/ned.md) — External spectroscopic redshift source.[^raw]
 
 ## Concepts Covered
 

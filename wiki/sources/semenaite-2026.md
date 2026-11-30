@@ -71,7 +71,7 @@ Rather than adopting a single unified power-spectrum model across all probes, th
 - [HSC-Y3](../entities/hsc-y3.md) — Weak lensing source catalogue ($433\,\mathrm{deg}^2$, $19.9\,\mathrm{arcmin}^{-2}$, 4 tomographic bins; $441\,\mathrm{deg}^2$ overlap with DESI-DR1; $\xi_+$ over $7.1 < \theta < 56.6'$ and $\xi_-$ over $31.2 < \theta < 248'$).[^raw]
 - [HSC](../entities/hsc.md) — HSC-Y1 measurements used in constructing lightcone mocks for pipeline validation.[^raw]
 - **Abacus** (`entities/abacus`, candidate) — Lightcone mocks matched to DESI and weak lensing survey properties for pipeline validation.[^raw]
-- **pycorr** (`entities/pycorr`, candidate) & **Corrfunc** (`entities/corrfunc`, candidate) — Pair-counting tools used for DESI-DR1 correlation function multipole measurements.[^raw]
+- **pycorr** (`entities/pycorr`, candidate) & [Corrfunc](../entities/corrfunc.md) — Pair-counting tools used for DESI-DR1 correlation function multipole measurements.[^raw]
 - [TreeCorr](../entities/treecorr.md) — Used to measure $\gamma_t(\theta)$ in 15 logarithmic bins over $0.3 < \theta < 300\,\mathrm{arcmin}$.[^raw]
 
 ## Entities Mentioned
@@ -87,7 +87,7 @@ Rather than adopting a single unified power-spectrum model across all probes, th
 - [BOSS](../entities/boss.md) — BOSS+eBOSS comparison in KiDS$\times$BOSS+eBOSS
 - **Abacus** (`entities/abacus`, candidate) — Lightcone mock suite
 - **pycorr** (`entities/pycorr`, candidate) — Clustering multipole estimator
-- **Corrfunc** (`entities/corrfunc`, candidate) — Underlying pair-counting library
+- [Corrfunc](../entities/corrfunc.md) — Underlying pair-counting library
 - [TreeCorr](../entities/treecorr.md) — Tangential shear correlation estimator
 
 ## Concepts Covered

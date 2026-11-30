@@ -77,7 +77,7 @@ To maintain uniform target density and redshift distributions across the $19700\
 - [DESI](../entities/desi.md) — Survey Validation (SV1, SV3) and first 2 months of Main Survey spectroscopy used to validate redshift efficiency, contamination, and stellar mass estimates.[^raw]
 - **DESI Legacy Imaging Surveys DR9** (`entities/legacy-surveys-dr9`, candidate) — Primary $grz$ and forced $W1$ imaging catalog for target selection.[^raw]
 - [DECaLS](../entities/decals.md) and [DES](../entities/des.md) via [DECam](../entities/decam.md) — Southern ($\delta < \sim 32^\circ$) $grz$ optical imaging.[^raw]
-- **BASS** (`entities/bass`, candidate) and **MzLS** (`entities/mzls`, candidate) — Northern ($\delta > \sim 32^\circ$) $g, r$ (Bok 90Prime) and $z$ (Mayall Mosaic-3) imaging.[^raw]
+- [BASS](../entities/bass.md) and [MzLS](../entities/mzls.md) — Northern ($\delta > \sim 32^\circ$) $g, r$ (Bok 90Prime) and $z$ (Mayall Mosaic-3) imaging.[^raw]
 - [WISE](../entities/wise.md) / **AllWISE** (`entities/allwise`, candidate) / **unWISE** (`entities/unwise`, candidate) — $W1$ forced photometry and bright-star ($W1 < 10.0$) circular veto masks.[^raw]
 - [Gaia](../entities/gaia.md) (EDR3 and DR2), **Tycho-2** (`entities/tycho-2`, candidate), and [2MASS](../entities/2mass.md) — Bright-star reference catalogs used to construct the $G < 18$ circular veto mask and $J$-band color transformations for missing bright stars.[^raw]
 - **S82-MGC** (`entities/s82-mgc`, candidate) — Stripe 82 Massive Galaxy Catalog used to train and 5-fold cross-validate the stellar mass prediction model.[^raw]

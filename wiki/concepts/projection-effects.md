@@ -1,15 +1,15 @@
 ---
 type: Concept
 title: "Projection Effects"
-description: "Line-of-sight contamination in optically selected galaxy cluster catalogs where foreground and background structures mimic true cluster members and bias richness and weak-lensing observables."
+description: "Line-of-sight foreground, background, and correlated large-scale structure contamination that boosts observed optical cluster richness and biases weak-lensing mass calibration."
 tags: ["systematic", "cluster-cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T17:28:29Z }
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T19:33:00Z }
 sources:
-  - id: "abbott-2020"
-    resource: "../sources/abbott-2020.md"
-    title: "Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing"
-    author: "human:abbott-t-m-c"
-    last_modified: 2020-01-01T00:00:00Z
+  - id: "cao-2025"
+    resource: "../sources/cao-2025.md"
+    title: "Association between optically identified galaxy clusters and the underlying dark matter halos"
+    author: "human:cao-shulei"
+    last_modified: 2025-01-01T00:00:00Z
   - id: "costanzi-2021"
     resource: "../sources/costanzi-2021.md"
     title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
@@ -30,6 +30,11 @@ sources:
     title: "Euclid preparation: LXVI. Impact of line-of-sight projections on the covariance between galaxy cluster multi-wavelength observable properties: insights from hydrodynamic simulations"
     author: "human:euclid-collaboration"
     last_modified: 2025-01-01T00:00:00Z
+  - id: "euclid-2026"
+    resource: "../sources/euclid-2026.md"
+    title: "Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters"
+    author: "human:euclid-collaboration"
+    last_modified: 2026-01-01T00:00:00Z
   - id: "fu-2024"
     resource: "../sources/fu-2024.md"
     title: "Towards quantifying the impact of triaxiality on optical signatures of galaxy clusters: weak lensing and galaxy distributions"
@@ -90,11 +95,6 @@ sources:
     title: "Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters"
     author: "human:srinivasan-radhakrishnan"
     last_modified: 2026-01-01T00:00:00Z
-  - id: "sunayama-2020"
-    resource: "../sources/sunayama-2020.md"
-    title: "The impact of projection effects on cluster observables: stacked lensing and projected clustering"
-    author: "human:sunayama-tomomi"
-    last_modified: 2020-01-01T00:00:00Z
   - id: "sunayama-2023"
     resource: "../sources/sunayama-2023.md"
     title: "Observational constraints of an anisotropic boost due to the projection effects using redMaPPer clusters"
@@ -105,6 +105,16 @@ sources:
     title: "Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements"
     author: "human:sunayama-tomomi"
     last_modified: 2024-01-01T00:00:00Z
+  - id: "to-2024a"
+    resource: "../sources/to-2024a.md"
+    title: "Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys"
+    author: "human:to-chun-hao"
+    last_modified: 2024-01-01T00:00:00Z
+  - id: "upsdell-2023"
+    resource: "../sources/upsdell-2023.md"
+    title: "The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue"
+    author: "human:upsdell-e-w"
+    last_modified: 2023-01-01T00:00:00Z
   - id: "wu-2022"
     resource: "../sources/wu-2022.md"
     title: "Optical selection bias and projection effects in stacked galaxy cluster weak lensing"
@@ -115,6 +125,11 @@ sources:
     title: "Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations"
     author: "human:zeng-chenxiao"
     last_modified: 2023-01-01T00:00:00Z
+  - id: "zhang-2022"
+    resource: "../sources/zhang-2022.md"
+    title: "The effect of selection - a tale of cluster mass measurement bias induced by correlation and projection"
+    author: "human:zhang-yuanyuan"
+    last_modified: 2022-01-01T00:00:00Z
   - id: "zhang-2023"
     resource: "../sources/zhang-2023.md"
     title: "Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses"
@@ -130,88 +145,98 @@ sources:
 # Projection Effects
 
 ## Definition
-**Projection effects** occur in optical galaxy cluster catalogs when foreground and background galaxies or unassociated dark matter halos along the line of sight (LOS) are mistakenly assigned as cluster members because broad [photometric redshift](../concepts/photometric-redshifts.md) uncertainties prevent imaging surveys from resolving physical distances along the LOS.[^sunayama-2020][^myles-2021a][^myles-2025] Because the same projected filaments and large-scale structures that inflate observed [cluster richness](../concepts/cluster-richness.md) also contribute projected mass to weak-lensing observables, projection effects induce a coherent [optical selection bias](../concepts/optical-selection-bias.md) that distorts both the [mass-richness relation](../concepts/mass-richness-relation.md) and stacked [weak lensing excess surface mass density](../concepts/weak-lensing-deltasigma.md) profiles.[^sunayama-2023][^zhou-2024][^costanzi-2026]
+
+Projection effects occur in optically selected galaxy cluster catalogs when foreground and background galaxies or structures along the line of sight (LOS) are misidentified as cluster members due to photometric redshift uncertainties, contaminating the observed optical richness $\lambda$ (or $\lambda^{\rm ob}$)[^costanzi-2026][^lee-2025][^myles-2025]. Because the same projected structures and halo orientations along the LOS coherently boost both the observed richness and the measured gravitational lensing signal, projection effects induce an [Optical Selection Bias](../concepts/optical-selection-bias.md) in stacked cluster weak-lensing profiles and multi-wavelength observable covariances[^costanzi-2026][^zhou-2024][^euclid-2025b].
 
 ## Mathematical Formulation
-In optical cluster cosmology, projection effects couple observed richness $\lambda^{\rm ob}$ (also denoted $\hat{\lambda}$ or $\lambda$) and the projected surface mass density $\Sigma(R)$—and hence the stacked excess surface mass density $\Delta\Sigma(R)$—at fixed true halo mass $M$ and redshift $z$.[^wu-2022][^zhou-2024][^costanzi-2026]
 
-- **Photometric LOS integration window:** Finite photometric redshift precision $\sigma_z$ (or $\Delta z$) integrates red-sequence galaxies across tens of megaparsecs along the LOS; for example, $\sigma_z \approx 0.006$ at $z \approx 0.1$ corresponds to a comoving LOS distance of $\approx 24.5\,\mathrm{Mpc}$, while deeper photometric surveys reach $\sigma_z \sim 0.01$–$0.02$.[^sunayama-2020][^myles-2021a][^myles-2025]
-- **Correlated richness–lensing scatter ($\rho > 0$):** Projected foreground and background structures simultaneously boost $\lambda^{\rm ob}$ and add mass to $\Sigma(R)$, introducing positive correlated scatter ($\rho > 0$) between $\lambda$ and $\Delta\Sigma(r_{\rm p})$ at fixed halo mass $M$.[^zhou-2024][^costanzi-2026]
-- **Lensing profile bias:** Richness-selected samples preferentially trace overdense lines of sight, biasing stacked cluster weak-lensing profiles $\Delta\Sigma(R)$ high by $10\text{--}20\%$ on scales relevant for mass calibration.[^costanzi-2026]
+Projection effects couple the selection observable—observed richness $\lambda^{\rm ob}$ (also denoted $\hat{\lambda}$ or $\lambda$)—to the projected matter density and galaxy distribution along the LOS, perturbing the halo [Mass-Richness Relation](../concepts/mass-richness-relation.md) $P(\lambda \mid M)$ calibrated via stacked weak gravitational lensing[^costanzi-2026][^wu-2022][^grandis-2021a]. In optical cluster cosmology analyses, this coupling impacts the joint modeling of cluster number counts $N_{\mathrm{c},i}$, the stacked excess surface mass density profile $\Delta\Sigma(R)$, and projected cluster clustering $w_{\rm p}(R)$[^park-2023][^sunayama-2024].
+
+When photometric redshift errors have typical widths of $\sigma_z \sim 0.01$, physically unassociated galaxies along the LOS fall within the membership window of photometric cluster finders such as [redMaPPer](../entities/redmapper.md), shifting both the redshift membership distribution $\mathcal{P}(z)$ and richness $\lambda(z)$[^myles-2025][^lee-2025]. Beyond shifting mean richness and lensing amplitudes, LoS projections alter the scatter, skewness, and off-diagonal terms of the covariance matrix across multi-wavelength cluster observables[^euclid-2025b].
 
 ## How It Works
-Optical cluster finders such as [redMaPPer](../entities/redmapper.md) identify clusters as spatial overdensities of red-sequence galaxies within a photometric redshift window.[^sunayama-2020][^lee-2025] Because photometric redshift errors cannot distinguish virialized cluster members from galaxies in nearby or unassociated halos along the LOS, interloper galaxies are incorporated into the cluster's richness estimate.[^sunayama-2020][^myles-2021a][^lee-2025]
 
-This contamination operates through two coupled channels:
-1. **Correlated large-scale structure and filaments:** Richness selection preferentially picks dark matter halos aligned with filaments and large-scale structure (LSS) along the LOS, generating an anisotropic boost in both large-scale cluster clustering $w_{\rm p}(R)$ and stacked weak lensing $\Delta\Sigma(R)$.[^sunayama-2023][^park-2023][^zeng-2023]
-2. **Halo triaxiality and orientation:** Cold dark matter halos are triaxial; halos whose major axes point along the LOS exhibit boosted optical richness and weak-lensing signals relative to halos oriented in the plane of the sky, whereas intracluster medium (ICM) observables such as the thermal Sunyaev–Zel'dovich (SZ) effect trace the rounder gas potential and are far less sensitive to orientation.[^zhang-2023][^fu-2024][^srinivasan-2026]
+Photometric cluster finders such as [redMaPPer](../entities/redmapper.md) identify clusters from overdensities of red-sequence galaxies using multi-band photometry and photometric redshifts ($\sigma_z \sim 0.01$), which inevitably admits interloper galaxies along the LOS into richness counts $\lambda$[^myles-2025][^lee-2025][^grandis-2021a]. At the same time, cold dark matter halos are generically triaxial: halos whose major axes align with the LOS exhibit boosted optical richness and boosted weak-lensing signals at fixed halo mass, producing correlated orientation and selection biases[^srinivasan-2026][^fu-2024][^zhang-2023].
 
-Together, these mechanisms shift the scatter, skewness, and covariance of multi-wavelength cluster observables and break the assumption of isotropic mass calibration.[^euclid-2025b][^zhou-2024]
+Because richness-based selection ($\lambda^{\rm ob} > 20$) preferentially selects halos aligned with LOS structure or triaxial major axes, the resulting stacked weak-lensing profile $\Delta\Sigma(R)$ of richness-selected clusters is biased high relative to an unbiased halo sample of the same mass, exhibiting an anisotropic boost in cluster–galaxy and lensing cross-correlations[^zeng-2023][^sunayama-2023][^wu-2022]. In addition, projection effects can produce contamination by unvirialized structures and interact with [Miscentering](../concepts/miscentering.md), masking, and [Percolation](../concepts/percolation.md) during cluster finding[^grandis-2025][^grandis-2021a].
 
 ## Key Points
-- **Coherent richness and lensing boost:** The same LOS structures that inflate $\lambda^{\rm ob}$ also increase $\Sigma(R)$, inflating stacked weak-lensing profiles by $10\text{--}20\%$ on mass-calibration scales and skewing inferred cluster masses if uncorrected.[^wu-2022][^zhou-2024][^costanzi-2026]
-- **Anisotropic LSS boost:** Preferential selection of LOS-aligned filaments introduces scale-dependent, anisotropic boosts to cluster auto-clustering $w_{\rm p}(R)$ and stacked lensing $\Delta\Sigma(R)$ beyond standard isotropic halo-bias predictions.[^sunayama-2023][^park-2023]
-- **Orientation rather than intrinsic shape bias:** In [Buzzard](../entities/buzzard.md) mock catalogs, [redMaPPer](../entities/redmapper.md) does not bias the intrinsic ellipticity or prolateness distribution of selected halos, but preferentially selects halos oriented along the LOS.[^zhang-2023]
-- **Impact on multi-wavelength covariance:** Hydrodynamic simulations in [Magneticum](../entities/magneticum.md) show that LOS projections alter the scatter, skewness, and covariance matrix between optical richness and weak-lensing observables across redshifts ($z = 0.24$ and $z = 0.9$).[^euclid-2025b]
-- **Low-richness sensitivity:** Unmodeled optical selection and projection systematics in low-richness systems ($\lambda \ge 20$) were identified as a key suspect behind the [DES Year 1](../entities/des-y1.md) cluster cosmology tension ($S_8 = 0.65 \pm 0.04$, $2.4\sigma$ from DES Y1 cosmic shear and $>5\sigma$ from [Planck](../entities/planck.md)).[^costanzi-2021][^salcedo-2024]
+
+- **Coherent richness and lensing boost:** Foreground/background LOS structures and LOS-aligned triaxial halos simultaneously inflate observed richness $\lambda^{\rm ob}$ and stacked weak-lensing signals, creating an [Optical Selection Bias](../concepts/optical-selection-bias.md) in $P(\lambda \mid M)$ calibration[^costanzi-2026][^wu-2022][^zhou-2024].
+- **Triaxiality scatter:** Unmodeled halo triaxiality introduces $\sim 20\,\%$ scatter in individual weak-lensing mass estimates and drives correlated orientation biases between richness and lensing[^fu-2026][^fu-2024][^zhang-2023].
+- **Richness dependence:** Selection biases driven by LOS projection effects are richness-dependent, with empirical X-ray follow-up indicating that tensions between [DES Year 1](../entities/des-y1.md) optical cluster cosmology and [Planck](../entities/planck.md) weaken when low-richness ($\lambda < 30$) systems are excluded[^kwiecien-2025][^upsdell-2023].
+- **Anisotropic clustering signature:** Misidentified LOS interlopers produce an observable anisotropic boost in cluster–spectroscopic galaxy cross-correlations along the LOS[^sunayama-2023][^park-2023].
+- **Multi-wavelength observable covariance:** LoS projections affect not only single-probe optical observables, but also the scatter, skewness, and covariance matrix among multi-wavelength cluster properties[^euclid-2025b].
 
 ## Measurement & Model Evolution
-- **2026 (Analytical forward modeling & triaxiality):** Costanzi et al. develop a forward analytical model for optical selection bias on cluster lensing profiles, quantifying the $10\text{--}20\%$ high bias on $\Sigma(R)$ and $\Delta\Sigma(R)$ due to LOS structures.[^costanzi-2026] Fu et al. measure ensemble projected halo ellipticity on [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) clusters, noting $\sim 20\%$ scatter in individual weak-lensing masses and percent-level stacked biases from unmodeled triaxiality,[^fu-2026] while Srinivasan et al. test orientation and selection effects by matching SZ-selected clusters against optical samples.[^srinivasan-2026]
-- **2025 (DESI spectroscopy, SZ cross-matching, & Uchuu mocks):** Myles et al. combine [SDSS](../entities/sdss.md) DR8 [redMaPPer](../entities/redmapper.md) clusters with [DESI](../entities/desi.md) spectroscopy ($\sigma_z \sim 0.01$) to characterize LOS projection effects across wider redshift and luminosity ranges, extending and superseding the earlier low-redshift SDSS-only analysis.[^myles-2025] Grandis et al. empirically constrain the [DES Year 3](../entities/des-y3.md) redMaPPer ($\hat{\lambda} > 20$) selection function and projection contamination via [SPT-SZ](../entities/spt-sz.md) and [SPTpol](../entities/sptpol.md) cross-matching.[^grandis-2025] Salcedo et al. apply simulation-based forward modeling of projection effects and optical selection bias to 24,616 [DES Year 1](../entities/des-y1.md) clusters,[^salcedo-2025] Lee et al. construct realistic projection-effect mocks on the $2~h^{-1}\mathrm{Gpc}$ **Uchuu** (`entities/uchuu`, candidate) simulation validated against [SDSS](../entities/sdss.md),[^lee-2025] [Euclid](../entities/euclid.md) quantifies LoS projection covariance in [Magneticum](../entities/magneticum.md),[^euclid-2025b] Kwiecien et al. evaluate outskirt stellar mass $M_{\mathrm{out}}$ within $[50, 100]\,\mathrm{kpc}$ as a less projection-sensitive proxy,[^kwiecien-2025] and Esteves introduces **Copacabana** (`entities/copacabana`, candidate) to reduce red-sequence projection systematics.[^esteves-2025]
-- **2024 (Simulation-based inference, SDSS+HSC-Y3, & multi-wavelength forecasts):** Salcedo et al. show that simulation-based forward modeling explicitly incorporating optical cluster selection resolves the $5.6\sigma$ [Planck](../entities/planck.md) and $2.4\sigma$ [DES](../entities/des.md) $3\times2\mathrm{pt}$ tension in DES Y1 clusters (*extended to full DES Y1 cosmological constraints by* [Salcedo et al. 2025](../sources/salcedo-2025.md)).[^salcedo-2024][^salcedo-2025] Sunayama et al. jointly analyze cluster counts, $w_{\rm p}(R)$, and $\Delta\Sigma(R)$ for 8,379 SDSS DR8 redMaPPer clusters with [HSC-Y3](../entities/hsc-y3.md) lensing,[^sunayama-2024] while Zhou et al. forecast multi-wavelength constraints on correlated scatter $\rho > 0$ between $\lambda$ and $\Delta\Sigma(r_{\rm p})$.[^zhou-2024]
-- **2023 (Anisotropic boost detections & self-calibration):** Sunayama et al. obtain observational constraints on the anisotropic LSS boost from projection effects in [redMaPPer](../entities/redmapper.md),[^sunayama-2023] Park et al. validate an anisotropic-boost forward model built on [Dark Emulator](../entities/dark-emulator.md) for SDSS clusters,[^park-2023] Zeng et al. test self-calibration of selection bias using cluster–matter, cluster–galaxy, and galaxy–galaxy two-point correlations,[^zeng-2023] and Zhang et al. isolate LOS orientation bias in [Buzzard](../entities/buzzard.md).[^zhang-2023]
-- **2022 (Buzzard characterization):** Wu et al. quantify optical selection bias and projection effects in stacked weak lensing using [redMaPPer](../entities/redmapper.md) v6.4.22 mocks on [Buzzard](../entities/buzzard.md) for [DES Year 1](../entities/des-y1.md) and [DES Year 3](../entities/des-y3.md).[^wu-2022]
-- **2021 (Early DES Y1 SPT tests & SDSS spectroscopy):** Myles et al. empirically quantify LOS projection effects in [SDSS](../entities/sdss.md) DR8 redMaPPer at $0.08 \leq z \leq 0.12$ ($\sigma_z \approx 0.006$, $\approx 24.5\,\mathrm{Mpc}$ comoving) *(superseded by* [Myles et al. 2025](../sources/myles-2025.md) *with DESI spectroscopy)*.[^myles-2021a][^myles-2025] Grandis et al. test [DES Year 1](../entities/des-y1.md) redMaPPer ($\hat{\lambda} > 40$) purity and scatter against [SPT-SZ](../entities/spt-sz.md),[^grandis-2021a] and Costanzi et al. reanalyze DES Y1 counts with SPT multi-wavelength data to diagnose the $S_8 = 0.65 \pm 0.04$ tension.[^costanzi-2021]
-- **2020 (N-body demonstration & DES Y1 baseline):** Sunayama et al. demonstrate using $2048^3$-particle $N$-body mocks ($\Delta z \sim 0.02$) that projection effects boost both stacked weak lensing and projected cluster clustering,[^sunayama-2020] while Abbott et al. publish the baseline DES Y1 abundance and stacked weak-lensing analysis of 6,464 redMaPPer clusters *(superseded by forward-modeled projection treatments in* [Salcedo et al. 2025](../sources/salcedo-2025.md) *and DES Y3 in* [Abbott et al. 2025](../sources/abbott-2025.md)*)*.[^abbott-2020][^salcedo-2025]
+
+- **2026:** Analytical forward modeling of projection-induced optical selection bias on cluster lensing profiles is developed for [DES Year 3](../entities/des-y3.md) ($\lambda^{\rm ob} > 20$, $z^{\rm ob} \in [0.2, 0.65]$) and tested on [Buzzard](../entities/buzzard.md) mocks[^costanzi-2026]; `CosmoPostProcess` (**CosmoPostProcess**, `entities/cosmopostprocess`, candidate) provides a simulation-calibrated weak-lensing selection bias pipeline for [Euclid](../entities/euclid.md) ($\sim 14\,000\,\mathrm{deg}^2$)[^euclid-2026]; and triaxiality and BCG ellipticity orientation bias are modeled in [DES Year 3](../entities/des-y3.md) weak lensing[^fu-2026][^srinivasan-2026].
+- **2025:** Spectroscopic characterization with [DESI](../entities/desi.md) directly probes LOS interlopers in [redMaPPer](../entities/redmapper.md) ($\sigma_z \sim 0.01$)[^myles-2025]; cross-matching [DES Year 3](../entities/des-y3.md) [redMaPPer](../entities/redmapper.md) ($\hat{\lambda} > 20$) with SPT empirically constrains the selection function, projection effects, and unvirialized contamination[^grandis-2025]; mock catalogs with realistic projection effects are validated against ~2000 [SDSS](../entities/sdss.md) clusters ($0.08 < z < 0.12$, 84% spectroscopic member completeness)[^lee-2025]; outskirt stellar mass $M_{\mathrm{out}}$ in [HSC](../entities/hsc.md) ($\sim 136\,\mathrm{deg}^2$) and **Copacabana** (`entities/copacabana`, candidate) membership probabilities are proposed to mitigate red-sequence projection systematics[^kwiecien-2025][^esteves-2025]; [Magneticum](../entities/magneticum.md) `Box2b/hr` ($M_{\rm 200c} > 10^{14}\,{\rm M}_\odot$) quantifies LoS projection impacts on multi-wavelength covariance[^euclid-2025b]; and [Cardinal](../entities/cardinal.md) (10,313 sq deg DES-Y6-like lightcone) investigates cluster–halo association (*superseding* [Buzzard](../entities/buzzard.md) mocks used in earlier DES Y1/Y3 projection studies)[^cao-2025][^to-2024a][^wu-2022].
+- **2024:** Multiwavelength forecasts over $1300\ \mathrm{deg}^2$ ($0.2 < z < 0.65$) show how joint optical ([DES](../entities/des.md)) and SZ ([SPT-SZ](../entities/spt-sz.md)) data constrain projection effects and halo triaxiality[^zhou-2024]; correlated orientation biases in richness and weak lensing are quantified in [DES](../entities/des.md)[^fu-2024]; and simulation-based or multiwavelength re-analyses address the earlier $5.6\sigma$ tension between [DES Year 1](../entities/des-y1.md) clusters and [Planck](../entities/planck.md)[^salcedo-2024][^salcedo-2025].
+- **2023:** Anisotropic boosts from projection effects are empirically constrained in 8,648 [SDSS](../entities/sdss.md) DR8 [redMaPPer](../entities/redmapper.md) v5.10 clusters ($0.1 \le z \le 0.33$, $20 \le \lambda \le 200$) cross-correlated with **BOSS DR12 LOWZ** (`entities/boss-lowz`, candidate) and incorporated into forward-modeled cluster cosmology[^sunayama-2023][^park-2023]; self-calibration using cluster, galaxy, and shear cross-correlations is tested on **Abacus Cosmos** (`entities/abacus-cosmos`, candidate) ($1100\,h^{-1}\mathrm{Mpc}$, $z=0.3$)[^zeng-2023]; triaxiality selection bias is modeled across 18 [Buzzard](../entities/buzzard.md) lightcones[^zhang-2023]; and [XMM-Newton](../entities/xmm-newton.md) XCS follow-up shows the DES Y1 tension weakens above $\lambda \ge 30$[^upsdell-2023].
+- **2022:** Optical selection bias and projection effects in stacked weak lensing are quantified using 12 [DES Year 1](../entities/des-y1.md) ($1120\,\mathrm{deg}^2$ each) and 1 [DES Year 3](../entities/des-y3.md) ($4143\,\mathrm{deg}^2$) [Buzzard](../entities/buzzard.md) realizations[^wu-2022], alongside correlation- and projection-induced mass bias in [IllustrisTNG](../entities/illustristng.md) TNG 300-1 ($z = 0.27, 0.42, 0.58$)[^zhang-2022] (*extended and superseded by* analytical and [Cardinal](../entities/cardinal.md)-based models in 2024–2026)[^costanzi-2026][^cao-2025].
+- **2021:** [DES Year 1](../entities/des-y1.md) [redMaPPer](../entities/redmapper.md) ($\sim 6500$ clusters, $\lambda^{\rm ob} > 20$) yields $S_8 = 0.65 \pm 0.04$ when calibrated with stacked weak lensing, motivating [SPT-SZ](../entities/spt-sz.md) multiwavelength calibration and contamination checks ($7066$ clusters at $\hat{\lambda} > 20$; $1005$ at $\hat{\lambda} > 40$)[^costanzi-2021][^grandis-2021a] (*superseded by* DES Y3 cross-matching, anisotropic boost, and forward-modeling frameworks)[^grandis-2025][^park-2023][^costanzi-2026]; and initial spectroscopic quantification is performed on [SDSS](../entities/sdss.md) DR8 ($0.08 \leq z \leq 0.12$, $m_r = 17.77$)[^myles-2021a] (*extended by* [DESI](../entities/desi.md) spectroscopy in 2025)[^myles-2025].
 
 ## Applications
-- **Optical [Cluster Cosmology](../concepts/cluster-cosmology.md) & Joint-Probe Likelihoods:** Modeling projection-induced selection biases in [DES Year 1](../entities/des-y1.md), [DES Year 3](../entities/des-y3.md), [SDSS](../entities/sdss.md)+[HSC-Y3](../entities/hsc-y3.md), and preparing forward-modeling frameworks for [DES Year 6](../entities/des-y6.md), [Euclid](../entities/euclid.md), and [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md).[^park-2023][^sunayama-2024][^salcedo-2025][^euclid-2025b]
-- **Multi-Wavelength Mass Calibration:** Cross-matching optical catalogs against ICM-selected SZ ([SPT-SZ](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md)) and X-ray samples to empirically separate virialized clusters from projected structures and calibrate correlated scatter.[^grandis-2021a][^costanzi-2021][^zhou-2024][^grandis-2025]
-- **Alternative Mass Proxies & Membership Algorithms:** Designing low-projection observables such as galaxy outskirt stellar mass $M_{\mathrm{out}}$ or probabilistic all-galaxy membership methods like **Copacabana** (`entities/copacabana`, candidate) and non-red-sequence finders like [WaZP](../entities/wazp.md).[^kwiecien-2025][^esteves-2025]
-- **Spectroscopic Calibration:** Using [SDSS](../entities/sdss.md) and [DESI](../entities/desi.md) spectroscopy to measure true interloper fractions as a function of richness and redshift.[^myles-2021a][^myles-2025]
+
+- **Optical cluster cosmology & weak-lensing mass calibration:** Modeling and mitigating projection-induced selection bias in $N_{\mathrm{c}}$, $\Delta\Sigma(R)$, and $w_{\rm p}(R)$ across [SDSS](../entities/sdss.md), [DES Year 1](../entities/des-y1.md), [DES Year 3](../entities/des-y3.md), [DES-Y6](../entities/des-y6.md), [HSC](../entities/hsc.md), and [Euclid](../entities/euclid.md)[^park-2023][^sunayama-2024][^costanzi-2026][^euclid-2026].
+- **Multi-wavelength selection & calibration:** Using uncorrelated ICM probes—such as [SPT-SZ](../entities/spt-sz.md) SZ detections and [XMM-Newton](../entities/xmm-newton.md) X-ray observations—to empirically constrain optical contamination, completeness, and selection bias[^grandis-2021a][^upsdell-2023][^zhou-2024][^grandis-2025].
+- **Spectroscopic & photometric mitigation:** Using [SDSS](../entities/sdss.md) and [DESI](../entities/desi.md) spectroscopy to measure interloper fractions and anisotropic boosts[^myles-2021a][^sunayama-2023][^myles-2025], and developing improved cluster membership and selection proxies such as galaxy outskirt stellar mass $M_{\mathrm{out}}$ or probabilistic membership assignment (**Copacabana**, `entities/copacabana`, candidate)[^kwiecien-2025][^esteves-2025].
+- **Mock catalog validation:** Benchmarking optical cluster finders and forward-modeling pipelines on synthetic lightcones and hydrodynamic simulations including [Buzzard](../entities/buzzard.md), [Cardinal](../entities/cardinal.md), [IllustrisTNG](../entities/illustristng.md), [Magneticum](../entities/magneticum.md), and **Abacus Cosmos** (`entities/abacus-cosmos`, candidate)[^wu-2022][^zhang-2022][^zeng-2023][^cao-2025][^euclid-2025b].
 
 ## Related Concepts
-- [Optical Selection Bias](../concepts/optical-selection-bias.md) — selection-induced boost in cluster observables driven primarily by projection effects and halo orientation
-- [Cluster Richness](../concepts/cluster-richness.md) — optical richness estimator $\lambda$ inflated by LOS interloper galaxies
-- [Mass-Richness Relation](../concepts/mass-richness-relation.md) — scaling relation $P(\lambda \mid M)$ whose scatter and skewness are altered by projections
-- [Weak Lensing Excess Surface Mass Density](../concepts/weak-lensing-deltasigma.md) — $\Delta\Sigma(R)$ profile biased high along overdense lines of sight
-- [Photometric Redshifts](../concepts/photometric-redshifts.md) — finite photo-$z$ resolution $\sigma_z$ that sets the LOS projection cylinder
-- [Miscentering](../concepts/miscentering.md) and [Percolation](../concepts/percolation.md) — companion optical cluster-finding systematics
-- [S8 Tension](../concepts/s8-tension.md) — cosmological tension in DES Y1 cluster counts linked to unmodeled low-richness selection and projection biases
-- [Projection Effects biases Optical Selection Bias](../relationships/projection-effects-biases-optical-selection-bias.md), [Projection Effects biases Weak Lensing Excess Surface Mass Density](../relationships/projection-effects-biases-weak-lensing-deltasigma.md), [Projection Effects biases Mass-Richness Relation](../relationships/projection-effects-biases-mass-richness-relation.md), [Projection Effects biases Cluster Richness](../relationships/projection-effects-biases-cluster-richness.md), and [Projection Effects biases Assembly Bias](../relationships/projection-effects-biases-assembly-bias.md) — dedicated relationship pages detailing directional systematic impacts
-- [Optical Selection and Projection](../overviews/optical-selection-and-projection.md) — subfield overview synthesizing selection and projection systematics
+
+- [Optical Selection Bias](../concepts/optical-selection-bias.md) — selection bias in richness-selected cluster samples driven directly by LOS projections and triaxiality
+- [Cluster Richness](../concepts/cluster-richness.md) — optical mass proxy ($\lambda$) inflated by foreground/background interlopers
+- [Weak Lensing DeltaSigma](../concepts/weak-lensing-deltasigma.md) — stacked lensing mass observable coherently boosted by projected structures
+- [Mass-Richness Relation](../concepts/mass-richness-relation.md) — scaling relation $P(\lambda \mid M)$ biased by projection-coupled selection
+- [Photometric Redshifts](../concepts/photometric-redshifts.md) — photo-$z$ scatter ($\sigma_z \sim 0.01$) enabling LOS interloper inclusion
+- [Miscentering](../concepts/miscentering.md) — complementary optical cluster systematic alongside projection, masking, and percolation
+- [Percolation](../concepts/percolation.md) — blending and masking effects interacting with projection in optical finders
+- [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) — SZ and X-ray joint calibration used to isolate optical projection and selection biases
+- [Cluster Cosmology](../concepts/cluster-cosmology.md) — cosmological inference from abundances and clustering impacted by projection systematics
+- [S8 Tension](../concepts/s8-tension.md) — tension in DES Y1 cluster cosmology linked to unmodeled optical selection and projection bias
+- [Assembly Bias](../concepts/assembly-bias.md) — large-scale halo clustering systematic intertwined with optical selection and orientation biases
+- [Projection Effects biases Cluster Richness](../relationships/projection-effects-biases-cluster-richness.md) — how LOS interlopers inflate $\lambda$
+- [Projection Effects biases Optical Selection Bias](../relationships/projection-effects-biases-optical-selection-bias.md) — mechanism linking LOS projections to selection bias
+- [Projection Effects biases Mass-Richness Relation](../relationships/projection-effects-biases-mass-richness-relation.md) — impact on $P(\lambda \mid M)$ calibration
+- [Projection Effects biases Weak Lensing DeltaSigma](../relationships/projection-effects-biases-weak-lensing-deltasigma.md) — coherent boost to stacked $\Delta\Sigma(R)$
+- [Projection Effects biases Assembly Bias](../relationships/projection-effects-biases-assembly-bias.md) — coupling between LOS projection, orientation, and clustering bias
 
 ## Source History
-- [costanzi-2026](../sources/costanzi-2026.md) — Forward analytical model showing $10\text{--}20\%$ lensing bias from projected structures
-- [fu-2026](../sources/fu-2026.md) — Projected halo ellipticity measurement on DES Y3 quantifying triaxiality scatter and selection effects
-- [srinivasan-2026](../sources/srinivasan-2026.md) — Empirical test of halo orientation bias and selection effects in SZ vs. optical clusters
-- [esteves-2025](../sources/esteves-2025.md) — Copacabana probabilistic membership algorithm addressing red-sequence projection systematics
-- [euclid-2025b](../sources/euclid-2025b.md) — Magneticum hydrodynamic study of LoS projection impact on multi-wavelength scatter, skewness, and covariance
-- [grandis-2025](../sources/grandis-2025.md) — Empirical constraints on DES Y3 redMaPPer selection function and projections using SPT-SZ and SPTpol
-- [kwiecien-2025](../sources/kwiecien-2025.md) — Evaluation of outskirt stellar mass $M_{\mathrm{out}}$ to mitigate richness-dependent projection selection bias
-- [lee-2025](../sources/lee-2025.md) — Uchuu-based optical cluster mocks with realistic projection effects validated on SDSS
-- [myles-2025](../sources/myles-2025.md) — Spectroscopic characterization of SDSS DR8 redMaPPer projection effects with DESI
-- [salcedo-2025](../sources/salcedo-2025.md) — Simulation-based forward modeling of DES Y1 cluster abundances and lensing including projection effects
-- [fu-2024](../sources/fu-2024.md) — Model-independent method to quantify triaxiality-induced orientation and selection biases
-- [salcedo-2024](../sources/salcedo-2024.md) — Demonstration that forward-modeled optical selection reconciles DES Y1 clusters with Planck
-- [sunayama-2024](../sources/sunayama-2024.md) — Joint cosmological analysis of SDSS redMaPPer counts, clustering, and HSC-Y3 weak lensing
-- [zhou-2024](../sources/zhou-2024.md) — Multi-wavelength forecast for constraining projection-induced correlated scatter $\rho > 0$
-- [park-2023](../sources/park-2023.md) — Dark Emulator forward model incorporating anisotropic LSS boosts on SDSS redMaPPer clusters
-- [sunayama-2023](../sources/sunayama-2023.md) — Observational constraints on the anisotropic boost caused by LOS projection effects in redMaPPer
-- [zeng-2023](../sources/zeng-2023.md) — Self-calibration test for projection-induced optical selection bias using three 2-point correlations
-- [zhang-2023](../sources/zhang-2023.md) — Buzzard mock study showing redMaPPer preferentially selects halos aligned along the LOS
-- [wu-2022](../sources/wu-2022.md) — Buzzard characterization of optical selection bias and projection effects in DES Y1 and Y3 stacked lensing
-- [costanzi-2021](../sources/costanzi-2021.md) — DES Y1 + SPT reanalysis probing weak-lensing calibration systematics in low-richness clusters
-- [grandis-2021a](../sources/grandis-2021a.md) — Cross-match of DES Y1 redMaPPer with SPT-SZ testing contamination and projection scatter
-- [myles-2021a](../sources/myles-2021a.md) — Empirical spectroscopic quantification of projection effects in SDSS DR8 redMaPPer ($0.08 \leq z \leq 0.12$)
-- [abbott-2020](../sources/abbott-2020.md) — Baseline DES Y1 redMaPPer cluster abundance and stacked weak-lensing analysis
-- [sunayama-2020](../sources/sunayama-2020.md) — $N$-body mock demonstration of projection effects boosting stacked weak lensing and projected clustering
 
-[^abbott-2020]: Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing. human:abbott-t-m-c. 2020.
+- [costanzi-2026](../sources/costanzi-2026.md) — Develops a forward analytical model for projection-induced optical selection bias on DES Y3 cluster weak-lensing profiles, tested on Buzzard mocks.
+- [euclid-2026](../sources/euclid-2026.md) — Introduces `CosmoPostProcess`, a simulation-calibrated framework for weak-lensing selection bias in Euclid richness-selected clusters.
+- [fu-2026](../sources/fu-2026.md) — Quantifies $\sim 20\,\%$ individual weak-lensing mass scatter from halo triaxiality in DES Y3 redMaPPer clusters.
+- [srinivasan-2026](../sources/srinivasan-2026.md) — Investigates LOS triaxial orientation boosts to optical richness and weak lensing using BCG ellipticity in DES Y3.
+- [cao-2025](../sources/cao-2025.md) — Studies the physical association between optically identified clusters and 3D dark matter halos in the DES-Y6-like Cardinal lightcone.
+- [esteves-2025](../sources/esteves-2025.md) — Proposes Copacabana probabilistic cluster membership to mitigate red-sequence formation and projection systematics.
+- [euclid-2025b](../sources/euclid-2025b.md) — Quantifies LoS projection impacts on scatter, skewness, and covariance of multi-wavelength cluster observables in Magneticum.
+- [grandis-2025](../sources/grandis-2025.md) — Empirically constrains DES Y3 redMaPPer selection, LoS projection effects, and unvirialized contamination via SPT cross-matching.
+- [kwiecien-2025](../sources/kwiecien-2025.md) — Demonstrates richness-dependent redMaPPer selection biases from LoS projections and tests outskirt stellar mass $M_{\mathrm{out}}$ in HSC.
+- [lee-2025](../sources/lee-2025.md) — Builds optical cluster mocks with realistic projection effects validated against SDSS spectroscopic member completeness, $\mathcal{P}(z)$, and $\lambda(z)$.
+- [myles-2025](../sources/myles-2025.md) — Uses DESI spectroscopy to characterize LOS projection interlopers in redMaPPer clusters.
+- [salcedo-2025](../sources/salcedo-2025.md) — Applies simulation-based forward modeling to DES Y1 redMaPPer abundances and weak-lensing profiles.
+- [fu-2024](../sources/fu-2024.md) — Quantifies correlated orientation biases from halo triaxiality on weak lensing and optical richness in DES.
+- [salcedo-2024](../sources/salcedo-2024.md) — Evaluates the consistency of DES Y1 redMaPPer cluster abundances and weak lensing with Planck.
+- [zhou-2024](../sources/zhou-2024.md) — Forecasts joint DES + SPT-SZ constraints on optical selection bias, projection effects, and triaxiality.
+- [park-2023](../sources/park-2023.md) — Incorporates anisotropic boosts into forward-modeled cosmology for SDSS DR8 redMaPPer abundances and $\Delta\Sigma(R)$.
+- [sunayama-2023](../sources/sunayama-2023.md) — Observationally constrains the anisotropic boost due to projection effects in SDSS redMaPPer cross-correlated with BOSS LOWZ.
+- [upsdell-2023](../sources/upsdell-2023.md) — Uses XMM-Newton XCS to study completeness and scaling relations of DES Y3 redMaPPer and the $\lambda < 30$ dependence of the DES Y1 tension.
+- [zeng-2023](../sources/zeng-2023.md) — Proposes self-calibrating projection-driven optical selection bias using cluster, galaxy, and shear cross-correlations in Abacus Cosmos.
+- [zhang-2023](../sources/zhang-2023.md) — Models halo triaxiality selection bias in stacked cluster weak lensing using Buzzard mocks.
+- [wu-2022](../sources/wu-2022.md) — Quantifies optical selection bias and projection effects in stacked weak lensing across DES Y1 and DES Y3 Buzzard realizations.
+- [zhang-2022](../sources/zhang-2022.md) — Measures cluster weak-lensing mass bias induced by correlation and projection in IllustrisTNG.
+- [costanzi-2021](../sources/costanzi-2021.md) — Combines DES Y1 redMaPPer abundances with SPT-SZ multiwavelength data to address the low-$S_8$ stacked WL tension.
+- [grandis-2021a](../sources/grandis-2021a.md) — Tests DES Y1 redMaPPer contamination from projection effects, miscentering, masking, and percolation against SPT-SZ.
+- [myles-2021a](../sources/myles-2021a.md) — Provides empirical spectroscopic quantification of LOS projection effects in low-redshift SDSS DR8 redMaPPer clusters.
+
+[^cao-2025]: Association between optically identified galaxy clusters and the underlying dark matter halos. human:cao-shulei. 2025.
 [^costanzi-2021]: Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data. human:costanzi-m. 2021.
 [^costanzi-2026]: Forward analytical model for the optical selection bias on galaxy cluster lensing profiles. human:costanzi-m. 2026.
 [^esteves-2025]: Copacabana: a probabilistic membership assignment method for galaxy clusters. human:esteves-j-h. 2025.
 [^euclid-2025b]: Euclid preparation: LXVI. Impact of line-of-sight projections on the covariance between galaxy cluster multi-wavelength observable properties: insights from hydrodynamic simulations. human:euclid-collaboration. 2025.
+[^euclid-2026]: Euclid preparation: CV. CosmoPostProcess: A simulation calibrated framework for weak lensing selection bias in richness-selected galaxy clusters. human:euclid-collaboration. 2026.
 [^fu-2024]: Towards quantifying the impact of triaxiality on optical signatures of galaxy clusters: weak lensing and galaxy distributions. human:fu-shenming. 2024.
 [^fu-2026]: Constraining Galaxy Cluster Triaxiality via Weak Lensing --- I. Preparation for the Rubin Data Beyond Leading Order. human:fu-shenming. 2026.
 [^grandis-2021a]: Exploring the contamination of the DES-Y1 cluster sample with SPT-SZ selected clusters. human:grandis-s. 2021.
@@ -224,10 +249,12 @@ Together, these mechanisms shift the scatter, skewness, and covariance of multi-
 [^salcedo-2024]: Consistency of Dark Energy Survey Year 1 Galaxy Clusters with Planck. human:salcedo-andres-n. 2024.
 [^salcedo-2025]: Cosmological Constraints from Dark Energy Survey Year 1 Cluster Lensing and Abundances with Simulation-based Forward-Modeling. human:salcedo-andres-n. 2025.
 [^srinivasan-2026]: Brightest Cluster Galaxy ellipticity as proxy for halo shape: Orientation bias, assembly bias, and potential selection effects in SZ-selected clusters. human:srinivasan-radhakrishnan. 2026.
-[^sunayama-2020]: The impact of projection effects on cluster observables: stacked lensing and projected clustering. human:sunayama-tomomi. 2020.
 [^sunayama-2023]: Observational constraints of an anisotropic boost due to the projection effects using redMaPPer clusters. human:sunayama-tomomi. 2023.
 [^sunayama-2024]: Optical cluster cosmology with SDSS redMaPPer clusters and HSC-Y3 lensing measurements. human:sunayama-tomomi. 2024.
+[^to-2024a]: Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys. human:to-chun-hao. 2024.
+[^upsdell-2023]: The XMM cluster survey: exploring scaling relations and completeness of the dark energy survey year 3 redMaPPer cluster catalogue. human:upsdell-e-w. 2023.
 [^wu-2022]: Optical selection bias and projection effects in stacked galaxy cluster weak lensing. human:wu-hao-yi. 2022.
 [^zeng-2023]: Self-calibrating optical galaxy cluster selection bias using cluster, galaxy, and shear cross-correlations. human:zeng-chenxiao. 2023.
+[^zhang-2022]: The effect of selection - a tale of cluster mass measurement bias induced by correlation and projection. human:zhang-yuanyuan. 2022.
 [^zhang-2023]: Modelling galaxy cluster triaxiality in stacked cluster weak lensing analyses. human:zhang-zhuowen. 2023.
 [^zhou-2024]: Forecasting the constraints on optical selection bias and projection effects of galaxy cluster lensing with multiwavelength data. human:zhou-conghao. 2024.

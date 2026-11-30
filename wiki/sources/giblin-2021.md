@@ -63,7 +63,7 @@ For cosmological analyses, the catalogue is paired with five tomographic photome
 - [lensfit](../entities/lensfit.md) — Likelihood-based bulge-and-disk model-fitting shear measurement pipeline applied to $r$-band exposures.[^raw]
 - [BPZ](../entities/bpz.md) — Bayesian photometric redshift estimation providing $z_{\rm B}$ point estimates for tomographic binning.[^raw]
 - [THELI](../entities/theli.md) — Weak-lensing optimised $r$-band data reduction pipeline producing co-added detection images and unstacked exposures.[^raw]
-- **Astro-WISE** (`entities/astro-wise`, candidate) — Multi-band optical $ugri$ co-addition pipeline for photometry.[^raw]
+- [Astro-WISE](../entities/astro-wise.md) — Multi-band optical $ugri$ co-addition pipeline for photometry.[^raw]
 - [TreeCorr](../entities/treecorr.md) — Two-point correlation software package used in the null-test analyses.[^raw]
 - [BOSS](../entities/boss.md) — Luminous red galaxy foreground lens sample used for the shear-ratio null-test.[^raw]
 - **MICE** (`entities/mice`, candidate) — Mock galaxy simulation used to validate the SOM photometric redshift calibration methodology.[^raw]

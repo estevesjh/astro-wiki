@@ -69,8 +69,8 @@ The $D_{X-\mathrm{BCG}}$ distribution in the Planck sample is roughly lognormal 
 - [Chandra X-ray Observatory](../entities/chandra.md) — high-angular-resolution ($< 0.3\ \mathrm{arcsec}$) X-ray imaging used to locate the X-ray peak for 125 clusters.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — archival X-ray imaging used to locate the X-ray peak for 7 clusters without public Chandra data.[^raw]
 - [MaxBCG](../entities/maxbcg.md), [redMaPPer cluster finder](../entities/redmapper.md), and **Wen12** (`entities/wen12`, candidate) — optical cluster catalogs cross-matched for BCG positions.[^raw]
-- [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md), [2MASS](../entities/2mass.md), **NED** (`entities/ned`, candidate), and **DSS** (`entities/dss`, candidate) — optical/NIR databases and imaging used to resolve ambiguous BCGs and identify BCGs for 16 clusters outside the SDSS footprint.[^raw]
-- **TOPCAT** (`entities/topcat`, candidate) — used to cross-match the Planck sample with literature BCG catalogs.[^raw]
+- [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md), [2MASS](../entities/2mass.md), [NED](../entities/ned.md), and **DSS** (`entities/dss`, candidate) — optical/NIR databases and imaging used to resolve ambiguous BCGs and identify BCGs for 16 clusters outside the SDSS footprint.[^raw]
+- [TOPCAT](../entities/topcat.md) — used to cross-match the Planck sample with literature BCG catalogs.[^raw]
 
 ## Entities Mentioned
 - [Planck Collaboration / CMB](../entities/planck.md) — PSZ1 and PSZ2 SZ cluster catalogs and cosmology analyses.[^raw]
@@ -84,7 +84,7 @@ The $D_{X-\mathrm{BCG}}$ distribution in the Planck sample is roughly lognormal 
 - [MaxBCG](../entities/maxbcg.md) — optical BCG catalog.[^raw]
 - [2MASS](../entities/2mass.md) — near-infrared magnitudes for non-SDSS BCG selection.[^raw]
 - **HIFLUGCS** (`entities/hiflugcs`, candidate) — local X-ray flux-limited comparison sample (and its cool-core-unbiased subsample).[^raw]
-- **MACS** (`entities/macs`, candidate) — high-mass, $z > 0.1$ X-ray selected comparison sample.[^raw]
+- [MACS](../entities/macs.md) — high-mass, $z > 0.1$ X-ray selected comparison sample.[^raw]
 - [REXCESS](../entities/rexcess.md) — intermediate X-ray selected comparison sample.[^raw]
 - **ACCEPT** (`entities/accept`, candidate) — archival Chandra cluster sample used for BCG cross-matching.[^raw]
 

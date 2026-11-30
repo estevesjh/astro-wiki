@@ -77,7 +77,7 @@ To handle fields with limited photometric band coverage, the authors develop a p
 - [Hubble Space Telescope (HST)](../entities/hst.md) — Frontier Fields observations for MACS J0416.1--2403 and RXC J2248.7--4431.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — SDSS-III spectroscopic redshifts for secondary components in cluster fields.[^raw]
 - [2MASS](../entities/2mass.md) — *JHK* infrared magnitudes used with stellar locus colours for photometric zero-point calibration in WFI fields lacking standard star observations.[^raw]
-- **Astro-WISE / SCAMP / SWarp** (`entities/astro-wise`, candidate) — Image reduction, astrometry, and co-addition pipeline for WFI data.[^raw]
+- [Astro-WISE / SCAMP / SWarp](../entities/astro-wise.md) — Image reduction, astrometry, and co-addition pipeline for WFI data.[^raw]
 
 ## Entities Mentioned
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — SZ survey providing 5 clusters and MOR benchmark.[^raw]

@@ -78,16 +78,16 @@ Using these catalogs, the paper shows that the $z=0$ two-point correlation funct
 
 ## Data, Mocks & Tools Used
 
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — $N$-body cosmological simulation code used to run the $\Lambda\mathrm{CDM}_{60}$ and $\Lambda\mathrm{CDM}_{80}$ dissipationless simulations.[^raw]
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — $N$-body cosmological simulation code used to run the $\Lambda\mathrm{CDM}_{60}$ and $\Lambda\mathrm{CDM}_{80}$ dissipationless simulations.[^raw]
 - **Bound Density Maxima (BDM)** (`entities/bdm`, candidate) — Halo and subhalo identification algorithm used with the `smooth` SPH 24-particle density estimator and iterative unbinding.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Observational galaxy clustering measurements ($r_0$ vs. number density) compared against the simulated halo correlation functions.[^raw]
 
 ## Entities Mentioned
 
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Observational benchmark for the dependence of correlation length $r_0$ on sample number density.[^raw]
-- **Adaptive Refinement Tree (ART)** (`entities/art`, candidate) — $N$-body simulation code used for both $\Lambda$CDM runs.[^raw]
+- [Adaptive Refinement Tree (ART)](../entities/art.md) — $N$-body simulation code used for both $\Lambda$CDM runs.[^raw]
 - **Bound Density Maxima (BDM)** (`entities/bdm`, candidate) — Substructure-resolving halo finder.[^raw]
-- **APM Galaxy Survey** (`entities/apm`, candidate) — Cited for earlier $z=0$ halo vs. galaxy correlation function comparisons.[^raw]
+- [APM Galaxy Survey](../entities/apm.md) — Cited for earlier $z=0$ halo vs. galaxy correlation function comparisons.[^raw]
 - **PSCz Survey** (`entities/pscz`, candidate) — Cited for subhalo clustering comparisons.[^raw]
 
 ## Concepts Covered

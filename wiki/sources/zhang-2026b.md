@@ -70,7 +70,7 @@ To interpret the physical origin of this inner slope minimum, the authors examin
 - [DES Year 3](../entities/des-y3.md) — gold coadd catalogs used to construct the redMaPPer v6.4.22+2 cluster catalog ($\lambda \ge 20$, $0.2 \le z \le 0.5$).[^raw]
 - [DES Year 6](../entities/des-y6.md) — coadded object catalogs used for redshift-dependent masking and 50-patch sky footprint for Jackknife uncertainties (depths 23.9, 23.4, 22.7 mag in $r, i, z$ at $S/N=10$).[^raw]
 - [redMaPPer](../entities/redmapper.md) — optical cluster finder (v6.4.22+2) providing cluster richnesses and central galaxy identifications ($\sim 80\%$ centering success rate).[^raw]
-- **SWarp** (`entities/swarp`, candidate) — coaddition software run with internal background subtraction disabled.[^raw]
+- [SWarp](../entities/swarp.md) — coaddition software run with internal background subtraction disabled.[^raw]
 - [emcee](../entities/emcee.md) — MCMC sampler used to fit the dip radius scaling relation with a Gaussian likelihood.[^raw]
 - [IllustrisTNG](../entities/illustristng.md) — cosmological hydrodynamic simulations (TNG50-1, TNG50-2, TNG50-3, TNG300-1) used to trace stellar accretion shells and test resolution and PSF effects.[^raw]
 

@@ -75,7 +75,7 @@ By converting the measured $\kappa(\theta)$ profiles into compensated aperture p
 - [AbacusSummit](../entities/abacussummit.md) — `base` ($6912^3$ particles, $2\ {\rm Gpc}/h$ box, $M_{\rm part} = 2.1\times 10^9\ M_\odot/h$) and `huge` $N$-body simulations at $z=0.3, 0.5, 0.8$ with **CompaSO** (`entities/compaso`, candidate) virial halo catalogs.[^raw]
 - **AbacusHOD** (`entities/abacushod`, candidate) — Five-parameter HOD modeling via `abacusutils`.[^raw]
 - **ThumbStack** (`entities/thumbstack`, candidate) & **pyrecon** (`entities/pyrecon`, candidate) — CAP filtering, velocity reconstruction, and velocity-weighted kSZ stacking from prior DESI LRG kSZ measurements.[^raw]
-- **pixell** (`entities/pixell`, candidate) — Tangential cutout reprojection (`reproject`) for $\kappa$ map stacking.[^raw]
+- [pixell](../entities/pixell.md) — Tangential cutout reprojection (`reproject`) for $\kappa$ map stacking.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Spectroscopic Instrument (DESI)](../entities/desi.md) — Target galaxy survey for Main LRG, Extended LRG, and BGS samples.

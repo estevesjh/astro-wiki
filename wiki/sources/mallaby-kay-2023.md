@@ -61,7 +61,7 @@ Using $1000\ \mathrm{deg}^2$ of overlap between Atacama Cosmology Telescope (ACT
 - [BOSS / eBOSS](../entities/boss.md) — BOSS DR12 spectroscopic catalog ($51{,}000$ objects in the overlap region) used to reconstruct the 3D velocity field.[^raw]
 - [emcee](../entities/emcee.md) — MCMC sampler used to obtain posterior constraints on GNFW profile parameters.[^raw]
 - **Mop-c-GT** (`entities/mop-c-gt`, candidate) — Publicly available SZ profile modeling package used in the analysis.[^raw]
-- **pixell** (`entities/pixell`, candidate) — Rectangular-pixel map manipulation library used for ACT map processing.[^raw]
+- [pixell](../entities/pixell.md) — Rectangular-pixel map manipulation library used for ACT map processing.[^raw]
 - [Astropy](../entities/astropy.md) and [HEALPix](../entities/healpix.md) — Core astronomical and spherical-pixelization libraries used in the pipeline.[^raw]
 
 ## Entities Mentioned

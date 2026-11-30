@@ -87,7 +87,7 @@ Galaxy catalogs were extracted with a modified version of the Faint Object Class
 - **FOCAS** (`entities/focas`, candidate) — object detection and star-galaxy classification software.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — reference filter system (WF/PC F555W, F785LP).[^raw]
 - **Abell Cluster Catalog** (`entities/abell`, candidate) — low-redshift photographic benchmark ($R \geq 1$ surface density comparison; includes A 1739 in the survey footprint).[^raw]
-- **APM Cluster Catalog** (`entities/apm`, candidate) — automated low-redshift photographic cluster catalog cited for comparison.[^raw]
+- [APM Cluster Catalog](../entities/apm.md) — automated low-redshift photographic cluster catalog cited for comparison.[^raw]
 - **Edinburgh-Durham Cluster Catalog** (`entities/edinburgh-durham`, candidate) — automated low-redshift photographic cluster catalog cited for comparison.[^raw]
 
 ## Concepts Covered

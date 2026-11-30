@@ -83,7 +83,7 @@ Because the millimeter-wave maps are substantially deeper than the earlier 2500 
 - [SRG/eROSITA](../entities/erosita.md) — All-sky X-ray survey; [SPTpol](../entities/sptpol.md) 100d detects $z > 1$ clusters below its threshold.
 - [Dark Energy Survey (DES)](../entities/des.md) — Overlapping optical/NIR *grizY* survey covering the field.
 - [Spitzer Space Telescope](../entities/spitzer.md) — IRAC infrared imaging across the survey area.
-- **Herschel Space Observatory** (`entities/herschel`, candidate) — SPIRE far-infrared observations of a similar area.
+- [Herschel Space Observatory](../entities/herschel.md) — SPIRE far-infrared observations of a similar area.
 - **Australia Telescope Compact Array (ATCA)** (`entities/atca`, candidate) — Radio surveys at 1.1–3.1 GHz (86 deg$^2$) and 20 GHz.
 
 ## Concepts Covered

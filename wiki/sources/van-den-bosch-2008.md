@@ -72,7 +72,7 @@ Because mechanisms restricted to massive clusters—such as [Ram-Pressure Stripp
 
 ## Entities Mentioned
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Primary photometric and spectroscopic galaxy survey (DR4) underlying the group catalogue.[^raw]
-- **NYU-VAGC** (`entities/nyu-vagc`, candidate) — New York University Value-Added Galaxy Catalogue providing $K$-corrected and evolution-corrected photometry ($z=0.1$) for the group finder.[^raw]
+- [NYU-VAGC](../entities/nyu-vagc.md) — New York University Value-Added Galaxy Catalogue providing $K$-corrected and evolution-corrected photometry ($z=0.1$) for the group finder.[^raw]
 
 ## Concepts Covered
 - [Galaxy Quenching](../concepts/galaxy-quenching.md) — Central focus of the paper, comparing satellite-specific quenching (strangulation vs. ram-pressure stripping) to central quenching mechanisms.[^raw]

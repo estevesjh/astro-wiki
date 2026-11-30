@@ -89,7 +89,7 @@ The authors also measure $P_{\text{BNC}}$, the probability that the brightest cl
 - [ROSAT](../entities/rosat.md) — X-ray survey cited for earlier direct LRG HOD counts in 47 clusters.[^raw]
 - [DESI](../entities/desi.md) — Future spectroscopic survey cited as sensitive to BLRG miscentering in RSD analyses.[^raw]
 - [eBOSS](../entities/boss.md) — Future spectroscopic survey cited alongside PFS and DESI.[^raw]
-- **Prime Focus Spectrograph (PFS)** (`entities/pfs`, candidate) — Future spectroscopic survey cited alongside eBOSS and DESI.[^raw]
+- [Prime Focus Spectrograph (PFS)](../entities/pfs.md) — Future spectroscopic survey cited alongside eBOSS and DESI.[^raw]
 
 ## Concepts Covered
 

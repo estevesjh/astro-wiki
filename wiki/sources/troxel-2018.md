@@ -66,7 +66,7 @@ The DES Y1 cosmic shear constraints agree well with previous cosmic shear measur
 - **IM3SHAPE** (`entities/im3shape`, candidate) — second independent shape measurement and calibration method used for robustness checks.[^raw]
 - [CosmoSIS](../entities/cosmosis.md) — parameter inference pipeline.[^raw]
 - [CosmoLike](../entities/cosmolike.md) — second independent parameter inference pipeline validated against CosmoSIS.[^raw]
-- [Kilo-Degree Survey (KiDS)](../entities/kids.md) — external cosmic shear dataset (KiDS-450) processed with [THELI](../entities/theli.md), **Astro-WISE** (`entities/astro-wise`, candidate), and [lensfit](../entities/lensfit.md), used for comparison.[^raw]
+- [Kilo-Degree Survey (KiDS)](../entities/kids.md) — external cosmic shear dataset (KiDS-450) processed with [THELI](../entities/theli.md), [Astro-WISE](../entities/astro-wise.md), and [lensfit](../entities/lensfit.md), used for comparison.[^raw]
 - [Planck](../entities/planck.md) — CMB dataset compared against DES Y1 cosmic shear constraints.[^raw]
 
 ## Entities Mentioned

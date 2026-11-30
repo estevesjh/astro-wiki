@@ -75,7 +75,7 @@ Applying this method to deep [Hubble Space Telescope (HST)](../entities/hst.md) 
 ## Entities Mentioned
 - [Hubble Space Telescope (HST)](../entities/hst.md) — Space telescope providing ACS strong-lensing observations of the four cluster cores.[^raw]
 - [Subaru Telescope](../entities/subaru.md) — Ground-based telescope providing wide-field weak-lensing distortion and magnification data.[^raw]
-- **Canada-France-Hawaii Telescope (CFHT)** (`entities/cfht`, candidate) — Referenced for wide-field prime-focus cluster weak-lensing imaging.[^raw]
+- [Canada-France-Hawaii Telescope (CFHT)](../entities/cfht.md) — Referenced for wide-field prime-focus cluster weak-lensing imaging.[^raw]
 - [WMAP](../entities/wmap.md) — Cited for cosmological constraints (WMAP7) and WMAP5-based $N$-body mass-concentration relations.[^raw]
 - [Hyper Suprime-Cam (HSC)](../entities/hsc.md) — Cited as an upcoming Subaru cluster survey to probe the $c_{\rm vir}$–$M_{\rm vir}$ relation.[^raw]
 - [CLASH](../entities/clash.md) — *HST* Multi-Cycle Treasury cluster lensing survey highlighted for future $c_{\rm vir}$–$M_{\rm vir}$ tests.[^raw]

@@ -80,7 +80,7 @@ Using a Bayesian likelihood analysis with a covariance matrix derived from $2268
 - [Pan-STARRS1](../entities/pan-starrs.md) — External reference survey acknowledged for HSC data calibration/processing.[^raw]
 - [WMAP](../entities/wmap.md) — WMAP9 cosmology adopted for the 2268 full-sky ray-tracing mock realizations used to construct the covariance matrix.[^raw]
 - [CAMB](../entities/camb.md) — Boltzmann solver used to compute theoretical matter power spectra.[^raw]
-- **Athena** (`entities/athena`, candidate) — Tree code used to measure two-point correlation functions.[^raw]
+- [Athena](../entities/athena.md) — Tree code used to measure two-point correlation functions.[^raw]
 - [MultiNest](../entities/multinest.md) — Nested sampler used for Bayesian cosmological parameter inference.[^raw]
 - [HEALPix](../entities/healpix.md) — Spherical pixelization software used with full-sky lensing simulations.[^raw]
 

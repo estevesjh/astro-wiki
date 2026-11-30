@@ -25,7 +25,7 @@ sources:
 
 ## Summary
 
-The **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) is an open-source software library developed by the [LSST Dark Energy Science Collaboration (DESC)](../entities/lsst-desc.md) to provide numerically validated theoretical predictions for cosmological observables[^raw]. Written in C with a `python` interface and released under a BSD 3-Clause license, version `1.0.0` of CCL computes background quantities (Hubble parameter, cosmological distances, density parameters), linear growth functions, matter power spectra, halo mass functions, halo bias, halo-model predictions, 2-point angular power spectra (including beyond-Limber calculations), and correlation functions[^raw].
+The [Core Cosmology Library (CCL)](../entities/ccl.md) is an open-source software library developed by the [LSST Dark Energy Science Collaboration (DESC)](../entities/lsst-desc.md) to provide numerically validated theoretical predictions for cosmological observables[^raw]. Written in C with a `python` interface and released under a BSD 3-Clause license, version `1.0.0` of CCL computes background quantities (Hubble parameter, cosmological distances, density parameters), linear growth functions, matter power spectra, halo mass functions, halo bias, halo-model predictions, 2-point angular power spectra (including beyond-Limber calculations), and correlation functions[^raw].
 
 CCL supports spatially flat and curved $\Lambda$CDM cosmologies, $w$CDM cosmologies with the Chevallier-Polarski-Linder (CPL) time-dependent dark energy equation of state, extra relativistic species ($N_{\rm eff}$), multiple massive neutrino species (with normal hierarchy, inverted hierarchy, equal-mass, or individual-mass specifications), and user-defined modified growth functions or external modified gravity codes such as `hi_class`[^raw]. It also includes fiducial specifications for expected [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) galaxy distributions and user-defined photometric redshift models[^raw].
 
@@ -80,7 +80,7 @@ Rather than evaluating the *physical* accuracy of each underlying model, this pa
 
 ## Data, Mocks & Tools Used
 
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — Primary software package (`v1.0.0`) documented and validated in this work[^raw].
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — Primary software package (`v1.0.0`) documented and validated in this work[^raw].
 - `CLASS` and `hi_class` — External Boltzmann solver used by CCL to compute matter power spectra and extended modified-gravity predictions, and used in `VARRIC` comparisons[^raw].
 - `Cosmic Emulator` — Emulator of Lawrence et al. (2017) integrated into CCL for nonlinear matter power spectrum predictions[^raw].
 - `Angpow` — Beyond-Limber angular power spectrum integration code interfaced with and benchmarked against CCL[^raw].
@@ -88,7 +88,7 @@ Rather than evaluating the *physical* accuracy of each underlying model, this pa
 
 ## Entities Mentioned
 
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — Software library presented and benchmarked in this paper[^raw].
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — Software library presented and benchmarked in this paper[^raw].
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Primary target survey for which CCL provides fiducial galaxy redshift distributions and precision-validated predictions[^raw].
 - [LSST Dark Energy Science Collaboration (DESC)](../entities/lsst-desc.md) — Collaboration that developed and internally reviewed CCL[^raw].
 - [Dark Energy Survey (DES)](../entities/des.md) — Existing weak lensing and galaxy clustering survey cited as a precursor using `CosmoSIS` and `CosmoLike`[^raw].

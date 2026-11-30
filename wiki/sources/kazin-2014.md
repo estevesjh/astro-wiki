@@ -70,18 +70,18 @@ Because WiggleZ volumes are patchy ($\sim 500\,h^{-1}\mathrm{Mpc}$ per region), 
 | $\Delta AIC$ | Akaike Information Criterion difference relative to $\Lambda$CDM | dimensionless |
 
 ## Data, Mocks & Tools Used
-- **WiggleZ Dark Energy Survey** (`entities/wigglez`, candidate) — Final sample of $158{,}741$ UV-selected emission-line galaxies across six equatorial regions (9-hr, 11-hr, 15-hr, 22-hr, 1-hr, 3-hr) over $0.2 < z < 1$.[^raw]
+- [WiggleZ Dark Energy Survey](../entities/wigglez.md) — Final sample of $158{,}741$ UV-selected emission-line galaxies across six equatorial regions (9-hr, 11-hr, 15-hr, 22-hr, 1-hr, 3-hr) over $0.2 < z < 1$.[^raw]
 - **WiZ-COLA** (`entities/wiz-cola`, candidate) — $3{,}600$ 10-timestep parallel COLA simulations ($600$ realizations per WiggleZ region, $1296^3$ particles in a $600\,h^{-1}\mathrm{Mpc}$ box, resolving $\sim 10^{12}\,h^{-1}M_\odot$ haloes) plus $300$ stitched mocks for overlapping-bin covariances.[^raw]
 - [Planck Collaboration](../entities/planck.md) — CMB temperature anisotropy measurements combined with WiggleZ BAO constraints.[^raw]
 - [WMAP9](../entities/wmap.md) — CMB polarization measurements used alongside Planck temperature data, and WMAP fiducial flat $\Lambda$CDM cosmology ($\Omega_{\rm m} = 0.27$, $\Omega_{\rm b} = 0.0226$, $n_{\rm s} = 0.963$, $\sigma_8 = 0.8$, $h = 0.71$).[^raw]
-- **6dF Galaxy Survey (6dFGS)** (`entities/6dfgs`, candidate) — Low-redshift BAO measurement combined with CMB and WiggleZ to break $H_0$–$w$ degeneracies.[^raw]
+- [6dF Galaxy Survey (6dFGS)](../entities/6dfgs.md) — Low-redshift BAO measurement combined with CMB and WiggleZ to break $H_0$–$w$ degeneracies.[^raw]
 
 ## Entities Mentioned
-- **WiggleZ Dark Energy Survey** (`entities/wigglez`, candidate) — Primary spectroscopic galaxy survey analyzed in this work.
+- [WiggleZ Dark Energy Survey](../entities/wigglez.md) — Primary spectroscopic galaxy survey analyzed in this work.
 - **WiZ-COLA** (`entities/wiz-cola`, candidate) — Mock galaxy catalog suite built with COmoving Lagrangian Acceleration simulations.
 - [Planck Collaboration](../entities/planck.md) — CMB temperature dataset and best-fit cosmology compared against WiggleZ distance measurements.
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — SDSS-II LRG and SDSS-III BOSS surveys referenced as prior BAO reconstruction benchmarks.
-- **6dF Galaxy Survey (6dFGS)** (`entities/6dfgs`, candidate) — Low-redshift BAO survey included in joint cosmological parameter fits.
+- [6dF Galaxy Survey (6dFGS)](../entities/6dfgs.md) — Low-redshift BAO survey included in joint cosmological parameter fits.
 - [WMAP9](../entities/wmap.md) — CMB polarization dataset and fiducial cosmology reference.
 
 ## Concepts Covered

@@ -85,7 +85,7 @@ Applied to $10,400\,\mathrm{deg}^2$ of [SDSS](../entities/sdss.md) DR8 photometr
 ## Data, Mocks & Tools Used
 
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR8 photometric galaxy catalog ($10,400\,\mathrm{deg}^2$, $56.5\times 10^6$ galaxies at $i < 21.0$, `CMODEL_MAG` and `MODEL_MAG` in $u,g,r,i,z$, SFD extinction-corrected) and DR9 spectroscopic catalog ($>1.3\times 10^6$ spectra including $>500,000$ BOSS CMASS LRGs; $\sim 20\%$ used for training and $\sim 80\%$ for photo-$z$ validation).[^raw]
-- [redMaPPer](../entities/redmapper.md) — Cluster-finding algorithm developed and validated in this work, parallelized via **Mangle** (`entities/mangle`, candidate) pixelization with $1.5^\circ$ overlap borders.[^raw]
+- [redMaPPer](../entities/redmapper.md) — Cluster-finding algorithm developed and validated in this work, parallelized via [Mangle](../entities/mangle.md) pixelization with $1.5^\circ$ overlap borders.[^raw]
 - **Tycho-2 / Yale Bright Star / NGC Catalogs** (`entities/tycho-yale-ngc`, candidate) — Used to construct the BOSS-based bright-star and bright-galaxy mask, removing an additional $36\,\mathrm{deg}^2$ around 70 bright stars and 63 $V < 10$ NGC galaxies.[^raw]
 
 ## Entities Mentioned

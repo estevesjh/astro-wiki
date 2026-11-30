@@ -76,25 +76,25 @@ Finally, the author tests two major methodological biases: optical cluster selec
 ## Data, Mocks & Tools Used
 
 - **ESO 3.6 m Telescope / EFOSC2** (`entities/eso-3-6m`, candidate) — $B, V, R, I$ imaging of `cl0048-2942`, `cl2245-3954`, and `cl2249-3958` with the Loral \#40 CCD.[^raw]
-- **VLT / FORS1 & FORS2** (`entities/vlt`, candidate) — Spectroscopic follow-up yielding redshifts for cluster membership confirmation.[^raw]
+- [VLT / FORS1 & FORS2](../entities/vlt.md) — Spectroscopic follow-up yielding redshifts for cluster membership confirmation.[^raw]
 - **ESO Imaging Survey (EIS)** (`entities/eis`, candidate) — Parent optical survey from which the three $z \sim 0.7$ cluster candidates were selected and into which red-only realizations were re-inserted.[^raw]
 - **Hubble Deep Field South (HDF-S)** (`entities/hdf-s`, candidate) — Primary $0.5\text{ deg}^2$ control field observed with the Big Throughput Camera on the CTIO Blanco 4 m telescope.[^raw]
 - **Deep Lens Survey (DLS)** (`entities/dls`, candidate) — Secondary $0.34\text{ deg}^2$ control field (F11-22) observed with the Mosaic camera on the KPNO 4 m telescope.[^raw]
 - **Selected Area 57 (SA57)** (`entities/sa57`, candidate) — Secondary $0.18\text{ deg}^2$ $R$-band control field observed with the UH8k camera at CFHT.[^raw]
 - [SExtractor](../entities/sextractor.md) — Source detection in double-image mode ($I$-band detection) and star/galaxy separation (`Class_Star`).[^raw]
-- **IRAF** (`entities/iraf`, candidate) — Bias subtraction, flat-fielding, fringing correction, and image combination (`imcombine`).[^raw]
+- [IRAF](../entities/iraf.md) — Bias subtraction, flat-fielding, fringing correction, and image combination (`imcombine`).[^raw]
 - **MIDAS** (`entities/midas`, candidate) — Cosmic-ray flagging (`FILTER/COSMIC`) and filter response curves for K-corrections.[^raw]
 
 ## Entities Mentioned
 
 - **ESO 3.6 m Telescope** (`entities/eso-3-6m`, candidate) — Primary imaging facility for the three cluster fields.[^raw]
-- **VLT** (`entities/vlt`, candidate) — Spectroscopic confirmation facility using FORS1 and FORS2.[^raw]
+- [VLT](../entities/vlt.md) — Spectroscopic confirmation facility using FORS1 and FORS2.[^raw]
 - **ESO Imaging Survey (EIS)** (`entities/eis`, candidate) — Optical parent survey for cluster selection and completeness simulations.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — Referenced for morphological studies of `cl 0939+4713` and high-$z$ cluster galaxies.[^raw]
 - **Hubble Deep Field South (HDF-S)** (`entities/hdf-s`, candidate) — Primary background control field.[^raw]
 - **Deep Lens Survey (DLS)** (`entities/dls`, candidate) — Secondary background control field (F11-22).[^raw]
 - [SExtractor](../entities/sextractor.md) — Photometric cataloguing and star/galaxy classification software.[^raw]
-- **IRAF** (`entities/iraf`, candidate) — Optical image reduction and combination software.[^raw]
+- [IRAF](../entities/iraf.md) — Optical image reduction and combination software.[^raw]
 - **MIDAS** (`entities/midas`, candidate) — Cosmic-ray rejection and filter transmission environment.[^raw]
 
 ## Concepts Covered

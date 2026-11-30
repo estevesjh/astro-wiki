@@ -78,7 +78,7 @@ To break the $\Omega_{\rm m}$–$\sigma_8$ degeneracy inherent to cosmic shear a
 - [Dark Energy Survey (DES)](../entities/des.md) / [DES Year 3](../entities/des-y3.md) — KiDS-excised DES Y3 cosmic shear data vector (excluding $8\%$ overlap) with $\Lambda$CDM-optimised scale cuts.[^raw]
 - [Dark Energy Spectroscopic Instrument (DESI)](../entities/desi.md) — DESI Y1 BAO likelihood across bright galaxies, LRGs, ELGs, QSOs, and Lyman-$\alpha$ forest ($0.1 < z < 4.16$).[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) / [BOSS / eBOSS](../entities/boss.md) — SDSS DR7, BOSS DR12, and eBOSS DR16 BAO + RSD likelihoods.[^raw]
-- **Pantheon+** (`entities/pantheon-plus`, candidate) — 1701 light curves of 1550 SN Ia over $0.001 < z < 2.26$.[^raw]
+- [Pantheon+](../entities/pantheon-plus.md) — 1701 light curves of 1550 SN Ia over $0.001 < z < 2.26$.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — Compressed *Planck* 2018 likelihood ($\ell < 30$ Gaussian + `plik-lite` TTTEEE for $\ell > 30$) with a $\tau$ prior.[^raw]
 - [BPZ](../entities/bpz.md) and [lensfit](../entities/lensfit.md) — Photometric redshift estimation and galaxy shape measurement.[^raw]
 - [CosmoSIS](../entities/cosmosis.md), [CAMB](../entities/camb.md), **CosmoPipe** (`entities/cosmopipe`, candidate), [Nautilus](../entities/nautilus.md), **CosmoPower** (`entities/cosmopower`, candidate), and [ChainConsumer](../entities/chainconsumer.md) — Cosmological likelihood, Boltzmann, sampling, emulator, and plotting pipeline tools.[^raw]
@@ -91,7 +91,7 @@ To break the $\Omega_{\rm m}$–$\sigma_8$ degeneracy inherent to cosmic shear a
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), [Euclid Mission](../entities/euclid.md), [Nancy Grace Roman Space Telescope](../entities/roman.md), and **Chinese Space Station Telescope (CSST)** (`entities/csst`, candidate) — Upcoming Stage-IV weak lensing surveys.[^raw]
 - [Dark Energy Spectroscopic Instrument (DESI)](../entities/desi.md) — DESI Y1 BAO dataset.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) / [BOSS / eBOSS](../entities/boss.md) — BAO and RSD datasets.[^raw]
-- **Pantheon+** (`entities/pantheon-plus`, candidate) — SN Ia compilation.[^raw]
+- [Pantheon+](../entities/pantheon-plus.md) — SN Ia compilation.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — CMB reference dataset.[^raw]
 
 ## Concepts Covered

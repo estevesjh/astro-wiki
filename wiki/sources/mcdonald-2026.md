@@ -83,7 +83,7 @@ A central focus of the study is quantifying contamination from X-ray emission of
 - [HSC](../entities/hsc.md) — Weak-lensing survey referenced in `LS8` consistency tests.[^raw]
 - [KiDS](../entities/kids.md) — Weak-lensing survey (KiDS-1000) referenced in `LS8` consistency tests.[^raw]
 - [Euclid](../entities/euclid.md) — Stage-IV survey highlighted for future X-ray–cosmic-shear joint analyses with eROSITA.[^raw]
-- [BAHAMAS](../entities/bahamas.md) and **FABLE** (`entities/fable`, candidate) — Earlier hydrodynamical simulation suites calibrated on cluster gas fractions.[^raw]
+- [BAHAMAS](../entities/bahamas.md) and [FABLE](../entities/fable.md) — Earlier hydrodynamical simulation suites calibrated on cluster gas fractions.[^raw]
 
 ## Concepts Covered
 

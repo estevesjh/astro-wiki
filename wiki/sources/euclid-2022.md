@@ -75,7 +75,7 @@ The resulting `RSD_2021A` schedule achieves an EWS footprint of $14\,514\,\mathr
 - [Planck Collaboration / CMB](../entities/planck.md) — CMB observations cited for spatial flatness and cosmological context, and contrasted as a single-scanning all-sky mission.[^raw]
 - [Dark Energy Task Force (DETF)](../entities/detf.md) — Source of the dark energy Figure of Merit (FoM) definition (`Albrecht06`).[^raw]
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Complementary ground-based survey for photometric redshifts.[^raw]
-- **Herschel** (`entities/herschel`, candidate) — Contrasted as a typical pointed observatory mission.[^raw]
+- [Herschel](../entities/herschel.md) — Contrasted as a typical pointed observatory mission.[^raw]
 - [Gaia](../entities/gaia.md) — Contrasted as an all-sky mission with a single scanning strategy.[^raw]
 
 ## Concepts Covered

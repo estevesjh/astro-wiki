@@ -84,7 +84,7 @@ The intracluster medium (ICM) is modeled via a Markov chain Monte Carlo (MCMC) f
 - [ROSAT](../entities/rosat.md) — Prior X-ray/SZE sample comparison (18-cluster and 5-cluster studies).
 - [XMM-Newton](../entities/xmm-newton.md) — Prior CL0016+1609 distance measurement comparison.
 - **BeppoSAX** (`entities/bepposax`, candidate) — Reference envelope for composite radial temperature profiles.
-- **ASCA** (`entities/asca`, candidate) — Prior X-ray spectroscopy in literature comparison.
+- [ASCA](../entities/asca.md) — Prior X-ray spectroscopy in literature comparison.
 - **Ryle Telescope** (`entities/ryle-telescope`, candidate) — Prior SZE interferometric comparison.
 
 ## Concepts Covered

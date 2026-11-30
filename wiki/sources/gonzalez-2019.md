@@ -76,7 +76,7 @@ Using [Spitzer](../entities/spitzer.md)/IRAC follow-up imaging alongside spectro
 - [Spitzer](../entities/spitzer.md) — IRAC follow-up imaging used to measure photometric redshifts and cluster richnesses.[^raw]
 - **CARMA** (`entities/carma`, candidate) — Millimeter-wave Sunyaev–Zel'dovich observations used to measure cluster masses and calibrate the mass–richness relation.[^raw]
 - [DES](../entities/des.md) — Optical imaging used alongside Spitzer to characterize WISE–SuperCOSMOS candidates.[^raw]
-- [HST](../entities/hst.md), **Keck Observatory** (`entities/keck`, candidate), **Gemini Observatory** (`entities/gemini`, candidate), and **Gran Telescopio Canarias (GTC)** (`entities/gtc`, candidate) — Follow-up imaging and spectroscopic observations.[^raw]
+- [HST](../entities/hst.md), [Keck Observatory](../entities/keck.md), **Gemini Observatory** (`entities/gemini`, candidate), and **Gran Telescopio Canarias (GTC)** (`entities/gtc`, candidate) — Follow-up imaging and spectroscopic observations.[^raw]
 - [Millennium Simulation](../entities/millennium.md) and **hmf** (`entities/hmf`, candidate) — Simulation databases and halo mass function calculations used in contextualizing high-$z$ massive cluster abundance.[^raw]
 
 ## Entities Mentioned

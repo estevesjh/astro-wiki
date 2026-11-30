@@ -64,7 +64,7 @@ In a flat $\Lambda$CDM model, the fiducial blind analysis yields $S_8 \equiv \si
 - [VIKING](../entities/viking.md) — Near-infrared $ZYJHK_{\rm s}$ imaging combined with KiDS over $341.3~\mathrm{deg}^2$ of unmasked overlap.[^raw]
 - **GAaP** (`entities/gaap`, candidate) — Gaussian Aperture and PSF forced matched-aperture photometry method used to extract 5-band VIKING NIR fluxes.[^raw]
 - [BPZ](../entities/bpz.md) — Bayesian Photometric Redshift code (v1.99.3) used with an improved redshift prior to estimate 9-band photo-$z$.[^raw]
-- [SDSS](../entities/sdss.md), [GAMA](../entities/gama.md), [2dFLenS](../entities/2dflens.md), **WiggleZ** (`entities/wigglez`, candidate) — Wide-area spectroscopic surveys used for clustering-redshift calibration (CC and OQE).[^raw]
+- [SDSS](../entities/sdss.md), [GAMA](../entities/gama.md), [2dFLenS](../entities/2dflens.md), [WiggleZ](../entities/wigglez.md) — Wide-area spectroscopic surveys used for clustering-redshift calibration (CC and OQE).[^raw]
 - [zCOSMOS](../entities/zcosmos.md), [DEEP2](../entities/deep2.md), **VVDS** (`entities/vvds`, candidate), **CDFS** (`entities/cdfs`, candidate) — Deep spectroscopic surveys used for weighted direct (DIR) and small-scale cross-correlation (CC) photo-$z$ calibration.[^raw]
 - [CLASS](../entities/class.md), **MontePython** (`entities/montepython`, candidate), [getdist](../entities/getdist.md) — Boltzmann solver, MCMC sampler, and posterior analysis tools used for cosmological inference.[^raw]
 
@@ -80,7 +80,7 @@ In a flat $\Lambda$CDM model, the fiducial blind analysis yields $S_8 \equiv \si
 - [GAMA](../entities/gama.md) — Galaxy and Mass Assembly survey (including GAMA-G15Deep).
 - [BPZ](../entities/bpz.md) — Bayesian Photometric Redshift estimation code.
 - [2dFLenS](../entities/2dflens.md) — 2-degree Field Lensing Survey.
-- **WiggleZ** (`entities/wigglez`, candidate) — WiggleZ Dark Energy Survey.
+- [WiggleZ](../entities/wigglez.md) — WiggleZ Dark Energy Survey.
 - [zCOSMOS](../entities/zcosmos.md) — Deep spectroscopic survey in the COSMOS field.
 - [DEEP2](../entities/deep2.md) — Deep Extragalactic Evolutionary Probe 2 redshift survey.
 - **VVDS** (`entities/vvds`, candidate) — VIMOS VLT Deep Survey.

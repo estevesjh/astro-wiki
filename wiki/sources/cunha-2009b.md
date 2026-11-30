@@ -87,7 +87,7 @@ Even with completely flat (uninformative) external priors on all 16 cluster nuis
 - [MaxBCG](../entities/maxbcg.md) — Cited for optical richness-mass scatter calibration ($\sigma_{\ln M} \sim 0.45$).
 - [eROSITA](../entities/erosita.md) — Noted as an upcoming X-ray survey capable of cross-calibration with optical surveys.
 - **Joint Dark Energy Mission (JDEM)** (`entities/jdem`, candidate) — Target space mission defining the "pre-JDEM" (circa 2016) ground-based baseline.
-- **Blanco Cosmology Survey (BCS)** (`entities/bcs`, candidate) — Mentioned for SPT optical photo-$z$ follow-up.
+- [Blanco Cosmology Survey (BCS)](../entities/bcs.md) — Mentioned for SPT optical photo-$z$ follow-up.
 - [Magellan Telescope](../entities/magellan.md) — Mentioned for SPT optical photo-$z$ follow-up.
 
 ## Concepts Covered

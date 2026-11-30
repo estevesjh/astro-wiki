@@ -96,7 +96,7 @@ In addition, the authors identify a fundamental mismatch in how AGN activity is 
 
 ## Concepts Covered
 
-- **AGN Feedback** (`concepts/agn-feedback`, candidate) — central physical mechanism regulating quenching and hot-gas expulsion in massive halos
+- [AGN Feedback](../concepts/agn-feedback.md) — central physical mechanism regulating quenching and hot-gas expulsion in massive halos
 - **Hot Gas Mass Fraction** (`concepts/hot-gas-mass-fraction`, candidate) — $f_{\mathrm{gas}}$--$M_{\mathrm{h}}$ relation in galaxy groups and clusters from X-ray and kSZ observations
 - **Stellar-to-Halo Mass Relation** (`concepts/stellar-to-halo-mass-relation`, candidate) — $M_{\mathrm{cent}}/M_{\mathrm{h}}$ vs. $M_{\mathrm{h}}$ diagnostic of baryon-to-star conversion efficiency
 - **Star-Forming Main Sequence** (`concepts/star-forming-main-sequence`, candidate) — $\mathrm{SFR}$--$M_\star$ reference plane separating SB, MS, GV, and RS populations

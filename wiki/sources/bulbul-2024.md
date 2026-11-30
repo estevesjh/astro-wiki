@@ -67,7 +67,7 @@ To support precision [cluster cosmology](../concepts/cluster-cosmology.md), the 
 - [SRG/eROSITA](../entities/erosita.md) — First All-Sky Survey (eRASS1) $0.2\text{--}2.3\ \mathrm{keV}$ event data, images, and exposure maps ($3.6 \times 3.6\ \mathrm{deg}^2$ tiles, $4\arcsec$ pixels)[^raw]
 - [eSASS](../entities/esass.md) — Standard eROSITA Science Analysis Software System (`eSASSusers_211214_0_4`), including `ermldet` PSF-convolved $\beta$-model fitting[^raw]
 - [DECaLS](../entities/decals.md) — Dark Energy Camera Legacy Survey component of DESI Legacy Survey DR9/DR10 used for optical confirmation[^raw]
-- **BASS** (`entities/bass`, candidate) and **MzLS** (`entities/mzls`, candidate) — Northern optical imaging components of the DESI Legacy Surveys[^raw]
+- [BASS](../entities/bass.md) and [MzLS](../entities/mzls.md) — Northern optical imaging components of the DESI Legacy Surveys[^raw]
 - **Astropy**, **SciPy**, **NumPy**, **Matplotlib** — Python packages used for analysis and plotting[^raw]
 
 ## Entities Mentioned

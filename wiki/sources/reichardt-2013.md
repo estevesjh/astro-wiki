@@ -59,7 +59,7 @@ The authors characterize the SPT selection function using simulations and combin
 - [ROSAT](../entities/rosat.md) — Bright and faint source catalogs providing X-ray counterparts and flux estimates for 45 SPT clusters.[^raw]
 - [Chandra X-ray Observatory](../entities/chandra.md) and [XMM-Newton](../entities/xmm-newton.md) — X-ray observations (ACIS and EPIC) used in mass calibration and follow-up programs.[^raw]
 - [Spitzer Space Telescope](../entities/spitzer.md) — IRAC near-infrared imaging for high-redshift cluster confirmation.[^raw]
-- **Blanco 4 m Telescope** (`entities/blanco`, candidate), [Magellan Telescopes](../entities/magellan.md), **Gemini-South** (`entities/gemini-south`, candidate), **VLT** (`entities/vlt`, candidate), and **Swope Telescope** (`entities/swope`, candidate) — Optical and NIR imaging (MOSAIC, NEWFIRM, IMACS, CCD) and spectroscopy (GMOS, LDSS3, VLT) for cluster confirmation and redshifts.[^raw]
+- **Blanco 4 m Telescope** (`entities/blanco`, candidate), [Magellan Telescopes](../entities/magellan.md), **Gemini-South** (`entities/gemini-south`, candidate), [VLT](../entities/vlt.md), and **Swope Telescope** (`entities/swope`, candidate) — Optical and NIR imaging (MOSAIC, NEWFIRM, IMACS, CCD) and spectroscopy (GMOS, LDSS3, VLT) for cluster confirmation and redshifts.[^raw]
 
 ## Entities Mentioned
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Primary survey instrument and $720\,\mathrm{deg}^2$ ($2500\,\mathrm{deg}^2$ full) millimeter-wave cluster catalog source.

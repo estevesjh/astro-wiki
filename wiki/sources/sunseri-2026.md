@@ -80,7 +80,7 @@ The joint kSZ+GGL fit constrains the baryon density profile across comoving scal
 - [Illustris](../entities/illustris.md) — Hydrodynamical simulation benchmark for $\Delta\Sigma$ baryonic suppression.[^raw]
 - [IllustrisTNG](../entities/illustristng.md) — TNG-300 hydrodynamical simulation benchmark for gas density profiles and $\Delta\Sigma$ suppression.[^raw]
 - **glasz** (`entities/glasz`, candidate) — Publicly released joint kSZ+GGL analytic halo-model code developed in this work.[^raw]
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — `pyccl` backend used by `glasz`.[^raw]
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — `pyccl` backend used by `glasz`.[^raw]
 - **Mop-c-GT** (`entities/mop-c-gt`, candidate) — Modelling package upon which `glasz` is built.[^raw]
 
 ## Entities Mentioned
@@ -99,7 +99,7 @@ The joint kSZ+GGL fit constrains the baryon density profile across comoving scal
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Upcoming weak-lensing survey.
 - [Roman Space Telescope](../entities/roman.md) — Upcoming weak-lensing survey.
 - **glasz** (`entities/glasz`, candidate) — Public joint kSZ+GGL modelling code.
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — Cosmology library (`pyccl`).
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — Cosmology library (`pyccl`).
 - **Mop-c-GT** (`entities/mop-c-gt`, candidate) — SZ profile modelling package.
 
 ## Concepts Covered

@@ -69,7 +69,7 @@ To independently validate the SOM redshift distributions, the authors perform a 
 - [GAMA](../entities/gama.md) — GAMA-DR3 wide-area spectroscopy for low-$z$ CZ and G15Deep spectroscopy for SOM calibration.[^raw]
 - [SDSS](../entities/sdss.md) / [BOSS](../entities/boss.md) — SDSS-DR12 BOSS spectroscopy used for wide-area CZ calibration (excluding SDSS-MGS and SDSS-QSO).[^raw]
 - [2dFLenS](../entities/2dflens.md) — Wide-area Southern Hemisphere spectroscopy for CZ calibration.[^raw]
-- **WiggleZ** (`entities/wigglez`, candidate) — Wide-area spectroscopy for CZ calibration.[^raw]
+- [WiggleZ](../entities/wigglez.md) — Wide-area spectroscopy for CZ calibration.[^raw]
 - **VVDS-Deep** (`entities/vvds-deep`, candidate), [DEEP2](../entities/deep2.md), and **CDFS** (`entities/cdfs`, candidate) — Deep spectroscopic samples for SOM colour calibration and high-$z$ CZ calibration.[^raw]
 - **MICE** (`entities/mice`, candidate) — Mock galaxy catalogues (100 lines of sight, $z < 1.4$) used to validate SOM and CZ biases and estimate inter-bin error covariances.[^raw]
 
@@ -79,7 +79,7 @@ To independently validate the SOM redshift distributions, the authors perform a 
 - [HSC](../entities/hsc.md) — Stage-III weak lensing survey comparison.
 - [Euclid](../entities/euclid.md), [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md), and [Nancy Grace Roman Space Telescope (RST)](../entities/roman.md) — Stage-IV weak lensing surveys setting future $\sigma_{\langle z \rangle}$ requirements.
 - [Planck](../entities/planck.md) — CMB reference for cosmological parameter tension context.
-- [DESI](../entities/desi.md), [4MOST](../entities/4most.md), **WEAVE** (`entities/weave`, candidate), **PFS** (`entities/pfs`, candidate), **C3R2** (`entities/c3r2`, candidate), **PAUS** (`entities/paus`, candidate), **J-PAS** (`entities/j-pas`, candidate) — Ongoing/upcoming spectroscopic and narrow-band calibration surveys discussed for future work.
+- [DESI](../entities/desi.md), [4MOST](../entities/4most.md), **WEAVE** (`entities/weave`, candidate), [PFS](../entities/pfs.md), **C3R2** (`entities/c3r2`, candidate), **PAUS** (`entities/paus`, candidate), **J-PAS** (`entities/j-pas`, candidate) — Ongoing/upcoming spectroscopic and narrow-band calibration surveys discussed for future work.
 
 ## Concepts Covered
 - [Photometric Redshifts](../concepts/photometric-redshifts.md) — Individual $z_\mathrm{B}$ estimation via template fitting and ensemble $n(z)$ calibration via empirical/ML re-weighting.

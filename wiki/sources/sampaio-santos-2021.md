@@ -73,7 +73,7 @@ Despite this tension in radial slope between observations and simulations, both 
 - [Dark Energy Camera (DECam)](../entities/decam.md) — Wide-field camera on the 4-meter Blanco telescope used for DES imaging ($526\arcsec = 2000\text{ pixels}$ bright-star exclusion).[^raw]
 - [redMaPPer](../entities/redmapper.md) — Optical cluster finder defining cluster centers, richness $\lambda$, and 3859 random points.[^raw]
 - [IllustrisTNG](../entities/illustristng.md) — Hydrodynamic galaxy formation simulation (specifically TNG300) used to compare diffuse stellar mass and total matter profiles and scaling relations.[^raw]
-- **SWarp** (`entities/swarp`, candidate) — Coaddition software used to stack single-epoch $r$-band images with internal sky subtraction disabled.[^raw]
+- [SWarp](../entities/swarp.md) — Coaddition software used to stack single-epoch $r$-band images with internal sky subtraction disabled.[^raw]
 - **kmeans_radec** (`entities/kmeans-radec`, candidate) — K-means clustering tool used to partition the sky footprint into 40 equal-area jackknife/background regions.[^raw]
 
 ## Entities Mentioned

@@ -71,7 +71,7 @@ Using the baryonification framework, the joint fit to eROSITA gas mass fractions
 - [eROSITA](../entities/erosita.md) — eRASS1 X-ray cluster catalogue ($2,500$ clusters at $z < 0.2$ across four $M_{500}$–$z$ bins) for gas mass fractions.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) and [HSC](../entities/hsc.md) — HSC–XXL survey ($\sim 100$ clusters at $0 < z < 1$) providing weak-lensing-calibrated X-ray gas mass fractions.[^raw]
 - [FLAMINGO](../entities/flamingo.md) and [BAHAMAS](../entities/bahamas.md) — Hydrodynamical simulation suites used for velocity reconstruction validation ($r_{v,\mathrm{bias}}$) and feedback model comparison.[^raw]
-- [AbacusSummit](../entities/abacussummit.md), [SIMBA](../entities/simba.md), **FABLE** (`entities/fable`, candidate), and **XFABLE** (`entities/xfable`, candidate) — Simulations used for velocity reconstruction benchmarking and feedback comparison.[^raw]
+- [AbacusSummit](../entities/abacussummit.md), [SIMBA](../entities/simba.md), [FABLE](../entities/fable.md), and **XFABLE** (`entities/xfable`, candidate) — Simulations used for velocity reconstruction benchmarking and feedback comparison.[^raw]
 - [COSMOSIS](../entities/cosmosis.md) and [HMCode](../entities/hmcode.md) — Cosmic shear data vector and non-linear matter power spectrum modelling for the [LSST DESC](../entities/lsst-desc.md) Year 1 forecast.[^raw]
 
 ## Entities Mentioned

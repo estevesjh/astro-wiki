@@ -29,7 +29,7 @@ Dark matter subhaloes in $N$-body simulations frequently disappear prematurely f
 
 To recover these lost structures, the author introduces a flexible, halo-finder-independent post-processing algorithm implemented in [SPARTA](../entities/sparta.md) that tracks all particles belonging to subhaloes over time, computes subhalo positions, velocities, and tracer masses directly from tracked particles without relying on gravitational unbinding, and progressively removes stripped matter.[^raw] When a subhalo is dropped by the halo finder, the algorithm continues following it as a "ghost" until fewer than $10$ particles remain within $R_{\rm 200m}$ or its centre overlaps the host centre for a significant fraction of a dynamical time, integrating the resulting ghosts back into public **MORIA** (`entities/moria`, candidate) catalogues and merger trees.[^raw]
 
-Applied to seven [WMAP](../entities/wmap.md) $\Lambda$CDM simulations from the **Erebos** (`entities/erebos`, candidate) suite, restoring ghost subhaloes substantially alters fundamental large-scale structure predictions.[^raw] Including ghosts increases the subhalo mass function by roughly $40$–$50\%$ and boosts the halo auto-correlation function by up to a factor of two at megaparsec scales (and $\approx 75\%$ when selecting by stellar mass), reducing the need for ad-hoc orphan galaxy models.[^raw]
+Applied to seven [WMAP](../entities/wmap.md) $\Lambda$CDM simulations from the [Erebos](../entities/erebos.md) suite, restoring ghost subhaloes substantially alters fundamental large-scale structure predictions.[^raw] Including ghosts increases the subhalo mass function by roughly $40$–$50\%$ and boosts the halo auto-correlation function by up to a factor of two at megaparsec scales (and $\approx 75\%$ when selecting by stellar mass), reducing the need for ad-hoc orphan galaxy models.[^raw]
 
 ## Key Claims & Measurements
 
@@ -71,12 +71,12 @@ Applied to seven [WMAP](../entities/wmap.md) $\Lambda$CDM simulations from the *
 
 ## Data, Mocks & Tools Used
 
-- **Erebos** (`entities/erebos`, candidate) — Seven dissipationless $N$-body simulations ($1024^3$ particles each, box sizes $31.25$ to $2000\ h^{-1}\,\mathrm{Mpc}$, mass resolutions $2.1 \times 10^6$ to $5.6 \times 10^{11}\ h^{-1} M_\odot$, force resolutions $0.25$ to $65\ h^{-1}\,\mathrm{kpc}$) in a [WMAP](../entities/wmap.md) $\Lambda$CDM cosmology, plus a $256^3$-particle, $62.5\ h^{-1}\,\mathrm{Mpc}$ test box.[^raw]
-- [GADGET-2](../entities/gadget-2.md) — $N$-body code used to run the **Erebos** (`entities/erebos`, candidate) simulations.[^raw]
+- [Erebos](../entities/erebos.md) — Seven dissipationless $N$-body simulations ($1024^3$ particles each, box sizes $31.25$ to $2000\ h^{-1}\,\mathrm{Mpc}$, mass resolutions $2.1 \times 10^6$ to $5.6 \times 10^{11}\ h^{-1} M_\odot$, force resolutions $0.25$ to $65\ h^{-1}\,\mathrm{kpc}$) in a [WMAP](../entities/wmap.md) $\Lambda$CDM cosmology, plus a $256^3$-particle, $62.5\ h^{-1}\,\mathrm{Mpc}$ test box.[^raw]
+- [GADGET-2](../entities/gadget-2.md) — $N$-body code used to run the [Erebos](../entities/erebos.md) simulations.[^raw]
 - [2LPTic](../entities/2lptic.md) & [CAMB](../entities/camb.md) — Initial-condition generator and linear power spectrum solver.[^raw]
 - [Rockstar](../entities/rockstar.md) & [Consistent Trees](../entities/consistent-trees.md) — Phase-space friends-of-friends halo finder and merger tree builder used as the benchmark catalogue.[^raw]
 - [SPARTA](../entities/sparta.md) & **MORIA** (`entities/moria`, candidate) — Particle-tracking post-processing framework and HDF5/ASCII catalogue recombination tool implementing the ghost-tracking algorithm.[^raw]
-- **CorrFunc** (`entities/corrfunc`, candidate) — Used to compute halo auto-correlation functions.[^raw]
+- [CorrFunc](../entities/corrfunc.md) — Used to compute halo auto-correlation functions.[^raw]
 - **UniverseMachine** (`entities/universemachine`, candidate) — Provides the stellar mass–halo mass relation used to translate peak $M_{\rm vir}$ to stellar mass.[^raw]
 - [Colossus](../entities/colossus.md) — Python cosmology toolkit used in the analysis.[^raw]
 
@@ -86,7 +86,7 @@ Applied to seven [WMAP](../entities/wmap.md) $\Lambda$CDM simulations from the *
 - [SUBFIND](../entities/subfind.md) — Subhalo finder discussed in comparison regarding resolution-independent subhalo mass functions.
 - **HBT+** (`entities/hbt-plus`, candidate) — Particle-tracking halo finder discussed for comparison (including particle reintegration).
 - **GADGET-4** (`entities/gadget-4`, candidate) — Mentioned for its combined SubFind-HBT implementation.
-- **Erebos** (`entities/erebos`, candidate) — Dissipationless $N$-body simulation suite analysed in this work.
+- [Erebos](../entities/erebos.md) — Dissipationless $N$-body simulation suite analysed in this work.
 - [Bolshoi](../entities/bolshoi.md) — Simulation sharing the same [WMAP](../entities/wmap.md) $\Lambda$CDM cosmology.
 - [WMAP](../entities/wmap.md) — Source of the fiducial cosmological parameters ($\Omega_{\rm m} = 0.27$, $\Omega_{\rm b} = 0.0469$, $h = 0.7$, $\sigma_8 = 0.82$, $n_{\rm s} = 0.95$).
 - [CAMB](../entities/camb.md) — Boltzmann solver used for initial power spectra.
@@ -96,7 +96,7 @@ Applied to seven [WMAP](../entities/wmap.md) $\Lambda$CDM simulations from the *
 - [Consistent Trees](../entities/consistent-trees.md) — Merger tree code paired with [Rockstar](../entities/rockstar.md).
 - [GADGET-2](../entities/gadget-2.md) — $N$-body simulation code.
 - [2LPTic](../entities/2lptic.md) — Second-order Lagrangian perturbation theory initial-condition code.
-- **CorrFunc** (`entities/corrfunc`, candidate) — Correlation function code.
+- [CorrFunc](../entities/corrfunc.md) — Correlation function code.
 - **UniverseMachine** (`entities/universemachine`, candidate) — Empirical galaxy–halo connection framework.
 
 ## Concepts Covered

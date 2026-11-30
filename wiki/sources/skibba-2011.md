@@ -78,14 +78,14 @@ Instead, the SDSS data are consistent with $\mathcal{H}_2$, demonstrating that t
 
 ## Data, Mocks & Tools Used
 
-- [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR4 Main Galaxy Sample ($m_r < 17.77$, $0.01 \leq z \leq 0.20$, $\mathcal{C}_z > 0.7$) via the **New York University Value-Added Galaxy Catalog (NYU-VAGC)** (`entities/nyu-vagc`, candidate) and the **Yang et al. (2007) SDSS Group Catalog** (`entities/yang-2007-sdss-groups`, candidate).[^raw]
+- [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — DR4 Main Galaxy Sample ($m_r < 17.77$, $0.01 \leq z \leq 0.20$, $\mathcal{C}_z > 0.7$) via the [New York University Value-Added Galaxy Catalog (NYU-VAGC)](../entities/nyu-vagc.md) and the **Yang et al. (2007) SDSS Group Catalog** (`entities/yang-2007-sdss-groups`, candidate).[^raw]
 - **2dF Galaxy Redshift Survey (2dFGRS)** (`entities/2dfgrs`, candidate), **IRAS PSCz** (`entities/iras-pscz`, candidate), and **RC3** (`entities/rc3`, candidate) — supplementary redshifts included in Sample II for galaxies with SDSS photometry.[^raw]
 - Mock galaxy group catalogues constructed to mirror SDSS DR4 survey geometry, redshift completeness, fiber collisions, and interlopers under $\mathcal{H}_0$, $\mathcal{H}_1$, and $\mathcal{H}_2$.[^raw]
 
 ## Entities Mentioned
 
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — primary spectroscopic galaxy survey (DR4).[^raw]
-- **New York University Value-Added Galaxy Catalog (NYU-VAGC)** (`entities/nyu-vagc`, candidate) — value-added galaxy catalogue underlying the group sample.[^raw]
+- [New York University Value-Added Galaxy Catalog (NYU-VAGC)](../entities/nyu-vagc.md) — value-added galaxy catalogue underlying the group sample.[^raw]
 - **Yang et al. (2007) SDSS Group Catalog** (`entities/yang-2007-sdss-groups`, candidate) — halo-based galaxy group catalogue providing group membership and stellar-mass-ranked halo masses.[^raw]
 - **2dF Galaxy Redshift Survey (2dFGRS)** (`entities/2dfgrs`, candidate) — external redshift source for Sample II.[^raw]
 

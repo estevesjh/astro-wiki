@@ -1,20 +1,15 @@
 ---
 type: Entity
 title: "Chandra X-ray Observatory"
-description: "Space-based X-ray observatory used across cluster cosmology and optical surveys for X-ray mass proxies (TX, LX, Mgas, YX), hydrostatic mass calibration, cluster centering benchmarks, and deep AGN identification."
-tags: ["telescope", "x-ray", "cluster-cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:30:02Z }
+description: "Space-based X-ray telescope providing high-angular-resolution imaging and spectroscopy of galaxy clusters, intracluster medium thermodynamics, and X-ray active galactic nuclei."
+tags: ["telescope", "cluster-cosmology"]
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T19:25:42Z }
 sources:
-  - id: "abbott-2020"
-    resource: "../sources/abbott-2020.md"
-    title: "Dark Energy Survey Year 1 Results: Cosmological constraints from cluster abundances and weak lensing"
-    author: "human:abbott-t-m-c"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "abbott-2025"
-    resource: "../sources/abbott-2025.md"
-    title: "Dark energy survey year 3 results: Cosmological constraints from cluster abundances, weak lensing, and galaxy clustering"
-    author: "human:abbott-t-m-c"
-    last_modified: 2025-01-01T00:00:00Z
+  - id: "andrade-santos-2017"
+    resource: "../sources/andrade-santos-2017.md"
+    title: "The Fraction of Cool-core Clusters in X-Ray versus SZ Samples Using Chandra Observations"
+    author: "human:andrade-santos-felipe"
+    last_modified: 2017-01-01T00:00:00Z
   - id: "aymerich-2026"
     resource: "../sources/aymerich-2026.md"
     title: "Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations"
@@ -25,247 +20,200 @@ sources:
     title: "Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey"
     author: "human:benson-b-a"
     last_modified: 2013-01-01T00:00:00Z
-  - id: "bocquet-2015"
-    resource: "../sources/bocquet-2015.md"
-    title: "Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements"
-    author: "human:bocquet-s"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "bocquet-2019"
-    resource: "../sources/bocquet-2019.md"
-    title: "Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope"
-    author: "human:bocquet-s"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "bocquet-2024a"
-    resource: "../sources/bocquet-2024a.md"
-    title: "SPT clusters with DES and HST weak lensing. I. Cluster lensing and Bayesian population modeling of multiwavelength cluster datasets"
-    author: "human:bocquet-s"
+  - id: "calzadilla-2024"
+    resource: "../sources/calzadilla-2024.md"
+    title: "The SPT-Chandra BCG Spectroscopic Survey. I. Evolution of the Entropy Threshold for ICM Cooling and AGN Feedback in Galaxy Clusters over the Last 10 Gyr"
+    author: "human:calzadilla-michael-s"
     last_modified: 2024-01-01T00:00:00Z
-  - id: "bulbul-2019"
-    resource: "../sources/bulbul-2019.md"
-    title: "X-ray Properties of SPT Selected Galaxy Clusters at 0.2<z<1.5 Observed with XMM-Newton"
-    author: "human:esra-bulbul"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2019a"
-    resource: "../sources/costanzi-2019a.md"
-    title: "Methods for cluster cosmology and application to the SDSS in preparation for DES Year 1 release"
-    author: "human:costanzi-m"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "costanzi-2021"
-    resource: "../sources/costanzi-2021.md"
-    title: "Cosmological constraints from DES Y1 cluster abundances and SPT multiwavelength data"
-    author: "human:costanzi-m"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "de-haan-2016"
-    resource: "../sources/de-haan-2016.md"
-    title: "Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey"
-    author: "human:de-haan-t"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "dietrich-2019"
-    resource: "../sources/dietrich-2019.md"
-    title: "Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters"
-    author: "human:dietrich-j-p"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "george-2012"
-    resource: "../sources/george-2012.md"
-    title: "Galaxies in X-ray Groups. II. A Weak Lensing Study of Halo Centering"
-    author: "human:matthew-r-george"
-    last_modified: 2012-01-01T00:00:00Z
-  - id: "giles-2022"
-    resource: "../sources/giles-2022.md"
-    title: "The XMM Cluster Survey analysis of the SDSS DR8 redMaPPer catalogue: implications for scatter, selection bias, and isotropy in cluster scaling relations"
-    author: "human:giles-p-a"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "giles-2026"
-    resource: "../sources/giles-2026.md"
-    title: "A census of Dark Energy Survey Year 3 redMaPPer galaxy clusters in a high exposure eROSITA All Sky Survey region"
-    author: "human:giles-p-a"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "gruen-2019"
-    resource: "../sources/gruen-2019.md"
-    title: "Dark Energy Survey Year 1 results: the effect of intracluster light on photometric redshifts for weak gravitational lensing"
-    author: "human:gruen-d"
-    last_modified: 2019-01-01T00:00:00Z
+  - id: "chiu-2018"
+    resource: "../sources/chiu-2018.md"
+    title: "Baryon content in a sample of 91 galaxy clusters selected by the South Pole Telescope at 0.2 &lt;z &lt; 1.25"
+    author: "human:chiu-i"
+    last_modified: 2018-01-01T00:00:00Z
+  - id: "ehlert-2015"
+    resource: "../sources/ehlert-2015.md"
+    title: "X-ray bright active galactic nuclei in massive galaxy clusters - III. New insights into the triggering mechanisms of cluster AGN"
+    author: "human:ehlert-s"
+    last_modified: 2015-01-01T00:00:00Z
   - id: "hollowood-2019"
     resource: "../sources/hollowood-2019.md"
     title: "Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline"
     author: "human:hollowood-devon-l"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "hopp-2026"
-    resource: "../sources/hopp-2026.md"
-    title: "X-SORTER (X-ray Survey Of meRging clusTErs in Redmapper): X-ray and Spectroscopic Characterization of 12 Optically Selected Galaxy Cluster Merger Candidates"
-    author: "human:hopp-christopher"
-    last_modified: 2026-01-01T00:00:00Z
-  - id: "jeltema-2005"
-    resource: "../sources/jeltema-2005.md"
-    title: "The Evolution of Structure in X-Ray Clusters of Galaxies"
-    author: "human:jeltema-tesla-e"
-    last_modified: 2005-01-01T00:00:00Z
-  - id: "johnston-2007"
-    resource: "../sources/johnston-2007.md"
-    title: "Cross-correlation Weak Lensing of SDSS galaxy Clusters II: Cluster Density Profiles and the Mass--Richness Relation"
-    author: "human:johnston-david-e"
-    last_modified: 2007-01-01T00:00:00Z
-  - id: "kelly-2024"
-    resource: "../sources/kelly-2024.md"
-    title: "Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters"
-    author: "human:kelly-p-m"
-    last_modified: 2024-01-01T00:00:00Z
-  - id: "klein-2019"
-    resource: "../sources/klein-2019.md"
-    title: "A new RASS galaxy cluster catalogue with low contamination extending to z ∼ 1 in the DES overlap region"
-    author: "human:klein-m"
+  - id: "koulouridis-2019"
+    resource: "../sources/koulouridis-2019.md"
+    title: "High density of active galactic nuclei in the outskirts of distant galaxy clusters"
+    author: "human:koulouridis-e"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "lovisari-2017"
-    resource: "../sources/lovisari-2017.md"
-    title: "X-Ray Morphological Analysis of the Planck ESZ Clusters"
-    author: "human:lovisari-lorenzo"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "lsst-2009"
-    resource: "../sources/lsst-2009.md"
-    title: "LSST Science Book, Version 2.0"
-    author: "human:lsst-science-collaboration"
-    last_modified: 2009-01-01T00:00:00Z
-  - id: "melchior-2017"
-    resource: "../sources/melchior-2017.md"
-    title: "Weak-lensing mass calibration of redMaPPer galaxy clusters in Dark Energy Survey Science Verification data"
-    author: "human:melchior-p"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "myles-2021a"
-    resource: "../sources/myles-2021a.md"
-    title: "Spectroscopic quantification of projection effects in the SDSS redMaPPer galaxy cluster catalogue"
-    author: "human:myles-j"
-    last_modified: 2021-01-01T00:00:00Z
-  - id: "palmese-2020"
-    resource: "../sources/palmese-2020.md"
-    title: "Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters"
-    author: "human:palmese-a"
-    last_modified: 2020-01-01T00:00:00Z
-  - id: "pereira-2018"
-    resource: "../sources/pereira-2018.md"
-    title: "Weak-lensing calibration of a stellar mass-based mass proxy for redMaPPer and Voronoi Tessellation clusters in SDSS Stripe 82"
-    author: "human:pereira-maria-e-s"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "pop-2022"
-    resource: "../sources/pop-2022.md"
-    title: "Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations"
-    author: "human:ana-roxana-pop"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "rozo-2009"
-    resource: "../sources/rozo-2009.md"
-    title: "Constraining the Scatter in the Mass-richness Relation of maxBCG Clusters with Weak Lensing and X-ray Data"
-    author: "human:rozo-eduardo"
-    last_modified: 2009-01-01T00:00:00Z
-  - id: "rozo-2014"
-    resource: "../sources/rozo-2014.md"
-    title: "redMaPPer II: X-Ray and SZ Performance Benchmarks for the SDSS Catalog"
-    author: "human:rozo-e"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "rozo-2015a"
-    resource: "../sources/rozo-2015a.md"
-    title: "redMaPPer - III. A detailed comparison of the Planck 2013 and SDSS DR8 redMaPPer cluster catalogues"
-    author: "human:rozo-e"
-    last_modified: 2015-01-01T00:00:00Z
-  - id: "rykoff-2016"
-    resource: "../sources/rykoff-2016.md"
-    title: "The RedMaPPer Galaxy Cluster Catalog From DES Science Verification Data"
-    author: "human:rykoff-e-s"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "schneider-2019"
-    resource: "../sources/schneider-2019.md"
-    title: "Quantifying baryon effects on the matter power spectrum and the weak lensing shear correlation"
-    author: "human:schneider-aurel"
-    last_modified: 2019-01-01T00:00:00Z
-  - id: "schrabback-2018"
-    resource: "../sources/schrabback-2018.md"
-    title: "Cluster mass calibration at high redshift: HST weak lensing analysis of 13 distant galaxy clusters from the South Pole Telescope Sunyaev-Zel'dovich Survey"
-    author: "human:schrabback-t"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "the-2018"
-    resource: "../sources/the-2018.md"
-    title: "The LSST Dark Energy Science Collaboration (DESC) Science Requirements Document"
-    author: "human:the-lsst-dark-energy-science-collaboration"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "von-der-linden-2014b"
-    resource: "../sources/von-der-linden-2014b.md"
-    title: "Robust weak-lensing mass calibration of Planck galaxy clusters"
-    author: "human:von-der-linden-anja"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "weinberg-2013"
-    resource: "../sources/weinberg-2013.md"
-    title: "Observational probes of cosmic acceleration"
-    author: "human:weinberg-david-h"
+  - id: "lagana-2013"
+    resource: "../sources/lagana-2013.md"
+    title: "A comprehensive picture of baryons in groups and clusters of galaxies"
+    author: "human:lagana-t-f"
     last_modified: 2013-01-01T00:00:00Z
-  - id: "wetzell-2022"
-    resource: "../sources/wetzell-2022.md"
-    title: "Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue"
-    author: "human:wetzell-v"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "zhang-2019"
-    resource: "../sources/zhang-2019.md"
-    title: "Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues"
-    author: "human:zhang-y"
+  - id: "lehmer-2016"
+    resource: "../sources/lehmer-2016.md"
+    title: "The Evolution of Normal Galaxy X-Ray Emission through Cosmic History: Constraints from the 6 MS Chandra Deep Field-South"
+    author: "human:lehmer-b-d"
+    last_modified: 2016-01-01T00:00:00Z
+  - id: "mantz-2015"
+    resource: "../sources/mantz-2015.md"
+    title: "Weighing the giants - IV. Cosmology and neutrino mass"
+    author: "human:mantz-adam-b"
+    last_modified: 2015-01-01T00:00:00Z
+  - id: "mantz-2016"
+    resource: "../sources/mantz-2016.md"
+    title: "Weighing the Giants V: Galaxy Cluster Scaling Relations"
+    author: "human:adam-b-mantz"
+    last_modified: 2016-01-01T00:00:00Z
+  - id: "mcdonald-2013"
+    resource: "../sources/mcdonald-2013.md"
+    title: "The Growth of Cool Cores and Evolution of Cooling Properties in a Sample of 83 Galaxy Clusters at 0.3 &lt; z &lt; 1.2 Selected from the SPT-SZ Survey"
+    author: "human:mcdonald-m"
+    last_modified: 2013-01-01T00:00:00Z
+  - id: "mcdonald-2017"
+    resource: "../sources/mcdonald-2017.md"
+    title: "The Remarkable Similarity of Massive Galaxy Clusters from z ∼ 0 to z ∼ 1.9"
+    author: "human:mcdonald-m"
+    last_modified: 2017-01-01T00:00:00Z
+  - id: "mcdonald-2018"
+    resource: "../sources/mcdonald-2018.md"
+    title: "Revisiting the Cooling Flow Problem in Galaxies, Groups, and Clusters of Galaxies"
+    author: "human:mcdonald-m"
+    last_modified: 2018-01-01T00:00:00Z
+  - id: "mcdonald-2019"
+    resource: "../sources/mcdonald-2019.md"
+    title: "Anatomy of a Cooling Flow: The Feedback Response to Pure Cooling in the Core of the Phoenix Cluster"
+    author: "human:mcdonald-m"
     last_modified: 2019-01-01T00:00:00Z
+  - id: "meneghetti-2014"
+    resource: "../sources/meneghetti-2014.md"
+    title: "The MUSIC of CLASH: predictions on the concentration-mass relation"
+    author: "human:m-meneghetti"
+    last_modified: 2014-01-01T00:00:00Z
+  - id: "mirakhor-2018"
+    resource: "../sources/mirakhor-2018.md"
+    title: "Properties of the Intracluster Medium Assuming an Einasto Dark Matter Profile"
+    author: "human:mirakhor-mohammad-s"
+    last_modified: 2018-01-01T00:00:00Z
+  - id: "muhibullah-2025"
+    resource: "../sources/muhibullah-2025.md"
+    title: "The Massive and Distant Clusters of WISE Survey. XII. Exploring X-Ray Active Galactic Nuclei in Dynamically Active Massive Galaxy Clusters at z ∼ 1"
+    author: "human:muhibullah-mustafa"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "rossetti-2016"
+    resource: "../sources/rossetti-2016.md"
+    title: "Measuring the dynamical state of Planck SZ-selected clusters: X-ray peak - BCG offset"
+    author: "human:rossetti-m"
+    last_modified: 2016-01-01T00:00:00Z
+  - id: "rossetti-2017"
+    resource: "../sources/rossetti-2017.md"
+    title: "The cool-core state of Planck SZ-selected clusters versus X-ray-selected samples: evidence for cool-core bias"
+    author: "human:rossetti-m"
+    last_modified: 2017-01-01T00:00:00Z
+  - id: "ruppin-2021"
+    resource: "../sources/ruppin-2021.md"
+    title: "Stability of Cool Cores during Galaxy Cluster Growth: A Joint Chandra/SPT Analysis of 67 Galaxy Clusters along a Common Evolutionary Track Spanning 9 Gyr"
+    author: "human:ruppin-f"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "ruppin-2023"
+    resource: "../sources/ruppin-2023.md"
+    title: "Redshift Evolution of the Feedback-Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra-SPT-ATCA Analysis"
+    author: "human:ruppin-f"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "sereno-2015"
+    resource: "../sources/sereno-2015.md"
+    title: "Comparing Masses in Literature (CoMaLit) - I. Bias and scatter in weak lensing and X-ray mass estimates of clusters"
+    author: "human:mauro-sereno"
+    last_modified: 2015-01-01T00:00:00Z
 ---
 
 # Chandra X-ray Observatory
 
 ## Overview
-The **Chandra X-ray Observatory** (`entities/chandra`) is a space-based X-ray telescope whose pointed and archival observations provide high-resolution measurements of the intracluster medium (ICM) and active galactic nuclei (AGN) across wide-field optical and millimeter surveys.[^hollowood-2019][^lsst-2009] In **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate), Chandra observations supply ICM mass proxies—including gas temperature ($T_X$), X-ray luminosity ($L_X$), gas mass ($M_{\mathrm{gas}}$), integrated X-ray pressure ($Y_X$), and hydrostatic mass estimates—as well as X-ray centroids and emission peaks used to anchor halo centers.[^de-haan-2016][^bocquet-2019][^hollowood-2019][^aymerich-2026]
 
-For optically selected catalogs such as **redMaPPer cluster finder** (`entities/redmapper`, candidate) in **Sloan Digital Sky Survey (SDSS)** (`entities/sdss`, candidate) and the **Dark Energy Survey (DES)** (`entities/des`, candidate), archival Chandra data are processed systematically with the automated **MATCha** (`entities/matcha`, candidate) pipeline alongside **XMM-Newton** (`entities/xmm-newton`, candidate) observations to calibrate **Miscentering** (`concepts/miscentering`, candidate) distributions and X-ray–optical scaling relations.[^hollowood-2019][^zhang-2019][^palmese-2020][^kelly-2024] Chandra ACIS-I instrument responses also serve as the observational forward-modeling standard in hydrodynamical simulation pipelines such as **IllustrisTNG** (`entities/illustristng`, candidate) `Mock-X`.[^pop-2022]
+The **Chandra X-ray Observatory** is an X-ray space observatory extensively used across cluster cosmology and galaxy cluster astrophysics to obtain high-angular-resolution X-ray imaging and spectroscopy of the hot intracluster medium (ICM) and X-ray point sources.[^hollowood-2019][^mcdonald-2019][^rossetti-2016] Its observations are primarily conducted with the ACIS-I and ACIS-S imaging spectrometers—spanning energy bands such as $0.7\text{--}2\ \mathrm{keV}$ and $0.7\text{--}7.0\ \mathrm{keV}$—and, in some follow-up programs, the High Resolution Camera (HRC) Guaranteed Time Observations (GTO).[^muhibullah-2025][^ruppin-2021][^mcdonald-2019][^andrade-santos-2017]
+
+Across the papers compiled in this wiki, Chandra serves as a primary follow-up instrument for Sunyaev-Zel'dovich (SZ), X-ray, optical, and infrared cluster surveys—including [Planck](../entities/planck.md), [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md), [SPTpol](../entities/sptpol.md), [ROSAT](../entities/rosat.md) / [RASS](../entities/rass.md), [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) [redMaPPer](../entities/redmapper.md), and **MaDCoWS** (`entities/madcows`, candidate)—supporting hydrostatic mass estimation, cooling-flow studies, miscentering calibration, and cluster AGN censuses.[^aymerich-2026][^muhibullah-2025][^ruppin-2023][^hollowood-2019][^mantz-2015]
 
 ## Key Facts
-- **Subtype:** telescope[^de-haan-2016]
-- **Domain:** X-ray astrophysics, **Cluster Cosmology** (`concepts/cluster-cosmology`, candidate), **Multiwavelength Calibration** (`concepts/multiwavelength-calibration`, candidate), and AGN surveys[^de-haan-2016][^bocquet-2019][^lsst-2009]
-- **Key Specifications:** Uses ACIS-I and ACIS-S imaging-spectrometer exposures reduced over the $0.3$–$7.9\,\mathrm{keV}$ band (MATCha) and modeled in $0.5$–$10\,\mathrm{keV}$ mock X-ray spectra (ACIS-I response) to measure $T_X$, $L_X$, $M_{\mathrm{gas}}$, $Y_X$, X-ray centroids within $500\,\mathrm{kpc}$, and X-ray emission peaks.[^hollowood-2019][^zhang-2019][^bocquet-2019][^pop-2022]
+
+- **Subtype:** telescope
+- **Domain:** X-ray imaging and spectroscopy of galaxy clusters, galaxy groups, and AGN[^hollowood-2019][^mcdonald-2018][^ehlert-2015]
+- **Instruments & Modes:** ACIS-I and ACIS-S imaging spectroscopy (e.g., $0.7\text{--}2\ \mathrm{keV}$ surface brightness profiles and $0.7\text{--}7.0\ \mathrm{keV}$ imaging/spectroscopy) and HRC GTO observations[^muhibullah-2025][^ruppin-2021][^mcdonald-2019][^andrade-santos-2017]
+- **Major Observing Programs & Datasets:** *Chandra-Planck* Legacy Program / X-ray Visionary Project (XVP), Chandra SPT XVP and Cycle 16 Large Program follow-up, Cycles 12, 15, 18, and 18–20 follow-up, the $\approx 6\ \mathrm{Ms}$ *Chandra* Deep Field-South (CDF-S) survey, $9.1\ \mathrm{Ms}$ of clean follow-up across RASS-selected clusters, and archival cluster samples compiled in the **ACCEPT Database** (`entities/accept`, candidate)[^aymerich-2026][^calzadilla-2024][^ruppin-2021][^mcdonald-2019][^mcdonald-2018][^andrade-santos-2017][^lehmer-2016][^mantz-2016]
+- **Reduction & Simulation Pipelines:** [CIAO](../entities/ciao.md) (e.g., v4.2 with `CALDB 4.3.0`), `CALDB 4.7.2`, the `MATCha` pipeline for archival cluster follow-up, and `X-MAS` for simulating Chandra observations[^hollowood-2019][^mirakhor-2018][^andrade-santos-2017][^meneghetti-2014][^lagana-2013]
 
 ## Relevance
-Chandra plays three central roles across the cluster and survey studies in this wiki:
 
-1. **Optical Centering and Merger Diagnostics:** Because **redMaPPer cluster finder** (`entities/redmapper`, candidate) central-galaxy selection can be offset by mergers, bright central star formation, or projected interlopers, Chandra X-ray peaks and centroids provide an independent halo-center reference.[^zhang-2019] Using archival Chandra data (together with **XMM-Newton** (`entities/xmm-newton`, candidate) validation), analyses measured well-centered fractions of $68.3 \pm 6.5\%$ in SDSS DR8 ($0.1 < z < 0.35$, 863 archival Chandra pointings via MATCha), $\sim 75 \pm 8\%$ across 211 high-$\mathrm{S/N}$ ($\mathrm{S/N} > 6.5$ within $500\,\mathrm{kpc}$) detections in SDSS DR8 and **DES Year 1** (`entities/des-y1`, candidate), and $f_{\mathrm{cen}} = 0.81 \pm 0.05$ ($f_{\mathrm{mis}} = 0.19 \pm 0.05$) across 676 X-ray-covered **DES Year 3** (`entities/des-y3`, candidate) clusters.[^hollowood-2019][^zhang-2019][^kelly-2024] Archival Chandra coverage also anchors follow-up of optical merger candidates (22 of 27 X-ray-covered **X-SORTER** (`entities/x-sorter`, candidate) systems) and helps diagnose high-velocity-dispersion outliers in DES Y3.[^wetzell-2022][^hopp-2026]
-2. **SZ and Optical Mass-Observable Calibration:** In **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) cosmological analyses, Chandra $Y_X$ and $M_{\mathrm{gas}}$ follow-up (14 clusters at $z > 0.3$ combined with XMM-Newton in early $178\,\mathrm{deg}^2$ data, and 89 clusters across $0.25 < z < 1.75$ in the full $2500\,\mathrm{deg}^2$ survey) tightens constraints on $\sigma_8$ and constrains the $\zeta$–$M$, $M_{\mathrm{gas}}$–$M$, and $Y_X$–$M$ scaling relations alongside **Hubble Space Telescope (HST)** (`entities/hst`, candidate) and Magellan weak lensing.[^benson-2013][^de-haan-2016][^bocquet-2019][^dietrich-2019] For **Planck Collaboration / CMB** (`entities/planck`, candidate) PSZ2 clusters, Chandra-derived hydrostatic masses calibrate the SZ hydrostatic mass bias $(1-b)$ when combined with DES Y3 weak-lensing shear profiles.[^aymerich-2026] In optical surveys, Chandra (`MATCha`) measurements of $T_X$ and $L_X$ validate the **Mass-Richness Relation** (`concepts/mass-richness-relation`, candidate) scatter in DES Science Verification / SDSS DR8 and calibrate stellar-mass proxies such as $\mu_\star$ across 129 joint Chandra+XMM-Newton clusters.[^rykoff-2016][^hollowood-2019][^palmese-2020]
-3. **Simulation Benchmarking and Deep AGN Forecasts:** In hydrodynamical simulations, TNG300 mock X-ray spectra convolved with the Chandra ACIS-I response enable direct evaluation of hydrostatic and aperture biases in $L_X$, $T_X$, $M_{\mathrm{gas}}$, and $Y_X$ scaling relations.[^pop-2022] Beyond clusters, deep Chandra fields establish surface-density benchmarks for forecasting $> 10^8$ obscured and low-luminosity AGN in **Vera C. Rubin Observatory / LSST** (`entities/rubin-lsst`, candidate), which plans multiwavelength cross-correlation with Chandra to recover type 2 and $z > 7.5$ AGN.[^lsst-2009]
+Chandra plays a central role in multiwavelength cluster mass calibration and cosmological inference by providing X-ray hydrostatic mass estimates, gas masses ($M_{\mathrm{gas}}$), and $Y_X$ proxies for SZ-selected samples from [Planck](../entities/planck.md) and [SPT-SZ](../entities/spt-sz.md) as well as X-ray flux-limited samples from [ROSAT](../entities/rosat.md).[^aymerich-2026][^chiu-2018][^mantz-2016][^mantz-2015][^benson-2013] It is also used alongside [XMM-Newton](../entities/xmm-newton.md) for hydrostatic mass cross-calibration and baryon budget studies spanning galaxy groups and clusters.[^sereno-2015][^lagana-2013]
+
+Because of its high angular resolution, Chandra resolves cluster cores and X-ray peaks across wide redshift baselines ($0.2 < z < 1.9$), enabling measurements of [Miscentering](../concepts/miscentering.md) offsets between X-ray centroids/peaks and brightest cluster galaxies in [SDSS](../entities/sdss.md) [redMaPPer](../entities/redmapper.md) and [Planck](../entities/planck.md) clusters.[^hollowood-2019][^mcdonald-2017][^rossetti-2016] Chandra observations further anchor empirical studies of cool-core fractions, ICM entropy and cooling-time profiles, AGN feedback-cooling equilibrium, X-ray morphological selection criteria in [CLASH](../entities/clash.md), and AGN or normal-galaxy X-ray emission out to $z > 1$.[^muhibullah-2025][^calzadilla-2024][^ruppin-2023][^koulouridis-2019][^andrade-santos-2017][^lehmer-2016][^ehlert-2015][^meneghetti-2014]
 
 ## Related
-- **XMM-Newton** (`entities/xmm-newton`, candidate) — complementary X-ray observatory routinely combined with Chandra in archival MATCha/XCS cluster calibrations, SPT-SZ $Y_X$ follow-up, merger surveys, and LSST AGN cross-correlations[^benson-2013][^kelly-2024][^hopp-2026][^lsst-2009]
-- **MATCha** (`entities/matcha`, candidate) — automated parallel pipeline reducing archival Chandra ACIS-I/ACIS-S data for SDSS and DES redMaPPer clusters[^hollowood-2019][^palmese-2020][^kelly-2024]
-- **redMaPPer cluster finder** (`entities/redmapper`, candidate) — optical cluster catalog calibrated for centering and $T_X$/$L_X$–richness scaling using archival Chandra observations[^rykoff-2016][^hollowood-2019][^zhang-2019][^kelly-2024]
-- **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) — SZ cluster survey using Chandra $Y_X$ and $M_{\mathrm{gas}}$ follow-up of up to 89 clusters for mass calibration and cosmology[^benson-2013][^de-haan-2016][^bocquet-2019][^dietrich-2019]
-- **Planck Collaboration / CMB** (`entities/planck`, candidate) — PSZ2 cluster sample whose SZ mass scale and hydrostatic bias $(1-b)$ are calibrated with Chandra hydrostatic masses and DES Y3 shear[^aymerich-2026]
-- **Dark Energy Survey (DES)** (`entities/des`, candidate), **DES Year 1** (`entities/des-y1`, candidate), and **DES Year 3** (`entities/des-y3`, candidate) — optical imaging surveys whose redMaPPer centering and stellar-mass proxies are calibrated with archival Chandra data[^zhang-2019][^palmese-2020][^kelly-2024]
-- **Sloan Digital Sky Survey (SDSS)** (`entities/sdss`, candidate) — DR8 imaging footprint providing 863 archival Chandra cluster pointings in redMaPPer and X-SORTER merger targets[^hollowood-2019][^zhang-2019][^hopp-2026]
-- **Vera C. Rubin Observatory / LSST** (`entities/rubin-lsst`, candidate) — optical survey planning multiwavelength cross-correlation with Chandra for obscured and high-redshift AGN[^lsst-2009]
-- [Chandra calibrates Miscentering](../relationships/chandra-calibrates-miscentering.md) — empirical calibration of redMaPPer centering fractions and offset distributions using Chandra X-ray peaks and centroids[^hollowood-2019][^zhang-2019][^kelly-2024]
-- [Multiwavelength Calibration calibrates redMaPPer](../relationships/multiwavelength-calibration-calibrates-redmapper.md) — joint X-ray, SZ, and optical calibration of redMaPPer clusters[^rykoff-2016][^hollowood-2019][^kelly-2024]
-- [Multiwavelength Calibration calibrates Cluster Cosmology](../relationships/multiwavelength-calibration-calibrates-cluster-cosmology.md) — role of Chandra $Y_X$, $M_{\mathrm{gas}}$, and hydrostatic masses in SPT-SZ and Planck cluster cosmology[^de-haan-2016][^bocquet-2019][^aymerich-2026]
+
+- [CIAO](../entities/ciao.md) — primary X-ray data reduction and analysis software for Chandra observations[^mirakhor-2018][^lagana-2013]
+- [XMM-Newton](../entities/xmm-newton.md) — complementary X-ray observatory cross-calibrated with Chandra for hydrostatic masses and combined in group/cluster baryon and AGN studies[^koulouridis-2019][^sereno-2015][^lagana-2013]
+- [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — mm-wave SZ cluster survey followed up extensively with Chandra for $Y_X$/$M_{\mathrm{gas}}$ mass calibration and ICM core evolution[^calzadilla-2024][^ruppin-2021][^chiu-2018][^mcdonald-2013]
+- [SPTpol](../entities/sptpol.md) — SZ cluster survey combined with SPT-SZ for joint Chandra core feedback-cooling studies[^ruppin-2023]
+- [Planck](../entities/planck.md) — SZ cluster catalogs (ESZ, PSZ1, PSZ2) followed up via the *Chandra-Planck* Legacy Program for hydrostatic masses, cool-core fractions, and X-ray-BCG offsets[^aymerich-2026][^andrade-santos-2017][^rossetti-2017][^rossetti-2016]
+- [ROSAT](../entities/rosat.md) / [RASS](../entities/rass.md) — all-sky X-ray parent catalogs whose bright clusters receive Chandra follow-up for gas mass and scaling-relation cosmology[^mantz-2016][^mantz-2015][^ehlert-2015]
+- [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) / [redMaPPer](../entities/redmapper.md) — optical cluster catalog calibrated for miscentering and X-ray scaling using archival Chandra observations[^hollowood-2019]
+- [CLASH](../entities/clash.md) — 20-cluster X-ray-selected sample whose morphological selection criteria are defined by Chandra observations[^meneghetti-2014]
+- **ACCEPT Database** (`entities/accept`, candidate) — archival Chandra-based database of deprojected ICM profiles[^mcdonald-2018]
+- **MaDCoWS** (`entities/madcows`, candidate) — infrared-selected $z \sim 1$ cluster sample imaged with Chandra ACIS-I and ACIS-S[^muhibullah-2025]
+- [Chandra Calibrates Miscentering](../relationships/chandra-calibrates-miscentering.md) — archival Chandra X-ray peak calibration of optical cluster centering[^hollowood-2019]
+- [Hydrostatic Mass Bias](../concepts/hydrostatic-mass-bias.md) — X-ray hydrostatic mass estimates and calibration against weak lensing[^aymerich-2026][^sereno-2015]
+- [Multiwavelength Calibration](../concepts/multiwavelength-calibration.md) — joint X-ray, SZ, and optical cluster mass and observable calibration[^aymerich-2026][^hollowood-2019][^mantz-2015]
+- [Cluster Cosmology](../concepts/cluster-cosmology.md) — cosmological constraints leveraging Chandra X-ray mass proxies and follow-up[^aymerich-2026][^mantz-2015][^benson-2013]
 
 ## Source History
-- [aymerich-2026](../sources/aymerich-2026.md) — calibrated the *Planck* PSZ2 SZ–mass scaling relation using Chandra-derived hydrostatic masses alongside DES Y3 weak-lensing shear profiles[^aymerich-2026]
-- [hopp-2026](../sources/hopp-2026.md) — identified archival Chandra coverage for 22 of 46 X-SORTER binary merger candidates in SDSS redMaPPer[^hopp-2026]
-- [kelly-2024](../sources/kelly-2024.md) — reduced archival Chandra data with MATCha alongside XMM-Newton XCS to calibrate DES Y3 redMaPPer miscentering ($f_{\mathrm{cen}} = 0.81 \pm 0.05$) and X-ray–richness scaling relations[^kelly-2024]
-- [pop-2022](../sources/pop-2022.md) — convolved TNG300 `Mock-X` spectra with the Chandra ACIS-I response to study $0.5$–$10\,\mathrm{keV}$ X-ray scaling relations and hydrostatic/aperture biases[^pop-2022]
-- [wetzell-2022](../sources/wetzell-2022.md) — cross-referenced DES Y3 redMaPPer velocity-dispersion clusters with archival Chandra and XMM-Newton observations across 62 systems[^wetzell-2022]
-- [palmese-2020](../sources/palmese-2020.md) — combined archival Chandra (`MATCha`) and XMM-Newton (`XCS3P`) observations of 129 DES redMaPPer clusters to measure the $T_X$–$\mu_\star$ scaling relation[^palmese-2020]
-- [bocquet-2019](../sources/bocquet-2019.md) — incorporated Chandra $Y_X$ and $M_{\mathrm{gas}}$ measurements for 89 SPT-SZ clusters ($0.25 < z < 1.75$) into the joint SPT-SZ + Magellan/HST weak-lensing cosmological analysis[^bocquet-2019]
-- [dietrich-2019](../sources/dietrich-2019.md) — combined Chandra X-ray data for 89 SPT-SZ clusters with 32 weak-lensing clusters to constrain $\zeta$–$M$, $M_{\mathrm{gas}}$–$M$, and $Y_X$–$M$ relations[^dietrich-2019]
-- [hollowood-2019](../sources/hollowood-2019.md) — introduced the MATCha pipeline and analyzed 863 SDSS DR8 redMaPPer clusters in archival Chandra ACIS-I/ACIS-S pointings[^hollowood-2019]
-- [zhang-2019](../sources/zhang-2019.md) — calibrated SDSS DR8 (144 clusters) and DES Y1 (67 clusters) redMaPPer miscentering using 211 high-$\mathrm{S/N}$ archival Chandra X-ray detections[^zhang-2019]
-- [de-haan-2016](../sources/de-haan-2016.md) — calibrated the $2500\,\mathrm{deg}^2$ SPT-SZ SZ–mass scaling relation with Chandra follow-up $Y_X$ measurements[^de-haan-2016]
-- [rykoff-2016](../sources/rykoff-2016.md) — cross-checked DES SV and SDSS DR8 redMaPPer v6.3 richness scatter and centering against Chandra and XMM X-ray observations[^rykoff-2016]
-- [benson-2013](../sources/benson-2013.md) — used Chandra and XMM-Newton $Y_X$ measurements for 14 SPT-SZ clusters at $z > 0.3$ to tighten $\sigma_8$ constraints[^benson-2013]
-- [lsst-2009](../sources/lsst-2009.md) — outlined LSST AGN cross-correlations with Chandra and used Chandra Deep Field surface densities for AGN population forecasts[^lsst-2009]
 
-[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. Aymerich, G. 2026.
-[^benson-2013]: Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey. Benson, B. A. 2013.
-[^bocquet-2019]: Cluster Cosmology Constraints from the 2500 deg<SUP>2</SUP> SPT-SZ Survey: Inclusion of Weak Gravitational Lensing Data from Magellan and the Hubble Space Telescope. Bocquet, S. 2019.
-[^de-haan-2016]: Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey. de Haan, T. 2016.
-[^dietrich-2019]: Sunyaev-Zel'dovich effect and X-ray scaling relations from weak lensing mass calibration of 32 South Pole Telescope selected galaxy clusters. Dietrich, J. P. 2019.
-[^hollowood-2019]: Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline. Hollowood, Devon L. 2019.
-[^hopp-2026]: X-SORTER (X-ray Survey Of meRging clusTErs in Redmapper): X-ray and Spectroscopic Characterization of 12 Optically Selected Galaxy Cluster Merger Candidates. Hopp, Christopher. 2026.
-[^kelly-2024]: Dark energy survey year 3 results: miscentring calibration and X-ray-richness scaling relations in redMaPPer clusters. Kelly, P. M. 2024.
-[^lsst-2009]: LSST Science Book, Version 2.0. LSST Science Collaboration. 2009.
-[^palmese-2020]: Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters. Palmese, A. 2020.
-[^pop-2022]: Sunyaev-Zel'dovich effect and X-ray scaling relations of galaxies, groups and clusters in the IllustrisTNG simulations. Pop, Ana-Roxana. 2022.
-[^rykoff-2016]: The RedMaPPer Galaxy Cluster Catalog From DES Science Verification Data. Rykoff, E. S. 2016.
-[^wetzell-2022]: Velocity dispersions of clusters in the Dark Energy Survey Y3 redMaPPer catalogue. Wetzell, V. 2022.
-[^zhang-2019]: Dark Energy Surveyed Year 1 results: calibration of cluster mis-centring in the redMaPPer catalogues. Zhang, Y. 2019.
+- [aymerich-2026](../sources/aymerich-2026.md) — uses *Chandra-Planck* Legacy Program observations to calibrate X-ray hydrostatic mass estimates for the Planck PSZ2 cosmological sample.[^aymerich-2026]
+- [muhibullah-2025](../sources/muhibullah-2025.md) — uses Chandra ACIS-I and ACIS-S ($0.7\text{--}7.0\ \mathrm{keV}$) imaging of nine $0.819 \leqslant z \leqslant 1.230$ MaDCoWS clusters to study X-ray morphology and cluster AGN.[^muhibullah-2025]
+- [calzadilla-2024](../sources/calzadilla-2024.md) — combines Chandra ACIS-I imaging and spectroscopy (XVP, Cycle 16 Large Program, GO/GTO, and archival data) for 95 SPT-SZ clusters ($0.3 < z < 1.7$).[^calzadilla-2024]
+- [ruppin-2023](../sources/ruppin-2023.md) — analyzes Chandra ACIS-I observations of 48 SPT-SZ and SPTpol clusters (36 XVP/deep and 12 high-$z$ low-count targets) to probe AGN feedback-cooling equilibrium.[^ruppin-2023]
+- [ruppin-2021](../sources/ruppin-2021.md) — uses Chandra ACIS-I $0.7\text{--}2\ \mathrm{keV}$ surface brightness profiles and event files (XVP and Cycles 18–20) for 67 SPT-SZ clusters.[^ruppin-2021]
+- [hollowood-2019](../sources/hollowood-2019.md) — processes archival Chandra ACIS-I and ACIS-S imaging and spectroscopy for 863 SDSS DR8 redMaPPer clusters with `MATCha`.[^hollowood-2019]
+- [koulouridis-2019](../sources/koulouridis-2019.md) — uses merged Chandra ACIS imaging for point-source detection and longest single-ObsID flux measurements in five massive $z > 0.9$ Planck clusters.[^koulouridis-2019]
+- [mcdonald-2019](../sources/mcdonald-2019.md) — presents 551 ks of Chandra ACIS-I observations across 12 OBSIDs (Cycles 12, 15, and 18; $\sim 300{,}000$ counts in $0.7\text{--}7.0\ \mathrm{keV}$) of the Phoenix cluster core.[^mcdonald-2019]
+- [chiu-2018](../sources/chiu-2018.md) — uses Chandra XVP and archival X-ray imaging/spectroscopy to measure ICM gas mass and baryon content in 91 SPT-SZ clusters at $0.2 < z < 1.25$.[^chiu-2018]
+- [mcdonald-2018](../sources/mcdonald-2018.md) — derives deprojected ICM density, temperature, and cooling-time profiles for 107 galaxies, groups, and clusters from archival Chandra observations (37 newly analyzed, 70 via ACCEPT).[^mcdonald-2018]
+- [mirakhor-2018](../sources/mirakhor-2018.md) — analyzes archival Chandra X-ray imaging and spectroscopy (reduced with CIAO) for seven galaxy clusters to test an Einasto ICM model.[^mirakhor-2018]
+- [andrade-santos-2017](../sources/andrade-santos-2017.md) — uses uniform Chandra ACIS-I, ACIS-S, and HRC GTO observations (including the Chandra-Planck Legacy Program XVP) reduced with `CALDB 4.7.2` to measure cool-core fractions.[^andrade-santos-2017]
+- [mcdonald-2017](../sources/mcdonald-2017.md) — uses Chandra ACIS-I imaging for 8 SPT-Hi$z$ ($1.2 < z < 1.9$, Cycle 16 Large Program), 90 SPT-XVP, and 49 low-$z$ comparison clusters.[^mcdonald-2017]
+- [rossetti-2017](../sources/rossetti-2017.md) — uses Chandra ACIS-I observations alongside Planck PSZ1-cosmo data to measure the cool-core state of SZ-selected clusters.[^rossetti-2017]
+- [lehmer-2016](../sources/lehmer-2016.md) — uses the $\approx 6\ \mathrm{Ms}$ *Chandra* Deep Field-South (CDF-S) survey and point-source catalog for normal-galaxy X-ray evolution.[^lehmer-2016]
+- [mantz-2016](../sources/mantz-2016.md) — provides $9.1\ \mathrm{Ms}$ of clean Chandra follow-up X-ray observations across RASS-selected clusters for *Weighing the Giants* scaling relations.[^mantz-2016]
+- [rossetti-2016](../sources/rossetti-2016.md) — uses high-angular-resolution Chandra observations to measure X-ray peak–BCG offsets for Planck PSZ1-cosmo clusters.[^rossetti-2016]
+- [ehlert-2015](../sources/ehlert-2015.md) — analyzes 224 Chandra ACIS-I and ACIS-S observations ($\ge 10\ \mathrm{ks}$ each) of 135 clusters ($0.2 < z < 0.9$) to catalog $> 11{,}000$ X-ray point sources.[^ehlert-2015]
+- [mantz-2015](../sources/mantz-2015.md) — uses Chandra follow-up observations of 94 RASS clusters for gas mass measurements in *Weighing the Giants* cosmological constraints.[^mantz-2015]
+- [sereno-2015](../sources/sereno-2015.md) — compiles Chandra hydrostatic mass estimates and Chandra–XMM-Newton cross-calibrations in CoMaLit I.[^sereno-2015]
+- [meneghetti-2014](../sources/meneghetti-2014.md) — models Chandra morphological selection criteria for the 20-cluster CLASH sample using simulated Chandra observations from `X-MAS`.[^meneghetti-2014]
+- [benson-2013](../sources/benson-2013.md) — incorporates Chandra X-ray follow-up observations for SZ-selected clusters in the first $178\ \mathrm{deg}^2$ of SPT-SZ.[^benson-2013]
+- [lagana-2013](../sources/lagana-2013.md) — combines Chandra X-ray observations of 114 galaxy clusters (reduced with CIAO v4.2 / CALDB 4.3.0) with XMM-Newton observations of 9 groups.[^lagana-2013]
+- [mcdonald-2013](../sources/mcdonald-2013.md) — uses Chandra X-ray imaging ($\sim 2000$ source counts per cluster) for 83 SPT-SZ clusters ($0.3 < z < 1.2$) to study cool-core growth and ICM cooling properties.[^mcdonald-2013]
+
+[^andrade-santos-2017]: The Fraction of Cool-core Clusters in X-Ray versus SZ Samples Using Chandra Observations. human:andrade-santos-felipe. 2017.
+[^aymerich-2026]: Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations. human:aymerich-g. 2026.
+[^benson-2013]: Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey. human:benson-b-a. 2013.
+[^calzadilla-2024]: The SPT-Chandra BCG Spectroscopic Survey. I. Evolution of the Entropy Threshold for ICM Cooling and AGN Feedback in Galaxy Clusters over the Last 10 Gyr. human:calzadilla-michael-s. 2024.
+[^chiu-2018]: Baryon content in a sample of 91 galaxy clusters selected by the South Pole Telescope at 0.2 &lt;z &lt; 1.25. human:chiu-i. 2018.
+[^ehlert-2015]: X-ray bright active galactic nuclei in massive galaxy clusters - III. New insights into the triggering mechanisms of cluster AGN. human:ehlert-s. 2015.
+[^hollowood-2019]: Chandra Follow-up of the SDSS DR8 Redmapper Catalog Using the MATCha Pipeline. human:hollowood-devon-l. 2019.
+[^koulouridis-2019]: High density of active galactic nuclei in the outskirts of distant galaxy clusters. human:koulouridis-e. 2019.
+[^lagana-2013]: A comprehensive picture of baryons in groups and clusters of galaxies. human:lagana-t-f. 2013.
+[^lehmer-2016]: The Evolution of Normal Galaxy X-Ray Emission through Cosmic History: Constraints from the 6 MS Chandra Deep Field-South. human:lehmer-b-d. 2016.
+[^mantz-2015]: Weighing the giants - IV. Cosmology and neutrino mass. human:mantz-adam-b. 2015.
+[^mantz-2016]: Weighing the Giants V: Galaxy Cluster Scaling Relations. human:adam-b-mantz. 2016.
+[^mcdonald-2013]: The Growth of Cool Cores and Evolution of Cooling Properties in a Sample of 83 Galaxy Clusters at 0.3 &lt; z &lt; 1.2 Selected from the SPT-SZ Survey. human:mcdonald-m. 2013.
+[^mcdonald-2017]: The Remarkable Similarity of Massive Galaxy Clusters from z ∼ 0 to z ∼ 1.9. human:mcdonald-m. 2017.
+[^mcdonald-2018]: Revisiting the Cooling Flow Problem in Galaxies, Groups, and Clusters of Galaxies. human:mcdonald-m. 2018.
+[^mcdonald-2019]: Anatomy of a Cooling Flow: The Feedback Response to Pure Cooling in the Core of the Phoenix Cluster. human:mcdonald-m. 2019.
+[^meneghetti-2014]: The MUSIC of CLASH: predictions on the concentration-mass relation. human:m-meneghetti. 2014.
+[^mirakhor-2018]: Properties of the Intracluster Medium Assuming an Einasto Dark Matter Profile. human:mirakhor-mohammad-s. 2018.
+[^muhibullah-2025]: The Massive and Distant Clusters of WISE Survey. XII. Exploring X-Ray Active Galactic Nuclei in Dynamically Active Massive Galaxy Clusters at z ∼ 1. human:muhibullah-mustafa. 2025.
+[^rossetti-2016]: Measuring the dynamical state of Planck SZ-selected clusters: X-ray peak - BCG offset. human:rossetti-m. 2016.
+[^rossetti-2017]: The cool-core state of Planck SZ-selected clusters versus X-ray-selected samples: evidence for cool-core bias. human:rossetti-m. 2017.
+[^ruppin-2021]: Stability of Cool Cores during Galaxy Cluster Growth: A Joint Chandra/SPT Analysis of 67 Galaxy Clusters along a Common Evolutionary Track Spanning 9 Gyr. human:ruppin-f. 2021.
+[^ruppin-2023]: Redshift Evolution of the Feedback-Cooling Equilibrium in the Core of 48 SPT Galaxy Clusters: A Joint Chandra-SPT-ATCA Analysis. human:ruppin-f. 2023.
+[^sereno-2015]: Comparing Masses in Literature (CoMaLit) - I. Bias and scatter in weak lensing and X-ray mass estimates of clusters. human:mauro-sereno. 2015.

@@ -83,7 +83,7 @@ In addition, NFW fits to simulated shear profiles exhibit a small but non-neglig
 ## Entities Mentioned
 
 - [WMAP](../entities/wmap.md) — source of the 7-year $\Lambda$CDM cosmological parameters used in the simulation.
-- **ART (Adaptive Refinement Tree)** (`entities/art`, candidate) — cosmological $N$-body code used to evolve the $1000\,h^{-1}\,\mathrm{Mpc}$ L1000W box.
+- [ART (Adaptive Refinement Tree)](../entities/art.md) — cosmological $N$-body code used to evolve the $1000\,h^{-1}\,\mathrm{Mpc}$ L1000W box.
 
 ## Concepts Covered
 

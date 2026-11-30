@@ -83,7 +83,7 @@ The fiducial HOD model simultaneously fits the DES-Y1 cluster abundances and wea
 - [BPZ](../entities/bpz.md) — DES-Y1 photometric redshift catalog used for source redshifts.[^raw]
 - [AbacusSummit](../entities/abacussummit.md) — six $2.0\,h^{-1}\,\mathrm{Gpc}$, $6192^3$-particle $N$-body realizations at fiducial [Planck](../entities/planck.md) cosmology ($z = 0.3, 0.4, 0.5$ snapshots).[^raw]
 - **CompaSO** (`entities/compaso`, candidate) — cleaned halo catalogs providing halo masses $M_{\rm h}$ and subhalo center-of-mass centers.[^raw]
-- **Corrfunc** (`entities/corrfunc`, candidate) — computes real-space cluster–matter cross-correlations $\xi_{cm}(r_p, \pi)$.[^raw]
+- [Corrfunc](../entities/corrfunc.md) — computes real-space cluster–matter cross-correlations $\xi_{cm}(r_p, \pi)$.[^raw]
 - [emcee](../entities/emcee.md) — MCMC sampler used to sample posterior distributions of HOD and Gaussian model parameters.[^raw]
 
 ## Entities Mentioned

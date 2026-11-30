@@ -72,7 +72,7 @@ The authors find that standard SDSS photometry and earlier abundance matching or
 - [XMM-Newton](../entities/xmm-newton.md) — X-ray temperatures within $(0.15\text{--}0.5)\,R_{500}$ used by Gonzalez et al. (2013) to derive $M_{500}$ for the 12-cluster subsample.[^raw]
 - [WMAP](../entities/wmap.md) — Combined cosmological parameter constraints adopted as the fiducial $\Lambda$CDM cosmology.[^raw]
 - **Las Campanas 1 m Swope Telescope** (`entities/swope`, candidate) — $I$-band drift-scan observations from Gonzalez et al. (2005, 2013) for 12 clusters.[^raw]
-- **`kcorrect` v4.1.4** (`entities/kcorrect`, candidate) — Used to compute individual galaxy $K$-corrections from SDSS $u, g, r, i, z$ `model` magnitudes.[^raw]
+- [`kcorrect` v4.1.4](../entities/kcorrect.md) — Used to compute individual galaxy $K$-corrections from SDSS $u, g, r, i, z$ `model` magnitudes.[^raw]
 
 ## Entities Mentioned
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Primary optical imaging dataset for the 9 new cluster stellar mass measurements and comparison against standard `model` photometry.[^raw]

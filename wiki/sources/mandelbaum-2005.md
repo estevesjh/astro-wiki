@@ -76,8 +76,8 @@ By comparing $\Delta\Sigma(r)$ across source samples and accounting for flux-lim
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Main galaxy spectroscopic sample (259,609 lenses from the NYU VAGC) and $ugriz$ imaging (runs 94–4682, rerun 137) for the $r<21$, $r>21$, and LRG source catalogs.[^raw]
 - [DEEP2](../entities/deep2.md) — Spectroscopic redshift survey used to calibrate $r>21$ source redshift distributions and assess redshift-failure systematics.[^raw]
 - **2SLAQ** (`entities/2slaq`, candidate) — Spectroscopic survey overlapping SDSS used to calibrate LRG redshift distributions.[^raw]
-- **COMBO-17** (`entities/combo-17`, candidate) — Reference redshift distributions used in redshift calibration comparisons.[^raw]
-- **NYU Value-Added Galaxy Catalog (VAGC)** (`entities/nyu-vagc`, candidate) — Source of calibrated SDSS main-sample lens magnitudes and {\sc kcorrect} v1\_11 $k$-corrections.[^raw]
+- [COMBO-17](../entities/combo-17.md) — Reference redshift distributions used in redshift calibration comparisons.[^raw]
+- [NYU Value-Added Galaxy Catalog (VAGC)](../entities/nyu-vagc.md) — Source of calibrated SDSS main-sample lens magnitudes and {\sc kcorrect} v1\_11 $k$-corrections.[^raw]
 - **SDSS Photo Pipeline** (`entities/sdss-photo`, candidate) — Photometric reduction pipeline (rerun 137) used for object detection, PSF estimation, sky subtraction, and model magnitudes.[^raw]
 
 ## Entities Mentioned
@@ -88,7 +88,7 @@ By comparing $\Delta\Sigma(r)$ across source samples and accounting for flux-lim
 - **SNAP** (`entities/snap`, candidate) — Planned space-based weak lensing mission cited for 0.1 per cent statistical precision.
 - [DEEP2](../entities/deep2.md) — External spectroscopic survey for source redshift calibration.
 - **2SLAQ** (`entities/2slaq`, candidate) — External spectroscopic survey for LRG redshift calibration.
-- **COMBO-17** (`entities/combo-17`, candidate) — External survey providing comparison redshift distributions.
+- [COMBO-17](../entities/combo-17.md) — External survey providing comparison redshift distributions.
 
 ## Concepts Covered
 - [Weak Lensing Excess Surface Mass Density ($\Delta\Sigma$)](../concepts/weak-lensing-deltasigma.md) — Primary observable $\Delta\Sigma(r) = \gamma_{+}(r)\Sigma_c$ measured around stacked spectroscopic lenses.

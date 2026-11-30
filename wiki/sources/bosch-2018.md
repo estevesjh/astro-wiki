@@ -73,7 +73,7 @@ Because the HSC-SSP Wide survey reaches unprecedented depth for a wide-field gro
 - [Rubin Observatory / LSST](../entities/rubin-lsst.md) — source of the LSST DM software stack upon which the HSC Pipeline is built and into which HSC improvements were reintegrated.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — HST/ACS catalog in [COSMOS](../entities/cosmos.md) providing ground-truth star/galaxy labels for Extreme Deconvolution training.[^raw]
 - [Pan-STARRS](../entities/pan-starrs.md) — origin of the rings sky tessellation adopted by HSC-SSP productions.[^raw]
-- **PSFEx** (`entities/psfex`, candidate) — empirical pixel-basis PSF modeling tool used in the pipeline.[^raw]
+- [PSFEx](../entities/psfex.md) — empirical pixel-basis PSF modeling tool used in the pipeline.[^raw]
 
 ## Entities Mentioned
 - [Hyper Suprime-Cam (HSC)](../entities/hsc.md) — instrument and SSP survey reduced by the pipeline.

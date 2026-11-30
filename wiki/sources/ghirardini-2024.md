@@ -75,7 +75,7 @@ The resulting flat $\Lambda$CDM constraints achieve a factor of 5 to 9 improveme
 - **eROMaPPer** (`entities/erompper`, candidate) — Red-sequence cluster finder used to optically confirm X-ray candidates and measure $\hat{z}_\lambda$ and $\hat{\lambda}$.[^raw]
 - [DES Year 3](../entities/des-y3.md), [KiDS](../entities/kids.md), and [HSC Y3](../entities/hsc-y3.md) — Weak-lensing shear datasets across $4,968~\mathrm{deg}^2$ (2,588 clusters) used to calibrate the X-ray count-rate–mass scaling relation.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — External CMB chains combined with eRASS1 to tighten $\sum m_\nu$ and $w$ constraints.[^raw]
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate), [CAMB](../entities/camb.md), **UltraNest** (`entities/ultranest`, candidate), [eSASS](../entities/esass.md), [GetDist](../entities/getdist.md), **GPy**, **climin**, **Astropy**, **NumPy**, **SciPy**, **Matplotlib** — Analysis, cosmology calculation, nested sampling, and data-processing software packages used in the pipeline.[^raw]
+- [Core Cosmology Library (CCL)](../entities/ccl.md), [CAMB](../entities/camb.md), **UltraNest** (`entities/ultranest`, candidate), [eSASS](../entities/esass.md), [GetDist](../entities/getdist.md), **GPy**, **climin**, **Astropy**, **NumPy**, **SciPy**, **Matplotlib** — Analysis, cosmology calculation, nested sampling, and data-processing software packages used in the pipeline.[^raw]
 
 ## Entities Mentioned
 
@@ -86,7 +86,7 @@ The resulting flat $\Lambda$CDM constraints achieve a factor of 5 to 9 improveme
 - [Planck Collaboration / CMB](../entities/planck.md) — Primary CMB reference and joint-fit dataset.
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Earlier SZ cluster survey benchmarked for $\sum m_\nu$ and $w$ precision.
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Future wide-field optical survey discussed in the outlook.
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — Cosmological calculation library (`pyCCL`) used in the analysis.
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — Cosmological calculation library (`pyCCL`) used in the analysis.
 
 ## Concepts Covered
 

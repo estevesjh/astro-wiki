@@ -79,7 +79,7 @@ While these lower concentrations may ease tensions between galaxy formation mode
 
 ## Data, Mocks & Tools Used
 - [Gadget2](../entities/gadget2.md) — TreePM $N$-body code used to run the *L025*, *L100*, and *L400* DM-only simulations.[^raw]
-- **CMBFAST** (`entities/cmbfast`, candidate) — Boltzmann code (v. 4.1) used to generate the linear transfer function at $z=127$.[^raw]
+- [CMBFAST](../entities/cmbfast.md) — Boltzmann code (v. 4.1) used to generate the linear transfer function at $z=127$.[^raw]
 - [SUBFIND](../entities/subfind.md) — Halo and subhalo finder whose spherical overdensity routine defines halo virial masses and radii around Friends-of-Friends groups.[^raw]
 - **charden** (`entities/charden`, candidate) and **cens** (`entities/cens`, candidate) — Codes used to evaluate the NFW and ENS $c(M)$ prescriptions, respectively.[^raw]
 
@@ -91,7 +91,7 @@ While these lower concentrations may ease tensions between galaxy formation mode
 
 ## Concepts Covered
 - [Navarro-Frenk-White (NFW) Profile](../concepts/nfw-profile.md) — Two-parameter DM halo density profile fit to all resolved haloes.[^raw]
-- **Einasto Profile** (`concepts/einasto-profile`, candidate) — Three-parameter rolling power-law profile reduced to two parameters via $\alpha(\nu)$.[^raw]
+- [Einasto Profile](../concepts/einasto-profile.md) — Three-parameter rolling power-law profile reduced to two parameters via $\alpha(\nu)$.[^raw]
 - [Halo Concentration-Mass Relation](../concepts/concentration-mass-relation.md) — Core power-law $c(M,z)$ measurement and comparison to NFW/ENS prescriptions.[^raw]
 - [Halo Mass Function](../concepts/halo-mass-function.md) — Appears via the peak-height parameter $\nu = \delta_{\rm crit}/\sigma(M_{\rm vir}, z)$ used in $\alpha(\nu)$.[^raw]
 - [Baryonic Feedback](../concepts/baryonic-feedback.md) — Discussed as omitted gas/baryonic physics that could alter halo concentrations relative to DM-only predictions.[^raw]

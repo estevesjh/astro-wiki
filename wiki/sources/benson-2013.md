@@ -73,7 +73,7 @@ Beyond flat $\Lambda$CDM, the authors combine the SPT cluster sample with extern
 - [Chandra X-ray Observatory](../entities/chandra.md) — ACIS X-ray observations providing $Y_X$ measurements for a subset of the 14 X-ray-observed SPT clusters and the external $Y_X$–$M$ calibration.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — EPIC X-ray observations providing $Y_X$ measurements for the remaining X-ray-observed SPT clusters.[^raw]
 - [WMAP (7-year)](../entities/wmap.md) — Seven-year CMB power spectrum data combined with SPT CMB measurements.[^raw]
-- **Blanco 4m Telescope (MOSAIC)** (`entities/blanco-mosaic`, candidate), [Magellan Telescopes (Baade/Clay)](../entities/magellan.md), **Gemini South (GMOS)** (`entities/gemini-south`, candidate), **Very Large Telescope (VLT)** (`entities/vlt`, candidate), and [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) — Optical and infrared imaging/spectroscopy for cluster confirmation and photometric/spectroscopic redshifts.[^raw]
+- **Blanco 4m Telescope (MOSAIC)** (`entities/blanco-mosaic`, candidate), [Magellan Telescopes (Baade/Clay)](../entities/magellan.md), **Gemini South (GMOS)** (`entities/gemini-south`, candidate), [Very Large Telescope (VLT)](../entities/vlt.md), and [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) — Optical and infrared imaging/spectroscopy for cluster confirmation and photometric/spectroscopic redshifts.[^raw]
 
 ## Entities Mentioned
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — Primary SZ cluster survey ($178\text{ deg}^2$ initial catalog and $2500\text{ deg}^2$ full survey) and CMB power spectrum.[^raw]

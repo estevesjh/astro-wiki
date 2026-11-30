@@ -75,7 +75,7 @@ In Flat $\Lambda$CDM using supernovae alone, `DES-Dovekie` yields $\Omega_{\rm m
 
 ## Data, Mocks & Tools Used
 - [Dark Energy Survey (DES)](../entities/des.md) & [Dark Energy Camera (DECam)](../entities/decam.md) — 5-year SN Ia photometric sample ($\sim 1600$ likely SNe Ia across ten $3\ \mathrm{deg}^2$ fields in $griz$) with Scene Modelling Photometry (SMP).[^raw]
-- **OzDES** (`entities/ozdes`, candidate) — spectroscopic host-galaxy redshift follow-up on the AAOmega spectrograph.[^raw]
+- [OzDES](../entities/ozdes.md) — spectroscopic host-galaxy redshift follow-up on the AAOmega spectrograph.[^raw]
 - **CfA3 / CfA4** (`entities/cfa`, candidate), **CSP** (`entities/csp`, candidate), & **Foundation** (`entities/foundation`, candidate) — spectroscopically confirmed low-redshift SN Ia anchor ($z > 0.025$, $\sim 200$ SNe).[^raw]
 - [Pan-STARRS (PS1)](../entities/pan-starrs.md), [GALEX](../entities/galex.md), & [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — host-galaxy broadband photometry for low-$z$ stellar masses and $u-r$ colours.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) & [Gaia](../entities/gaia.md) — white dwarf observations underpinning the Dovekie cross-calibration.[^raw]

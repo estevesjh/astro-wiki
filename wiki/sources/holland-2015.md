@@ -74,7 +74,7 @@ Faint blue galaxies are suppressed in the centres of massive and regular cluster
 - **Wide Field Imager (WFI) / MPG/ESO 2.2m Telescope** (`entities/mpg-eso-wfi`, candidate) — $B$, $V$, $R$ optical imaging at La Silla ($34' \times 33'$ FoV, $0.238''\,\mathrm{px}^{-1}$) covering each cluster beyond $R_{200}$.[^raw]
 - [REXCESS](../entities/rexcess.md) — X-ray luminosity-selected cluster sample providing the 14 analysed clusters.[^raw]
 - [SExtractor](../entities/sextractor.md) — source extraction (v2.8.6), FWHM seeing measurement, and star-galaxy separation on un-convolved images.[^raw]
-- **IRAF** (`entities/iraf`, candidate) — image alignment (`wregister`) and PSF matching (`psfmatch`) across $B$, $V$, $R$ bands.[^raw]
+- [IRAF](../entities/iraf.md) — image alignment (`wregister`) and PSF matching (`psfmatch`) across $B$, $V$, $R$ bands.[^raw]
 - [Astropy / SciPy / Matplotlib](../entities/astropy.md) — Python analysis and figure generation.[^raw]
 
 ## Entities Mentioned

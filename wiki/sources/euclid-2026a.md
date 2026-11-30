@@ -84,7 +84,7 @@ As a data release overview paper, the provided text presents quantitative select
 - [DECam](../entities/decam.md) — Blanco 4-m wide-field camera providing ground-based external imaging.[^raw]
 - [Pan-STARRS](../entities/pan-starrs.md) — Optical survey telescope contributing via UNIONS.[^raw]
 - [Subaru](../entities/subaru.md) — Ground-based telescope contributing via UNIONS.[^raw]
-- **CFHT** (`entities/cfht`, candidate) — Ground-based telescope contributing via UNIONS.[^raw]
+- [CFHT](../entities/cfht.md) — Ground-based telescope contributing via UNIONS.[^raw]
 - **UNIONS** (`entities/unions`, candidate) — Ultraviolet Near-Infrared Optical Northern Survey collaboration.[^raw]
 - **LEMON** (`entities/lemon`, candidate) — Bayesian neural-network lens-modeling tool.[^raw]
 

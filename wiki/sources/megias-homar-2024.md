@@ -63,16 +63,16 @@ When paired with a Proportional-Integral-Derivative (PID) controller tuned via t
 - [GalSim](../entities/galsim.md) — Image simulation software used to model wavefront sensing and noise.[^raw]
 - **Batoid** (`entities/batoid`, candidate) — Optical ray-tracing and telescope modeling software.[^raw]
 - **Matplotlib** (`entities/matplotlib`, candidate) — Plotting library used for analysis figures.[^raw]
-- **NumPy** (`entities/numpy`, candidate) — Numerical array and linear algebra library.[^raw]
+- [NumPy](../entities/numpy.md) — Numerical array and linear algebra library.[^raw]
 
 ## Entities Mentioned
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Primary telescope and survey whose 50-DOF AOS is modeled and controlled.[^raw]
 - **LSST Camera (LSSTCam)** (`entities/lsstcam`, candidate) — Camera whose hexapod rigid-body motions and four corner wavefront sensors form part of the AOS.[^raw]
 - [DECam](../entities/decam.md) — Blanco Telescope Dark Energy Camera cited as a two-mirror AOS precedent and for initial-iteration loop behavior.[^raw]
 - **New Technology Telescope (NTT)** (`entities/ntt`, candidate) — Early ESO telescope implementing active optics.[^raw]
-- **Very Large Telescope (VLT)** (`entities/vlt`, candidate) — Early active optics telescope precedent.[^raw]
+- [Very Large Telescope (VLT)](../entities/vlt.md) — Early active optics telescope precedent.[^raw]
 - [Magellan Telescopes](../entities/magellan.md) — Two-mirror telescopes using active optics alignment.[^raw]
-- **VISTA** (`entities/vista`, candidate) — Wide-field telescope cited for secondary-tilt/primary-astigmatism degeneracy and bending-mode exclusion.[^raw]
+- [VISTA](../entities/vista.md) — Wide-field telescope cited for secondary-tilt/primary-astigmatism degeneracy and bending-mode exclusion.[^raw]
 - **Giant Magellan Telescope (GMT)** (`entities/gmt`, candidate) — Forthcoming telescope planning to exclude degenerate bending modes; potential beneficiary of this framework.[^raw]
 - **Extremely Large Telescope (ELT)** (`entities/elt`, candidate) — Forthcoming large telescope noted as a future application of the methodology.[^raw]
 

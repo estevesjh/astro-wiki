@@ -1,135 +1,171 @@
 ---
 type: Entity
 title: "WMAP"
-description: "Cosmic microwave background (CMB) survey whose multi-year cosmological parameter sets and CMB power-spectrum and polarization measurements serve as baseline cosmologies and external benchmarks for cluster and large-scale structure analyses."
-tags: ["survey", "cosmology"]
-generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T14:36:09Z }
+description: "Precursor space-based cosmic microwave background mission providing large-scale temperature and polarization measurements and fiducial ΛCDM cosmological parameters."
+tags: ["survey", "cmb"]
+generated: { by: "llm-wiki-agy/gemini-4-hydrogen-high", at: 2026-11-30T19:29:57Z }
 sources:
-  - id: "alam-2017"
-    resource: "../sources/alam-2017.md"
-    title: "The clustering of galaxies in the completed SDSS-III Baryon Oscillation Spectroscopic Survey: cosmological analysis of the DR12 galaxy sample"
-    author: "human:alam-shadab"
-    last_modified: 2017-01-01T00:00:00Z
-  - id: "amendola-2018"
-    resource: "../sources/amendola-2018.md"
-    title: "Cosmology and fundamental physics with the Euclid satellite"
-    author: "human:amendola-luca"
-    last_modified: 2018-01-01T00:00:00Z
-  - id: "benson-2013"
-    resource: "../sources/benson-2013.md"
-    title: "Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey"
-    author: "human:benson-b-a"
-    last_modified: 2013-01-01T00:00:00Z
-  - id: "bocquet-2015"
-    resource: "../sources/bocquet-2015.md"
-    title: "Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements"
-    author: "human:bocquet-s"
+  - id: "aiola-2020"
+    resource: "../sources/aiola-2020.md"
+    title: "The Atacama Cosmology Telescope: DR4 maps and cosmological parameters"
+    author: "human:aiola-simone"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "calabrese-2025"
+    resource: "../sources/calabrese-2025.md"
+    title: "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models"
+    author: "human:calabrese-erminia"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "diemer-2015"
+    resource: "../sources/diemer-2015.md"
+    title: "A Universal Model for Halo Concentrations"
+    author: "human:diemer-benedikt"
     last_modified: 2015-01-01T00:00:00Z
-  - id: "busch-2017"
-    resource: "../sources/busch-2017.md"
-    title: "Assembly bias and splashback in galaxy clusters"
-    author: "human:busch-philipp"
+  - id: "diemer-2017a"
+    resource: "../sources/diemer-2017a.md"
+    title: "Log-normal Star Formation Histories in Simulated and Observed Galaxies"
+    author: "human:diemer-benedikt"
     last_modified: 2017-01-01T00:00:00Z
-  - id: "de-haan-2016"
-    resource: "../sources/de-haan-2016.md"
-    title: "Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey"
-    author: "human:de-haan-t"
-    last_modified: 2016-01-01T00:00:00Z
-  - id: "kazin-2014"
-    resource: "../sources/kazin-2014.md"
-    title: "The WiggleZ Dark Energy Survey: improved distance measurements to z = 1 with reconstruction of the baryonic acoustic feature"
-    author: "human:kazin-eyal-a"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "lesci-2022a"
-    resource: "../sources/lesci-2022a.md"
-    title: "AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing"
-    author: "human:lesci-g-f"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "lesci-2022b"
-    resource: "../sources/lesci-2022b.md"
-    title: "AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering"
-    author: "human:lesci-g-f"
-    last_modified: 2022-01-01T00:00:00Z
-  - id: "murata-2019"
-    resource: "../sources/murata-2019.md"
-    title: "The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data"
-    author: "human:murata-ryoma"
+  - id: "diemer-2017b"
+    resource: "../sources/diemer-2017b.md"
+    title: "The Splashback Radius of Halos from Particle Dynamics. II. Dependence on Mass, Accretion Rate, Redshift, and Cosmology"
+    author: "human:diemer-benedikt"
+    last_modified: 2017-01-01T00:00:00Z
+  - id: "diemer-2019a"
+    resource: "../sources/diemer-2019a.md"
+    title: "An Accurate Physical Model for Halo Concentrations"
+    author: "human:diemer-benedikt"
     last_modified: 2019-01-01T00:00:00Z
-  - id: "oguri-2011a"
-    resource: "../sources/oguri-2011a.md"
-    title: "Detailed cluster lensing profiles at large radii and the impact on cluster weak lensing studies"
-    author: "human:oguri-masamune"
-    last_modified: 2011-01-01T00:00:00Z
-  - id: "oguri-2011b"
-    resource: "../sources/oguri-2011b.md"
-    title: "Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties"
-    author: "human:oguri-masamune"
-    last_modified: 2011-01-01T00:00:00Z
-  - id: "planck-2014b"
-    resource: "../sources/planck-2014b.md"
-    title: "Planck 2013 results. XX. Cosmology from Sunyaev-Zeldovich cluster counts"
+  - id: "diemer-2020a"
+    resource: "../sources/diemer-2020a.md"
+    title: "Universal at Last? The Splashback Mass Function of Dark Matter Halos"
+    author: "human:diemer-benedikt"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "diemer-2021"
+    resource: "../sources/diemer-2021.md"
+    title: "Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary"
+    author: "human:diemer-benedikt"
+    last_modified: 2021-01-01T00:00:00Z
+  - id: "diemer-2025a"
+    resource: "../sources/diemer-2025a.md"
+    title: "A dynamics-based density profile for dark haloes - III. Parameter space"
+    author: "human:diemer-benedikt"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "farahi-2018"
+    resource: "../sources/farahi-2018.md"
+    title: "Localized massive halo properties in Bahamas and Macsis simulations: scalings, log-normality, and covariance"
+    author: "human:arya-farahi"
+    last_modified: 2018-01-01T00:00:00Z
+  - id: "louis-2025"
+    resource: "../sources/louis-2025.md"
+    title: "The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and ΛCDM parameters"
+    author: "human:louis-thibaut"
+    last_modified: 2025-01-01T00:00:00Z
+  - id: "planck-2016a"
+    resource: "../sources/planck-2016a.md"
+    title: "Planck 2015 results. XIII. Cosmological parameters"
     author: "human:planck-collaboration"
-    last_modified: 2014-01-01T00:00:00Z
-  - id: "semboloni-2011"
-    resource: "../sources/semboloni-2011.md"
-    title: "Quantifying the effect of baryon physics on weak lensing tomography"
-    author: "human:semboloni-elisabetta"
-    last_modified: 2011-01-01T00:00:00Z
-  - id: "tinker-2008"
-    resource: "../sources/tinker-2008.md"
-    title: "Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality"
-    author: "human:tinker-jeremy"
-    last_modified: 2008-01-01T00:00:00Z
-  - id: "von-der-linden-2014b"
-    resource: "../sources/von-der-linden-2014b.md"
-    title: "Robust weak-lensing mass calibration of Planck galaxy clusters"
-    author: "human:von-der-linden-anja"
-    last_modified: 2014-01-01T00:00:00Z
+    last_modified: 2016-01-01T00:00:00Z
+  - id: "planck-2020a"
+    resource: "../sources/planck-2020a.md"
+    title: "Planck 2018 results. I. Overview and the cosmological legacy of Planck"
+    author: "human:planck-collaboration"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "planck-2020b"
+    resource: "../sources/planck-2020b.md"
+    title: "Planck 2018 results. V. CMB power spectra and likelihoods"
+    author: "human:planck-collaboration"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "planck-2020c"
+    resource: "../sources/planck-2020c.md"
+    title: "Planck 2018 results. VI. Cosmological parameters"
+    author: "human:planck-collaboration"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "shin-2023"
+    resource: "../sources/shin-2023.md"
+    title: "What sets the splashback radius of dark matter haloes: accretion history or other properties?"
+    author: "human:shin-tae-hyeon"
+    last_modified: 2023-01-01T00:00:00Z
+  - id: "van-daalen-2020"
+    resource: "../sources/van-daalen-2020.md"
+    title: "Exploring the effects of galaxy formation on matter clustering through a library of simulation power spectra"
+    author: "human:van-daalen-marcel-p"
+    last_modified: 2020-01-01T00:00:00Z
+  - id: "vladimir-2025"
+    resource: "../sources/vladimir-2025.md"
+    title: "Distinguishing Orbiting and Infalling Dark Matter Particles with Machine Learning"
+    author: "human:vladimir-ze-ev"
+    last_modified: 2025-01-01T00:00:00Z
 ---
 
 # WMAP
 
 ## Overview
-WMAP provides cosmic microwave background (CMB) temperature power-spectrum and polarization measurements across successive data releases—including WMAP1, WMAP3, seven-year WMAP, and WMAP9—that establish baseline flat $\Lambda$CDM cosmological parameter sets used across halo-model calibration, mock catalog generation, and galaxy cluster cosmology.[^tinker-2008][^oguri-2011b][^benson-2013][^kazin-2014][^murata-2019]
+WMAP is a precursor space-based cosmic microwave background (CMB) mission whose anisotropy measurements established adiabatic fluctuations prior to [Planck](../entities/planck.md).[^planck-2020a] Its data products include 9-year polarization maps in the Ka, Q, and V bands together with K-band synchrotron information.[^planck-2016a]
 
-In joint multi-probe analyses, WMAP power-spectrum and WMAP9 polarization likelihoods are combined with Sunyaev–Zel'dovich (SZ) cluster counts and baryon acoustic oscillation (BAO) distance measurements to break parameter degeneracies on $\sigma_8$, $\Omega_{\rm m}$, $H_0$, dark energy ($w$), and neutrino masses.[^benson-2013][^kazin-2014] WMAP9 also remains a standard reference benchmark alongside **Planck Collaboration / CMB** (`entities/planck`, candidate) when comparing low-redshift cluster abundance, weak-lensing, and clustering constraints on $\Omega_{\rm m}$, $\sigma_8$, and $S_8$.[^bocquet-2015][^de-haan-2016][^lesci-2022a][^lesci-2022b]
+Across the studies in this wiki, WMAP serves both as a large-scale CMB dataset paired with ground-based experiments such as the [Atacama Cosmology Telescope (ACT)](../entities/act.md) and as a standard source of fiducial $\Lambda$CDM cosmological parameters (WMAP3, WMAP7, and WMAP9) for cosmological $N$-body and hydrodynamical simulation suites.[^aiola-2020][^calabrese-2025][^diemer-2019a][^farahi-2018][^van-daalen-2020]
 
 ## Key Facts
 - **Subtype:** survey
-- **Domain:** Cosmic microwave background (CMB) and observational cosmology[^benson-2013][^kazin-2014]
-- **Key Specifications:** Multi-year CMB temperature power-spectrum and polarization releases (`WMAP1`, `WMAP3`, 7-year WMAP, and `WMAP9`), with the 7-year WMAP flat $\Lambda$CDM parameter set characterized by $\Omega_M = 0.266$, $\Omega_b = 0.04479$, $\Omega_{\rm DE} = 0.734$, $w_0 = -1$, $w_a = 0$, $h = 0.710$, $n_s = 0.963$, and $\sigma_8 = 0.801$.[^tinker-2008][^oguri-2011b][^kazin-2014]
+- **Domain:** cosmic microwave background and cosmology[^planck-2020a]
+- **Key Specifications:** Space-based CMB anisotropy mission producing 9-year polarization maps (Ka, Q, and V bands, with K-band synchrotron);[^planck-2016a][^planck-2020a] the fiducial WMAP7 cosmology used in reference $N$-body boxes adopts $\Omega_{\rm m} = 0.27$, $\sigma_8 = 0.82$, and $h = 0.7$.[^diemer-2019a][^shin-2023]
 
 ## Relevance
-WMAP plays three recurring roles across the cluster and large-scale structure studies in this wiki:
+In CMB parameter analyses, WMAP provides large-scale anisotropy constraints complementary to arcminute-resolution ground-based surveys. Combined with [ACT](../entities/act.md) DR4, WMAP supplies large-scale CMB information outside ACT's multipole range,[^aiola-2020] and in [ACT](../entities/act.md) DR6 analyses it serves as an alternative large-scale CMB dataset to [Planck](../entities/planck.md) for testing $\Lambda$CDM and extended cosmological models.[^calabrese-2025][^louis-2025] Within [Planck](../entities/planck.md) analyses, WMAP was included as an external dataset in the 2015 `Commander` low-$\ell$ likelihood and referenced in 2018 for historical low-$\ell$ polarization and absolute calibration comparisons.[^planck-2020b][^planck-2020c]
 
-1. **Fiducial cosmology for theory calibration and mock catalogs:** Early spherical-overdensity calibration of the **Halo Mass Function** (`concepts/halo-mass-function`, candidate) spans simulations run under WMAP1 and WMAP3 flat $\Lambda$CDM parameter sets, achieving percent-level accuracy at $z = 0$ in the cluster-mass regime for WMAP1 and $\lesssim 5\%$ accuracy overall for WMAP3.[^tinker-2008] Seven-year WMAP parameters provide the fiducial flat $\Lambda$CDM cosmology for cluster abundance, clustering, and stacked weak-lensing self-calibration Fisher forecasts,[^oguri-2011b] while a WMAP cosmology underpins the 2268 realistic mock shear and halo catalogs ($M \geq 10^{12}\,h^{-1}M_\odot$) used to validate Subaru **HSC-SSP** (`entities/hsc-ssp`, candidate) cluster covariance matrices.[^murata-2019]
-2. **Joint CMB + LSS / cluster likelihoods:** Combining seven-year WMAP and **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) CMB power-spectrum data with 18 SZ-selected clusters ($178\,\mathrm{deg}^2$, calibrated with X-ray $Y_X$) improves flat $\Lambda$CDM constraints on $\sigma_8$ and $\Omega_m$ by a factor of $1.5$ over CMB data alone ($\sigma_8 = 0.791 \pm 0.027$), and tightens constraints on $w$, $\sum m_\nu$, $N_{\rm eff}$, and $f_{\rm NL}$.[^benson-2013] WMAP9 CMB polarization is similarly combined with **Planck Collaboration / CMB** (`entities/planck`, candidate) temperature, post-reconstruction **WiggleZ** (`entities/wigglez`, candidate) BAO distances, and **6dFGS** (`entities/6dfgs`, candidate) BAO to measure $H_0 = 67.15 \pm 0.98\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ and $\Omega_{\rm m} = 0.317 \pm 0.014$ in flat $\Lambda$CDM, as well as $w_{\rm DE} = -1.080 \pm 0.135$ ($w$CDM) and $\Omega_{\rm K} = -0.0043 \pm 0.0047$ ($o\Lambda$CDM).[^kazin-2014]
-3. **External benchmark and cosmology-sensitivity test for cluster probes:** **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) cluster constraints agree with WMAP9 at $1.0\sigma$ (assuming $\sum m_\nu = 0.06\,\mathrm{eV}$, or $1.3\sigma$ for massless neutrinos) in the $720\,\mathrm{deg}^2$ $\sigma_v + Y_X$ analysis and remain consistent with WMAP9 in the full $2500\,\mathrm{deg}^2$ analysis.[^bocquet-2015][^de-haan-2016] **AMICO** (`entities/amico`, candidate) **KiDS-DR3** (`entities/kids-dr3`, candidate) cluster counts plus stacked weak lensing ($\Omega_{\rm m} = 0.24^{+0.03}_{-0.04}$, $\sigma_8 = 0.86^{+0.07}_{-0.07}$, $S_8 = 0.78^{+0.04}_{-0.04}$) and cluster two-point clustering both agree within $1\sigma$ with WMAP on $S_8$, $\sigma_8$, and $\Omega_{\rm m}$ (even where $\Omega_{\rm m}$ shows a $2\sigma$ tension with Planck).[^lesci-2022a][^lesci-2022b] In Subaru **HSC-SSP** (`entities/hsc-ssp`, candidate) **CAMIRA** (`entities/camira`, candidate) clusters, the inferred mean **Mass-Richness Relation** (`concepts/mass-richness-relation`, candidate) $\langle M | N \rangle$ agrees between *Planck15* and *WMAP9*, whereas the inferred scatter $\sigma_{\ln M|N}$ is systematically smaller under *WMAP9* and consistent with a constant across richness.[^murata-2019]
+WMAP cosmological parameter releases also underpin several major simulation suites analyzed in this wiki:
+- **WMAP3 and WMAP7:** The [OWLS](../entities/owls.md) hydrodynamical suite (`L100N512`) provides both WMAP3 and WMAP7 runs with and without AGN and supernova feedback for studying [Baryonic Feedback](../concepts/baryonic-feedback.md) on matter clustering.[^van-daalen-2020]
+- **WMAP7:** Used as the fiducial cosmology for [Bolshoi](../entities/bolshoi.md) and the **Erebos** (`entities/erebos`, candidate) $N$-body simulation suite (`L0031` to `L2000`, $1024^3$ particles per box, initialized with [CAMB](../entities/camb.md)), supporting calibrations of the [Concentration-Mass Relation](../concepts/concentration-mass-relation.md), [Splashback Radius](../concepts/splashback-radius.md), halo density profiles, and the [Halo Mass Function](../concepts/halo-mass-function.md).[^diemer-2015][^diemer-2017b][^diemer-2019a][^diemer-2020a][^diemer-2021][^shin-2023][^diemer-2025a][^vladimir-2025]
+- **WMAP9:** Adopted for the [Illustris](../entities/illustris.md) hydrodynamical simulation ($106.5\ \mathrm{Mpc}$ box) and alongside [Planck](../entities/planck.md) 2013 in the $400\,h^{-1}\,\mathrm{Mpc}$ [BAHAMAS](../entities/bahamas.md) hydrodynamical suite.[^diemer-2017a][^farahi-2018]
 
 ## Related
-- **Planck Collaboration / CMB** (`entities/planck`, candidate) — Complementary CMB mission; combined with WMAP9 polarization in BAO analyses and compared against WMAP9 in cluster $S_8$, $\Omega_{\rm m}$, and mass-richness scatter tests.[^kazin-2014][^murata-2019][^lesci-2022a]
-- **South Pole Telescope (SPT-SZ)** (`entities/spt-sz`, candidate) — SZ cluster and CMB survey combined with seven-year WMAP power spectra and compared against WMAP9 cluster-cosmology consistency.[^benson-2013][^bocquet-2015][^de-haan-2016]
-- **Halo Mass Function** (`concepts/halo-mass-function`, candidate) — Spherical-overdensity fitting functions calibrated across WMAP1 and WMAP3 flat $\Lambda$CDM simulations.[^tinker-2008]
-- **Mass-Richness Relation** (`concepts/mass-richness-relation`, candidate) — Richness-mass scatter $\sigma_{\ln M|N}$ in HSC-SSP CAMIRA clusters differs systematically between *WMAP9* and *Planck15* fixed cosmologies.[^murata-2019]
-- **Cosmology from galaxy cluster counts and mass calibration** (`concepts/cluster-cosmology`, candidate) — Framework in which WMAP serves both as a joint CMB prior/likelihood and as a low-$z$ consistency benchmark.[^benson-2013][^bocquet-2015][^lesci-2022a]
+- [Planck](../entities/planck.md) — successor space-based CMB mission compared against WMAP for low-$\ell$ polarization and absolute calibration and paired with WMAP in 2015 `Commander` analyses[^planck-2020a][^planck-2020b][^planck-2020c]
+- [Atacama Cosmology Telescope (ACT)](../entities/act.md) — ground-based CMB experiment combining DR4 and DR6 power spectra with WMAP for large-scale CMB constraints[^aiola-2020][^calabrese-2025][^louis-2025]
+- [Bolshoi](../entities/bolshoi.md) — reference $\Lambda$CDM $N$-body simulation adopting the WMAP7 cosmology ($\Omega_{\rm m} = 0.27$, $\sigma_8 = 0.82$, $h = 0.7$)[^diemer-2019a]
+- **Erebos** (`entities/erebos`, candidate) — $1024^3$-particle $N$-body simulation suite including WMAP7 boxes from `L0031` to `L2000`[^diemer-2019a][^diemer-2020a][^vladimir-2025]
+- [OWLS](../entities/owls.md) — hydrodynamical simulation suite providing WMAP3 and WMAP7 runs[^van-daalen-2020]
+- [BAHAMAS](../entities/bahamas.md) — hydrodynamical simulation suite run in WMAP9 and Planck 2013 cosmologies[^farahi-2018]
+- [Illustris](../entities/illustris.md) — cosmological hydrodynamical simulation adopting a WMAP9 cosmology[^diemer-2017a]
+- [CAMB](../entities/camb.md) — Boltzmann solver used to compute linear matter power spectra for WMAP7 $N$-body suites[^diemer-2017b]
+- [Concentration-Mass Relation](../concepts/concentration-mass-relation.md) — modeled across WMAP7 (Bolshoi/Erebos) and Planck simulation suites[^diemer-2015][^diemer-2019a]
+- [Splashback Radius](../concepts/splashback-radius.md) — measured and modeled across WMAP7 Erebos halo samples[^diemer-2017b][^diemer-2021][^shin-2023]
+- [Halo Mass Function](../concepts/halo-mass-function.md) — splashback mass function universality tested across WMAP7 and Planck Erebos boxes[^diemer-2020a]
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) — evaluated in WMAP3/WMAP7 OWLS and WMAP9 BAHAMAS simulations[^farahi-2018][^van-daalen-2020]
 
 ## Source History
-- [tinker-2008](../sources/tinker-2008.md) — Uses WMAP1 and WMAP3 parameter sets to calibrate the spherical-overdensity halo mass function out to $z \lesssim 2.5$.[^tinker-2008]
-- [oguri-2011b](../sources/oguri-2011b.md) — Adopts 7-year WMAP flat $\Lambda$CDM parameters as the fiducial cosmology for cluster counts, clustering, and stacked weak-lensing forecasts.[^oguri-2011b]
-- [benson-2013](../sources/benson-2013.md) — Combines seven-year WMAP CMB power-spectrum data with SPT CMB and $178\,\mathrm{deg}^2$ SPT-SZ clusters.[^benson-2013]
-- [kazin-2014](../sources/kazin-2014.md) — Combines WMAP9 CMB polarization with Planck temperature and post-reconstruction WiggleZ BAO distances.[^kazin-2014]
-- [bocquet-2015](../sources/bocquet-2015.md) — Tests agreement between $720\,\mathrm{deg}^2$ SPT-SZ cluster cosmology and WMAP9 ($1.0\sigma$ for $\sum m_\nu = 0.06\,\mathrm{eV}$).[^bocquet-2015]
-- [de-haan-2016](../sources/de-haan-2016.md) — Confirms consistency between $2500\,\mathrm{deg}^2$ SPT-SZ cluster constraints and WMAP9 CMB.[^de-haan-2016]
-- [murata-2019](../sources/murata-2019.md) — Compares *WMAP9* and *Planck15* richness-mass relations in HSC-SSP CAMIRA clusters and validates covariance against WMAP-cosmology mocks.[^murata-2019]
-- [lesci-2022a](../sources/lesci-2022a.md) — Reports $1\sigma$ agreement between AMICO KiDS-DR3 cluster counts plus weak lensing and WMAP on $\Omega_{\rm m}$, $\sigma_8$, and $S_8$.[^lesci-2022a]
-- [lesci-2022b](../sources/lesci-2022b.md) — Reports $1\sigma$ agreement between AMICO KiDS-DR3 cluster 2PCF clustering and WMAP 9-year CMB constraints.[^lesci-2022b]
+- [calabrese-2025](../sources/calabrese-2025.md) — uses WMAP as an alternative large-scale CMB dataset to Planck alongside ACT DR6 for extended cosmological model constraints
+- [diemer-2025a](../sources/diemer-2025a.md) — analyzes dynamics-based halo density profiles in WMAP (Bolshoi) Erebos $N$-body simulations
+- [louis-2025](../sources/louis-2025.md) — includes WMAP alongside ACT DR6 and Planck in CMB power spectra and $\Lambda$CDM parameter comparisons
+- [vladimir-2025](../sources/vladimir-2025.md) — trains and tests machine-learning orbit/infall classifiers on six WMAP7 Erebos boxes (`L0063`–`L2000`)
+- [shin-2023](../sources/shin-2023.md) — uses six WMAP7 Erebos simulation boxes ($\Omega_{\rm m} = 0.27$) to identify physical drivers of the splashback radius
+- [diemer-2021](../sources/diemer-2021.md) — examines host/subhalo classifications and splashback boundaries in WMAP7 $\Lambda$CDM boxes ($31.25$–$2000\,h^{-1}\mathrm{Mpc}$)
+- [aiola-2020](../sources/aiola-2020.md) — combines ACT DR4 with WMAP to supply large-scale CMB information
+- [diemer-2020a](../sources/diemer-2020a.md) — tests universality of the splashback halo mass function across WMAP7 and Planck Erebos simulations
+- [planck-2020a](../sources/planck-2020a.md) — summarizes WMAP as the precursor space-based CMB mission establishing adiabatic fluctuations
+- [planck-2020b](../sources/planck-2020b.md) — notes inclusion of WMAP in the 2015 `Commander` low-$\ell$ analysis
+- [planck-2020c](../sources/planck-2020c.md) — references WMAP for historical low-$\ell$ polarization and absolute calibration comparisons
+- [van-daalen-2020](../sources/van-daalen-2020.md) — uses WMAP3 and WMAP7 OWLS simulation runs to quantify baryonic effects on matter clustering
+- [diemer-2019a](../sources/diemer-2019a.md) — calibrates the concentration–mass relation on seven WMAP7 (Bolshoi) boxes (`L2000` down to `L0031`, $\Omega_{\rm m}=0.27$, $\sigma_8=0.82$, $h=0.7$)
+- [farahi-2018](../sources/farahi-2018.md) — investigates cluster scaling relations and covariance in BAHAMAS WMAP9 and Planck 2013 cosmologies
+- [diemer-2017a](../sources/diemer-2017a.md) — studies galaxy star formation histories in the WMAP9 Illustris simulation
+- [diemer-2017b](../sources/diemer-2017b.md) — calibrates splashback radius relations using WMAP (Bolshoi) and Planck $N$-body suites initialized with CAMB
+- [planck-2016a](../sources/planck-2016a.md) — combines Planck 2015 data with WMAP 9-year polarization maps (Ka, Q, and V bands, with K-band synchrotron)
+- [diemer-2015](../sources/diemer-2015.md) — constructs a universal halo concentration model across WMAP (Bolshoi), Planck, and self-similar $N$-body simulations
 
-[^benson-2013]: Cosmological Constraints from Sunyaev-Zel'dovich-selected Clusters with X-Ray Observations in the First 178 deg<SUP>2</SUP> of the South Pole Telescope Survey. B. A. Benson et al. 2013.
-[^bocquet-2015]: Mass Calibration and Cosmological Analysis of the SPT-SZ Galaxy Cluster Sample Using Velocity Dispersion σ<SUB> v </SUB> and X-Ray Y <SUB>X</SUB> Measurements. S. Bocquet et al. 2015.
-[^de-haan-2016]: Cosmological Constraints from Galaxy Clusters in the 2500 Square-degree SPT-SZ Survey. T. de Haan et al. 2016.
-[^kazin-2014]: The WiggleZ Dark Energy Survey: improved distance measurements to z = 1 with reconstruction of the baryonic acoustic feature. Eyal A. Kazin et al. 2014.
-[^lesci-2022a]: AMICO galaxy clusters in KiDS-DR3: Cosmological constraints from counts and stacked weak lensing. G. F. Lesci et al. 2022.
-[^lesci-2022b]: AMICO galaxy clusters in KiDS-DR3: Constraints on cosmological parameters and on the normalisation of the mass-richness relation from clustering. G. F. Lesci et al. 2022.
-[^murata-2019]: The mass-richness relation of optically selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data. Ryoma Murata et al. 2019.
-[^oguri-2011b]: Combining cluster observables and stacked weak lensing to probe dark energy: Self-calibration of systematic uncertainties. Masamune Oguri & Masahiro Takada. 2011.
-[^tinker-2008]: Toward a Halo Mass Function for Precision Cosmology: The Limits of Universality. Jeremy Tinker et al. 2008.
+[^aiola-2020]: The Atacama Cosmology Telescope: DR4 maps and cosmological parameters. human:aiola-simone. 2020.
+[^calabrese-2025]: The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models. human:calabrese-erminia. 2025.
+[^diemer-2015]: A Universal Model for Halo Concentrations. human:diemer-benedikt. 2015.
+[^diemer-2017a]: Log-normal Star Formation Histories in Simulated and Observed Galaxies. human:diemer-benedikt. 2017.
+[^diemer-2017b]: The Splashback Radius of Halos from Particle Dynamics. II. Dependence on Mass, Accretion Rate, Redshift, and Cosmology. human:diemer-benedikt. 2017.
+[^diemer-2019a]: An Accurate Physical Model for Halo Concentrations. human:diemer-benedikt. 2019.
+[^diemer-2020a]: Universal at Last? The Splashback Mass Function of Dark Matter Halos. human:diemer-benedikt. 2020.
+[^diemer-2021]: Flybys, Orbits, Splashback: Subhalos and the Importance of the Halo Boundary. human:diemer-benedikt. 2021.
+[^diemer-2025a]: A dynamics-based density profile for dark haloes - III. Parameter space. human:diemer-benedikt. 2025.
+[^farahi-2018]: Localized massive halo properties in Bahamas and Macsis simulations: scalings, log-normality, and covariance. human:arya-farahi. 2018.
+[^louis-2025]: The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and ΛCDM parameters. human:louis-thibaut. 2025.
+[^planck-2016a]: Planck 2015 results. XIII. Cosmological parameters. human:planck-collaboration. 2016.
+[^planck-2020a]: Planck 2018 results. I. Overview and the cosmological legacy of Planck. human:planck-collaboration. 2020.
+[^planck-2020b]: Planck 2018 results. V. CMB power spectra and likelihoods. human:planck-collaboration. 2020.
+[^planck-2020c]: Planck 2018 results. VI. Cosmological parameters. human:planck-collaboration. 2020.
+[^shin-2023]: What sets the splashback radius of dark matter haloes: accretion history or other properties?. human:shin-tae-hyeon. 2023.
+[^van-daalen-2020]: Exploring the effects of galaxy formation on matter clustering through a library of simulation power spectra. human:van-daalen-marcel-p. 2020.
+[^vladimir-2025]: Distinguishing Orbiting and Infalling Dark Matter Particles with Machine Learning. human:vladimir-ze-ev. 2025.

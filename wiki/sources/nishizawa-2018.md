@@ -67,7 +67,7 @@ The stacked CMDs reveal both the red sequence and the blue cloud across the full
 - [Hyper Suprime-Cam (HSC)](../entities/hsc.md) — Wide S16A $grizy$ photometric catalog over $\sim 232\,\mathrm{deg}^2$.[^raw]
 - [Subaru](../entities/subaru.md) — Telescope used for the HSC imaging survey.[^raw]
 - [CAMIRA](../entities/camira.md) — Red-sequence cluster finder providing the 1902-cluster catalog ($\hat{N}_{\rm mem} > 15$, $0.1 < z < 1.1$).[^raw]
-- **hscpipe** (`entities/hscpipe`, candidate) — Data reduction pipeline based on the LSST software stack.[^raw]
+- [hscpipe](../entities/hscpipe.md) — Data reduction pipeline based on the LSST software stack.[^raw]
 - [Pan-STARRS1](../entities/pan-starrs.md) — $3\pi$ catalog used for photometric and astrometric calibration.[^raw]
 - **nu2GC** (`entities/nu2gc`, candidate) — Semi-analytical model mock galaxy catalogs ($M > 10^{14}\,M_\odot$) for theoretical comparison.[^raw]
 

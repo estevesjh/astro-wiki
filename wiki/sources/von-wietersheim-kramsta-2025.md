@@ -66,7 +66,7 @@ Using density estimation likelihood-free inference (DELFI) with ensembles of neu
 - [Kilo-Degree Survey (KiDS)](../entities/kids.md) — KiDS-1000 (DR4) cosmic shear gold sample across $773.3\ \mathrm{deg}^2$ in five tomographic bins.[^raw]
 - [VIKING](../entities/viking.md) — VISTA Kilo-degree Infrared Galaxy survey providing near-infrared $ZYJHK_{\mathrm{s}}$ bands combined with optical $ugri$ photometry.[^raw]
 - **OmegaCAM** (`entities/omegacam`, candidate) — CCD mosaic camera on the **VLT Survey Telescope (VST)** (`entities/vst`, candidate) with $0.213\ \mathrm{arcsec}$ native pixel scale.[^raw]
-- **Astro-WISE** (`entities/astro-wise`, candidate) and [Theli](../entities/theli.md) — Image processing pipelines for VST+VIKING photometry and $r$-band shear imaging, respectively.[^raw]
+- [Astro-WISE](../entities/astro-wise.md) and [Theli](../entities/theli.md) — Image processing pipelines for VST+VIKING photometry and $r$-band shear imaging, respectively.[^raw]
 - [lensfit](../entities/lensfit.md) — Bayesian galaxy shape measurement code providing shear estimates and weights $w_i$.[^raw]
 - [BPZ](../entities/bpz.md) — Bayesian photometric redshift template-fitting code used to assign source galaxies to five tomographic bins.[^raw]
 - **KiDS-SBI** (`entities/kids-sbi`, candidate) — Curved-sky log-normal forward-simulation and DELFI inference pipeline developed in this work.[^raw]

@@ -78,7 +78,7 @@ Beyond its primary cosmological probes of weak gravitational lensing and galaxy 
 - **Nancy Grace Roman Space Telescope** (`entities/roman-space-telescope`, candidate) — Space mission whose GBTDS microlensing fields benefit from Euclid precursor imaging.[^raw]
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Complementary optical survey for 5–6 million SSOs and joint Euclid analyses.[^raw]
 - [Gaia](../entities/gaia.md) — Space astrometry/spectrophotometry mission providing optical reflectance spectra for $>60\,000$ SSOs.[^raw]
-- **VISTA** (`entities/vista`, candidate) — ESO survey telescope (VHS survey) providing prior NIR broad-band colours for $34\,998$ SSOs.[^raw]
+- [VISTA](../entities/vista.md) — ESO survey telescope (VHS survey) providing prior NIR broad-band colours for $34\,998$ SSOs.[^raw]
 
 ## Concepts Covered
 

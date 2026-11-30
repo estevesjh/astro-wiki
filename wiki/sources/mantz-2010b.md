@@ -79,7 +79,7 @@ These findings indicate that excess heating of the intracluster medium (ICM), su
 - [ROSAT All-Sky Survey (RASS)](../entities/rass.md) — parent all-sky X-ray survey providing the BCS, REFLEX, and Bright MACS flux-selected cluster catalogs.[^raw]
 - [ROSAT](../entities/rosat.md) — PSPC pointed follow-up observations for $z < 0.2$ clusters and cross-calibration in $0.2 < z < 0.31$.[^raw]
 - [Chandra X-ray Observatory](../entities/chandra.md) — ACIS-I/S pointed follow-up observations for $z > 0.2$ clusters to measure $r_{500}$ gas mass, luminosity, and temperature.[^raw]
-- **ROSAT Brightest Cluster Sample (BCS)** (`entities/bcs`, candidate) — northern sky ($z < 0.3$) RASS cluster sample contributing 78 clusters (37 with follow-up).[^raw]
+- [ROSAT Brightest Cluster Sample (BCS)](../entities/bcs.md) — northern sky ($z < 0.3$) RASS cluster sample contributing 78 clusters (37 with follow-up).[^raw]
 - [ROSAT-ESO Flux-Limited X-ray sample (REFLEX)](../entities/reflex.md) — southern sky ($z < 0.3$, $\mathrm{Dec} < 0$) RASS cluster sample contributing 126 clusters (25 with follow-up).[^raw]
 - **Bright MACS** (`entities/bright-macs`, candidate) — higher-redshift ($0.3 < z < 0.5$, $\mathrm{Dec} > -40^\circ$) RASS-based sample contributing 34 clusters (32 with follow-up).[^raw]
 

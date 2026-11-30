@@ -81,7 +81,7 @@ The authors validate the accuracy and computational efficiency of **MultiNest** 
 
 - [MultiNest](../entities/multinest.md) — multimodal nested sampling library introduced and released in this work.[^raw]
 - [CAMB](../entities/camb.md) — Boltzmann solver used with 4 OpenMP threads per MPI task for CMB and LSS theoretical predictions.[^raw]
-- **CosmoMC** (`entities/cosmomc`, candidate) — cosmological MCMC sampler interfaced with **MultiNest** and used for the 48,000- and 3,200-evaluation benchmark runs.[^raw]
+- [CosmoMC](../entities/cosmomc.md) — cosmological MCMC sampler interfaced with **MultiNest** and used for the 48,000- and 3,200-evaluation benchmark runs.[^raw]
 - [WMAP](../entities/wmap.md) — WMAP5 CMB temperature and polarization data used in the $\Lambda$CDM, curvature, and dark energy analyses.[^raw]
 - [HST](../entities/hst.md) — Hubble Space Telescope $H_0$ constraint combined with CMB data to break the geometric degeneracy.[^raw]
 
@@ -89,7 +89,7 @@ The authors validate the accuracy and computational efficiency of **MultiNest** 
 
 - [MultiNest](../entities/multinest.md) — primary algorithm and software package released in this paper.
 - [CAMB](../entities/camb.md) — Boltzmann code parallelized via OpenMP alongside **MultiNest** MPI tasks.
-- **CosmoMC** (`entities/cosmomc`, candidate) — Metropolis–Hastings MCMC package benchmarked against **MultiNest** and integrated via plugin.
+- [CosmoMC](../entities/cosmomc.md) — Metropolis–Hastings MCMC package benchmarked against **MultiNest** and integrated via plugin.
 - **SuperBayeS** (`entities/superbayes`, candidate) — particle physics phenomenology package incorporating **MultiNest**.
 - [WMAP](../entities/wmap.md) — 5-year CMB dataset used for cosmological parameter estimation and model selection.
 - [HST](../entities/hst.md) — external $H_0$ prior used to constrain $\Omega_{\rm k}$.

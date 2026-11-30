@@ -25,7 +25,7 @@ sources:
 
 ## Summary
 
-The Northern [ROSAT All-Sky Survey (RASS)](../entities/rass.md) (**NORAS** (`entities/noras`, candidate)) Galaxy Cluster Survey constructs an X-ray-selected sample of galaxy clusters in the northern celestial hemisphere ($\delta \ge 0^\circ$, $|b_{II}| \ge 20^\circ$) for cosmological large-scale structure studies.[^raw] Starting from the first processing of the RASS (RASS I, containing 49,441 sources with detection likelihood $L > 10$), the authors assembled a primary sample of 495 X-ray sources with count rates $\ge 0.06\ \mathrm{counts\ s^{-1}}$ in the $0.1\text{--}2.4\ \mathrm{keV}$ band and an extent likelihood $L \ge 7$.[^raw] Optical follow-up observations (including at the Multiple Mirror Telescope) identified 378 (76%) of these sources as galaxy clusters and 117 as non-cluster counterparts.[^raw]
+The Northern [ROSAT All-Sky Survey (RASS)](../entities/rass.md) ([NORAS](../entities/noras.md)) Galaxy Cluster Survey constructs an X-ray-selected sample of galaxy clusters in the northern celestial hemisphere ($\delta \ge 0^\circ$, $|b_{II}| \ge 20^\circ$) for cosmological large-scale structure studies.[^raw] Starting from the first processing of the RASS (RASS I, containing 49,441 sources with detection likelihood $L > 10$), the authors assembled a primary sample of 495 X-ray sources with count rates $\ge 0.06\ \mathrm{counts\ s^{-1}}$ in the $0.1\text{--}2.4\ \mathrm{keV}$ band and an extent likelihood $L \ge 7$.[^raw] Optical follow-up observations (including at the Multiple Mirror Telescope) identified 378 (76%) of these sources as galaxy clusters and 117 as non-cluster counterparts.[^raw]
 
 Because the standard RASS I processing sorted photons into non-overlapping $2^\circ$-wide strips and approximated source shapes via a convolution of two 2D Gaussians, it severely underestimated both the count rates and angular extents of extended cluster halos.[^raw] To obtain accurate X-ray fluxes and extent parameters, the authors reanalyzed all 495 sources on the merged photon database of the second RASS processing (RASS II) using a new technique called **Growth Curve Analysis (GCA)** (`concepts/growth-curve-analysis`, candidate), which is designed to be robust, straightforward to model in simulations, and suitable for visual diagnostic inspection.[^raw]
 
@@ -77,9 +77,9 @@ To quantify the completeness of the RASS I extended-source selection as a functi
 
 - [ROSAT](../entities/rosat.md) — Space X-ray observatory and PSPC instrument that conducted the all-sky survey.[^raw]
 - [ROSAT All-Sky Survey (RASS)](../entities/rass.md) — Primary X-ray survey dataset (RASS I and RASS II).[^raw]
-- **NORAS** (`entities/noras`, candidate) — Northern ROSAT All-Sky galaxy cluster survey presented in this work.[^raw]
+- [NORAS](../entities/noras.md) — Northern ROSAT All-Sky galaxy cluster survey presented in this work.[^raw]
 - [REFLEX](../entities/reflex.md) — Complementary southern RASS cluster survey used as a completeness benchmark.[^raw]
-- **ROSAT Brightest Cluster Sample (BCS)** (`entities/bcs`, candidate) — Earlier northern RASS cluster sample (Ebeling et al. 1998) compared against NORAS.[^raw]
+- [ROSAT Brightest Cluster Sample (BCS)](../entities/bcs.md) — Earlier northern RASS cluster sample (Ebeling et al. 1998) compared against NORAS.[^raw]
 - **Abell / ACO Catalog** (`entities/abell-catalog`, candidate) — Optical cluster catalog cross-matched for completeness and extent-likelihood diagnostics.[^raw]
 
 ## Concepts Covered

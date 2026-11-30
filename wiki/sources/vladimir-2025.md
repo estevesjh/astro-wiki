@@ -75,18 +75,18 @@ The model reproduces SPARTA classifications for $97\%$ of particles and recovers
 
 ## Data, Mocks & Tools Used
 
-- **Erebos** (`entities/erebos`, candidate) — Suite of $1024^3$-particle $\Lambda$CDM $N$-body simulations used for training and testing (six WMAP7 boxes L0063–L2000 and three *Planck*-like boxes L0125, L0250, L0500).[^raw]
+- [Erebos](../entities/erebos.md) — Suite of $1024^3$-particle $\Lambda$CDM $N$-body simulations used for training and testing (six WMAP7 boxes L0063–L2000 and three *Planck*-like boxes L0125, L0250, L0500).[^raw]
 - [SPARTA](../entities/sparta.md) — Full-trajectory orbital tracking framework used to generate fiducial orbiting and infalling particle labels.[^raw]
 - [Rockstar](../entities/rockstar.md) — Phase-space halo finder used to identify halos in all *Erebos* snapshots.[^raw]
 - [Consistent-Trees](../entities/consistent-trees.md) — Merger-tree code used to link halos across snapshots.[^raw]
 - **XGBoost** (`entities/xgboost`, candidate) — Gradient-boosted decision tree library used to train the binary particle classifier.[^raw]
 - **SHAP** (`entities/shap`, candidate) — Explainable AI library used to quantify input feature importance.[^raw]
 - [Colossus](../entities/colossus.md) — Cosmology and halo toolkit used in the analysis.[^raw]
-- **ATHENA** (`entities/athena`, candidate) — Publicly released codebase and trained XGBoost model from this work.[^raw]
+- [ATHENA](../entities/athena.md) — Publicly released codebase and trained XGBoost model from this work.[^raw]
 
 ## Entities Mentioned
 
-- **Erebos** (`entities/erebos`, candidate) — Dark-matter-only $N$-body simulation suite.[^raw]
+- [Erebos](../entities/erebos.md) — Dark-matter-only $N$-body simulation suite.[^raw]
 - [Bolshoi](../entities/bolshoi.md) — Reference WMAP7 cosmology simulation; L0063 halo slice shown in Figure 1.[^raw]
 - [WMAP](../entities/wmap.md) — WMAP7 cosmological parameters used for the *Erebos* training boxes.[^raw]
 - [Planck](../entities/planck.md) — *Planck*-like cosmological parameters used for out-of-sample cosmology validation.[^raw]
@@ -97,7 +97,7 @@ The model reproduces SPARTA classifications for $97\%$ of particles and recovers
 - **XGBoost** (`entities/xgboost`, candidate) — Supervised gradient-boosted decision tree framework.[^raw]
 - **SHAP** (`entities/shap`, candidate) — Feature-attribution framework.[^raw]
 - [Colossus](../entities/colossus.md) — Python cosmology package.[^raw]
-- **ATHENA** (`entities/athena`, candidate) — Public repository releasing the trained model and dataset-creation scripts.[^raw]
+- [ATHENA](../entities/athena.md) — Public repository releasing the trained model and dataset-creation scripts.[^raw]
 
 ## Concepts Covered
 

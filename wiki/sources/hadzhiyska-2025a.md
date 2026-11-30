@@ -66,8 +66,8 @@ Across both the Main LRG and higher-density Extended LRG samples in Data Release
 - [Planck](../entities/planck.md) — $\sim 5\text{ arcmin}$ CMB data incorporated on large scales in the ACT DR6 hILC map.[^raw]
 - [Dark Energy Spectroscopic Instrument (DESI)](../entities/desi.md) — DR9 and DR10 photometric Main and Extended LRG catalogs with photo-$z$ calibrated against DESI spectroscopic redshifts.[^raw]
 - [DECaLS](../entities/decals.md) — Parent optical/mid-infrared imaging component of the DESI Legacy Imaging Survey.[^raw]
-- **MzLS (Mayall z-band Legacy Survey)** (`entities/mzls`, candidate) — Parent imaging survey for the DESI Legacy Imaging Survey.[^raw]
-- **BASS (Beijing-Arizona Sky Survey)** (`entities/bass`, candidate) — Parent imaging survey for the DESI Legacy Imaging Survey.[^raw]
+- [MzLS (Mayall z-band Legacy Survey)](../entities/mzls.md) — Parent imaging survey for the DESI Legacy Imaging Survey.[^raw]
+- [BASS (Beijing-Arizona Sky Survey)](../entities/bass.md) — Parent imaging survey for the DESI Legacy Imaging Survey.[^raw]
 - [IllustrisTNG](../entities/illustristng.md) — Low-feedback hydrodynamical simulation compared against the measured kSZ profiles.[^raw]
 - [Illustris](../entities/illustris.md) — High-feedback hydrodynamical simulation compared against the measured kSZ profiles.[^raw]
 

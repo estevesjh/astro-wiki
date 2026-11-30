@@ -72,7 +72,7 @@ The $\sigma_v$ and $Y_{\textrm X}$ mass calibrations are consistent at the $0.6\
 ## Data, Mocks & Tools Used
 - [South Pole Telescope (SPT-SZ)](../entities/spt-sz.md) — 100 cluster candidates ($\xi > 5$, $z > 0.3$) from the first $720\text{ deg}^2$ (5 fields) at 95 and 150 GHz, plus 22 $\sigma_v$-calibrated clusters outside the $720\text{ deg}^2$ footprint.[^raw]
 - [Chandra X-ray Observatory](../entities/chandra.md) and [XMM-Newton](../entities/xmm-newton.md) — X-ray $Y_{\textrm X}$ measurements for 16 SPT clusters.[^raw]
-- **Gemini South (GMOS)** (`entities/gemini-south`, candidate), **Very Large Telescope (VLT)** (`entities/vlt`, candidate), and [Magellan Telescopes](../entities/magellan.md) — Optical multi-object and longslit spectroscopy ($\sim 70\text{ h}$) for $\sigma_v$ measurements.[^raw]
+- **Gemini South (GMOS)** (`entities/gemini-south`, candidate), [Very Large Telescope (VLT)](../entities/vlt.md), and [Magellan Telescopes](../entities/magellan.md) — Optical multi-object and longslit spectroscopy ($\sim 70\text{ h}$) for $\sigma_v$ measurements.[^raw]
 - [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) and **CTIO Blanco 4m** (`entities/ctio-blanco`, candidate) — Near-infrared imaging for high-$z$ cluster confirmation and photometric redshifts.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) and [WMAP](../entities/wmap.md) — External CMB anisotropy datasets (*Planck*+WP and WMAP9) combined with BAO and SNIa.[^raw]
 
@@ -84,7 +84,7 @@ The $\sigma_v$ and $Y_{\textrm X}$ mass calibrations are consistent at the $0.6\
 - [WMAP](../entities/wmap.md) — External CMB dataset (WMAP9 / WMAP7).
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — Millimeter-wave SZE cluster survey mentioned in introduction.
 - **Gemini South (GMOS)** (`entities/gemini-south`, candidate) — Optical spectrograph used for $\sigma_v$ follow-up.
-- **Very Large Telescope (VLT)** (`entities/vlt`, candidate) — FORS2 optical spectroscopy for $\sigma_v$ follow-up.
+- [Very Large Telescope (VLT)](../entities/vlt.md) — FORS2 optical spectroscopy for $\sigma_v$ follow-up.
 - [Magellan Telescopes](../entities/magellan.md) — LDSS3 and IMACS/GISMO spectroscopy for $\sigma_v$ follow-up.
 - [Spitzer Space Telescope (IRAC)](../entities/spitzer.md) — NIR follow-up imaging for $\xi > 4.8$ candidates.
 - **CTIO Blanco 4m** (`entities/ctio-blanco`, candidate) — NEWFIRM NIR imaging for unconfirmed or $z > 0.9$ candidates.

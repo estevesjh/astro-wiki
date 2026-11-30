@@ -81,7 +81,7 @@ Using the lensing-selected mock BOSS populations, the authors perform like-with-
 
 - [FLAMINGO](../entities/flamingo.md) — Primary simulation suite analyzed in this work.[^raw]
 - [BAHAMAS](../entities/bahamas.md) — Precursor X-ray-calibrated hydrodynamical simulation suite.[^raw]
-- **FABLE** (`entities/fable`, candidate) — X-ray-calibrated cosmological hydrodynamical simulation suite.[^raw]
+- [FABLE](../entities/fable.md) — X-ray-calibrated cosmological hydrodynamical simulation suite.[^raw]
 - [Illustris](../entities/illustris.md) and [IllustrisTNG](../entities/illustristng.md) — Hydrodynamical simulations compared in external DESI Legacy kSZ studies (Hadzhiyska et al. 2024b).[^raw]
 - [Planck](../entities/planck.md) — Primary CMB cosmology (`Planck` 2018) and multi-frequency maps for SZ stacking.[^raw]
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — High-resolution CMB experiment combined with *Planck* for kSZ stacking.[^raw]

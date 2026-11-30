@@ -80,7 +80,7 @@ In DES SVA1, redMaPPer is applied to a fiducial footprint of $148\,\mathrm{deg}^
 - [SExtractor](../entities/sextractor.md) — Object detection and `MAG_AUTO` coadd photometry in DESDM.[^raw]
 - [ngmix](../entities/ngmix.md) — Multi-band, multi-epoch image fitting used for fiducial DES star/galaxy separation.[^raw]
 - [2MASS](../entities/2mass.md) — Bright star catalog ($J < 13$) used for geometric masking in SVA1 Gold.[^raw]
-- **OzDES** (`entities/ozdes`, candidate), [GAMA](../entities/gama.md), [BOSS](../entities/boss.md) — Spectroscopic redshift surveys and mask definitions used for calibration and footprint cuts.[^raw]
+- [OzDES](../entities/ozdes.md), [GAMA](../entities/gama.md), [BOSS](../entities/boss.md) — Spectroscopic redshift surveys and mask definitions used for calibration and footprint cuts.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Primary survey for the new SVA1 cluster catalog.[^raw]

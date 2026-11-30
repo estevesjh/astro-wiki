@@ -73,7 +73,7 @@ However, the study finds systematic differences in the group regime: the $L_{\te
 - [Chandra](../entities/chandra.md) — X-ray imaging and spectroscopy for the 26 galaxy groups ($\gtrsim 10\,\mathrm{ks}$ archival exposures).[^raw]
 - [CIAO](../entities/ciao.md) — Data reduction using CIAO 3.4 with CALDB 3.3, along with ChIPS and Sherpa.[^raw]
 - **HIFLUGCS** (`entities/hiflugcs`, candidate) — Parent X-ray cluster/group catalog and primary cluster comparison sample.[^raw]
-- **NORAS** (`entities/noras`, candidate) — Parent X-ray-selected catalog contributing group candidates and luminosities.[^raw]
+- [NORAS](../entities/noras.md) — Parent X-ray-selected catalog contributing group candidates and luminosities.[^raw]
 - [REFLEX](../entities/reflex.md) — Parent X-ray-selected catalog contributing group candidates and corrected fluxes.[^raw]
 - [ROSAT](../entities/rosat.md) — Reference $0.1\text{--}2.4\,\mathrm{keV}$ energy band for luminosities and fluxes.[^raw]
 
@@ -84,7 +84,7 @@ However, the study finds systematic differences in the group regime: the $L_{\te
 - [XMM-Newton](../entities/xmm-newton.md) — Discussed for completing the remaining 112-group sample.
 - [eROSITA](../entities/erosita.md) — Upcoming large cluster survey ($\sim 100{,}000$ clusters) motivating mass-observable calibration.
 - **HIFLUGCS** (`entities/hiflugcs`, candidate) — Brightest X-ray cluster catalog used for selection and cluster comparison.
-- **NORAS** (`entities/noras`, candidate) — Northern ROSAT All-Sky cluster survey.
+- [NORAS](../entities/noras.md) — Northern ROSAT All-Sky cluster survey.
 - [REFLEX](../entities/reflex.md) — ROSAT-ESO Flux Limited X-ray cluster survey.
 - **Suzaku** (`entities/suzaku`, candidate) — Noted as useful for future group outer-profile measurements.
 

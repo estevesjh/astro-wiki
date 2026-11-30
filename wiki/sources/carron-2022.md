@@ -76,7 +76,7 @@ To extract more signal-to-noise than the Planck 2018 (PR3) analysis, the pipelin
 - **SEVEM** (`entities/sevem`, candidate) — Alternative PR4 component-separation pipeline compared against SMICA in polarization.[^raw]
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — SDSS DR7 BAO measurements combined with PR4 lensing.[^raw]
 - [BOSS / eBOSS](../entities/boss.md) — eBOSS DR12+DR16 LRG angular and radial BAO measurements.[^raw]
-- **6dF Galaxy Survey** (`entities/6dfgs`, candidate) — Low-redshift BAO measurements included in lensing + BAO chains.[^raw]
+- [6dF Galaxy Survey](../entities/6dfgs.md) — Low-redshift BAO measurements included in lensing + BAO chains.[^raw]
 - [HEALPix / healpy](../entities/healpix.md) — Pixelization and spherical harmonic transforms for CMB and lensing maps.[^raw]
 - [Cobaya](../entities/cobaya.md) — Likelihood distribution format for the released PR4 lensing likelihoods.[^raw]
 
@@ -85,7 +85,7 @@ To extract more signal-to-noise than the Planck 2018 (PR3) analysis, the pipelin
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — Source of DR7 BAO likelihood.[^raw]
 - [BOSS / eBOSS](../entities/boss.md) — Source of DR12+DR16 LRG BAO likelihoods.[^raw]
 - [Simons Observatory](../entities/simons-observatory.md) — Future CMB experiment cited for larger expected GMV gains (${\sim}10\%$).[^raw]
-- **6dF Galaxy Survey** (`entities/6dfgs`, candidate) — BAO dataset used in parameter combinations.[^raw]
+- [6dF Galaxy Survey](../entities/6dfgs.md) — BAO dataset used in parameter combinations.[^raw]
 - **SMICA** (`entities/smica`, candidate) — Harmonic-space component-separation method.[^raw]
 - **SEVEM** (`entities/sevem`, candidate) — Template-based component-separation method.[^raw]
 - [HEALPix / healpy](../entities/healpix.md) — Spherical sky pixelization framework.[^raw]

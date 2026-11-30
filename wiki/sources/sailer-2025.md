@@ -77,7 +77,7 @@ The LRG sample spans four photometric redshift bins ($z_1$–$z_4$) covering $0.
 - [Planck](../entities/planck.md) — PR4 (and PR3 for reanalysis/comparison) CMB lensing convergence maps and simulations.[^raw]
 - [ACT](../entities/act.md) — DR6 CMB lensing convergence maps ($7900\text{ deg}^2$ overlap with LRGs) and simulations.[^raw]
 - [DECaLS](../entities/decals.md) and [DES](../entities/des.md) — Southern optical ($g, r, z$) imaging surveys contributing to Legacy Survey DR9.[^raw]
-- **BASS** (`entities/bass`, candidate) and **MzLS** (`entities/mzls`, candidate) — Northern optical ($g, r, z$) imaging surveys in Legacy Survey DR9.[^raw]
+- [BASS](../entities/bass.md) and [MzLS](../entities/mzls.md) — Northern optical ($g, r, z$) imaging surveys in Legacy Survey DR9.[^raw]
 - [WISE](../entities/wise.md) and **unWISE** (`entities/unwise`, candidate) — Mid-infrared ($W1$–$W4$) photometry for LRG selection and veto masks.[^raw]
 - [Gaia](../entities/gaia.md) — Stellar density map ($>2500\text{ deg}^{-2}$ cut) and veto masking.[^raw]
 - [Buzzard](../entities/buzzard.md) — Mock galaxy catalogs used for model validation (as indicated in the figure set).[^raw]

@@ -91,7 +91,7 @@ The methodology is validated using a dedicated suite of more than $20\,000$ mock
 - [Vera C. Rubin Observatory / LSST](../entities/rubin-lsst.md) — Forthcoming wide-field weak lensing survey.[^raw]
 - [DESI](../entities/desi.md) — Forthcoming spectroscopic survey.[^raw]
 - [4MOST](../entities/4most.md) — Forthcoming spectroscopic survey.[^raw]
-- **PFS** (`entities/pfs`, candidate) — Subaru Prime Focus Spectrograph forthcoming survey.[^raw]
+- [PFS](../entities/pfs.md) — Subaru Prime Focus Spectrograph forthcoming survey.[^raw]
 
 ## Concepts Covered
 - [Cosmic Shear](../concepts/cosmic-shear.md) — Weak lensing band powers derived from angular correlation functions over $\ell \in [100, 1500]$.[^raw]

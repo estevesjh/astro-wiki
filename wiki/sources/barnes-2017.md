@@ -73,7 +73,7 @@ To enable a fair comparison with observations, global X-ray and Sunyaev–Zel'do
 - [EAGLE simulations](../entities/eagle.md) — Underlying galaxy formation subgrid physics (AGNdT9 calibration) and periodic reference volumes (`Ref-L100N1504`).[^raw]
 - **P-Gadget-3** (`entities/p-gadget-3`, candidate) — Heavily modified Tree-PM SPH $N$-body/hydrodynamics code used to run the simulations.[^raw]
 - **ANARCHY** (`entities/anarchy`, candidate) — Pressure-entropy SPH hydrodynamics implementation with artificial viscosity/conductivity switches and Wendland $C^2$ kernel ($58$ neighbours).[^raw]
-- **CLOUDY** (`entities/cloudy`, candidate) — Version 07.02 photoionization code used to tabulate element-by-element radiative cooling rates for $11$ elements.[^raw]
+- [CLOUDY](../entities/cloudy.md) — Version 07.02 photoionization code used to tabulate element-by-element radiative cooling rates for $11$ elements.[^raw]
 - **Panphasia** (`entities/panphasia`, candidate) — Multi-scale Gaussian white noise field used to generate second-order Lagrangian perturbation theory zoom initial conditions at $z = 127$.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — Source of the *Planck* 2013 cosmological parameters used for the parent box and zoom runs.[^raw]
 - [WMAP](../entities/wmap.md) — Polarization constraints combined with *Planck* 2013, BAO, and high-$\ell$ data for the assumed cosmology.[^raw]
@@ -89,7 +89,7 @@ To enable a fair comparison with observations, global X-ray and Sunyaev–Zel'do
 - [WMAP](../entities/wmap.md) — Polarization dataset included in the cosmological parameter set.[^raw]
 - **P-Gadget-3** (`entities/p-gadget-3`, candidate) — Simulation code base.[^raw]
 - **ANARCHY** (`entities/anarchy`, candidate) — Hydrodynamics solver.[^raw]
-- **CLOUDY** (`entities/cloudy`, candidate) — Cooling table generator.[^raw]
+- [CLOUDY](../entities/cloudy.md) — Cooling table generator.[^raw]
 - **Panphasia** (`entities/panphasia`, candidate) — Initial-condition white noise field.[^raw]
 
 ## Concepts Covered

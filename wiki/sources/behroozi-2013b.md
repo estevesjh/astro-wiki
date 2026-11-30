@@ -76,7 +76,7 @@ The authors introduce a five-parameter SMHM fitting function with a subpower-law
 ## Data, Mocks & Tools Used
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — provides tight low-redshift ($z \approx 0$) stellar mass function constraints.[^raw]
 - [GALEX](../entities/galex.md) — combined with SDSS for consistent $z = 0$ stellar mass function analysis.[^raw]
-- **PRIMUS** (`entities/primus`, candidate) — provides consistent stellar mass function constraints from $z = 0$ to $z = 1$.[^raw]
+- [PRIMUS](../entities/primus.md) — provides consistent stellar mass function constraints from $z = 0$ to $z = 1$.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — high-redshift galaxy observations reaching $z \sim 8$.[^raw]
 - **CANDELS** (`entities/candels`, candidate) — cited as an upcoming deep multiwavelength survey to reduce systematic errors in SMFs and SFRs.[^raw]
 - [Bolshoi](../entities/bolshoi.md), [MultiDark](../entities/multidark.md), and **Consuelo** (`entities/consuelo`, candidate) (via **LasDamas** (`entities/lasdamas`, candidate)) — dark matter N-body simulations used to calibrate the halo mass function, mass accretion histories, and subhalo merger/disruption rates to $z = 8$.[^raw]
@@ -85,7 +85,7 @@ The authors introduce a five-parameter SMHM fitting function with a subpower-law
 - [Sloan Digital Sky Survey (SDSS)](../entities/sdss.md) — low-redshift stellar mass function anchor.[^raw]
 - [Hubble Space Telescope (HST)](../entities/hst.md) — high-redshift ($z \sim 8$) galaxy observations and theory grant support.[^raw]
 - [GALEX](../entities/galex.md) — $z = 0$ UV/optical stellar mass function dataset.[^raw]
-- **PRIMUS** (`entities/primus`, candidate) — $z = 0\text{--}1$ stellar mass function dataset.[^raw]
+- [PRIMUS](../entities/primus.md) — $z = 0\text{--}1$ stellar mass function dataset.[^raw]
 - [Bolshoi](../entities/bolshoi.md) — N-body simulation for halo mass function and merger calibrations.[^raw]
 - [MultiDark](../entities/multidark.md) — large-volume N-body simulation for massive halo statistics.[^raw]
 - **Consuelo** (`entities/consuelo`, candidate) — LasDamas N-body simulation used in halo calibrations.[^raw]

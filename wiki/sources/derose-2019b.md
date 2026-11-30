@@ -81,8 +81,8 @@ Gravitational lensing—including shear, magnification, and multiple images—is
 - [redMaPPer cluster finder](../entities/redmapper.md) — Photometric cluster finder run on Buzzard catalogs and compared against DES Y1 cluster abundances and mass-richness relations.[^raw]
 - **ADDGALS** (`entities/addgals`, candidate) — Empirical galaxy-embedding algorithm used to populate dark matter light-cones.[^raw]
 - **calclens** (`entities/calclens`, candidate) — Ray-tracing code computing shear, magnification, and multiple images at $0.42\ \mathrm{arcmin}$ resolution.[^raw]
-- **kcorrect** (`entities/kcorrect`, candidate) — 5-template SED fitting representation used to generate multiband photometry from SDSS-matched SEDs.[^raw]
-- **PRIMUS** (`entities/primus`, candidate) — Spectroscopic redshift survey used to calibrate red-fraction redshift evolution $\mathcal{W}_{\textrm{red}}(M_r, z)$.[^raw]
+- [kcorrect](../entities/kcorrect.md) — 5-template SED fitting representation used to generate multiband photometry from SDSS-matched SEDs.[^raw]
+- [PRIMUS](../entities/primus.md) — Spectroscopic redshift survey used to calibrate red-fraction redshift evolution $\mathcal{W}_{\textrm{red}}(M_r, z)$.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Parent wide-field imaging survey supported by the Buzzard simulations.[^raw]

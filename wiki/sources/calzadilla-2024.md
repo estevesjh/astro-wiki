@@ -90,7 +90,7 @@ The authors demonstrate for the first time that a central entropy threshold (mea
 
 ## Concepts Covered
 - [Brightest Cluster Galaxies (BCGs)](../concepts/brightest-cluster-galaxy.md) — central dominant galaxies whose star formation and SMBH accretion trace ICM cooling and feedback.[^raw]
-- [Baryonic Feedback](../concepts/baryonic-feedback.md) / **AGN Feedback** (`concepts/agn-feedback`, candidate) — mechanical radio-mode and radiative quasar-mode feedback regulating cooling flows.[^raw]
+- [Baryonic Feedback](../concepts/baryonic-feedback.md) / [AGN Feedback](../concepts/agn-feedback.md) — mechanical radio-mode and radiative quasar-mode feedback regulating cooling flows.[^raw]
 - **ICM Cooling / Cooling Flows** (`concepts/icm-cooling`, candidate) and **Entropy Threshold** (`concepts/entropy-threshold`, candidate) — central $K_{\mathrm{10\,kpc}}$ threshold governing thermal instability and multiphase condensation.[^raw]
 - **SZ Selection Bias** (`concepts/sz-selection-bias`, candidate) — suppression of the SZ decrement ($\delta \zeta / \zeta$) by bright radio-loud AGN.[^raw]
 

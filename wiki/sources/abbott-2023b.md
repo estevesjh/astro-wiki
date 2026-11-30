@@ -24,7 +24,7 @@ sources:
 # Abbott (2023): Dark Energy Survey Year 3 results: Constraints on extensions to Λ CDM with weak lensing and galaxy clustering
 
 ## Summary
-This paper presents constraints on extensions to the standard $\Lambda$CDM cosmological model using [DES Year 3](../entities/des-y3.md) $3\times 2$pt summary statistics—combining [Cosmic Shear](../concepts/cosmic-shear.md), galaxy–galaxy lensing, and galaxy clustering—alongside external cosmological datasets including BAO, RSD, Type Ia supernovae (SN), and [Planck](../entities/planck.md) CMB observations.[^raw] Built on the DES Y3 [Metacalibration](../entities/metacalibration.md) galaxy shape catalog and **MagLim** (`entities/maglim`, candidate) lens sample, the analysis validates how beyond-$\Lambda$CDM physics alters $3\times 2$pt observables using simulated and blinded data so that known systematics do not produce false detections.[^raw]
+This paper presents constraints on extensions to the standard $\Lambda$CDM cosmological model using [DES Year 3](../entities/des-y3.md) $3\times 2$pt summary statistics—combining [Cosmic Shear](../concepts/cosmic-shear.md), galaxy–galaxy lensing, and galaxy clustering—alongside external cosmological datasets including BAO, RSD, Type Ia supernovae (SN), and [Planck](../entities/planck.md) CMB observations.[^raw] Built on the DES Y3 [Metacalibration](../entities/metacalibration.md) galaxy shape catalog and [MagLim](../entities/maglim.md) lens sample, the analysis validates how beyond-$\Lambda$CDM physics alters $3\times 2$pt observables using simulated and blinded data so that known systematics do not produce false detections.[^raw]
 
 Five categories of $\Lambda$CDM extensions are tested: time-varying dark energy ($w_0$–$w_a$), spatial curvature ($\Omega_k$), additional relativistic species ($N_{\rm eff}$) and massive sterile neutrinos ($m_{\rm eff}$), modified gravity ($\Sigma_0, \mu_0$), and a binned growth-of-structure parameterization across four lens redshift bins.[^raw] Across Bayesian evidence ratios ($R$), Suspiciousness ($S$), $\Delta\mathrm{AIC}$, $\Delta\chi^2$, and $\Delta\mathrm{DIC}$, none of the extended models provides a compelling alternative to $\Lambda$CDM, which remains the favored model for the combined data.[^raw]
 
@@ -59,7 +59,7 @@ Five categories of $\Lambda$CDM extensions are tested: time-varying dark energy 
 | $S$ | Bayesian Suspiciousness statistic | dimensionless |
 
 ## Data, Mocks & Tools Used
-- [DES Year 3](../entities/des-y3.md) — source of the $3\times 2$pt summary statistics, [Metacalibration](../entities/metacalibration.md) galaxy shape catalog, and **MagLim** (`entities/maglim`, candidate) lens galaxy catalog.[^raw]
+- [DES Year 3](../entities/des-y3.md) — source of the $3\times 2$pt summary statistics, [Metacalibration](../entities/metacalibration.md) galaxy shape catalog, and [MagLim](../entities/maglim.md) lens galaxy catalog.[^raw]
 - [Planck](../entities/planck.md) — external CMB temperature and polarization likelihoods.[^raw]
 - [CosmoSIS](../entities/cosmosis.md) — cosmological parameter inference framework.[^raw]
 - [CAMB](../entities/camb.md) and **MGCAMB** (`entities/mgcamb`, candidate) — Boltzmann solvers for $\Lambda$CDM extensions and modified gravity.[^raw]

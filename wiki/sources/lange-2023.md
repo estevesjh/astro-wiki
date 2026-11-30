@@ -86,7 +86,7 @@ During the exploration phase, `nautilus` trains neural network regressors on all
 - **pocoMC** (`entities/pocomc`, candidate) — Preconditioned Monte Carlo sampler benchmarked against `nautilus`.[^raw]
 - [MultiNest](../entities/multinest.md) — Earlier ellipsoidal NS/INS implementation compared conceptually regarding shell-containment assumptions and evidence bias.[^raw]
 - **exoplanet** (`entities/exoplanet`, candidate) — Package providing the 14-parameter K2-24 radial-velocity exoplanet benchmark.[^raw]
-- [Astropy](../entities/astropy.md), **bagpipes** (`entities/bagpipes`, candidate), **halotools** (`entities/halotools`, candidate), **NumPy** (`entities/numpy`, candidate), **SciPy** (`entities/scipy`, candidate), **TabCorr** (`entities/tabcorr`, candidate) — Supporting scientific software packages used in the benchmarks and analysis.[^raw]
+- [Astropy](../entities/astropy.md), **bagpipes** (`entities/bagpipes`, candidate), **halotools** (`entities/halotools`, candidate), [NumPy](../entities/numpy.md), [SciPy](../entities/scipy.md), **TabCorr** (`entities/tabcorr`, candidate) — Supporting scientific software packages used in the benchmarks and analysis.[^raw]
 
 ## Entities Mentioned
 

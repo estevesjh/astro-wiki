@@ -78,7 +78,7 @@ In flat $\Lambda$CDM, DESI BAO data alone constrain $\Omega_{\mathrm{m}} = 0.295
 - [Dark Energy Spectroscopic Instrument (DESI)](../entities/desi.md) — DR1 spectroscopic BAO measurements across BGS, LRG, ELG, QSO, and $\mathrm{Ly}\alpha$ forest tracers ($0.1 < z < 4.2$).[^raw]
 - **DESI Legacy Imaging Surveys** (`entities/desi-legacy-imaging-surveys`, candidate) — Target selection from DR9 $grz$ imaging (DECaLS, BASS, MzLS), supplemented by [Dark Energy Survey (DES)](../entities/des.md) imaging, [WISE](../entities/wise.md), and [Gaia](../entities/gaia.md) star-galaxy separation.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) and [Atacama Cosmology Telescope (ACT)](../entities/act.md) — Primary CMB anisotropies and CMB lensing power spectra combined with DESI BAO.[^raw]
-- **Pantheon+** (`entities/pantheon-plus`, candidate), **Union3** (`entities/union3`, candidate), and **DES-SN5YR** (`entities/des-sn5yr`, candidate) — Type Ia supernova distance-modulus datasets used in joint dark energy constraints.[^raw]
+- [Pantheon+](../entities/pantheon-plus.md), **Union3** (`entities/union3`, candidate), and **DES-SN5YR** (`entities/des-sn5yr`, candidate) — Type Ia supernova distance-modulus datasets used in joint dark energy constraints.[^raw]
 
 ## Entities Mentioned
 

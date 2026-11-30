@@ -67,7 +67,7 @@ The authors detect an extended quadrupole ($m=2$) moment in the stacked Compton-
 - [Buzzard](../entities/buzzard.md) — dark-matter-only simulation suite with pasted halo Compton-$y$ maps and mock [redMaGiC](../entities/redmagic.md)/[redMaPPer](../entities/redmapper.md) catalogs used for validation.[^raw]
 - **COOP** (`entities/coop`, candidate) — software package used in the analysis.[^raw]
 - **Healpy** (`entities/healpy`, candidate) / [HEALPix](../entities/healpix.md) — spherical pixelization and map-handling tools used in the analysis.[^raw]
-- [Astropy](../entities/astropy.md) and **NumPy** (`entities/numpy`, candidate) — Python astronomical and numerical libraries used in the analysis.[^raw]
+- [Astropy](../entities/astropy.md) and [NumPy](../entities/numpy.md) — Python astronomical and numerical libraries used in the analysis.[^raw]
 
 ## Entities Mentioned
 - [Atacama Cosmology Telescope (ACT)](../entities/act.md) — millimeter CMB experiment providing the Compton-$y$ map

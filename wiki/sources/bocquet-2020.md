@@ -74,7 +74,7 @@ The resulting emulator achieves better than $2\%$ typical precision for $10^{13}
 - **HACC** (`entities/hacc`, candidate) — Hardware/Hybrid Accelerated Cosmology Code used to run the *Mira-Titan Universe* simulations.[^raw]
 - [Dark Emulator](../entities/dark-emulator.md) — External emulator whose input mass functions were shared for cross-checking purposes.[^raw]
 - [Planck Collaboration / CMB](../entities/planck.md) — `Planck TTTEEE+lowl+lowE` constraints plotted alongside BAO and Pantheon in the parameter-space comparison.[^raw]
-- [Astropy](../entities/astropy.md), [GetDist](../entities/getdist.md), **matplotlib** (`entities/matplotlib`, candidate), **NumPy** (`entities/numpy`, candidate), [PolyChord](../entities/polychord.md), **pyGTC** (`entities/pygtc`, candidate), [MultiNest](../entities/multinest.md), and **SciPy** (`entities/scipy`, candidate) — Software packages used in the analysis and plotting.[^raw]
+- [Astropy](../entities/astropy.md), [GetDist](../entities/getdist.md), **matplotlib** (`entities/matplotlib`, candidate), [NumPy](../entities/numpy.md), [PolyChord](../entities/polychord.md), **pyGTC** (`entities/pygtc`, candidate), [MultiNest](../entities/multinest.md), and [SciPy](../entities/scipy.md) — Software packages used in the analysis and plotting.[^raw]
 
 ## Entities Mentioned
 - [Dark Energy Survey (DES)](../entities/des.md) — Referenced as a near-future large cluster abundance survey.[^raw]

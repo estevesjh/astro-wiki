@@ -73,7 +73,7 @@ A central focus of the methodology is controlling systematic uncertainties that 
 ## Data, Mocks & Tools Used
 - **CHEX-MATE** (`entities/chex-mate`, candidate) — 116 Planck-selected clusters observed with [XMM-Newton](../entities/xmm-newton.md) providing background-subtracted surface brightness profiles in $0.7\text{--}1.2\,\mathrm{keV}$.[^raw]
 - **eFEDS** (`entities/efeds`, candidate) — 490 (post-pruning) [eROSITA](../entities/erosita.md)-selected clusters over $\sim 140\,\mathrm{deg}^2$ with cumulative soft-band ($0.5\text{--}2.0\,\mathrm{keV}$) luminosity profiles and [HSC](../entities/hsc.md) weak-lensing mass calibration.[^raw]
-- **Core Cosmology Library (`pyccl`)** (`entities/ccl`, candidate) — Used to sample the Tinker halo mass function when constructing the eFEDS selection forward model.[^raw]
+- [Core Cosmology Library (`pyccl`)](../entities/ccl.md) — Used to sample the Tinker halo mass function when constructing the eFEDS selection forward model.[^raw]
 - [XSPEC](../entities/xspec.md) — `phabs` model used to compute Galactic photoabsorption cross-sections $\sigma(E_o)$.[^raw]
 - **PYATOMDB / APEC** (`entities/pyatomdb`, candidate) — Used to compute the X-ray plasma cooling function $\Lambda_c$.[^raw]
 
@@ -86,7 +86,7 @@ A central focus of the methodology is controlling systematic uncertainties that 
 - [Chandra](../entities/chandra.md) — Prior deep X-ray cluster observations referenced for thermodynamic profiles and Vikhlinin density parameterisation.[^raw]
 - [BAHAMAS](../entities/bahamas.md), [FLAMINGO](../entities/flamingo.md), [OWLS / cosmo-OWLS](../entities/owls.md) — Hydrodynamical simulations calibrated on cluster gas fractions and used in baryonic feedback studies.[^raw]
 - [XSPEC](../entities/xspec.md) — X-ray spectral fitting library providing `phabs` absorption.[^raw]
-- **Core Cosmology Library (CCL)** (`entities/ccl`, candidate) — Cosmological library (`pyccl`) for halo mass function sampling.[^raw]
+- [Core Cosmology Library (CCL)](../entities/ccl.md) — Cosmological library (`pyccl`) for halo mass function sampling.[^raw]
 
 ## Concepts Covered
 - [Baryonic Feedback](../concepts/baryonic-feedback.md) — Constrained via cluster gas mass fractions and BFC modelling, and linked to matter power spectrum suppression.[^raw]

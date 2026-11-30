@@ -76,8 +76,8 @@ To evaluate $\mu_\star$ as a cluster mass proxy, the authors match the wide-fiel
 - [Chandra X-ray Observatory](../entities/chandra.md) — Archival X-ray observations processed with the `MATCha` pipeline for $T_X$ within $r_{2500c}$ and $r_{500c}$.[^raw]
 - [XMM-Newton](../entities/xmm-newton.md) — Archival X-ray observations from XCS processed with `XAPA` and `XCS3P` ($58$ clusters with $C_v < 0.25$) and [XSPEC](../entities/xspec.md).[^raw]
 - [BPZ](../entities/bpz.md) — Template-based photometric redshifts calibrated with PRIMUS and COSMOS+UltraVISTA for membership probabilities.[^raw]
-- **kcorrect** (`entities/kcorrect`, candidate) — v4.2 templates used to compute $K$-corrections from observed $i$-band to rest-frame $r$-band for $M_r < -19.8$.[^raw]
-- [SExtractor](../entities/sextractor.md) & **TOPCAT** (`entities/topcat`, candidate) — Source detection on $riz$ coadds and catalog manipulation.[^raw]
+- [kcorrect](../entities/kcorrect.md) — v4.2 templates used to compute $K$-corrections from observed $i$-band to rest-frame $r$-band for $M_r < -19.8$.[^raw]
+- [SExtractor](../entities/sextractor.md) & [TOPCAT](../entities/topcat.md) — Source detection on $riz$ coadds and catalog manipulation.[^raw]
 - **Weighing the Giants** (`entities/weighing-the-giants`, candidate) & [LoCuSS](../entities/locuss.md) — External $T_X$–$M$ weak-lensing scaling relations and $L_K$–$T_X$ correlation coefficient $r_{\mu_\star T}$.[^raw]
 - [BAHAMAS / MACSIS](../entities/bahamas.md) — Hydrodynamical simulations used for stellar-mass-conditioned halo mass scatter comparison.[^raw]
 

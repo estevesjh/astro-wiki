@@ -79,7 +79,7 @@ The simulations demonstrate that collapsed DM haloes retain a clear memory of th
 
 ## Concepts Covered
 - [Navarro-Frenk-White (NFW) Profile](../concepts/nfw-profile.md) — shown to break down when primordial fluctuation amplitude is substantially increased, as outer slopes steepen past $\gamma = -3$.[^raw]
-- **Einasto Profile** (`concepts/einasto-profile`, candidate) — extra shape parameter accurately fits halo density profiles across all varied primordial power spectra.[^raw]
+- [Einasto Profile](../concepts/einasto-profile.md) — extra shape parameter accurately fits halo density profiles across all varied primordial power spectra.[^raw]
 - **Pseudo-Phase Space Density (PPSD)** (`concepts/pseudo-phase-space-density`, candidate) — power-law slope ($\chi$ / $Q(r)$ exponent) varies with initial amplitude and halo mass rather than being universal.[^raw]
 - [Halo Concentration-Mass Relation](../concepts/concentration-mass-relation.md) — tested via $c$--$\nu$ against Correa et al., Diemer & Joyce (2019), and Ludlow et al. semi-analytic predictions.[^raw]
 - **Mass Accretion History (MAH)** (`concepts/mass-accretion-history`, candidate) — links earlier formation times in high-amplitude cosmologies to higher concentrations.[^raw]

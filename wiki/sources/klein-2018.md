@@ -69,7 +69,7 @@ The method confirms 88 [ROSAT All-Sky Survey (RASS)](../entities/rass.md)-select
 - [Dark Energy Survey (DES)](../entities/des.md) / **DES-SV** (`entities/des-sv`, candidate) — $griz$ optical imaging over $208.7\,\mathrm{deg}^2$ (225 tiles of $62'\times 62'$) acquired with [DECam](../entities/decam.md) between November 2012 and February 2013.[^raw]
 - [MCMF](../entities/mcmf.md) — multi-component matched filter cluster confirmation and photometric redshift pipeline developed in this work.[^raw]
 - **CosmoDM** (`entities/cosmodm`, candidate) — data reduction and coaddition pipeline (prototyped for [Euclid](../entities/euclid.md)).[^raw]
-- **SCAMP** (`entities/scamp`, candidate) & [2MASS](../entities/2mass.md) — astrometric calibration ($200\,\text{mas}$ external scatter) and $J$-band stellar-locus photometric calibration.[^raw]
+- [SCAMP](../entities/scamp.md) & [2MASS](../entities/2mass.md) — astrometric calibration ($200\,\text{mas}$ external scatter) and $J$-band stellar-locus photometric calibration.[^raw]
 - [SExtractor](../entities/sextractor.md) — dual-image-mode PSF-corrected model-fitting photometry on $i+z$ detection coadds.[^raw]
 - [South Pole Telescope (SPT)](../entities/spt-sz.md) — 29 spectroscopically confirmed SZE clusters used for photo-$z$ validation and high-mass scaling checks via mock X-ray count rates.[^raw]
 - [redMaPPer](../entities/redmapper.md) & [MCXC](../entities/mcxc.md) — external optical and X-ray cluster catalogs cross-matched in the DES-SV footprint.[^raw]
@@ -85,8 +85,8 @@ The method confirms 88 [ROSAT All-Sky Survey (RASS)](../entities/rass.md)-select
 - [South Pole Telescope (SPT)](../entities/spt-sz.md) — millimeter-wave SZE cluster survey.
 - [MCXC](../entities/mcxc.md) — Meta-Catalog of X-ray Detected Clusters.
 - [REFLEX](../entities/reflex.md) & **SHARC** (`entities/sharc`, candidate) — earlier RASS/ROSAT cluster surveys referenced for comparison.
-- [Euclid](../entities/euclid.md), [SDSS](../entities/sdss.md), [Pan-STARRS1](../entities/pan-starrs.md), **Blanco Cosmology Survey (BCS)** (`entities/bcs`, candidate) — comparison/context optical surveys.
-- [2MASS](../entities/2mass.md), **CosmoDM** (`entities/cosmodm`, candidate), **SCAMP** (`entities/scamp`, candidate), [SExtractor](../entities/sextractor.md) — calibration and catalog-generation tools.
+- [Euclid](../entities/euclid.md), [SDSS](../entities/sdss.md), [Pan-STARRS1](../entities/pan-starrs.md), [Blanco Cosmology Survey (BCS)](../entities/bcs.md) — comparison/context optical surveys.
+- [2MASS](../entities/2mass.md), **CosmoDM** (`entities/cosmodm`, candidate), [SCAMP](../entities/scamp.md), [SExtractor](../entities/sextractor.md) — calibration and catalog-generation tools.
 
 ## Concepts Covered
 - [Cluster Cosmology](../concepts/cluster-cosmology.md) — cosmological motivation for large, well-characterized X-ray/optical cluster samples.

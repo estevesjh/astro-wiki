@@ -74,7 +74,7 @@ To isolate the sources of discrepancy between theoretical tSZ templates, the pap
 
 ## Data, Mocks & Tools Used
 - [GADGET-2](../entities/gadget-2.md) — Modified TreePM-SPH code used to run the suite of 10 cosmological hydrodynamical simulations with AGN feedback.[^raw]
-- **CosmoMC** (`entities/cosmomc`, candidate) — Modified Markov-Chain Monte Carlo sampler used to constrain cosmological parameters and $A_{\mathrm{tSZ}}$.[^raw]
+- [CosmoMC](../entities/cosmomc.md) — Modified Markov-Chain Monte Carlo sampler used to constrain cosmological parameters and $A_{\mathrm{tSZ}}$.[^raw]
 - [WMAP](../entities/wmap.md) — WMAP7 primary CMB anisotropy data included in joint MCMC parameter fits.[^raw]
 - [ACT](../entities/act.md) — High-$\ell$ CMB power spectrum measurements used to constrain $A_{\mathrm{tSZ}}$ and $\sigma_8$.[^raw]
 - [SPT](../entities/spt-sz.md) — Dusty star-forming galaxy-subtracted CMB power spectrum measurements used to constrain $A_{\mathrm{tSZ}}$ and $\sigma_8$.[^raw]

@@ -75,7 +75,7 @@ To guard against method-specific systematics, shapes are measured with two indep
 - **METACALIBRATION** (`entities/metacal`, candidate) — internal shear calibration pipeline using a Gaussian galaxy model applied to $riz$ bands.[^raw]
 - **IM3SHAPE** (`entities/im3shape`, candidate) — maximum-likelihood bulge/disc galaxy model fitting pipeline applied to $r$-band data.[^raw]
 - [SExtractor](../entities/sextractor.md) — object detection and star-galaxy `SPREAD_MODEL` (`MODEST`) classification.[^raw]
-- **SCAMP** (`entities/scamp`, candidate) — single-epoch and multi-epoch astrometric calibration against UCAC-4 and 2MASS.[^raw]
+- [SCAMP](../entities/scamp.md) — single-epoch and multi-epoch astrometric calibration against UCAC-4 and 2MASS.[^raw]
 
 ## Entities Mentioned
 
