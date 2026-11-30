@@ -1,0 +1,10 @@
+{
+  "useMarkdownLinks": true,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    ".build_cache/",
+    ".agents/",
+    "raw/"
+  ],
+  "showLineNumber": false
+}

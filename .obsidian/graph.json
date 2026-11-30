@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "-path:.agents -path:.build_cache -file:SCHEMA -file:log",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:wiki/overviews/",
+      "color": {
+        "a": 1,
+        "rgb": 16101441
+      }
+    },
+    {
+      "query": "path:wiki/concepts/",
+      "color": {
+        "a": 1,
+        "rgb": 15158332
+      }
+    },
+    {
+      "query": "path:wiki/entities/",
+      "color": {
+        "a": 1,
+        "rgb": 1752220
+      }
+    },
+    {
+      "query": "path:wiki/relationships/",
+      "color": {
+        "a": 1,
+        "rgb": 10181046
+      }
+    },
+    {
+      "query": "path:wiki/sources/",
+      "color": {
+        "a": 1,
+        "rgb": 6139362
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.49003016085791,
+  "lineSizeMultiplier": 0.66323726541555,
+  "collapse-forces": false,
+  "centerStrength": 0.225312779267203,
+  "repelStrength": 13.4151547491996,
+  "linkStrength": 1,
+  "linkDistance": 220,
+  "scale": 0.4968697739394429,
+  "close": false
+}

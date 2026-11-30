@@ -1,0 +1,8 @@
+.build_cache/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+raw
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

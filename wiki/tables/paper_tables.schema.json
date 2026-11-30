@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Astro LLM Wiki Paper Tables Row Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "bibcode",
+    "year",
+    "table_id",
+    "table_title",
+    "table_category",
+    "row_label",
+    "column_name",
+    "value",
+    "err_plus",
+    "err_minus",
+    "units",
+    "notes"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "bibcode": {
+      "type": "string",
+      "minLength": 4
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2100
+    },
+    "table_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "table_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "table_category": {
+      "type": "string",
+      "enum": [
+        "cosmology_constraints",
+        "scaling_relation",
+        "sample_summary",
+        "systematic_budget",
+        "simulation_specs",
+        "survey_specs",
+        "model_parameters",
+        "comparison",
+        "other"
+      ]
+    },
+    "row_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "column_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value": {
+      "type": "string",
+      "minLength": 1
+    },
+    "err_plus": {
+      "type": "string"
+    },
+    "err_minus": {
+      "type": "string"
+    },
+    "units": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
